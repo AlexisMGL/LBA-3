@@ -1,0 +1,46 @@
+{
+  "workflow": "paint-existing-lba2-model",
+  "native": {
+    "id": "grobo_gardien_distance",
+    "character": "grobo_gardien",
+    "skin": "distance",
+    "name": "Grobo gardien — tir à distance",
+    "race": "grobo",
+    "entity": 172,
+    "body": 0,
+    "base": 244,
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "idle": 0,
+    "walk": 1,
+    "speed": 0.62,
+    "exportClips": [
+      0,
+      1
+    ],
+    "preserveNativeGeometry": true,
+    "notes": "Gardien de prison Grobo à distance d'après l'artwork 06. Même base security_grobo BODY 244 et proportions que le gardien CAC, même casquette, clé/menottes, yeux, trompe, oreilles et squelette de 21 os. Uniforme bleu gris, col et brassards écrus, patch ocre porté sur l'autre côté de la poitrine, pantalon marine et cuir brun. Peau gris violet peinte comme l'artwork, sans modifier l'anatomie. Carabine rétro et radio traitées en accessoires séparés, sans refonte du corps ni du rig."
+  },
+  "source": {
+    "game": "LBA2",
+    "archive": "BODY.HQR",
+    "body": 244,
+    "entity": 172,
+    "animation": 1143,
+    "rights": "Derived from locally installed LBA2 resources; original rights retained."
+  },
+  "sourceArchiveSHA256": "73efe61b51506e2b64ab88cf9c4846549056bb6435e40e5876587907afad2b77",
+  "paintSHA256": "d0e5cb24337ed3dca5df78f225f8de16f4e4627bbd20f91135ae0e34d74c5fa4",
+  "originalCount": {
+    "vertices": 545,
+    "triangles": 746
+  },
+  "geometry": "Original native body unchanged; rigidly attached equipment derived from local LBA2 assets",
+  "animation": "Complete native hierarchy; original idle and walk; no retargeting",
+  "export": "Static and animated textured GLB; Blender review source. Gameplay uses native LBA2 resources.",
+  "rights": "Local LBA2 derivatives; original rights retained. No new external license.",
+  "validation": "Pending visual review and runtime validation"
+}

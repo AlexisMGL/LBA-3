@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "id": "twinsen",
+  "name": "Twinsen",
+  "skins": [
+    {
+      "id": "default",
+      "name": "Apparence principale"
+    }
+  ],
+  "race": "quetch",
+  "identity": {
+    "base": 1,
+    "height": 1,
+    "width": 1,
+    "depth": 1,
+    "headScale": 1,
+    "headBone": -1
+  },
+  "workflow": "native_skin"
+}

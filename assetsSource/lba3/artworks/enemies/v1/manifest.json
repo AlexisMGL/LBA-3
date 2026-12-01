@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "date": "2026-11-29",
+  "workflow": "Built-in ImageGen",
+  "stage": "artwork-proposal",
+  "humanArtDirectionApproved": false,
+  "codexVisualInspection": true,
+  "sourceReference": "references/native-reference.png",
+  "prompts": "prompts.json",
+  "brief": "brief.txt",
+  "outputs": [
+    {
+      "file": "01-pirates.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2265682,
+      "sha256": "b22f732e7b7d0d414888319c0d8f9b3f8bb3f898557e69b93d9bcd3f4a46db77"
+    },
+    {
+      "file": "02-robots-soldats-gardiens.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2093121,
+      "sha256": "2ae54b46c875aa43dbf483bbf60257f840c0ee95a42c0425b5cc2b90e6abc4b8"
+    },
+    {
+      "file": "03-robots-infiltrateurs.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2239285,
+      "sha256": "245fd965c7f07bf87360ac3dcb0e96f12b0f23a0f87020b6feb7aac0edddfee8"
+    },
+    {
+      "file": "04-robots-mineurs.png",
+      "width": 1774,
+      "height": 887,
+      "bytes": 1996602,
+      "sha256": "dfd3388db52a5cc978f784e29a720ba15412283429cef7312f21ffe191a9daf4"
+    },
+    {
+      "file": "05-hussards.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2137280,
+      "sha256": "7f0899c87372828ecb5475806bc1e778f78ec4c0e6df2becad231afff91f57cd"
+    },
+    {
+      "file": "06-personnel-prison.png",
+      "width": 1671,
+      "height": 941,
+      "bytes": 2232062,
+      "sha256": "8e6277f6a7393b176708a22a7ce5a575bf6c9a5457162e0914b551d641f8415e",
+      "prompt": "06-personnel-prison.prompt.txt",
+      "references": [
+        "01-pirates.png",
+        "02-robots-soldats-gardiens.png",
+        "references/prison/native-reference.png"
+      ],
+      "codexVisualInspection": true,
+      "request": "ajoute des grobos gardien de prison (un CAC et un range) Et un sphero Chef de prison",
+      "stage": "artwork-proposal"
+    }
+  ]
+}

@@ -72,6 +72,7 @@ export interface ActorProps {
     prevAnimIndex?: number;
     prevAngle?: number;
     followActor?: number;
+    lba3Role?: string;
     extraType: number;
     extraAmount: number;
 }
@@ -294,7 +295,9 @@ export default class Actor {
             this.state.nextAnim = null;
         }
 
-        this.runScripts(time);
+        if (!game.prologue.enabled) {
+            this.runScripts(time);
+        }
 
         // Don't update the actor if someone else is talking.
         const currentTalkingActor = game.getState().actorTalking;
@@ -354,7 +357,7 @@ export default class Actor {
             computeWagonMovement(scene, this, time);
         }
 
-        if (scene.isActive && this.index === 0) {
+        if (scene.isActive && this.index === 0 && !game.prologue.enabled) {
             updateHero(game, scene, this, time);
         }
     }
@@ -422,6 +425,7 @@ export default class Actor {
         const animState = this.animState;
         const { entityIndex, animIndex } = this.props;
         animState.update(time, entityIndex, animIndex);
+        if (game.prologue.enabled) { game.prologue.applyPose(this); }
         if (scene.isActive) {
             const entity = model.entities[entityIndex];
             const entityAnim = getAnim(entity, animIndex);

@@ -1,0 +1,6 @@
+{
+  "state": "complete",
+  "started": "2026-11-15T12:13:19.781Z",
+  "log": "C:\\amgl-pr\\lba2remake\\tools\\lba3\\blender\\review_character.py:26: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0\r\n  material.use_nodes = True\r\nC:\\amgl-pr\\lba2remake\\tools\\lba3\\blender\\review_character.py:42: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0\r\n  atlas.use_nodes = True\r\n00:03.531  render           | Saved: 'C:\\amgl-pr\\lba2remake\\assetsSource\\lba3\\characters\\arthur\\reviews\\20261115T121319602Z_5c657eb1\\front.png'\n00:06.187  render           | Saved: 'C:\\amgl-pr\\lba2remake\\assetsSource\\lba3\\characters\\arthur\\reviews\\20261115T121319602Z_5c657eb1\\profile.png'\n00:08.922  render           | Saved: 'C:\\amgl-pr\\lba2remake\\assetsSource\\lba3\\characters\\arthur\\reviews\\20261115T121319602Z_5c657eb1\\back.png'\n00:11.687  render           | Saved: 'C:\\amgl-pr\\lba2remake\\assetsSource\\lba3\\characters\\arthur\\reviews\\20261115T121319602Z_5c657eb1\\three_quarter.png'\nInfo: Saved as \"character.blend\"\r\nLBA3_REVIEW_COMPLETE\r\nBlender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)\n\nBlender quit\n",
+  "finished": "2026-11-15T12:13:31.861Z"
+}

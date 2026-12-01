@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "id": "arthur",
+  "base": 180,
+  "skin": "default",
+  "skinName": "Apparence principale",
+  "height": 0.97,
+  "width": 0.96,
+  "depth": 0.96,
+  "headScale": 1,
+  "headBone": -1,
+  "palette": {},
+  "notes": "Jeune Quetch : haut jaune et pantalon bleu sombre peints sur le modèle du grand frère Quetch."
+}

@@ -1,0 +1,43 @@
+{
+  "recipe": {
+    "version": 1,
+    "id": "twinsen",
+    "base": 1,
+    "skin": "default",
+    "skinName": "Apparence principale",
+    "height": 1,
+    "width": 1,
+    "depth": 1,
+    "headScale": 1,
+    "headBone": -1,
+    "palette": {},
+    "notes": "Référence utilisateur du 16 novembre 2026 : Quetch adulte ressemblant à Twinsen, légèrement grisonnant aux tempes et dans la queue de cheval, yeux blancs ovales, tunique longue bleu indigo avec motif bleu clair en chevrons au bas, médaillon doré sur cordon brun, ceinture de cuir à boucle dorée, pochette latérale brune et chaussures brunes. Vieillissement léger, visage chaleureux. Base native Twinsen en tunique, squelette et animations Quetch conservés. Marche devant Chez Luc dans la zone de départ du prologue."
+  },
+  "name": "Twinsen",
+  "race": "quetch",
+  "reason": "Base native Twinsen en tunique : BODY.HQR #1, entite 0, body 1.",
+  "prompt": "Fait celui la aussi\nCe qwetch ressemble a twinsen mais legerement grisonnant\nPareil quand tu as fini le perso tu le fais ce promener dans la zone de depart du prologue",
+  "status": "generated",
+  "stage": "native-skin-in-prologue",
+  "next": "Review utilisateur : Twinsen legerement grisonnant, tunique bleue et medaillon ; marche devant Chez Luc verifiee, animations et exports inspectes.",
+  "createdAt": "2026-11-16T14:28:06.656Z",
+  "reference": {
+    "source": "Image jointe dans la conversation, 16 novembre 2026",
+    "notes": "references/reference-20261116.md"
+  },
+  "animation": {
+    "format": "LBA2-native",
+    "entity": 0,
+    "body": 1,
+    "idle": 0,
+    "walk": 1,
+    "export": "character-animated.glb",
+    "clips": [
+      "idle",
+      "walk",
+      "run"
+    ]
+  },
+  "workflow": "paint-existing-lba2-model",
+  "revision": "20261116T143500899Z_ee18ca71"
+}

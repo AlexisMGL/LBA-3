@@ -1,0 +1,45 @@
+{
+  "workflow": "paint-existing-lba2-model",
+  "native": {
+    "id": "grobo_mecanicien",
+    "name": "Grobo mécanicien",
+    "entity": 38,
+    "body": 0,
+    "base": 59,
+    "scale": [
+      1,
+      1.06,
+      1
+    ],
+    "idle": 0,
+    "walk": 1,
+    "speed": 0.62,
+    "exportClips": [
+      0,
+      1
+    ],
+    "secondaryBones": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "notes": "Vieux Grobo mécanicien d'après l'image du 16 novembre 2026 : peau ocre orangée, trompe longue, cheveux et sourcils blancs, petit bonnet rouge, chemise bordeaux à poignets retroussés, tablier beige avec bretelles, poche, clé plate et tournevis peints et légères traces de travail ; pantalon vert sombre, chaussures brunes. Base native Grobo à bonnet BODY.HQR #59, 22 os et animations de trompe et oreilles conservés. Marche lente dans la zone de départ devant Chez Luc."
+  },
+  "source": {
+    "game": "LBA2",
+    "archive": "BODY.HQR",
+    "body": 59,
+    "entity": 38,
+    "animation": 383,
+    "rights": "Derived from locally installed LBA2 resources; original rights retained."
+  },
+  "sourceArchiveSHA256": "73efe61b51506e2b64ab88cf9c4846549056bb6435e40e5876587907afad2b77",
+  "paintSHA256": "2186b547eda92cd32d7ee4b2b584d9194a857a4420d0f93d96909e7eaa20f7f4",
+  "geometry": "original body, scale only",
+  "animation": "native entity idle/walk, all race bones retained",
+  "export": "character.glb: static review; character-animated.glb and character.blend: complete native hierarchy and clips; game uses native format"
+}

@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "id": "wilo",
+  "base": 54,
+  "skin": "default",
+  "skinName": "Apparence principale",
+  "height": 1.08,
+  "width": 0.9,
+  "depth": 0.95,
+  "headScale": 1,
+  "headBone": -1,
+  "palette": {},
+  "notes": "Un jeune grobos aux traits d adolescant c est l ami d arthur"
+}

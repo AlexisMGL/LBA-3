@@ -1,0 +1,21 @@
+{
+  "source": "Local LBA2 cave library 1 / scene 20",
+  "archives": [
+    "LBA_BKG.HQR",
+    "RESS.HQR#0"
+  ],
+  "brickIds": [
+    623,
+    622,
+    627,
+    630
+  ],
+  "wallBrickIds": [
+    678,
+    679
+  ],
+  "archiveEntryFormula": "197 + brickId - 1",
+  "operations": "isometric face unprojection, deterministic multi-scale blending, earth tint and normal derivation",
+  "generator": "tools/lba3/cave/make-cave-textures.cjs",
+  "noExternalGeneration": true
+}

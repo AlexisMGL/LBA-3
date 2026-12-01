@@ -1,0 +1,18 @@
+{
+  "loader": "three/GLTFLoader",
+  "parsed": true,
+  "bytes": 512680,
+  "meshes": 1,
+  "vertices": 9980,
+  "triangles": 12038,
+  "materials": 1,
+  "dimensions_m": [
+    0.7484397888183594,
+    1.7966933250427246,
+    0.7274181693792343
+  ],
+  "floor_y_m": 0,
+  "finite_positions_normals_colors": true,
+  "animations": 0,
+  "stage": "Static visual design; no playable actor integration tested"
+}

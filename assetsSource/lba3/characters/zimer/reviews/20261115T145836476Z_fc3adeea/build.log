@@ -1,0 +1,18 @@
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+15:58:38 | INFO: Starting glTF 2.0 export
+15:58:38 | INFO: Extracting primitive: Sup_angular_head_and_pointed_ears
+15:58:38 | INFO: Primitives created: 1
+15:58:38 | INFO: Finished glTF 2.0 export in 0.05382513999938965 s
+00:09.594  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\zimer\reviews\20261115T145836476Z_fc3adeea\front.png'
+00:16.922  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\zimer\reviews\20261115T145836476Z_fc3adeea\profile.png'
+00:25.828  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\zimer\reviews\20261115T145836476Z_fc3adeea\back.png'
+00:34.031  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\zimer\reviews\20261115T145836476Z_fc3adeea\three_quarter.png'
+00:36.063  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\zimer\reviews\20261115T145836476Z_fc3adeea\game_distance.png'
+00:36.078  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\AlexisLallement\.thumbnails\large\blender_1676_562b48cfae28e92798e2c89387356f59.png.png"
+
+Info: Saved as "character.blend"
+AUTHORED_CHARACTER_COMPLETE {"character": "zimer", "triangles": 9319, "materials": 1, "height_m": 1.7879765033721924, "rigged": false, "gameplay_integrated": false, "authored_parts": ["new restrained charcoal formal coat", "notched lapels", "slim wine tie", "silver insignia", "tailored trousers", "formal shoes"]}
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

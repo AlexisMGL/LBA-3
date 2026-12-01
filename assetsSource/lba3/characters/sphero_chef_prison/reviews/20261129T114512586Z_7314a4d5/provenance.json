@@ -1,0 +1,46 @@
+{
+  "workflow": "paint-existing-lba2-model",
+  "native": {
+    "id": "sphero_chef_prison",
+    "character": "sphero_chef_prison",
+    "skin": "default",
+    "name": "Sphéro — chef de prison",
+    "race": "sphero",
+    "entity": 158,
+    "body": 0,
+    "base": 228,
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "idle": 0,
+    "walk": 1,
+    "speed": 0.48,
+    "exportClips": [
+      0,
+      1
+    ],
+    "preserveNativeGeometry": true,
+    "notes": "Chef de prison Sphéro d'après l'artwork 06, sur elderly_sphero BODY 228 avec casquette native, sphère tête-corps unique, bras fins, petites jambes et 16 os conservés. Costume marine sur le bas de la sphère, col écru natif, double rangée de boutons laiton peints, insignes et bande de casquette ocre, cheveux gris natifs repeints. Conserver visage, yeux et peau du modèle d'origine. Registre bordeaux et passe-partout éventuels en accessoires attachés séparément. Aucun torse humain ajouté sous la tête."
+  },
+  "source": {
+    "game": "LBA2",
+    "archive": "BODY.HQR",
+    "body": 228,
+    "entity": 158,
+    "animation": 1078,
+    "rights": "Derived from locally installed LBA2 resources; original rights retained."
+  },
+  "sourceArchiveSHA256": "73efe61b51506e2b64ab88cf9c4846549056bb6435e40e5876587907afad2b77",
+  "paintSHA256": "d0e5cb24337ed3dca5df78f225f8de16f4e4627bbd20f91135ae0e34d74c5fa4",
+  "originalCount": {
+    "vertices": 659,
+    "triangles": 920
+  },
+  "geometry": "Original native body unchanged; rigidly attached equipment derived from local LBA2 assets",
+  "animation": "Complete native hierarchy; original idle and walk; no retargeting",
+  "export": "Static and animated textured GLB; Blender review source. Gameplay uses native LBA2 resources.",
+  "rights": "Local LBA2 derivatives; original rights retained. No new external license.",
+  "validation": "Pending visual review and runtime validation"
+}

@@ -1,0 +1,10 @@
+{
+  "revision": "cave-v5",
+  "source": "finish_cave.py",
+  "base": "../cave-v4/grotte-hacienda.blend",
+  "floor_meshes": 5,
+  "rock_meshes": 37,
+  "texture_provenance": "textures/provenance.json",
+  "source_saved": true,
+  "exported": true
+}

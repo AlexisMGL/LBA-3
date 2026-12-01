@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "recipe": "node tools/lba3/hacienda/extract-textures.cjs",
+  "atlas": {
+    "file": "www/data/LBA2/CITABAU.ILE",
+    "archiveEntry": 1,
+    "width": 256,
+    "height": 256,
+    "format": "8-bit palette indices",
+    "archiveSHA256": "738772eecb85e4a6eafd75396a07c8d653e0957d643fafec6b9a1d575630c58e",
+    "entrySHA256": "bcb5b94a2bbea4d83a5578ba89bbc87618cb4036146c28dc2730bb1728c1a389"
+  },
+  "palette": {
+    "file": "www/data/LBA2/RESS.HQR",
+    "archiveEntry": 0,
+    "format": "256 RGB888 colours",
+    "archiveSHA256": "09d18f76383461c480dbe7a93fff204ecebfc009ab7d9c1d8bfc3c66dc7a9f21",
+    "entrySHA256": "d25a37facbcfe8e0c28d69ceb005792ee58f867a896dbe81102e5cf8b86efbea"
+  },
+  "treatment": "Exact source crop, palette lookup and PNG encoding; no recolouring, resampling or generated pixels",
+  "provenance": "Existing local LBA2 game resources; original resource rights retained; no external download",
+  "textures": [
+    {
+      "file": "native-citadel-cliff.png",
+      "role": "Citadel coast rock",
+      "crop": {
+        "x": 64,
+        "y": 32,
+        "width": 64,
+        "height": 64
+      },
+      "rgbaSHA256": "8d89ac529216b0f060013f325e4ccfe454021e97d19763b610a528630d499497",
+      "pngSHA256": "a9188d0b4aa241c6e5647ba4b86770c2aaca28e2fcb8d533d25d49a766e0ec4b",
+      "firstRGBA": [
+        0,
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "file": "native-citadel-grass.png",
+      "role": "Citadel ground grass",
+      "crop": {
+        "x": 208,
+        "y": 0,
+        "width": 48,
+        "height": 48
+      },
+      "rgbaSHA256": "cc8e641648a5e82fda33fb479a1f5b507b7167d0c842978db403d47745fc21c8",
+      "pngSHA256": "e197d9137af224f314ac17521e5d52a421e91d8a37aef31bcf909bc20e39ae2d",
+      "firstRGBA": [
+        139,
+        151,
+        103,
+        255
+      ]
+    }
+  ]
+}

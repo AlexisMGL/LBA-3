@@ -1,0 +1,28 @@
+{
+  "mode": "native-lba2-scenes",
+  "entry": "src/main.ts",
+  "scenes": [
+    400,
+    401,
+    402,
+    403,
+    404,
+    411,
+    412,
+    413,
+    414,
+    415,
+    416,
+    418,
+    419,
+    421,
+    422,
+    423,
+    424
+  ],
+  "camera": "src/cameras/iso.ts",
+  "physics": "IsoSceneryPhysics",
+  "controller": "Actor",
+  "scripts": "original scene 19 Tralus",
+  "builtAt": "2026-12-01T09:28:53.697Z"
+}

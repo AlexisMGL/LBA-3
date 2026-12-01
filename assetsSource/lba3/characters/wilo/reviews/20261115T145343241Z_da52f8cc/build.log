@@ -1,0 +1,18 @@
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+15:53:45 | INFO: Starting glTF 2.0 export
+15:53:45 | INFO: Extracting primitive: Young_Grobo_head_trunk_ears
+15:53:45 | INFO: Primitives created: 1
+15:53:45 | INFO: Finished glTF 2.0 export in 0.05818319320678711 s
+00:11.297  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\wilo\reviews\20261115T145343241Z_da52f8cc\front.png'
+00:19.156  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\wilo\reviews\20261115T145343241Z_da52f8cc\profile.png'
+00:28.047  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\wilo\reviews\20261115T145343241Z_da52f8cc\back.png'
+00:36.828  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\wilo\reviews\20261115T145343241Z_da52f8cc\three_quarter.png'
+00:38.937  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\wilo\reviews\20261115T145343241Z_da52f8cc\game_distance.png'
+00:38.953  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\AlexisLallement\.thumbnails\large\blender_25952_fefd03438726bda4e1ebc937d99109b5.png.png"
+
+Info: Saved as "character.blend"
+AUTHORED_CHARACTER_COMPLETE {"character": "wilo", "triangles": 9177, "materials": 1, "height_m": 1.4458476305007935, "rigged": false, "gameplay_integrated": false, "authored_parts": ["adolescent Grobo proportions", "new green overshirt and cotton tee", "rolled trousers", "canvas sneakers", "school/adventure backpack"]}
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

@@ -1,0 +1,89 @@
+[
+  {
+    "steps": 8,
+    "threads": 8,
+    "secondsToGenerate": 23.15599999999995,
+    "audioSeconds": 8.76,
+    "rms": 0.09349084266587765,
+    "clippedFraction": 0.0,
+    "file": "octave-8steps-8threads.wav",
+    "text": "Bienvenue à l’Hacienda ! Directeur Octave, gardien de cette prison et garant de sa tranquillité. La vue est publique, la prison ne l’est pas. Sans uniforme, personne ne passe ces portes !",
+    "reference": {
+      "file": "references/octave.wav",
+      "text": "Sachez, monsieur, que je suis le seul à avoir le droit d'appuyer sur ce bouton !! Vous devez payer pour entrer !",
+      "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+      "textArchive": "TEXT.HQR",
+      "textBank": 0,
+      "textId": 34,
+      "voiceEntry": 135
+    },
+    "humanListeningReview": false,
+    "transcribed": " Bienvenue à Canada, directeur Octave, gardien de cette prison et grand-de-sat tranquillité, la vue est publique, la prison ne l'est pas, sans uniforme personne ne passe ses portes.",
+    "wordErrorRate": 0.15625,
+    "pitchStatistics": {
+      "voicedFrames": 533,
+      "medianHz": 151.8987341772152,
+      "p10Hz": 131.2916591605116,
+      "p90Hz": 190.47619047619048,
+      "method": "Descriptive autocorrelation estimate, not an artistic listening verdict."
+    }
+  },
+  {
+    "steps": 12,
+    "threads": 8,
+    "secondsToGenerate": 35.452999999999975,
+    "audioSeconds": 8.76,
+    "rms": 0.09579864026651577,
+    "clippedFraction": 4.756468797564688e-06,
+    "file": "octave-12steps-8threads.wav",
+    "text": "Bienvenue à l’Hacienda ! Directeur Octave, gardien de cette prison et garant de sa tranquillité. La vue est publique, la prison ne l’est pas. Sans uniforme, personne ne passe ces portes !",
+    "reference": {
+      "file": "references/octave.wav",
+      "text": "Sachez, monsieur, que je suis le seul à avoir le droit d'appuyer sur ce bouton !! Vous devez payer pour entrer !",
+      "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+      "textArchive": "TEXT.HQR",
+      "textBank": 0,
+      "textId": 34,
+      "voiceEntry": 135
+    },
+    "humanListeningReview": false,
+    "transcribed": " Bienvenue à la Tienda, directeur octaves, gardiens de cette prison et garant de cette tranquillité. La vue est publique, la prison ne l'effet pas. Sans uniforme, personne ne passait pas.",
+    "wordErrorRate": 0.28125,
+    "pitchStatistics": {
+      "voicedFrames": 588,
+      "medianHz": 155.84415584415584,
+      "p10Hz": 126.78362573099416,
+      "p90Hz": 186.04651162790697,
+      "method": "Descriptive autocorrelation estimate, not an artistic listening verdict."
+    }
+  },
+  {
+    "steps": 8,
+    "threads": 16,
+    "secondsToGenerate": 29.20399999999995,
+    "audioSeconds": 8.76,
+    "rms": 0.09349084047312171,
+    "clippedFraction": 0.0,
+    "file": "octave-8steps-16threads.wav",
+    "text": "Bienvenue à l’Hacienda ! Directeur Octave, gardien de cette prison et garant de sa tranquillité. La vue est publique, la prison ne l’est pas. Sans uniforme, personne ne passe ces portes !",
+    "reference": {
+      "file": "references/octave.wav",
+      "text": "Sachez, monsieur, que je suis le seul à avoir le droit d'appuyer sur ce bouton !! Vous devez payer pour entrer !",
+      "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+      "textArchive": "TEXT.HQR",
+      "textBank": 0,
+      "textId": 34,
+      "voiceEntry": 135
+    },
+    "humanListeningReview": false,
+    "transcribed": " Bienvenue à Canada, directeur Octave, gardien de cette prison et grand-de-sat tranquillité, la vue est publique, la prison ne l'est pas, sans uniforme personne ne passe ses portes.",
+    "wordErrorRate": 0.15625,
+    "pitchStatistics": {
+      "voicedFrames": 533,
+      "medianHz": 151.8987341772152,
+      "p10Hz": 131.2916591605116,
+      "p90Hz": 190.47619047619048,
+      "method": "Descriptive autocorrelation estimate, not an artistic listening verdict."
+    }
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "kind": "authored-character",
+  "character": "arthur",
+  "skin": "default",
+  "source": "build_character.py",
+  "reference": "LBA2 BODY.HQR entry 0 (face, hands, neck)",
+  "rights": "Original reference remains subject to LBA2 rights; newly authored derivative character.",
+  "prompt": "Arthur, Un ado quetch de la taille de twinsen, qui ressemble a twinsen\nFait le en hoodie jaune et coupe courte",
+  "sourceSHA256": "9e78a26f61d8a7f1d3d81e0d6b047fbf6e47bf5c01ca5f1d7cf3c265935fa2ae"
+}

@@ -117,6 +117,10 @@ export default class AnimState {
         this._keyframeChanged = true;
     }
 
+    applyPose(rotations: Array<{ bone: number; x?: number; y?: number; z?: number }>, weight = 1) {
+        this.pose.skeleton.applyPose(rotations, weight);
+    }
+
     /**
      * This selects the pair of keyframes we want
      * to use for interpolation. This is a function of

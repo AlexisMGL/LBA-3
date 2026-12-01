@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "id": "zimer",
+  "base": 84,
+  "skin": "default",
+  "skinName": "Apparence principale",
+  "height": 1.03,
+  "width": 0.98,
+  "depth": 0.98,
+  "headScale": 1,
+  "headBone": -1,
+  "palette": {},
+  "notes": "Sup diplomate : tenue anthracite, chemise claire et accent bordeaux peints sur le modèle original."
+}

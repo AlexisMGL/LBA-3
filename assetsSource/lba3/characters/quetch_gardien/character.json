@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "id": "quetch_gardien",
+  "name": "Quetch — gardien de prison",
+  "skins": [
+    {
+      "id": "default",
+      "name": "Quetch — gardien de prison"
+    }
+  ],
+  "race": "quetch",
+  "identity": {
+    "base": 229,
+    "height": 1,
+    "width": 1,
+    "depth": 1,
+    "headScale": 1,
+    "headBone": -1
+  },
+  "workflow": "native_skin"
+}

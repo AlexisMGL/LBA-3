@@ -1,0 +1,11 @@
+{
+  "renderer": "Native LBA2 engine, original shaders and animation bindings",
+  "workflow": "paint-existing-lba2-model",
+  "staticExport": "character.glb and character.blend are static review snapshots",
+  "images": [
+    "front",
+    "profile",
+    "back",
+    "three_quarter"
+  ]
+}

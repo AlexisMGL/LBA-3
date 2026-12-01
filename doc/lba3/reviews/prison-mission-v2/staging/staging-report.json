@@ -1,0 +1,217 @@
+{
+  "passed": true,
+  "started": "2026-11-30T08:22:38.419Z",
+  "errors": [],
+  "missing": [],
+  "steps": [
+    {
+      "name": "arrival-and-inventory",
+      "passed": true,
+      "result": {
+        "scene": 404,
+        "loading": false,
+        "paused": false,
+        "quest": {
+          "version": 2,
+          "welcomed": false,
+          "fishermanMet": false,
+          "tralusDead": [],
+          "chiefDeparted": false,
+          "bookRequested": false,
+          "bookCollected": false,
+          "chestOpened": false,
+          "antoineMet": false,
+          "collectedBonuses": [],
+          "resources": {
+            "life": 200,
+            "magic": 40,
+            "money": 0
+          },
+          "caveCleared": false,
+          "showersReached": false,
+          "uniformOwned": false,
+          "wearingUniform": false,
+          "hasBook": false,
+          "hasKey": false,
+          "supFreed": false,
+          "radioDestroyed": false,
+          "completed": false,
+          "alert": false,
+          "fishingDone": false,
+          "visitedRooms": [
+            404
+          ]
+        },
+        "life": 200,
+        "hero": [
+          22.5,
+          0.999755859375,
+          6
+        ],
+        "skin": "arthur",
+        "dialogue": "",
+        "actors": [
+          {
+            "i": 0,
+            "base": 0,
+            "bones": 19,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              22.5,
+              0.999755859375,
+              6
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 1,
+            "base": 25,
+            "bones": 4,
+            "life": 0,
+            "dead": false,
+            "visible": false,
+            "pos": [
+              22.5,
+              1,
+              6
+            ],
+            "anim": 0
+          },
+          {
+            "i": 2,
+            "npc": "chief",
+            "kind": "civilian",
+            "base": 228,
+            "bones": 16,
+            "life": 255,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              22,
+              4.375,
+              26
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 3,
+            "npc": "gate_guard",
+            "kind": "guard",
+            "base": 244,
+            "bones": 21,
+            "life": 24,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              21.15,
+              4.375,
+              29.1
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 4,
+            "npc": "courtyard_guard",
+            "kind": "guard",
+            "base": 244,
+            "bones": 21,
+            "life": 24,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              24.5,
+              4.375,
+              29.1
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 5,
+            "npc": "fisherman",
+            "kind": "civilian",
+            "base": 161,
+            "bones": 21,
+            "life": 255,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              11.3,
+              1.875,
+              13.1
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 6,
+            "npc": "dockworker",
+            "kind": "civilian",
+            "base": 54,
+            "bones": 21,
+            "life": 255,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              24.2,
+              0.999755859375,
+              7.9
+            ],
+            "anim": 0,
+            "frame": 0
+          }
+        ],
+        "world": {},
+        "independent": true
+      }
+    },
+    {
+      "name": "native-harbour-costumes",
+      "passed": true,
+      "result": [
+        {
+          "body": 160,
+          "bones": 21,
+          "entity": 106,
+          "slot": 0
+        },
+        {
+          "body": 161,
+          "bones": 21,
+          "entity": 106,
+          "slot": 112
+        },
+        {
+          "body": 151,
+          "bones": 21,
+          "entity": 102,
+          "slot": 0
+        },
+        {
+          "body": 152,
+          "bones": 21,
+          "entity": 102,
+          "slot": 108
+        },
+        {
+          "body": 59,
+          "bones": 22,
+          "entity": 38,
+          "slot": 0
+        },
+        {
+          "body": 60,
+          "bones": 22,
+          "entity": 38,
+          "slot": 43
+        }
+      ]
+    }
+  ],
+  "population": [],
+  "finished": "2026-11-30T08:22:50.289Z"
+}

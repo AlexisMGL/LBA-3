@@ -1,0 +1,12 @@
+{
+  "bones": 21,
+  "actions": [
+    "idle",
+    "walk"
+  ],
+  "active": "walk",
+  "fps": 30,
+  "frame_end": 36,
+  "format": "Full native race hierarchy; original in-place clips",
+  "game": "Original native rig, shader and animation runtime"
+}

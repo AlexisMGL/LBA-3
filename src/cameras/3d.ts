@@ -12,7 +12,22 @@ CAMERA_OFFSET.multiplyScalar(WORLD_SIZE);
 const ACTOR_TARGET_POS = new THREE.Vector3(0, 0.08, 0);
 ACTOR_TARGET_POS.multiplyScalar(WORLD_SIZE);
 
-export function get3DCamera() {
+interface FollowFraming {
+    offset: THREE.Vector3;
+    target: THREE.Vector3;
+    compose?: (actor: THREE.Vector3, camera: THREE.Vector3, lookAt: THREE.Vector3) => void;
+}
+
+function followPositions(object: THREE.Object3D, framing?: FollowFraming) {
+    const camera = (framing?.offset ?? CAMERA_OFFSET).clone().applyMatrix4(object.matrixWorld);
+    const lookAt = (framing?.target ?? ACTOR_TARGET_POS).clone().applyMatrix4(object.matrixWorld);
+    if (framing?.compose) {
+        framing.compose(object.getWorldPosition(new THREE.Vector3()), camera, lookAt);
+    }
+    return { camera, lookAt };
+}
+
+export function get3DCamera(framing?: FollowFraming) {
     const camera = new THREE.PerspectiveCamera(
         45,
         window.innerWidth / window.innerHeight,
@@ -48,11 +63,7 @@ export function get3DCamera() {
                 const actor = scene.actors[actorIndex];
                 if (!actor.threeObject)
                     return;
-                const actorPos = ACTOR_TARGET_POS.clone();
-                actorPos.applyMatrix4(actor.threeObject.matrixWorld);
-
-                const cameraPos = CAMERA_OFFSET.clone();
-                cameraPos.applyMatrix4(actor.threeObject.matrixWorld);
+                const { camera: cameraPos, lookAt: actorPos } = followPositions(actor.threeObject, framing);
                 controlsState.cameraLerp.copy(cameraPos);
                 controlsState.cameraLookAtLerp.copy(actorPos);
                 controlNode.position.copy(cameraPos);
@@ -66,7 +77,7 @@ export function get3DCamera() {
             if (controlsState.freeCamera) {
                 processFree3DMovement(controlsState, controlNode, scene, time);
             } else {
-                processFollow3DMovement(controlsState, controlNode, actorIndex, scene, time);
+                processFollow3DMovement(controlsState, controlNode, actorIndex, scene, time, framing);
             }
         },
         centerOn: (object) => {
@@ -76,7 +87,7 @@ export function get3DCamera() {
             const objectPos = new THREE.Vector3();
             objectPos.applyMatrix4(object.threeObject.matrixWorld);
             const cameraPos = objectPos.clone();
-            cameraPos.add(CAMERA_OFFSET);
+            cameraPos.add(framing?.offset ?? CAMERA_OFFSET);
             controlNode.position.copy(cameraPos);
             controlNode.lookAt(objectPos);
         }
@@ -88,7 +99,8 @@ function processFollow3DMovement(
     controlNode: THREE.Object3D,
     actorIndex: number,
     scene: Scene,
-    time: Time
+    time: Time,
+    framing?: FollowFraming
 ) {
     const actor = scene.actors[actorIndex];
     if (!actor.threeObject)
@@ -98,10 +110,7 @@ function processFollow3DMovement(
         return;
     }
 
-    const actorPos = ACTOR_TARGET_POS.clone();
-    const cameraPos = CAMERA_OFFSET.clone();
-    actorPos.applyMatrix4(actor.threeObject.matrixWorld);
-    cameraPos.applyMatrix4(actor.threeObject.matrixWorld);
+    const { camera: cameraPos, lookAt: actorPos } = followPositions(actor.threeObject, framing);
     scene.scenery.physics.processCameraCollisions(cameraPos);
 
     if (controlsState.camZone) {

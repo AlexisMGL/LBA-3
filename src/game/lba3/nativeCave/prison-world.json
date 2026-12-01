@@ -1,0 +1,325 @@
+{
+  "version": 4,
+  "coordinates": "Native scene-local metres, Y up. Interior scenes have independent origins.",
+  "route": [
+    404,
+    403,
+    400,
+    402,
+    414,
+    412,
+    415,
+    416,
+    419,
+    421,
+    422,
+    423,
+    404,
+    424
+  ],
+  "securityGate": {
+    "scene": 404,
+    "position": [
+      22.5,
+      4.375,
+      29.75
+    ],
+    "bounds": [
+      20.625,
+      4.1,
+      29.25,
+      24.375,
+      7.5,
+      32.5
+    ]
+  },
+  "fisherman": {
+    "scene": 404,
+    "position": [
+      11.2,
+      1.875,
+      13.15
+    ]
+  },
+  "fishing": {
+    "scene": 404,
+    "position": [
+      24.15,
+      1,
+      5.25
+    ],
+    "radius": 1.8
+  },
+  "bookChest": {
+    "scene": 401,
+    "position": [
+      17.5,
+      1.875,
+      17.3
+    ],
+    "interaction": [
+      17.5,
+      1.875,
+      15.9
+    ],
+    "radius": 1.45,
+    "nativeAsset": "DI_050_chest.glb"
+  },
+  "ladder": {
+    "source": {
+      "scene": 402,
+      "position": [
+        17.5,
+        4.375,
+        10.85
+      ],
+      "interaction": [
+        17.5,
+        4.375,
+        11.6
+      ],
+      "radius": 1.1
+    },
+    "target": {
+      "scene": 414,
+      "position": [
+        20,
+        1.875,
+        16.2
+      ],
+      "interaction": [
+        20,
+        1.875,
+        16.2
+      ],
+      "radius": 1.15
+    },
+    "sourceHeight": 2.35,
+    "nativeAsset": "CA_015_iron_ladder.glb",
+    "climbZone": [
+      17.05,
+      4.275,
+      10.15,
+      17.95,
+      6.725,
+      11.7
+    ],
+    "exitZone": [
+      17.05,
+      6.625,
+      10.15,
+      17.95,
+      7.625,
+      11.7
+    ]
+  },
+  "caveEnclosure": {
+    "scene": 402,
+    "floor": 4.375,
+    "height": 2.05,
+    "northWall": 10.625,
+    "west": 15.3125,
+    "east": 18.4375,
+    "south": 14.0625,
+    "position": [
+      16.25,
+      4.375,
+      14.0625
+    ],
+    "hinge": [
+      15.625,
+      4.375,
+      14.0625
+    ],
+    "width": 1.25,
+    "interaction": [
+      16.25,
+      4.375,
+      15
+    ],
+    "insideInteraction": [
+      16.25,
+      4.375,
+      13.4
+    ],
+    "radius": 1.35,
+    "inside": [
+      16.25,
+      4.375,
+      12.5
+    ],
+    "outside": [
+      16.25,
+      4.375,
+      15.2
+    ],
+    "collision": [
+      15.625,
+      4.375,
+      13.75,
+      16.875,
+      6.425,
+      14.375
+    ],
+    "fixedCollisions": [
+      [
+        15,
+        4.375,
+        10.625,
+        15.625,
+        6.425,
+        14.375
+      ],
+      [
+        18.125,
+        4.375,
+        10.625,
+        18.75,
+        6.425,
+        14.375
+      ],
+      [
+        16.875,
+        4.375,
+        13.75,
+        18.75,
+        6.425,
+        14.375
+      ]
+    ],
+    "requires": "nativeKey",
+    "nativeAsset": "SE_024_026_027_029_prison_bars.glb",
+    "lockAsset": "OT_191_combination_padlock.glb"
+  },
+  "uniformLocker": {
+    "scene": 414,
+    "position": [
+      18.8375,
+      1.875,
+      17.4
+    ],
+    "interaction": [
+      18.8375,
+      1.875,
+      18.45
+    ],
+    "radius": 1.4
+  },
+  "protectedCell": {
+    "scene": 416,
+    "position": [
+      16.25,
+      1.875,
+      17.33
+    ],
+    "interaction": [
+      16.25,
+      1.875,
+      18.35
+    ],
+    "radius": 1.55,
+    "prisoner": [
+      16.25,
+      1.875,
+      15.4
+    ],
+    "hinge": [
+      15.31,
+      1.875,
+      17.49
+    ],
+    "width": 1.88,
+    "height": 2.05,
+    "collision": [
+      15,
+      1.875,
+      16.875,
+      17.5,
+      4.0625,
+      17.5
+    ],
+    "nativeAsset": "CA_004_005_iron_fence_grid_var1.glb"
+  },
+  "radio": {
+    "scene": 424,
+    "position": [
+      20,
+      1.875,
+      16.625
+    ],
+    "bounds": [
+      18.8,
+      1.875,
+      15.9,
+      21.2,
+      4.2,
+      17.45
+    ],
+    "nativeObject": "LBA2:broadcaster"
+  },
+  "sealedService": [
+    {
+      "scene": 401,
+      "destination": 419,
+      "position": [
+        22.2,
+        1.875,
+        15.625
+      ],
+      "width": 2.4,
+      "height": 2.1,
+      "rotation": 1.5707963267948966
+    },
+    {
+      "scene": 419,
+      "destination": 401,
+      "position": [
+        12.85,
+        1.875,
+        20
+      ],
+      "width": 2.4,
+      "height": 2.1,
+      "rotation": 1.5707963267948966
+    }
+  ],
+  "storeys": [
+    {
+      "scenes": [
+        414,
+        412,
+        416,
+        419,
+        421,
+        422
+      ],
+      "nativeFloor": 1.875,
+      "purpose": "Service corridor, cells, archives and command rooms"
+    },
+    {
+      "scenes": [
+        415,
+        423
+      ],
+      "nativeFloor": [
+        1.875,
+        2.8125
+      ],
+      "purpose": "Native stair flights, reciprocal lower/upper thresholds"
+    },
+    {
+      "scenes": [
+        404
+      ],
+      "nativeFloor": 9.25,
+      "purpose": "Rooftop route from machinerie 423 to radio 424"
+    },
+    {
+      "scenes": [
+        424
+      ],
+      "nativeFloor": 1.875,
+      "purpose": "Independent radio-room origin at rooftop level"
+    }
+  ]
+}

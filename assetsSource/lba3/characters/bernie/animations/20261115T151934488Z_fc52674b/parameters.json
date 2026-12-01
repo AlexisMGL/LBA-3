@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "id": "bernie",
+  "base": 323,
+  "skin": "default",
+  "skinName": "Apparence principale",
+  "height": 1.18,
+  "width": 0.96,
+  "depth": 0.92,
+  "headScale": 1,
+  "headBone": -1,
+  "palette": {},
+  "notes": "Blafard grand, il est ingenieur (tenue de scientifique). Torse nu sous la blouse, sans gilet ni chemise."
+}

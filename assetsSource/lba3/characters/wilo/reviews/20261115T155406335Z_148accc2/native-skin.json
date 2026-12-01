@@ -1,0 +1,16 @@
+{
+  "id": "wilo",
+  "name": "Wilo",
+  "entity": 90,
+  "body": 0,
+  "base": 136,
+  "scale": [
+    1.04,
+    1.12,
+    1.04
+  ],
+  "idle": 0,
+  "walk": 1,
+  "speed": 0.74,
+  "notes": "Jeune Grobo légèrement grandi, haut vert et bas bleu, trompe et oreilles animées d'origine."
+}

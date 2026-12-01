@@ -30,6 +30,7 @@ export function makeKeyboardControls(params: Params,
 }
 
 function keyDownHandler(params, game: Game, sceneManager: SceneManager, renderer: Renderer, event) {
+    if (game.prologue.enabled) { return; }
     const { behaviourMenu } = game.getUiState();
     if (behaviourMenu) {
         return;
@@ -41,6 +42,27 @@ function keyDownHandler(params, game: Game, sceneManager: SceneManager, renderer
         game.getState().hero.behaviour !== BehaviourMode.ZOE;
     };
     game.controlsState.activeType = ControlActiveType.KEYBOARD;
+    // Keep brief interactions until the mission has consumed one game frame.
+    // Logical Z also follows the printed key on AZERTY keyboards.
+    if (params.nativeCave && params.prisonMission &&
+        (event.key?.toLowerCase() === 'z' || (!event.key && event.code === 'KeyZ'))) {
+        const ui = game.getUiState();
+        if (!event.repeat && !game.controlsState.skipListener && !game.isPaused() &&
+            !ui.text && !ui.ask?.text && !ui.showMenu && !ui.inventory) {
+            game.controlsState.actionTap = 1;
+        }
+        event.preventDefault();
+        return;
+    }
+    // Use the printed Q on both AZERTY and QWERTY keyboards.
+    if (params.nativeCave && params.prisonMission &&
+        (event.key?.toLowerCase() === 'q' || (!event.key && event.code === 'KeyQ'))) {
+        const ui = game.getUiState();
+        if (!event.repeat && !game.isPaused() && !ui.text && !ui.ask?.text && !ui.showMenu && !ui.inventory)
+            game.controlsState.weaponTap = 1;
+        event.preventDefault();
+        return;
+    }
     switch (event.code) {
         case 'ArrowUp':
             game.controlsState.up = 1;
@@ -99,6 +121,9 @@ function keyDownHandler(params, game: Game, sceneManager: SceneManager, renderer
             switch (game.getState().hero.behaviour) {
                 case 0:
                     game.controlsState.action = 1;
+                    if (params.nativeCave && params.prisonMission && !event.repeat &&
+                        !game.isPaused() && !game.getUiState().text && !game.getUiState().inventory)
+                        game.controlsState.actionTap = 1;
                     break;
                 case 1:
                     game.controlsState.jump = 1;
@@ -117,6 +142,7 @@ function keyDownHandler(params, game: Game, sceneManager: SceneManager, renderer
             }
             break;
         case 'AltLeft':
+            if (params.nativeCave && params.prisonMission) break;
             game.controlsState.weapon = 1;
             break;
         case 'KeyX':
@@ -172,6 +198,7 @@ function keyDownHandler(params, game: Game, sceneManager: SceneManager, renderer
 }
 
 function keyUpHandler(game, event) {
+    if (game.prologue.enabled) { return; }
     switch (event.code) {
         case 'ArrowUp':
             game.controlsState.up = 0;

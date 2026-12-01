@@ -1,0 +1,59 @@
+{
+  "revision": "cave-v4",
+  "source": "build_cave.py",
+  "seed": 2147,
+  "objects": 384,
+  "meshes": 345,
+  "triangles": 29991,
+  "ports": [
+    {
+      "id": "D09",
+      "to": "R09 maintenance",
+      "pos": [
+        30,
+        12.5,
+        0
+      ],
+      "landing": [
+        28.125,
+        12.5,
+        0
+      ],
+      "width": 2.5
+    },
+    {
+      "id": "E02",
+      "to": "exterior coastal quay",
+      "pos": [
+        0,
+        17.5,
+        0
+      ],
+      "landing": [
+        1.25,
+        17.5,
+        0
+      ],
+      "width": 2.5,
+      "gate": "opens from inside using lever S1"
+    },
+    {
+      "id": "D13",
+      "to": "R08 infirmary basement landing, then separate stair transition",
+      "pos": [
+        11.25,
+        0,
+        2.5
+      ],
+      "landing": [
+        11.25,
+        1.25,
+        2.5
+      ],
+      "width": 2.5,
+      "gate": "opens using lever S1"
+    }
+  ],
+  "runtime": "see doc/lba3/reviews/grotte-v4/runtime-report.json",
+  "authoring": "initial construction via official Blender MCP; corrected export and saved source in isolated background Blender after interactive MCP timeout"
+}

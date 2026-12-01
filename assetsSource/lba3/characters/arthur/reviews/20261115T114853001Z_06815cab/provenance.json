@@ -1,0 +1,11 @@
+{
+  "game": "LBA2",
+  "archive": "BODY.HQR",
+  "body": 0,
+  "entity": 0,
+  "animation": 0,
+  "rights": "Derived from locally installed LBA2 resources; original rights retained.",
+  "stage": "visual-review",
+  "rigged": false,
+  "originalArchiveSHA256": "73efe61b51506e2b64ab88cf9c4846549056bb6435e40e5876587907afad2b77"
+}

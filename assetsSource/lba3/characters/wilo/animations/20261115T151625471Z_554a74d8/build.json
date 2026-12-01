@@ -1,0 +1,22 @@
+{
+  "character": "wilo",
+  "source": "C:\\amgl-pr\\lba2remake\\assetsSource\\lba3\\characters\\wilo\\reviews\\20261115T150126034Z_536ab3f0",
+  "sourceRevision": "20261115T150126034Z_536ab3f0",
+  "output": "C:\\amgl-pr\\lba2remake\\assetsSource\\lba3\\characters\\wilo\\animations\\20261115T151625471Z_554a74d8",
+  "profile": {
+    "morphology": "grobo_adolescent",
+    "height": 1.45,
+    "hip": 0.595,
+    "knee": 0.33,
+    "leg_x": 0.15,
+    "shoulder": 1.029,
+    "elbow": 0.86,
+    "wrist": 0.68,
+    "arm_x": [
+      0.24,
+      0.316,
+      0.352
+    ],
+    "arm_z": 0.045
+  }
+}

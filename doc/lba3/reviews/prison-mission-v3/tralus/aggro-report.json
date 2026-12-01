@@ -1,0 +1,77 @@
+{
+  "passed": true,
+  "reviewedAt": "2026-11-30T20:22:41.590Z",
+  "source": "src/game/lba3/nativeCave/prisonTralus.ts",
+  "diagnosis": [
+    {
+      "condition": "CONE_VIEW",
+      "oldEngineReturn": 10000,
+      "effect": "Both native 3000/5000 acquisition thresholds always fail",
+      "localRepair": "Return LBA distance for visible/heard nearby hero with native scenery line of sight"
+    },
+    {
+      "condition": "COL_DECORS",
+      "oldEngineReturn": -1,
+      "effect": "The native !=0 branch continuously selects obstacle avoidance after acquisition",
+      "localRepair": "Return 1 or 0 from Actor.state.isColliding computed by native physics"
+    }
+  ],
+  "scope": "Only compiled condition callbacks for actors3/6 of mission scene400; original life/move byte views, tracks, rig, animation actions and Actor.hit remain in use",
+  "nativeAttacks": [
+    {
+      "actor": 3,
+      "entity": 20,
+      "clip": 142,
+      "animation": 240,
+      "frame": 2,
+      "strength": 15
+    },
+    {
+      "actor": 6,
+      "entity": 65,
+      "clip": 142,
+      "animation": 575,
+      "frame": 3,
+      "strength": 7
+    }
+  ],
+  "lower": {
+    "positionArrangement": [
+      24.000000000000004,
+      1.875,
+      13.3
+    ],
+    "observedLifeBefore": 200,
+    "observedLifeAfter": 125,
+    "allLifeFinite": true,
+    "acquiredWithoutPlayerAttack": true,
+    "nativeAttack142Observed": true,
+    "samples": 20
+  },
+  "upper": {
+    "positionArrangement": [
+      19.3165294470227,
+      3.125,
+      17.4
+    ],
+    "observedLifeBefore": 118,
+    "observedLifeAfter": 104,
+    "allLifeFinite": true,
+    "acquiredWithoutPlayerAttack": true,
+    "nativeAttack142Observed": true,
+    "samples": 20
+  },
+  "testMethod": "A clean headless native game, only hero positions arranged, no attack key, no health/quest/damage injection, samples every500ms for10s on each floor.",
+  "errors": [],
+  "missing": [],
+  "artifacts": [
+    "baseline-probe.json",
+    "probe.json",
+    "aggro-lower.png",
+    "aggro-upper.png"
+  ],
+  "limits": [
+    "The baseline and exploratory condition-binding experiment are retained as diagnostics; only probe.json ran the actual integrated source module",
+    "Upper-floor observation begins after one early native7point hit, hence118 is the first sampled life rather than125 before placement"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "workflow": "paint-existing-lba2-model",
+  "native": {
+    "id": "twinsen",
+    "name": "Twinsen",
+    "entity": 0,
+    "body": 1,
+    "base": 1,
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "idle": 0,
+    "walk": 1,
+    "speed": 0.8,
+    "exportClips": [
+      0,
+      1,
+      2
+    ],
+    "notes": "Référence utilisateur du 16 novembre 2026 : Quetch adulte ressemblant à Twinsen, légèrement grisonnant aux tempes et dans la queue de cheval, yeux blancs ovales, tunique longue bleu indigo avec motif bleu clair en chevrons au bas, médaillon doré sur cordon brun, ceinture de cuir à boucle dorée, pochette latérale brune et chaussures brunes. Vieillissement léger, visage chaleureux. Base native Twinsen en tunique, squelette et animations Quetch conservés. Marche devant Chez Luc dans la zone de départ du prologue."
+  },
+  "source": {
+    "game": "LBA2",
+    "archive": "BODY.HQR",
+    "body": 1,
+    "entity": 0,
+    "animation": 0,
+    "rights": "Derived from locally installed LBA2 resources; original rights retained."
+  },
+  "sourceArchiveSHA256": "73efe61b51506e2b64ab88cf9c4846549056bb6435e40e5876587907afad2b77",
+  "paintSHA256": "46cd628a3623664ac2efbd615418f0bcb24c74cfa9dfc52832901c252bbc6ce8",
+  "geometry": "original body, scale only",
+  "animation": "native entity idle/walk, all race bones retained",
+  "export": "character.glb: static review; character-animated.glb and character.blend: complete native hierarchy and clips; game uses native format"
+}

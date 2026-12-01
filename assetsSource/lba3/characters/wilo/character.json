@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "id": "wilo",
+  "name": "Wilo",
+  "skins": [
+    {
+      "id": "default",
+      "name": "Apparence principale"
+    }
+  ],
+  "race": "grobo",
+  "identity": {
+    "base": 136,
+    "height": 1.12,
+    "width": 1.04,
+    "depth": 1.04,
+    "headScale": 1,
+    "headBone": -1
+  },
+  "workflow": "native_skin"
+}

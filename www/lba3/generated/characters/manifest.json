@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "characters": [
+    {
+      "id": "arthur",
+      "name": "Arthur",
+      "revision": "20261115T152205458Z_bfbc37e1",
+      "sourceRevision": "20261115T143913811Z_3ee40432",
+      "url": "/lba3/generated/characters/arthur/20261115T152205458Z_bfbc37e1/character.glb",
+      "sha256": "06d8132767fa103deef82818557309c1ea105fbcb6f3b44750a4827c33a53acd",
+      "height": 1.58,
+      "clips": [
+        "idle",
+        "walk"
+      ],
+      "stride": 0.85
+    },
+    {
+      "id": "bernie",
+      "name": "Bernie",
+      "revision": "20261115T152209531Z_3cffd27e",
+      "sourceRevision": "20261115T151253202Z_67d6b7de",
+      "url": "/lba3/generated/characters/bernie/20261115T152209531Z_3cffd27e/character.glb",
+      "sha256": "a8c9140be74edf4de42529609910a6d7686935f3c9427769a74035a0c4ec11ba",
+      "height": 1.8,
+      "clips": [
+        "idle",
+        "walk"
+      ],
+      "stride": 0.85
+    },
+    {
+      "id": "wilo",
+      "name": "Wilo",
+      "revision": "20261115T152213265Z_e5a27f79",
+      "sourceRevision": "20261115T150126034Z_536ab3f0",
+      "url": "/lba3/generated/characters/wilo/20261115T152213265Z_e5a27f79/character.glb",
+      "sha256": "d90ed83eead6d01b5c39fef030bbfe82062da2502fd9ff1d5a0e311f1cd4031b",
+      "height": 1.45,
+      "clips": [
+        "idle",
+        "walk"
+      ],
+      "stride": 0.85
+    },
+    {
+      "id": "zimer",
+      "name": "Zimer",
+      "revision": "20261115T152216744Z_1cff0bc4",
+      "sourceRevision": "20261115T150205174Z_60d07a45",
+      "url": "/lba3/generated/characters/zimer/20261115T152216744Z_1cff0bc4/character.glb",
+      "sha256": "2c9b1b6615b418cbb99d9c95fc6da65cd97510dbe69520b6f54ea0b90caf102d",
+      "height": 1.79,
+      "clips": [
+        "idle",
+        "walk"
+      ],
+      "stride": 0.85
+    }
+  ]
+}

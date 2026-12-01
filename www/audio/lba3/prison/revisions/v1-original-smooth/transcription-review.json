@@ -1,0 +1,38 @@
+{
+  "engine": "Whisper tiny local offline",
+  "humanListeningReview": false,
+  "samples": [
+    {
+      "id": "prison_pompon_welcome",
+      "speaker": "pompon",
+      "expected": "Bienvenue à l’Hacienda ! La vue est publique, la prison ne l’est pas. Sans uniforme, personne ne passe ces portes.",
+      "transcribed": " Bienvenue à la Siamda, l'avuée publique la prison ne l'est pas, sans uniforme personne ne passait porte.",
+      "wordErrorRate": 0.38095238095238093,
+      "note": "Tiny ASR is an imperfect intelligibility check, not human voice validation."
+    },
+    {
+      "id": "prison_basile_grotte",
+      "speaker": "basile",
+      "expected": "Je promenais mon bouchon jusque dans la grotte. Depuis les Tralus, même mon ombre refuse d’y descendre.",
+      "transcribed": " Je prenais mon bouchon jusqu'à dans la grotte. Depuis les travues, même mon nombre refuse d'y descendre.",
+      "wordErrorRate": 0.2777777777777778,
+      "note": "Tiny ASR is an imperfect intelligibility check, not human voice validation."
+    },
+    {
+      "id": "prison_eusebe_book",
+      "speaker": "eusebe",
+      "expected": "Les Courants contraires ! Depuis trois semaines, je relis le dos de ma boîte de savon. Prêtez-moi votre livre !",
+      "transcribed": " Les courants contraires. Depuis 3 semaines, je relis le dos de ma boîte de savons. Prêtez-moi votre livre !",
+      "wordErrorRate": 0.10526315789473684,
+      "note": "Tiny ASR is an imperfect intelligibility check, not human voice validation."
+    },
+    {
+      "id": "prison_nacre_locked",
+      "speaker": "nacre",
+      "expected": "Nacre. Prisonnier esmer, catégorie « trop de questions ». Même pendant le quartier libre, cette grille ne s’ouvre jamais.",
+      "transcribed": " Naq, prisonnier et smère catégorie trop de question. Même pendant le quartier libre, cette grille ne s'ouvre jamais.",
+      "wordErrorRate": 0.2222222222222222,
+      "note": "Tiny ASR is an imperfect intelligibility check, not human voice validation."
+    }
+  ]
+}

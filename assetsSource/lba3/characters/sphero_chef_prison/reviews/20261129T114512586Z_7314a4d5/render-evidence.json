@@ -1,0 +1,31 @@
+{
+  "renderer": "Native LBA2 engine, native shaders and complete animation bindings",
+  "id": "sphero_chef_prison",
+  "character": "sphero_chef_prison",
+  "skin": "default",
+  "revision": "20261129T114512586Z_7314a4d5",
+  "workflow": "paint-existing-lba2-model",
+  "bundleSHA256": "980d6f7e97b5f2250d3d7be30ac42b641a69bd00c914ddd2d2d8a4d2309fe02c",
+  "bounds": {
+    "min": [
+      -0.5213328504610593,
+      -0.0027195432575818773,
+      -0.2783203125
+    ],
+    "max": [
+      0.4489543261965362,
+      0.92041015625,
+      0.313720703125
+    ],
+    "height": 1.4036821155646548
+  },
+  "images": [
+    "front",
+    "profile",
+    "back",
+    "three_quarter"
+  ],
+  "integration": "Native Actor preview in prison courtyard scene 404; no combat AI implemented",
+  "staticExport": "character.glb is a static review snapshot",
+  "animatedExport": "character-animated.glb includes the native race hierarchy and original idle/walk clips"
+}

@@ -7,10 +7,10 @@ import { Resource } from '../load';
 
 export const parseGridLBA2 = async (resource: Resource, index: number, param: any) => {
     // this dependency shouldn't be here
-    const { bricks, mask, palette, is3D, gridMetadata } = param;
+    const { bricks, mask, palette, is3D, gridMetadata, libraryOverride } = param;
     const gridData = new DataView(resource.getEntry(index + 1)); // scene index plus 1
     const libIndex = gridData.getUint8(0);
-    const library = await loadLibrary(bricks, mask, palette, libIndex);
+    const library = libraryOverride || await loadLibrary(bricks, mask, palette, libIndex);
     const maxOffset = 34 + (4096 * 2);
     const offsets = [];
     for (let i = 34; i < maxOffset; i += 2) {

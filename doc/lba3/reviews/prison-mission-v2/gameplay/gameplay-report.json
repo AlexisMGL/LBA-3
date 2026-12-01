@@ -1,0 +1,1867 @@
+{
+  "passed": true,
+  "started": "2026-11-30T14:42:08.362Z",
+  "errors": [],
+  "missing": [],
+  "steps": [
+    {
+      "name": "initial-native-ui-and-no-book",
+      "passed": true,
+      "result": {
+        "scene": 404,
+        "loading": false,
+        "paused": false,
+        "quest": {
+          "version": 2,
+          "welcomed": false,
+          "fishermanMet": false,
+          "tralusDead": [],
+          "chiefDeparted": false,
+          "bookRequested": false,
+          "bookCollected": false,
+          "chestOpened": false,
+          "antoineMet": false,
+          "collectedBonuses": [],
+          "resources": {
+            "life": 200,
+            "magic": 40,
+            "money": 0
+          },
+          "caveCleared": false,
+          "showersReached": false,
+          "uniformOwned": false,
+          "wearingUniform": false,
+          "hasBook": false,
+          "hasKey": false,
+          "supFreed": false,
+          "radioDestroyed": false,
+          "completed": false,
+          "alert": false,
+          "fishingDone": false,
+          "visitedRooms": [
+            404
+          ]
+        },
+        "life": 200,
+        "magic": 40,
+        "money": 0,
+        "inventory": false,
+        "showMenu": false,
+        "ask": {
+          "choices": []
+        },
+        "choice": null,
+        "extras": [
+          {
+            "id": "quay_heart",
+            "pos": [
+              22.5,
+              1.249755859375,
+              8.8
+            ],
+            "sprite": 4
+          },
+          {
+            "id": "quay_cash",
+            "pos": [
+              22.5,
+              1.359130859375,
+              10.5
+            ],
+            "sprite": 18
+          }
+        ],
+        "hero": [
+          22.5,
+          0.999755859375,
+          6
+        ],
+        "skin": "arthur",
+        "dialogue": "",
+        "actors": [
+          {
+            "i": 0,
+            "base": 0,
+            "bones": 19,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              22.5,
+              0.999755859375,
+              6
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 1,
+            "base": 25,
+            "bones": 4,
+            "life": 0,
+            "dead": false,
+            "visible": false,
+            "pos": [
+              22.5,
+              1,
+              6
+            ],
+            "anim": 0
+          },
+          {
+            "i": 2,
+            "npc": "chief",
+            "kind": "civilian",
+            "base": 228,
+            "bones": 16,
+            "life": 255,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              22,
+              4.375,
+              26
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 3,
+            "npc": "gate_guard",
+            "kind": "guard",
+            "base": 244,
+            "bones": 21,
+            "life": 24,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              21.15,
+              4.375,
+              29.1
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 4,
+            "npc": "courtyard_guard",
+            "kind": "guard",
+            "base": 244,
+            "bones": 21,
+            "life": 24,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              24.5,
+              4.375,
+              29.1
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 5,
+            "npc": "fisherman",
+            "kind": "civilian",
+            "base": 161,
+            "bones": 21,
+            "life": 255,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              11.3,
+              1.875,
+              13.1
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 6,
+            "npc": "dockworker",
+            "kind": "civilian",
+            "base": 54,
+            "bones": 21,
+            "life": 255,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              24.2,
+              0.999755859375,
+              7.9
+            ],
+            "anim": 0,
+            "frame": 0
+          }
+        ],
+        "world": {}
+      }
+    },
+    {
+      "name": "native-heart-and-cash-pickups",
+      "passed": true,
+      "result": {
+        "heart": {
+          "id": "quay_heart",
+          "before": {
+            "life": 200,
+            "magic": 40,
+            "money": 0
+          },
+          "after": {
+            "life": 225,
+            "magic": 40,
+            "money": 0
+          }
+        },
+        "cash": {
+          "id": "quay_cash",
+          "before": {
+            "life": 225,
+            "magic": 40,
+            "money": 0
+          },
+          "after": {
+            "life": 225,
+            "magic": 40,
+            "money": 5
+          }
+        }
+      }
+    },
+    {
+      "name": "sphero-chief-greeting-and-native-departure",
+      "passed": true,
+      "result": {
+        "texts": [
+          "Directeur Octave : Bienvenue à l’Hacienda ! Directeur Octave, gardien de cette prison et garant de sa tranquillité. La vue est publique, la prison ne l’est pas. Sans uniforme, personne ne passe ces portes !",
+          "Directeur Octave : Vous pouvez pêcher, en revanche. Les poissons n’ont pas encore rempli leur demande de mise en liberté. Ha ! Celle-là est de moi. Notez-la… enfin, admirez la vue.",
+          "Directeur Octave : Sur ce, je remonte dans mon bureau. Une pile de documents attend ma signature… et je n’aime pas laisser les documents sans surveillance. Bonne promenade !"
+        ],
+        "trajectory": [
+          {
+            "pos": [
+              22,
+              4.375,
+              26
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22,
+              4.375,
+              26
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22,
+              4.375,
+              26
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22,
+              4.375,
+              26
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22,
+              4.375,
+              26
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22,
+              4.375,
+              26
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22,
+              4.375,
+              26
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22,
+              4.375,
+              26
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22,
+              4.375,
+              26
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22,
+              4.375,
+              26
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.00186870687792,
+              4.375,
+              26.004676166142378
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.016894120748834,
+              4.375,
+              26.042720683930018
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.045315995446007,
+              4.375,
+              26.11543494160681
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.071484490438728,
+              4.375,
+              26.182829955756937
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.10187227832001,
+              4.375,
+              26.261447989418446
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.13222577866651,
+              4.375,
+              26.34023409034567
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.16244512134076,
+              4.375,
+              26.418839656929226
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.188358114644593,
+              4.375,
+              26.486333331077066
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.21420031193015,
+              4.375,
+              26.5536994529086
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.24442329017622,
+              4.375,
+              26.63253571801598
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.270266926044577,
+              4.375,
+              26.69997863981174
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.30049577750097,
+              4.375,
+              26.77889000098027
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.326301532449246,
+              4.375,
+              26.846270091249487
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.35646858306359,
+              4.375,
+              26.925050440092033
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.386580588049668,
+              4.375,
+              27.00369718900997
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.416741646901055,
+              4.375,
+              27.08247983199672
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.441099968475584,
+              4.375,
+              27.150602226596632
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.46061858823016,
+              4.375,
+              27.232484041301213
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.473169926960356,
+              4.375,
+              27.315961368622688
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.48027897567188,
+              4.375,
+              27.38783152693651
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.48582975274875,
+              4.375,
+              27.471932272066933
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.489459828044417,
+              4.375,
+              27.556211739147177
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.491576398139912,
+              4.375,
+              27.628405355401746
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.4932976306066,
+              4.375,
+              27.712890787899397
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.49433816627143,
+              4.375,
+              27.785035938216076
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.495227512027807,
+              4.375,
+              27.86946216322833
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.49588283239661,
+              4.375,
+              27.953673871174647
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.496324096620356,
+              4.375,
+              28.02596967982222
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.496689572549226,
+              4.375,
+              28.098193687844287
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.497066933253056,
+              4.375,
+              28.18645174972124
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.497366497270836,
+              4.375,
+              28.266765318056216
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.497651285411333,
+              4.375,
+              28.35112356100611
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.497915475620434,
+              4.375,
+              28.435409645853287
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.498131034116522,
+              4.375,
+              28.50770648429431
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.498373648021555,
+              4.375,
+              28.59206485934503
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.498575935871195,
+              4.375,
+              28.66428951094354
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.498807301569713,
+              4.375,
+              28.748503467203538
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.499003066284573,
+              4.375,
+              28.820800361985533
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.499228791275588,
+              4.375,
+              28.90508655875439
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.49945277171242,
+              4.375,
+              28.989517210553917
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.49963819601438,
+              4.375,
+              29.073731277265033
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.499757968316917,
+              4.375,
+              29.158234364885896
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.499835324192293,
+              4.375,
+              29.242520827875975
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.49988581663762,
+              4.375,
+              29.3268073115581
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.49991910898428,
+              4.375,
+              29.411166028854122
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.49994128949613,
+              4.375,
+              29.495452524923607
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.49995630098269,
+              4.375,
+              29.579666797656866
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.499965431413173,
+              4.375,
+              29.65210840677807
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.499973124050793,
+              4.375,
+              29.736394905446687
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.49997869989132,
+              4.375,
+              29.820681404283754
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.499982874981182,
+              4.375,
+              29.904967903205314
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.49998612186842,
+              4.375,
+              29.98947107697078
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.499988395946442,
+              4.375,
+              30.06205713650538
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.499990612511443,
+              4.375,
+              30.145982510824467
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.499992531352714,
+              4.375,
+              30.230702359436055
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.4999939806758,
+              4.375,
+              30.302710619512066
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.49999551670652,
+              4.375,
+              30.386852668651677
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.49999698300554,
+              4.375,
+              30.472583666354566
+            ],
+            "visible": false,
+            "anim": 0
+          }
+        ],
+        "proof": [
+          22.49999594111795,
+          4.375,
+          30.411553596381868
+        ],
+        "office": {
+          "i": 2,
+          "npc": "chief",
+          "kind": "civilian",
+          "base": 228,
+          "bones": 16,
+          "life": 255,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            21.8,
+            1.875,
+            19.2
+          ],
+          "anim": 0,
+          "frame": 0
+        }
+      }
+    },
+    {
+      "name": "fisherman-native-costume",
+      "passed": true,
+      "result": {
+        "f": {
+          "i": 5,
+          "npc": "fisherman",
+          "kind": "civilian",
+          "base": 161,
+          "bones": 21,
+          "life": 255,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            11.3,
+            1.875,
+            13.1
+          ],
+          "anim": 0,
+          "frame": 1
+        },
+        "text": "Basile l’Hameçon : Je promenais mon bouchon jusque dans la grotte. Depuis les Tralus, même mon ombre refuse d’y descendre."
+      }
+    },
+    {
+      "name": "caves-have-no-guards",
+      "passed": true,
+      "result": [
+        {
+          "scene": 400,
+          "npcs": []
+        },
+        {
+          "scene": 401,
+          "npcs": []
+        },
+        {
+          "scene": 402,
+          "npcs": []
+        },
+        {
+          "scene": 403,
+          "npcs": [
+            {
+              "i": 7,
+              "npc": "explorer_403",
+              "kind": "civilian",
+              "base": 133,
+              "bones": 24,
+              "life": 255,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                13.4,
+                1.875,
+                15.4
+              ],
+              "anim": 0,
+              "frame": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "reserve-chest-real-approach-and-book",
+      "passed": true,
+      "result": {
+        "walk": {
+          "start": [
+            12.5,
+            1.875,
+            15
+          ],
+          "finish": [
+            17.374046554996546,
+            1.875,
+            15.877328379899394
+          ]
+        },
+        "quest": {
+          "version": 2,
+          "welcomed": true,
+          "fishermanMet": true,
+          "tralusDead": [],
+          "chiefDeparted": true,
+          "bookRequested": false,
+          "bookCollected": true,
+          "chestOpened": true,
+          "antoineMet": false,
+          "collectedBonuses": [
+            "quay_heart",
+            "quay_cash"
+          ],
+          "resources": {
+            "life": 225,
+            "magic": 40,
+            "money": 5
+          },
+          "caveCleared": false,
+          "showersReached": false,
+          "uniformOwned": false,
+          "wearingUniform": false,
+          "hasBook": true,
+          "hasKey": false,
+          "supFreed": false,
+          "radioDestroyed": false,
+          "completed": false,
+          "alert": false,
+          "fishingDone": false,
+          "visitedRooms": [
+            400,
+            401,
+            402,
+            403,
+            404,
+            422
+          ]
+        },
+        "magic": {
+          "id": "reserve_magic",
+          "before": {
+            "life": 225,
+            "magic": 40,
+            "money": 5
+          },
+          "after": {
+            "life": 225,
+            "magic": 52,
+            "money": 5
+          }
+        },
+        "cash": {
+          "id": "reserve_cash",
+          "before": {
+            "life": 225,
+            "magic": 52,
+            "money": 5
+          },
+          "after": {
+            "life": 225,
+            "magic": 52,
+            "money": 15
+          }
+        }
+      }
+    },
+    {
+      "name": "ladder-locked-before-native-combat",
+      "passed": true,
+      "result": true
+    },
+    {
+      "name": "single-tap-space-native-tralu-combat",
+      "passed": true,
+      "result": {
+        "tapMs": 50,
+        "first": [
+          {
+            "attempt": 0,
+            "before": 45,
+            "after": 45,
+            "dead": false,
+            "during": {
+              "ball": 0,
+              "weapon": 1,
+              "anim": 15,
+              "frame": 3,
+              "life": "225",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 0,
+              "position": [
+                23.184800614823345,
+                2.714679729884716,
+                15.216186988046132
+              ]
+            }
+          },
+          {
+            "attempt": 1,
+            "before": 45,
+            "after": 26,
+            "dead": false,
+            "during": {
+              "ball": 0,
+              "weapon": 1,
+              "anim": 15,
+              "frame": 2,
+              "life": "225",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 0,
+              "position": [
+                22.083201477013333,
+                3.1069551856713615,
+                14.876724427807742
+              ]
+            }
+          },
+          {
+            "attempt": 2,
+            "before": 26,
+            "after": 7,
+            "dead": false,
+            "during": {
+              "ball": 0,
+              "weapon": 1,
+              "anim": 15,
+              "frame": 3,
+              "life": "225",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 0,
+              "position": [
+                23.916203337590282,
+                3.105971394261075,
+                14.216202442845645
+              ]
+            }
+          },
+          {
+            "attempt": 3,
+            "before": 7,
+            "after": 0,
+            "dead": true,
+            "during": {
+              "ball": 0,
+              "weapon": 1,
+              "anim": 15,
+              "frame": 3,
+              "life": "225",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 0,
+              "position": [
+                25.606413526084292,
+                3.11219164774868,
+                14.165660932993983
+              ]
+            }
+          }
+        ],
+        "second": [
+          {
+            "attempt": 0,
+            "before": 45,
+            "after": 45,
+            "dead": false,
+            "during": {
+              "ball": 0,
+              "weapon": 1,
+              "anim": 15,
+              "frame": 2,
+              "life": "225",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 0,
+              "position": [
+                19.94525095652141,
+                3.8499071383071346,
+                18.037762546107007
+              ]
+            }
+          },
+          {
+            "attempt": 1,
+            "before": 45,
+            "after": 45,
+            "dead": false,
+            "during": {
+              "ball": 0,
+              "weapon": 1,
+              "anim": 15,
+              "frame": 2,
+              "life": "225",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 0,
+              "position": [
+                19.539273644652923,
+                3.789340955839314,
+                17.549310102325144
+              ]
+            }
+          },
+          {
+            "attempt": 2,
+            "before": 45,
+            "after": 26,
+            "dead": false,
+            "during": {
+              "ball": 0,
+              "weapon": 1,
+              "anim": 15,
+              "frame": 3,
+              "life": "225",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 0,
+              "position": [
+                18.99494966292806,
+                4.1919949509164045,
+                16.955394258669322
+              ]
+            }
+          },
+          {
+            "attempt": 3,
+            "before": 26,
+            "after": 26,
+            "dead": false,
+            "during": {
+              "ball": 0,
+              "weapon": 1,
+              "anim": 15,
+              "frame": 3,
+              "life": "225",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 3,
+              "position": [
+                18.360820070426715,
+                2.4173858009877605,
+                15.16934804545041
+              ]
+            }
+          },
+          {
+            "attempt": 4,
+            "before": 26,
+            "after": 26,
+            "dead": false,
+            "during": {
+              "ball": 0,
+              "weapon": 0,
+              "anim": 0,
+              "frame": 3,
+              "life": "225",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 0,
+              "position": [
+                18.301673265902604,
+                2.815741089047018,
+                22.36163823094951
+              ]
+            }
+          },
+          {
+            "attempt": 5,
+            "before": 26,
+            "after": 26,
+            "dead": false,
+            "during": {
+              "ball": 0,
+              "weapon": 1,
+              "anim": 15,
+              "frame": 1,
+              "life": "225",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 3,
+              "position": [
+                23.08712029537767,
+                2.04256802083541,
+                22.69482421875
+              ]
+            }
+          },
+          {
+            "attempt": 6,
+            "before": 26,
+            "after": 7,
+            "dead": false,
+            "during": {
+              "ball": 0,
+              "weapon": 1,
+              "anim": 15,
+              "frame": 3,
+              "life": "225",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 0,
+              "position": [
+                21.704791247362248,
+                2.6219211700556855,
+                22.71625275401469
+              ]
+            }
+          },
+          {
+            "attempt": 7,
+            "before": 7,
+            "after": 0,
+            "dead": true,
+            "during": {
+              "ball": 0,
+              "weapon": 1,
+              "anim": 15,
+              "frame": 2,
+              "life": "225",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 0,
+              "position": [
+                23.40426849328206,
+                2.5318237028735995,
+                22.730295820893183
+              ]
+            }
+          }
+        ],
+        "beforeMagic": 52,
+        "afterMagic": 41
+      }
+    },
+    {
+      "name": "ladder-showers-and-uniform",
+      "passed": true,
+      "result": {
+        "version": 2,
+        "welcomed": true,
+        "fishermanMet": true,
+        "tralusDead": [
+          3,
+          6
+        ],
+        "chiefDeparted": true,
+        "bookRequested": false,
+        "bookCollected": true,
+        "chestOpened": true,
+        "antoineMet": false,
+        "collectedBonuses": [
+          "quay_heart",
+          "quay_cash",
+          "reserve_magic",
+          "reserve_cash"
+        ],
+        "resources": {
+          "life": 225,
+          "magic": 41,
+          "money": 15
+        },
+        "caveCleared": true,
+        "showersReached": true,
+        "uniformOwned": true,
+        "wearingUniform": true,
+        "hasBook": true,
+        "hasKey": false,
+        "supFreed": false,
+        "radioDestroyed": false,
+        "completed": false,
+        "alert": false,
+        "fishingDone": false,
+        "visitedRooms": [
+          400,
+          401,
+          402,
+          403,
+          404,
+          414,
+          422
+        ]
+      }
+    },
+    {
+      "name": "native-inventory-toggles-uniform",
+      "passed": true,
+      "result": {
+        "version": 2,
+        "welcomed": true,
+        "fishermanMet": true,
+        "tralusDead": [
+          3,
+          6
+        ],
+        "chiefDeparted": true,
+        "bookRequested": false,
+        "bookCollected": true,
+        "chestOpened": true,
+        "antoineMet": false,
+        "collectedBonuses": [
+          "quay_heart",
+          "quay_cash",
+          "reserve_magic",
+          "reserve_cash"
+        ],
+        "resources": {
+          "life": 225,
+          "magic": 41,
+          "money": 15
+        },
+        "caveCleared": true,
+        "showersReached": true,
+        "uniformOwned": true,
+        "wearingUniform": true,
+        "hasBook": true,
+        "hasKey": false,
+        "supFreed": false,
+        "radioDestroyed": false,
+        "completed": false,
+        "alert": false,
+        "fishingDone": false,
+        "visitedRooms": [
+          400,
+          401,
+          402,
+          403,
+          404,
+          414,
+          422
+        ]
+      }
+    },
+    {
+      "name": "native-canteen-cash-spend",
+      "passed": true,
+      "result": {
+        "before": {
+          "life": 225,
+          "magic": 41,
+          "money": 15
+        },
+        "after": {
+          "life": 255,
+          "magic": 56,
+          "money": 10
+        }
+      }
+    },
+    {
+      "name": "eusebe-first-dialogue-lost-book-and-native-exchange",
+      "passed": true,
+      "result": {
+        "first": "Eusèbe : J’ai perdu mon livre dans la grotte, en tentant de m’évader ! Les Courants contraires… Avec un titre pareil, j’aurais dû me méfier.",
+        "quest": {
+          "version": 2,
+          "welcomed": true,
+          "fishermanMet": true,
+          "tralusDead": [
+            3,
+            6
+          ],
+          "chiefDeparted": true,
+          "bookRequested": true,
+          "bookCollected": true,
+          "chestOpened": true,
+          "antoineMet": false,
+          "collectedBonuses": [
+            "quay_heart",
+            "quay_cash",
+            "reserve_magic",
+            "reserve_cash"
+          ],
+          "resources": {
+            "life": 255,
+            "magic": 56,
+            "money": 10
+          },
+          "caveCleared": true,
+          "showersReached": true,
+          "uniformOwned": true,
+          "wearingUniform": true,
+          "hasBook": false,
+          "hasKey": true,
+          "supFreed": false,
+          "radioDestroyed": false,
+          "completed": false,
+          "alert": false,
+          "fishingDone": false,
+          "visitedRooms": [
+            400,
+            401,
+            402,
+            403,
+            404,
+            413,
+            414,
+            416,
+            422
+          ]
+        }
+      }
+    },
+    {
+      "name": "antoine-long-story-and-cell-release",
+      "passed": true,
+      "result": {
+        "texts": [
+          "Antoine : Antoine, magicien esmer… et pensionnaire contre mon gré. Vous cherchez quelqu’un, ou c’est encore une inspection de barreaux ?",
+          "Arthur : Antoine ? Éric m’a dit de vous trouver ici. Il a besoin d’un magicien qui connaît la magie esmer.",
+          "Antoine : Éric vous envoie ? Ah ! Enfin une visite qui ne commence pas par « reculez du grillage » ! Il m’avait prévenu qu’un certain Arthur pourrait venir me trouver.",
+          "Arthur : Un artefact a été trouvé sur l’îlot rebelle. Je dois vous libérer pour que vous puissiez l’étudier.",
+          "Antoine : L’artefact de l’îlot rebelle… Oui, je dois l’étudier. Une magie esmer ne se reconnaît pas à sa couleur : il faut comprendre ce qu’elle transforme, et surtout ce qu’elle prélève.",
+          "Antoine : C’est précisément ce qui m’a conduit ici. Dans l’Hymalayii, j’étudiais des traces de magie dont les effets ne correspondaient pas aux explications officielles. De petits écarts… répétés avec une régularité suspecte.",
+          "Antoine : J’ai comparé des inscriptions, des résidus, des relevés anciens. Quelque chose reliait ces phénomènes. Je touchais un secret : non pas un nouveau sort, mais une vérité sur la magie qu’on utilise là-bas.",
+          "Antoine : Géo a appris que j’étais sur le point de le découvrir. Il m’a convoqué pour une « discussion scientifique ». J’ai apporté mes notes. Lui avait apporté des gardes. Nous n’avions manifestement pas le même programme.",
+          "Antoine : Ils ont saisi mes travaux, fouillé mon atelier et m’ont embarqué avant que je puisse prévenir Éric. Géo voulait savoir ce que j’avais compris, qui j’avais informé… et si j’avais gardé une copie.",
+          "Antoine : J’ai refusé de répondre. Alors il m’a fait emprisonner ici, sous protection renforcée. Protection de qui ? De ses secrets, surtout ! Même le quartier libre est trop libre pour un magicien qui sait poser des questions.",
+          "Antoine : Je n’ai pas encore la preuve complète. Et je me garderai bien de vous servir une certitude avec trois morceaux de parchemin ! Mais l’artefact de l’îlot rebelle pourrait permettre la comparaison qui me manque.",
+          "Antoine : Il faut d’abord sortir d’ici. Eusèbe, dans la galerie, a dérobé une clé. Son livre s’est perdu lors d’une évasion particulièrement… courte. Aidez-le, il vous aidera."
+        ],
+        "quest": {
+          "version": 2,
+          "welcomed": true,
+          "fishermanMet": true,
+          "tralusDead": [
+            3,
+            6
+          ],
+          "chiefDeparted": true,
+          "bookRequested": true,
+          "bookCollected": true,
+          "chestOpened": true,
+          "antoineMet": true,
+          "collectedBonuses": [
+            "quay_heart",
+            "quay_cash",
+            "reserve_magic",
+            "reserve_cash"
+          ],
+          "resources": {
+            "life": 255,
+            "magic": 56,
+            "money": 10
+          },
+          "caveCleared": true,
+          "showersReached": true,
+          "uniformOwned": true,
+          "wearingUniform": true,
+          "hasBook": false,
+          "hasKey": false,
+          "supFreed": true,
+          "radioDestroyed": false,
+          "completed": false,
+          "alert": false,
+          "fishingDone": false,
+          "visitedRooms": [
+            400,
+            401,
+            402,
+            403,
+            404,
+            413,
+            414,
+            416,
+            422
+          ]
+        },
+        "blocked": [
+          16.25,
+          1.875,
+          17.80517578125
+        ],
+        "open": [
+          16.25,
+          1.875,
+          16.436554915367537
+        ]
+      }
+    },
+    {
+      "name": "native-stairs-roof-and-doorways",
+      "passed": true,
+      "result": [
+        {
+          "from": 403,
+          "to": 400,
+          "start": [
+            19.6,
+            1.875,
+            15
+          ],
+          "finish": [
+            7.550683593746728,
+            1.875,
+            20
+          ]
+        },
+        {
+          "from": 415,
+          "to": 416,
+          "start": [
+            15.700000000000003,
+            2.8125,
+            20
+          ],
+          "finish": [
+            30.898242187498912,
+            1.875,
+            20
+          ]
+        },
+        {
+          "from": 423,
+          "to": 404,
+          "start": [
+            20,
+            2.8125,
+            16.4
+          ],
+          "finish": [
+            33.8,
+            9.25048828125,
+            35.835527343749995
+          ]
+        },
+        {
+          "from": 404,
+          "to": 424,
+          "start": [
+            36.5,
+            9.250488281249998,
+            35.7
+          ],
+          "finish": [
+            20,
+            1.875,
+            24.59887695312501
+          ]
+        },
+        {
+          "from": 424,
+          "to": 404,
+          "start": [
+            20,
+            1.875,
+            24.3
+          ],
+          "finish": [
+            36.5,
+            9.25048828125,
+            35.798613281251086
+          ]
+        },
+        {
+          "from": 404,
+          "to": 423,
+          "start": [
+            33.8,
+            9.250488281249998,
+            35.7
+          ],
+          "finish": [
+            20,
+            2.8125,
+            15.970166015626093
+          ]
+        }
+      ]
+    },
+    {
+      "name": "radio-single-tap-native-magic-ball",
+      "passed": true,
+      "result": {
+        "shots": [
+          {
+            "attempt": 0,
+            "before": 36,
+            "after": 16,
+            "dead": false,
+            "during": {
+              "ball": 0,
+              "weapon": 1,
+              "anim": 15,
+              "frame": 3,
+              "life": "255",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 0,
+              "position": [
+                20.04090266465657,
+                3.0026498729636235,
+                20.233079475345253
+              ]
+            }
+          },
+          {
+            "attempt": 1,
+            "before": 16,
+            "after": 0,
+            "dead": true,
+            "during": {
+              "ball": 0,
+              "weapon": 1,
+              "anim": 15,
+              "frame": 3,
+              "life": "255",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 3,
+              "position": [
+                20.125,
+                3.265080420626129,
+                18.448680000004924
+              ]
+            }
+          }
+        ],
+        "quest": {
+          "version": 2,
+          "welcomed": true,
+          "fishermanMet": true,
+          "tralusDead": [
+            3,
+            6
+          ],
+          "chiefDeparted": true,
+          "bookRequested": true,
+          "bookCollected": true,
+          "chestOpened": true,
+          "antoineMet": true,
+          "collectedBonuses": [
+            "quay_heart",
+            "quay_cash",
+            "reserve_magic",
+            "reserve_cash"
+          ],
+          "resources": {
+            "life": 255,
+            "magic": 54,
+            "money": 10
+          },
+          "caveCleared": true,
+          "showersReached": true,
+          "uniformOwned": true,
+          "wearingUniform": true,
+          "hasBook": false,
+          "hasKey": false,
+          "supFreed": true,
+          "radioDestroyed": true,
+          "completed": true,
+          "alert": false,
+          "fishingDone": false,
+          "visitedRooms": [
+            400,
+            401,
+            402,
+            403,
+            404,
+            413,
+            414,
+            415,
+            416,
+            422,
+            423,
+            424
+          ]
+        }
+      }
+    },
+    {
+      "name": "native-menu-and-persisted-v2",
+      "passed": true,
+      "result": {
+        "before": {
+          "version": 2,
+          "welcomed": true,
+          "fishermanMet": true,
+          "tralusDead": [
+            3,
+            6
+          ],
+          "chiefDeparted": true,
+          "bookRequested": true,
+          "bookCollected": true,
+          "chestOpened": true,
+          "antoineMet": true,
+          "collectedBonuses": [
+            "quay_heart",
+            "quay_cash",
+            "reserve_magic",
+            "reserve_cash"
+          ],
+          "resources": {
+            "life": 255,
+            "magic": 54,
+            "money": 10
+          },
+          "caveCleared": true,
+          "showersReached": true,
+          "uniformOwned": true,
+          "wearingUniform": true,
+          "hasBook": false,
+          "hasKey": false,
+          "supFreed": true,
+          "radioDestroyed": true,
+          "completed": true,
+          "alert": false,
+          "fishingDone": false,
+          "visitedRooms": [
+            400,
+            401,
+            402,
+            403,
+            404,
+            413,
+            414,
+            415,
+            416,
+            422,
+            423,
+            424
+          ]
+        },
+        "after": {
+          "version": 2,
+          "welcomed": true,
+          "fishermanMet": true,
+          "tralusDead": [
+            3,
+            6
+          ],
+          "chiefDeparted": true,
+          "bookRequested": true,
+          "bookCollected": true,
+          "chestOpened": true,
+          "antoineMet": true,
+          "collectedBonuses": [
+            "quay_heart",
+            "quay_cash",
+            "reserve_magic",
+            "reserve_cash"
+          ],
+          "resources": {
+            "life": 255,
+            "magic": 54,
+            "money": 10
+          },
+          "caveCleared": true,
+          "showersReached": true,
+          "uniformOwned": true,
+          "wearingUniform": true,
+          "hasBook": false,
+          "hasKey": false,
+          "supFreed": true,
+          "radioDestroyed": true,
+          "completed": true,
+          "alert": false,
+          "fishingDone": false,
+          "visitedRooms": [
+            400,
+            401,
+            402,
+            403,
+            404,
+            413,
+            414,
+            415,
+            416,
+            422,
+            423,
+            424
+          ]
+        }
+      }
+    }
+  ],
+  "population": [],
+  "finished": "2026-11-30T14:44:44.118Z"
+}

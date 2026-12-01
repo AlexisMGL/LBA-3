@@ -1,0 +1,3638 @@
+{
+  "sceneId": 19,
+  "errors": [],
+  "requests": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/layout.css",
+      "status": 200
+    },
+    {
+      "path": "/bundle.js",
+      "status": 200
+    },
+    {
+      "path": "/resources/lba2.json",
+      "status": 200
+    },
+    {
+      "path": "/images/no-audio.svg",
+      "status": 200
+    },
+    {
+      "path": "/LubalinDemi.otf",
+      "status": 200
+    },
+    {
+      "path": "/images/menubg_lba2.png",
+      "status": 200
+    },
+    {
+      "path": "/images/remake_logo.png",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/ANIM.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/BODY.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/ANIM3DS.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/RESS.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/SAMPLES_AAC.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/SPRITES.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/SPRIRAW.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/SCENE.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/TEXT.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/OBJFIX.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/LBA_BKG.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/MUSIC/LOGADPCM.m4a",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/MUSIC/JADPCM15.m4a",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/MUSIC/TADPCM6.m4a",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/VOX/EN_GAM_AAC.VOX",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/VOX/EN_000_AAC.VOX",
+      "status": 200
+    },
+    {
+      "path": "/metadata/lba2/model_replacements.json",
+      "status": 200
+    },
+    {
+      "path": "/metadata/lba2/grids.json",
+      "status": 200
+    },
+    {
+      "path": "/images/brick_mask.png",
+      "status": 200
+    },
+    {
+      "path": "/lut.dat",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/MUSIC/JADPCM12.m4a",
+      "status": 200
+    }
+  ],
+  "snapshot": {
+    "index": 19,
+    "physics": "IsoSceneryPhysics",
+    "camera": "OrthographicCamera",
+    "prologue": false,
+    "zones": [
+      {
+        "index": 0,
+        "param": 2,
+        "type": 0,
+        "box": {
+          "xMin": 4.53125,
+          "xMax": 5.15625,
+          "yMin": 4.0625,
+          "yMax": 5.625,
+          "zMin": 35,
+          "zMax": 36.25
+        }
+      },
+      {
+        "index": 1,
+        "param": 0,
+        "type": 8,
+        "box": {
+          "xMin": 20,
+          "xMax": 21.25,
+          "yMin": 2.8125,
+          "yMax": 4.0625,
+          "zMin": 35.625,
+          "zMax": 37.5
+        }
+      },
+      {
+        "index": 2,
+        "param": 0,
+        "type": 8,
+        "box": {
+          "xMin": 16.875,
+          "xMax": 18.125,
+          "yMin": 2.8125,
+          "yMax": 4.0625,
+          "zMin": 35,
+          "zMax": 37.5
+        }
+      },
+      {
+        "index": 3,
+        "param": 0,
+        "type": 8,
+        "box": {
+          "xMin": 16.25,
+          "xMax": 16.875,
+          "yMin": 2.8125,
+          "yMax": 4.0625,
+          "zMin": 35,
+          "zMax": 36.875
+        }
+      },
+      {
+        "index": 4,
+        "param": 0,
+        "type": 8,
+        "box": {
+          "xMin": 22.5,
+          "xMax": 25,
+          "yMin": 2.8125,
+          "yMax": 4.0625,
+          "zMin": 33.125,
+          "zMax": 33.75
+        }
+      },
+      {
+        "index": 5,
+        "param": 0,
+        "type": 8,
+        "box": {
+          "xMin": 23.75,
+          "xMax": 24.375,
+          "yMin": 2.8125,
+          "yMax": 4.0625,
+          "zMin": 27.5,
+          "zMax": 28.125
+        }
+      },
+      {
+        "index": 6,
+        "param": 0,
+        "type": 8,
+        "box": {
+          "xMin": 25,
+          "xMax": 25.625,
+          "yMin": 2.8125,
+          "yMax": 4.0625,
+          "zMin": 37.5,
+          "zMax": 38.125
+        }
+      },
+      {
+        "index": 7,
+        "param": 0,
+        "type": 8,
+        "box": {
+          "xMin": 25,
+          "xMax": 25.625,
+          "yMin": 2.8125,
+          "yMax": 4.0625,
+          "zMin": 31.875,
+          "zMax": 32.5
+        }
+      },
+      {
+        "index": 8,
+        "param": 20,
+        "type": 0,
+        "box": {
+          "xMin": 33.75,
+          "xMax": 35.625,
+          "yMin": 4.0625,
+          "yMax": 5.9375,
+          "zMin": 39.375,
+          "zMax": 40
+        }
+      },
+      {
+        "index": 9,
+        "param": 0,
+        "type": 8,
+        "box": {
+          "xMin": 24.375,
+          "xMax": 25,
+          "yMin": 4.0625,
+          "yMax": 4.375,
+          "zMin": 29.375,
+          "zMax": 30
+        }
+      },
+      {
+        "index": 10,
+        "param": 0,
+        "type": 8,
+        "box": {
+          "xMin": 29.375,
+          "xMax": 30,
+          "yMin": 2.8125,
+          "yMax": 4.0625,
+          "zMin": 36.875,
+          "zMax": 37.5
+        }
+      },
+      {
+        "index": 11,
+        "param": 0,
+        "type": 4,
+        "box": {
+          "xMin": 33.125,
+          "xMax": 35,
+          "yMin": 4.0625,
+          "yMax": 5.3125,
+          "zMin": 33.125,
+          "zMax": 35.625
+        }
+      },
+      {
+        "index": 12,
+        "param": 0,
+        "type": 4,
+        "box": {
+          "xMin": 34.375,
+          "xMax": 36.25,
+          "yMin": 4.0625,
+          "yMax": 5.3125,
+          "zMin": 25,
+          "zMax": 26.875
+        }
+      },
+      {
+        "index": 13,
+        "param": 113,
+        "type": 5,
+        "box": {
+          "xMin": 35.625,
+          "xMax": 36.25,
+          "yMin": 4.0625,
+          "yMax": 5.9375,
+          "zMin": 28.125,
+          "zMax": 29.375
+        }
+      },
+      {
+        "index": 14,
+        "param": 0,
+        "type": 2,
+        "box": {
+          "xMin": 10.625,
+          "xMax": 12.5,
+          "yMin": 4.0625,
+          "yMax": 5.3125,
+          "zMin": 35,
+          "zMax": 36.25
+        }
+      },
+      {
+        "index": 15,
+        "param": 1,
+        "type": 2,
+        "box": {
+          "xMin": 25,
+          "xMax": 33.125,
+          "yMin": 2.8125,
+          "yMax": 5,
+          "zMin": 30,
+          "zMax": 39.375
+        }
+      },
+      {
+        "index": 16,
+        "param": 2,
+        "type": 2,
+        "box": {
+          "xMin": 5.1953125,
+          "xMax": 6.4453125,
+          "yMin": 4.0625,
+          "yMax": 5.3125,
+          "zMin": 35,
+          "zMax": 36.25
+        }
+      },
+      {
+        "index": 17,
+        "param": 1,
+        "type": 2,
+        "box": {
+          "xMin": 26.25,
+          "xMax": 31.25,
+          "yMin": 2.1875,
+          "yMax": 3.75,
+          "zMin": 25,
+          "zMax": 30
+        }
+      },
+      {
+        "index": 18,
+        "param": 3,
+        "type": 2,
+        "box": {
+          "xMin": 6.875,
+          "xMax": 18.75,
+          "yMin": 2.8125,
+          "yMax": 4.0625,
+          "zMin": 25,
+          "zMax": 28.75
+        }
+      },
+      {
+        "index": 19,
+        "param": 3,
+        "type": 2,
+        "box": {
+          "xMin": 13.125,
+          "xMax": 24.375,
+          "yMin": 2.8125,
+          "yMax": 4.0625,
+          "zMin": 27.5,
+          "zMax": 35.625
+        }
+      },
+      {
+        "index": 20,
+        "param": 0,
+        "type": 8,
+        "box": {
+          "xMin": 14.375,
+          "xMax": 15,
+          "yMin": 2.8125,
+          "yMax": 4.0625,
+          "zMin": 36.875,
+          "zMax": 37.5
+        }
+      },
+      {
+        "index": 21,
+        "param": 0,
+        "type": 8,
+        "box": {
+          "xMin": 19.375,
+          "xMax": 20,
+          "yMin": 2.8125,
+          "yMax": 4.0625,
+          "zMin": 31.25,
+          "zMax": 31.875
+        }
+      },
+      {
+        "index": 22,
+        "param": 0,
+        "type": 8,
+        "box": {
+          "xMin": 13.125,
+          "xMax": 15.625,
+          "yMin": 2.8125,
+          "yMax": 4.0625,
+          "zMin": 33.125,
+          "zMax": 34.375
+        }
+      },
+      {
+        "index": 23,
+        "param": 0,
+        "type": 8,
+        "box": {
+          "xMin": 16.25,
+          "xMax": 17.5,
+          "yMin": 2.8125,
+          "yMax": 4.0625,
+          "zMin": 33.75,
+          "zMax": 34.375
+        }
+      },
+      {
+        "index": 24,
+        "param": 0,
+        "type": 8,
+        "box": {
+          "xMin": 15.625,
+          "xMax": 16.25,
+          "yMin": 2.8125,
+          "yMax": 4.0625,
+          "zMin": 33.125,
+          "zMax": 34.375
+        }
+      },
+      {
+        "index": 25,
+        "param": 0,
+        "type": 8,
+        "box": {
+          "xMin": 9.375,
+          "xMax": 11.875,
+          "yMin": 2.8125,
+          "yMax": 4.0625,
+          "zMin": 25,
+          "zMax": 25.625
+        }
+      },
+      {
+        "index": 26,
+        "param": 0,
+        "type": 8,
+        "box": {
+          "xMin": 10,
+          "xMax": 10.625,
+          "yMin": 2.8125,
+          "yMax": 4.0625,
+          "zMin": 25.625,
+          "zMax": 26.25
+        }
+      }
+    ],
+    "points": [
+      {
+        "sceneIndex": 19,
+        "index": 0,
+        "pos": [
+          12.55859375,
+          7.1875,
+          35.6640625
+        ]
+      },
+      {
+        "sceneIndex": 19,
+        "index": 1,
+        "pos": [
+          6.6015625,
+          6.904296875,
+          35.6640625
+        ]
+      },
+      {
+        "sceneIndex": 19,
+        "index": 2,
+        "pos": [
+          27.3828125,
+          2.8125,
+          29.27734375
+        ]
+      },
+      {
+        "sceneIndex": 19,
+        "index": 3,
+        "pos": [
+          27.0703125,
+          2.8125,
+          38.41796875
+        ]
+      },
+      {
+        "sceneIndex": 19,
+        "index": 4,
+        "pos": [
+          31.640625,
+          2.8125,
+          38.3203125
+        ]
+      },
+      {
+        "sceneIndex": 19,
+        "index": 5,
+        "pos": [
+          32.1875,
+          2.8125,
+          31.5625
+        ]
+      },
+      {
+        "sceneIndex": 19,
+        "index": 6,
+        "pos": [
+          11.7578125,
+          2.8125,
+          26.73828125
+        ]
+      },
+      {
+        "sceneIndex": 19,
+        "index": 7,
+        "pos": [
+          17.8515625,
+          2.8125,
+          28.0859375
+        ]
+      },
+      {
+        "sceneIndex": 19,
+        "index": 8,
+        "pos": [
+          16.484375,
+          2.8125,
+          31.796875
+        ]
+      },
+      {
+        "sceneIndex": 19,
+        "index": 9,
+        "pos": [
+          15.3125,
+          2.8125,
+          25.703125
+        ]
+      },
+      {
+        "sceneIndex": 19,
+        "index": 10,
+        "pos": [
+          29.1015625,
+          2.8125,
+          33.30078125
+        ]
+      },
+      {
+        "sceneIndex": 19,
+        "index": 11,
+        "pos": [
+          21.5625,
+          2.8125,
+          33.7109375
+        ]
+      },
+      {
+        "sceneIndex": 19,
+        "index": 12,
+        "pos": [
+          23.14453125,
+          2.8125,
+          29.6484375
+        ]
+      },
+      {
+        "sceneIndex": 19,
+        "index": 13,
+        "pos": [
+          16.2890625,
+          2.8125,
+          27.83203125
+        ]
+      }
+    ],
+    "actors": [
+      {
+        "index": 0,
+        "entity": 0,
+        "body": 0,
+        "position": [
+          16.5625,
+          2.8125,
+          29.0625
+        ],
+        "visible": true,
+        "scripts": {
+          "life": [
+            {
+              "op": "END"
+            }
+          ],
+          "move": [
+            {
+              "op": "END"
+            }
+          ]
+        }
+      },
+      {
+        "index": 1,
+        "entity": 14,
+        "body": 0,
+        "life": 255,
+        "position": [
+          40.849560546875,
+          0,
+          0
+        ],
+        "visible": false,
+        "scripts": {
+          "life": [
+            {
+              "op": "END"
+            }
+          ],
+          "move": [
+            {
+              "op": "END"
+            }
+          ]
+        }
+      },
+      {
+        "index": 2,
+        "entity": 64,
+        "body": 0,
+        "life": 2,
+        "position": [
+          6.6015625,
+          6.904296875,
+          35.6640625
+        ],
+        "visible": true,
+        "scripts": {
+          "life": [
+            {
+              "op": "BEHAVIOUR",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "ONEIF",
+              "args": [
+                4
+              ],
+              "condition": {
+                "op": "ZONE_OBJ",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "sceneric_zone",
+                  "value": 0,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "SWIF",
+              "args": [
+                8
+              ],
+              "condition": {
+                "op": "DISTANCE",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "<",
+                "operand": {
+                  "type": "distance",
+                  "value": 450,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "BODY",
+              "args": [
+                97
+              ]
+            },
+            {
+              "op": "HIT",
+              "args": [
+                0,
+                2
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "SWIF",
+              "args": [
+                11
+              ],
+              "condition": {
+                "op": "DISTANCE",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": ">",
+                "operand": {
+                  "type": "distance",
+                  "value": 500,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "BODY",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "END_BEHAVIOUR"
+            },
+            {
+              "op": "END"
+            }
+          ],
+          "move": [
+            {
+              "op": "TRACK",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                218
+              ]
+            },
+            {
+              "op": "WAIT_NUM_DSEC",
+              "args": [
+                29,
+                0
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                181
+              ]
+            },
+            {
+              "op": "WAIT_NUM_DSEC",
+              "args": [
+                16,
+                0
+              ]
+            },
+            {
+              "op": "POS_POINT",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "ANGLE",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                218
+              ]
+            },
+            {
+              "op": "WAIT_NUM_DSEC",
+              "args": [
+                31,
+                0
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                181
+              ]
+            },
+            {
+              "op": "WAIT_NUM_DSEC",
+              "args": [
+                8,
+                0
+              ]
+            },
+            {
+              "op": "POS_POINT",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "ANGLE",
+              "args": [
+                2048
+              ]
+            },
+            {
+              "op": "GOTO",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "STOP"
+            },
+            {
+              "op": "END"
+            }
+          ]
+        }
+      },
+      {
+        "index": 3,
+        "entity": 65,
+        "body": 98,
+        "life": 45,
+        "position": [
+          31.25,
+          2.8125,
+          31.25
+        ],
+        "visible": true,
+        "scripts": {
+          "life": [
+            {
+              "op": "BEHAVIOUR",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "IF",
+              "args": [
+                4
+              ],
+              "condition": {
+                "op": "ZONE_OBJ",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "sceneric_zone",
+                  "value": 2,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SUICIDE"
+            },
+            {
+              "op": "ELSE",
+              "args": [
+                7
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                8
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "END_BEHAVIOUR"
+            },
+            {
+              "op": "BEHAVIOUR",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "IF",
+              "args": [
+                19
+              ],
+              "condition": {
+                "op": "HIT_BY"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "IF",
+              "args": [
+                14
+              ],
+              "condition": {
+                "op": "VAR_CUBE",
+                "param": {
+                  "type": "varcube",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "var_value",
+                  "value": 0,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SAVE_CURRENT_TRACK"
+            },
+            {
+              "op": "SET_VAR_CUBE",
+              "args": [
+                0,
+                1
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "SET_DIRMODE",
+              "args": [
+                2,
+                0
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                35
+              ]
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                36
+              ]
+            },
+            {
+              "op": "RETURN"
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "AND_IF",
+              "args": [
+                25
+              ],
+              "condition": {
+                "op": "ZONE_OBJ",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "sceneric_zone",
+                  "value": 1,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "IF",
+              "args": [
+                25
+              ],
+              "condition": {
+                "op": "CONE_VIEW",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "<",
+                "operand": {
+                  "type": "angle",
+                  "value": 5000,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_DIRMODE",
+              "args": [
+                2,
+                0
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                31
+              ]
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                36
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "AND_IF",
+              "args": [
+                35
+              ],
+              "condition": {
+                "op": "ZONE_OBJ",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "!=",
+                "operand": {
+                  "type": "sceneric_zone",
+                  "value": 1,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "IF",
+              "args": [
+                35
+              ],
+              "condition": {
+                "op": "CONE_VIEW",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "<",
+                "operand": {
+                  "type": "angle",
+                  "value": 3000,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "IF",
+              "args": [
+                31
+              ],
+              "condition": {
+                "op": "VAR_CUBE",
+                "param": {
+                  "type": "varcube",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "var_value",
+                  "value": 0,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SAVE_CURRENT_TRACK"
+            },
+            {
+              "op": "SET_VAR_CUBE",
+              "args": [
+                0,
+                1
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "SET_DIRMODE",
+              "args": [
+                2,
+                0
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                47
+              ]
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                89
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "END_BEHAVIOUR"
+            },
+            {
+              "op": "BEHAVIOUR",
+              "args": [
+                2
+              ]
+            },
+            {
+              "op": "OR_IF",
+              "args": [
+                39
+              ],
+              "condition": {
+                "op": "CURRENT_TRACK"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "track",
+                  "value": 50,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "IF",
+              "args": [
+                43
+              ],
+              "condition": {
+                "op": "CURRENT_TRACK"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "track",
+                  "value": 51,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "IF",
+              "args": [
+                42
+              ],
+              "condition": {
+                "op": "CURRENT_TRACK"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "track",
+                  "value": 51,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                31
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "ELSE",
+              "args": [
+                66
+              ]
+            },
+            {
+              "op": "IF",
+              "args": [
+                50
+              ],
+              "condition": {
+                "op": "COL_DECORS"
+              },
+              "operator": {
+                "op": "!=",
+                "operand": {
+                  "type": "boolean",
+                  "value": 0,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SAVE_CURRENT_TRACK"
+            },
+            {
+              "op": "SET_DIRMODE",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                55
+              ]
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                97
+              ]
+            },
+            {
+              "op": "RETURN"
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "IF",
+              "args": [
+                60
+              ],
+              "condition": {
+                "op": "DISTANCE",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "<",
+                "operand": {
+                  "type": "distance",
+                  "value": 1200,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "OR_IF",
+              "args": [
+                54
+              ],
+              "condition": {
+                "op": "ANIM"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "anim",
+                  "value": 5,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "OR_IF",
+              "args": [
+                54
+              ],
+              "condition": {
+                "op": "ANIM"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "anim",
+                  "value": 6,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "IF",
+              "args": [
+                56
+              ],
+              "condition": {
+                "op": "ANIM"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "anim",
+                  "value": 22,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                15
+              ]
+            },
+            {
+              "op": "ELSE",
+              "args": [
+                58
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                17
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                67
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "IF",
+              "args": [
+                66
+              ],
+              "condition": {
+                "op": "ZONE_OBJ",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "!=",
+                "operand": {
+                  "type": "sceneric_zone",
+                  "value": 1,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_DIRMODE",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                25
+              ]
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                78
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "END_BEHAVIOUR"
+            },
+            {
+              "op": "BEHAVIOUR",
+              "args": [
+                3
+              ]
+            },
+            {
+              "op": "IF",
+              "args": [
+                72
+              ],
+              "condition": {
+                "op": "DISTANCE",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": ">",
+                "operand": {
+                  "type": "distance",
+                  "value": 1500,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                31
+              ]
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                36
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "IF",
+              "args": [
+                77
+              ],
+              "condition": {
+                "op": "ZONE_OBJ",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "!=",
+                "operand": {
+                  "type": "sceneric_zone",
+                  "value": 1,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_DIRMODE",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                78
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                25
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "END_BEHAVIOUR"
+            },
+            {
+              "op": "BEHAVIOUR",
+              "args": [
+                4
+              ]
+            },
+            {
+              "op": "IF",
+              "args": [
+                88
+              ],
+              "condition": {
+                "op": "CURRENT_TRACK"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "track",
+                  "value": 31,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "IF",
+              "args": [
+                84
+              ],
+              "condition": {
+                "op": "VAR_CUBE",
+                "param": {
+                  "type": "varcube",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "!=",
+                "operand": {
+                  "type": "var_value",
+                  "value": 0,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_VAR_CUBE",
+              "args": [
+                0,
+                0
+              ]
+            },
+            {
+              "op": "RESTORE_LAST_TRACK"
+            },
+            {
+              "op": "ELSE",
+              "args": [
+                86
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                8
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "END_BEHAVIOUR"
+            },
+            {
+              "op": "BEHAVIOUR",
+              "args": [
+                5
+              ]
+            },
+            {
+              "op": "IF",
+              "args": [
+                96
+              ],
+              "condition": {
+                "op": "CURRENT_TRACK"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "track",
+                  "value": 61,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_VAR_CUBE",
+              "args": [
+                0,
+                0
+              ]
+            },
+            {
+              "op": "SET_DIRMODE",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "RESTORE_LAST_TRACK"
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                8
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "END_BEHAVIOUR"
+            },
+            {
+              "op": "BEHAVIOUR",
+              "args": [
+                6
+              ]
+            },
+            {
+              "op": "IF",
+              "args": [
+                104
+              ],
+              "condition": {
+                "op": "CURRENT_TRACK"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "track",
+                  "value": 71,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_VAR_CUBE",
+              "args": [
+                0,
+                0
+              ]
+            },
+            {
+              "op": "SET_DIRMODE",
+              "args": [
+                2,
+                0
+              ]
+            },
+            {
+              "op": "RESTORE_LAST_TRACK"
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                36
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "END_BEHAVIOUR"
+            },
+            {
+              "op": "END"
+            }
+          ],
+          "move": [
+            {
+              "op": "TRACK",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "GOTO_POINT",
+              "args": [
+                2
+              ]
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "GOTO_POINT",
+              "args": [
+                3
+              ]
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                2
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "GOTO_POINT",
+              "args": [
+                4
+              ]
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                3
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "GOTO_POINT",
+              "args": [
+                5
+              ]
+            },
+            {
+              "op": "GOTO",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "STOP"
+            },
+            {
+              "op": "REPLACE"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                10
+              ]
+            },
+            {
+              "op": "WAIT_NUM_DSEC",
+              "args": [
+                5,
+                0
+              ]
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                11
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                142
+              ]
+            },
+            {
+              "op": "WAIT_ANIM"
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "WAIT_NUM_DSEC",
+              "args": [
+                5,
+                0
+              ]
+            },
+            {
+              "op": "WAIT_NUM_DECIMAL_RND",
+              "args": [
+                10,
+                0
+              ]
+            },
+            {
+              "op": "GOTO",
+              "args": [
+                17
+              ]
+            },
+            {
+              "op": "REPLACE"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                30
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "GOTO_POINT",
+              "args": [
+                10
+              ]
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                31
+              ]
+            },
+            {
+              "op": "STOP"
+            },
+            {
+              "op": "REPLACE"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                40
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "STOP"
+            },
+            {
+              "op": "REPLACE"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                50
+              ]
+            },
+            {
+              "op": "WAIT_ANIM"
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                136
+              ]
+            },
+            {
+              "op": "WAIT_ANIM"
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                136
+              ]
+            },
+            {
+              "op": "WAIT_ANIM"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                52
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                136
+              ]
+            },
+            {
+              "op": "WAIT_ANIM"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                51
+              ]
+            },
+            {
+              "op": "STOP"
+            },
+            {
+              "op": "REPLACE"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                60
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                136
+              ]
+            },
+            {
+              "op": "WAIT_ANIM"
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "WAIT_NUM_DSEC",
+              "args": [
+                5,
+                0
+              ]
+            },
+            {
+              "op": "WAIT_NUM_DECIMAL_RND",
+              "args": [
+                10,
+                0
+              ]
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                61
+              ]
+            },
+            {
+              "op": "STOP"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                70
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "ANGLE_RND",
+              "args": [
+                1024,
+                65535
+              ]
+            },
+            {
+              "op": "WAIT_NUM_DSEC",
+              "args": [
+                5,
+                0
+              ]
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                71
+              ]
+            },
+            {
+              "op": "END"
+            }
+          ]
+        }
+      },
+      {
+        "index": 4,
+        "entity": -1,
+        "body": 0,
+        "life": 255,
+        "position": [
+          12.8125,
+          4.0625,
+          35
+        ],
+        "visible": true,
+        "scripts": {
+          "life": [
+            {
+              "op": "BEHAVIOUR",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "IF",
+              "args": [
+                8
+              ],
+              "condition": {
+                "op": "COL_OBJ",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "actor",
+                  "value": 4,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "IF",
+              "args": [
+                8
+              ],
+              "condition": {
+                "op": "KEYS"
+              },
+              "operator": {
+                "op": ">",
+                "operand": {
+                  "type": "number",
+                  "value": 0,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "USE_ONE_LITTLE_KEY"
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                9
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "END_BEHAVIOUR"
+            },
+            {
+              "op": "BEHAVIOUR",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "IF",
+              "args": [
+                13
+              ],
+              "condition": {
+                "op": "CURRENT_TRACK"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "track",
+                  "value": 1,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SUICIDE"
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "END_BEHAVIOUR"
+            },
+            {
+              "op": "END"
+            }
+          ],
+          "move": [
+            {
+              "op": "TRACK",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "SAMPLE",
+              "args": [
+                353
+              ]
+            },
+            {
+              "op": "OPEN_RIGHT",
+              "args": [
+                1024
+              ]
+            },
+            {
+              "op": "WAIT_DOOR"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "STOP"
+            },
+            {
+              "op": "END"
+            }
+          ]
+        }
+      },
+      {
+        "index": 5,
+        "entity": -1,
+        "body": 0,
+        "life": 255,
+        "position": [
+          6.6015625,
+          4.0625,
+          35
+        ],
+        "visible": true,
+        "scripts": {
+          "life": [
+            {
+              "op": "BEHAVIOUR",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "IF",
+              "args": [
+                8
+              ],
+              "condition": {
+                "op": "COL_OBJ",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "actor",
+                  "value": 5,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "IF",
+              "args": [
+                8
+              ],
+              "condition": {
+                "op": "KEYS"
+              },
+              "operator": {
+                "op": ">",
+                "operand": {
+                  "type": "number",
+                  "value": 0,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "USE_ONE_LITTLE_KEY"
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                9
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "END_BEHAVIOUR"
+            },
+            {
+              "op": "BEHAVIOUR",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "IF",
+              "args": [
+                13
+              ],
+              "condition": {
+                "op": "CURRENT_TRACK"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "track",
+                  "value": 1,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SUICIDE"
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "END_BEHAVIOUR"
+            },
+            {
+              "op": "END"
+            }
+          ],
+          "move": [
+            {
+              "op": "TRACK",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "SAMPLE",
+              "args": [
+                353
+              ]
+            },
+            {
+              "op": "OPEN_RIGHT",
+              "args": [
+                1024
+              ]
+            },
+            {
+              "op": "WAIT_DOOR"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "STOP"
+            },
+            {
+              "op": "END"
+            }
+          ]
+        }
+      },
+      {
+        "index": 6,
+        "entity": 65,
+        "body": 98,
+        "life": 45,
+        "position": [
+          11.7578125,
+          2.8125,
+          26.73828125
+        ],
+        "visible": true,
+        "scripts": {
+          "life": [
+            {
+              "op": "BEHAVIOUR",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "IF",
+              "args": [
+                4
+              ],
+              "condition": {
+                "op": "ZONE_OBJ",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "sceneric_zone",
+                  "value": 2,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SUICIDE"
+            },
+            {
+              "op": "ELSE",
+              "args": [
+                7
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                8
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "END_BEHAVIOUR"
+            },
+            {
+              "op": "BEHAVIOUR",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "IF",
+              "args": [
+                19
+              ],
+              "condition": {
+                "op": "HIT_BY"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "IF",
+              "args": [
+                14
+              ],
+              "condition": {
+                "op": "VAR_CUBE",
+                "param": {
+                  "type": "varcube",
+                  "value": 1,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "var_value",
+                  "value": 0,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SAVE_CURRENT_TRACK"
+            },
+            {
+              "op": "SET_VAR_CUBE",
+              "args": [
+                1,
+                1
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "SET_DIRMODE",
+              "args": [
+                2,
+                0
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                43
+              ]
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                36
+              ]
+            },
+            {
+              "op": "RETURN"
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "AND_IF",
+              "args": [
+                25
+              ],
+              "condition": {
+                "op": "ZONE_OBJ",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "sceneric_zone",
+                  "value": 3,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "IF",
+              "args": [
+                25
+              ],
+              "condition": {
+                "op": "CONE_VIEW",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "<",
+                "operand": {
+                  "type": "angle",
+                  "value": 5000,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_DIRMODE",
+              "args": [
+                2,
+                0
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                39
+              ]
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                36
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "AND_IF",
+              "args": [
+                35
+              ],
+              "condition": {
+                "op": "ZONE_OBJ",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "!=",
+                "operand": {
+                  "type": "sceneric_zone",
+                  "value": 3,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "IF",
+              "args": [
+                35
+              ],
+              "condition": {
+                "op": "CONE_VIEW",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "<",
+                "operand": {
+                  "type": "angle",
+                  "value": 3000,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "IF",
+              "args": [
+                31
+              ],
+              "condition": {
+                "op": "VAR_CUBE",
+                "param": {
+                  "type": "varcube",
+                  "value": 1,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "var_value",
+                  "value": 0,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SAVE_CURRENT_TRACK"
+            },
+            {
+              "op": "SET_VAR_CUBE",
+              "args": [
+                1,
+                1
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "SET_DIRMODE",
+              "args": [
+                2,
+                0
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                55
+              ]
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                89
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "END_BEHAVIOUR"
+            },
+            {
+              "op": "BEHAVIOUR",
+              "args": [
+                2
+              ]
+            },
+            {
+              "op": "OR_IF",
+              "args": [
+                39
+              ],
+              "condition": {
+                "op": "CURRENT_TRACK"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "track",
+                  "value": 50,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "IF",
+              "args": [
+                43
+              ],
+              "condition": {
+                "op": "CURRENT_TRACK"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "track",
+                  "value": 51,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "IF",
+              "args": [
+                42
+              ],
+              "condition": {
+                "op": "CURRENT_TRACK"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "track",
+                  "value": 51,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                39
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "ELSE",
+              "args": [
+                66
+              ]
+            },
+            {
+              "op": "IF",
+              "args": [
+                50
+              ],
+              "condition": {
+                "op": "COL_DECORS"
+              },
+              "operator": {
+                "op": "!=",
+                "operand": {
+                  "type": "boolean",
+                  "value": 0,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SAVE_CURRENT_TRACK"
+            },
+            {
+              "op": "SET_DIRMODE",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                63
+              ]
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                97
+              ]
+            },
+            {
+              "op": "RETURN"
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "IF",
+              "args": [
+                60
+              ],
+              "condition": {
+                "op": "DISTANCE",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "<",
+                "operand": {
+                  "type": "distance",
+                  "value": 1200,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "OR_IF",
+              "args": [
+                54
+              ],
+              "condition": {
+                "op": "ANIM"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "anim",
+                  "value": 6,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "OR_IF",
+              "args": [
+                54
+              ],
+              "condition": {
+                "op": "ANIM"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "anim",
+                  "value": 22,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "IF",
+              "args": [
+                56
+              ],
+              "condition": {
+                "op": "ANIM"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "anim",
+                  "value": 5,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                23
+              ]
+            },
+            {
+              "op": "ELSE",
+              "args": [
+                58
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                25
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                67
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "IF",
+              "args": [
+                66
+              ],
+              "condition": {
+                "op": "ZONE_OBJ",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "!=",
+                "operand": {
+                  "type": "sceneric_zone",
+                  "value": 3,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_DIRMODE",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                33
+              ]
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                78
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "END_BEHAVIOUR"
+            },
+            {
+              "op": "BEHAVIOUR",
+              "args": [
+                3
+              ]
+            },
+            {
+              "op": "IF",
+              "args": [
+                72
+              ],
+              "condition": {
+                "op": "DISTANCE",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": ">",
+                "operand": {
+                  "type": "distance",
+                  "value": 1500,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                39
+              ]
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                36
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "IF",
+              "args": [
+                77
+              ],
+              "condition": {
+                "op": "ZONE_OBJ",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "!=",
+                "operand": {
+                  "type": "sceneric_zone",
+                  "value": 3,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_DIRMODE",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                78
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                33
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "END_BEHAVIOUR"
+            },
+            {
+              "op": "BEHAVIOUR",
+              "args": [
+                4
+              ]
+            },
+            {
+              "op": "IF",
+              "args": [
+                88
+              ],
+              "condition": {
+                "op": "CURRENT_TRACK"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "track",
+                  "value": 31,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "IF",
+              "args": [
+                84
+              ],
+              "condition": {
+                "op": "VAR_CUBE",
+                "param": {
+                  "type": "varcube",
+                  "value": 1,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "!=",
+                "operand": {
+                  "type": "var_value",
+                  "value": 0,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_VAR_CUBE",
+              "args": [
+                1,
+                0
+              ]
+            },
+            {
+              "op": "RESTORE_LAST_TRACK"
+            },
+            {
+              "op": "ELSE",
+              "args": [
+                86
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                8
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "END_BEHAVIOUR"
+            },
+            {
+              "op": "BEHAVIOUR",
+              "args": [
+                5
+              ]
+            },
+            {
+              "op": "IF",
+              "args": [
+                96
+              ],
+              "condition": {
+                "op": "CURRENT_TRACK"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "track",
+                  "value": 61,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_VAR_CUBE",
+              "args": [
+                1,
+                0
+              ]
+            },
+            {
+              "op": "SET_DIRMODE",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "RESTORE_LAST_TRACK"
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                8
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "END_BEHAVIOUR"
+            },
+            {
+              "op": "BEHAVIOUR",
+              "args": [
+                6
+              ]
+            },
+            {
+              "op": "IF",
+              "args": [
+                104
+              ],
+              "condition": {
+                "op": "CURRENT_TRACK"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "track",
+                  "value": 71,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_VAR_CUBE",
+              "args": [
+                1,
+                0
+              ]
+            },
+            {
+              "op": "SET_DIRMODE",
+              "args": [
+                2,
+                0
+              ]
+            },
+            {
+              "op": "RESTORE_LAST_TRACK"
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                36
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "END_BEHAVIOUR"
+            },
+            {
+              "op": "END"
+            }
+          ],
+          "move": [
+            {
+              "op": "TRACK",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "GOTO_POINT",
+              "args": [
+                7
+              ]
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "GOTO_POINT",
+              "args": [
+                8
+              ]
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                2
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "GOTO_POINT",
+              "args": [
+                11
+              ]
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                3
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "GOTO_POINT",
+              "args": [
+                12
+              ]
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                4
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "GOTO_POINT",
+              "args": [
+                7
+              ]
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                5
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "GOTO_POINT",
+              "args": [
+                9
+              ]
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                6
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "GOTO_POINT",
+              "args": [
+                6
+              ]
+            },
+            {
+              "op": "GOTO",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "REPLACE"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                10
+              ]
+            },
+            {
+              "op": "WAIT_ANIM"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                11
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                142
+              ]
+            },
+            {
+              "op": "WAIT_ANIM"
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "WAIT_NUM_DSEC",
+              "args": [
+                5,
+                0
+              ]
+            },
+            {
+              "op": "WAIT_NUM_DECIMAL_RND",
+              "args": [
+                10,
+                0
+              ]
+            },
+            {
+              "op": "GOTO",
+              "args": [
+                25
+              ]
+            },
+            {
+              "op": "REPLACE"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                30
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "GOTO_POINT",
+              "args": [
+                13
+              ]
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                31
+              ]
+            },
+            {
+              "op": "STOP"
+            },
+            {
+              "op": "REPLACE"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                40
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "STOP"
+            },
+            {
+              "op": "REPLACE"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                50
+              ]
+            },
+            {
+              "op": "WAIT_ANIM"
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                136
+              ]
+            },
+            {
+              "op": "WAIT_ANIM"
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                136
+              ]
+            },
+            {
+              "op": "WAIT_ANIM"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                52
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                136
+              ]
+            },
+            {
+              "op": "WAIT_ANIM"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                51
+              ]
+            },
+            {
+              "op": "STOP"
+            },
+            {
+              "op": "REPLACE"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                60
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                136
+              ]
+            },
+            {
+              "op": "WAIT_ANIM"
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "WAIT_NUM_DSEC",
+              "args": [
+                5,
+                0
+              ]
+            },
+            {
+              "op": "WAIT_NUM_DECIMAL_RND",
+              "args": [
+                10,
+                0
+              ]
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                61
+              ]
+            },
+            {
+              "op": "STOP"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                70
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "ANGLE_RND",
+              "args": [
+                1024,
+                65535
+              ]
+            },
+            {
+              "op": "WAIT_NUM_DSEC",
+              "args": [
+                5,
+                0
+              ]
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                71
+              ]
+            },
+            {
+              "op": "END"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "passed": true
+}

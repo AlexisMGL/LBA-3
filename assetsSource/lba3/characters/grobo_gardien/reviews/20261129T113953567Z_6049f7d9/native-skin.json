@@ -1,0 +1,24 @@
+{
+  "id": "grobo_gardien_cac",
+  "character": "grobo_gardien",
+  "skin": "cac",
+  "name": "Grobo gardien — corps à corps",
+  "race": "grobo",
+  "entity": 172,
+  "body": 0,
+  "base": 244,
+  "scale": [
+    1,
+    1,
+    1
+  ],
+  "idle": 0,
+  "walk": 1,
+  "speed": 0.62,
+  "exportClips": [
+    0,
+    1
+  ],
+  "preserveNativeGeometry": true,
+  "notes": "Gardien de prison Grobo CAC d'après l'artwork 06. Base native security_grobo BODY 244, casquette, boutons, clé/menottes et 21 os conservés. Veste bleu gris à ourlet net, chemise et brassards écrus, insigne ocre à trois barrettes, ceinture de cuir, pantalon marine, chaussures brunes. Teint, yeux, trompe et oreilles natifs préservés. Différenciation CAC par accessoires de matraque et bouclier attachés séparément, sans remplacer la morphologie. Même identité que le skin distance."
+}

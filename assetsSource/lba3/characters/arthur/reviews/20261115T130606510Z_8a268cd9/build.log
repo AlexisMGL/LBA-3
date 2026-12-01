@@ -1,0 +1,142 @@
+C:\amgl-pr\lba2remake\assetsSource\lba3\characters\arthur\build_character.py:35: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  material.use_nodes = True
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+14:06:23 | INFO: Starting glTF 2.0 export
+14:06:23 | INFO: Extracting primitive: Arthur_Quetch_face_and_hands
+14:06:23 | INFO: Primitives created: 1
+14:06:23 | INFO: Extracting primitive: Cotton_drawcord
+14:06:23 | INFO: Primitives created: 1
+14:06:23 | INFO: Extracting primitive: Cotton_drawcord.001
+14:06:23 | INFO: Primitives created: 1
+14:06:23 | INFO: Extracting primitive: Cuff_knit
+14:06:23 | INFO: Primitives created: 1
+14:06:23 | INFO: Extracting primitive: Cuff_knit.001
+14:06:23 | INFO: Primitives created: 1
+14:06:23 | INFO: Extracting primitive: Cuff_knit.002
+14:06:23 | INFO: Primitives created: 1
+14:06:23 | INFO: Extracting primitive: Cuff_knit.003
+14:06:23 | INFO: Primitives created: 1
+14:06:23 | INFO: Extracting primitive: Cuff_knit.004
+14:06:23 | INFO: Primitives created: 1
+14:06:23 | INFO: Extracting primitive: Cuff_knit.005
+14:06:23 | INFO: Primitives created: 1
+14:06:23 | INFO: Extracting primitive: Cuff_knit.006
+14:06:23 | INFO: Primitives created: 1
+14:06:23 | INFO: Extracting primitive: Cuff_knit.007
+14:06:23 | INFO: Primitives created: 1
+14:06:23 | INFO: Extracting primitive: Cuff_knit.008
+14:06:23 | INFO: Primitives created: 1
+14:06:23 | INFO: Extracting primitive: Cuff_knit.009
+14:06:23 | INFO: Primitives created: 1
+14:06:23 | INFO: Extracting primitive: Drawcord_tip
+14:06:23 | INFO: Primitives created: 1
+14:06:23 | INFO: Extracting primitive: Drawcord_tip.001
+14:06:23 | INFO: Primitives created: 1
+14:06:23 | INFO: Extracting primitive: Elbow_fold
+14:06:23 | INFO: Primitives created: 1
+14:06:23 | INFO: Extracting primitive: Elbow_fold.001
+14:06:23 | INFO: Primitives created: 1
+14:06:23 | INFO: Extracting primitive: Eyebrow_left
+14:06:23 | INFO: Primitives created: 1
+14:06:23 | INFO: Extracting primitive: Eyebrow_right
+14:06:23 | INFO: Primitives created: 1
+14:06:23 | INFO: Extracting primitive: Hair_short_fringe
+14:06:23 | INFO: Primitives created: 1
+14:06:23 | INFO: Extracting primitive: Hair_short_sculpted_crop
+14:06:23 | INFO: Primitives created: 1
+14:06:23 | INFO: Extracting primitive: Hair_sideburn
+14:06:23 | INFO: Primitives created: 1
+14:06:23 | INFO: Extracting primitive: Hair_sideburn.001
+14:06:23 | INFO: Primitives created: 1
+14:06:23 | INFO: Extracting primitive: Hood_back_seam
+14:06:23 | INFO: Primitives created: 1
+14:06:23 | INFO: Extracting primitive: Hood_folded_shell
+14:06:23 | INFO: Primitives created: 1
+14:06:23 | INFO: Extracting primitive: Hood_inner_neckline
+14:06:23 | INFO: Primitives created: 1
+14:06:23 | INFO: Extracting primitive: Pullover_body
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Extracting primitive: Hoodie_kangaroo_pocket
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Extracting primitive: Hoodie_ribbed_hem
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Extracting primitive: Hoodie_woven_label
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Extracting primitive: Hoodie_wrist_cuff
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Extracting primitive: Hoodie_wrist_cuff.001
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Extracting primitive: Jeans_ankle_hem
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Extracting primitive: Jeans_ankle_hem.001
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Extracting primitive: Jeans_seat
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Extracting primitive: Jeans_side_seam
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Extracting primitive: Jeans_side_seam.001
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Extracting primitive: Knee_cloth_fold
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Extracting primitive: Knee_cloth_fold.001
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Extracting primitive: Label_stitch
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Extracting primitive: Label_stitch.001
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Extracting primitive: Label_stitch.002
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Extracting primitive: Pocket_bottom_seam
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Extracting primitive: Pocket_hand_opening
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Extracting primitive: Pocket_hand_opening.001
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Extracting primitive: Raglan_shoulder_seam
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Extracting primitive: Raglan_shoulder_seam.001
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Extracting primitive: Sneaker_canvas_upper
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Extracting primitive: Sneaker_canvas_upper.001
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Extracting primitive: Sneaker_dark_outsole
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Extracting primitive: Sneaker_dark_outsole.001
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Extracting primitive: Sneaker_lace
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Extracting primitive: Sneaker_lace.001
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Extracting primitive: Sneaker_lace.002
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Extracting primitive: Sneaker_lace.003
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Extracting primitive: Sneaker_lace.004
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Extracting primitive: Sneaker_lace.005
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Extracting primitive: Sneaker_rubber_edge
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Extracting primitive: Sneaker_rubber_edge.001
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Extracting primitive: Sneaker_yellow_heel_tab
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Extracting primitive: Sneaker_yellow_heel_tab.001
+14:06:24 | INFO: Primitives created: 1
+14:06:24 | INFO: Finished glTF 2.0 export in 0.30123305320739746 s
+C:\amgl-pr\lba2remake\assetsSource\lba3\characters\arthur\build_character.py:278: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  scene.world.use_nodes=True
+00:24.563  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\arthur\reviews\20261115T130606510Z_8a268cd9\front.png'
+00:32.641  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\arthur\reviews\20261115T130606510Z_8a268cd9\profile.png'
+00:40.954  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\arthur\reviews\20261115T130606510Z_8a268cd9\back.png'
+00:49.407  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\arthur\reviews\20261115T130606510Z_8a268cd9\three_quarter.png'
+00:51.438  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\arthur\reviews\20261115T130606510Z_8a268cd9\game_distance.png'
+00:51.469  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\AlexisLallement\.thumbnails\large\blender_22848_4e346b66fc0f60a402b4c6dce2411638.png.png"
+
+Info: Saved as "character.blend"
+ARTHUR_AUTHORED_REVIEW_COMPLETE {"character": "arthur", "skin": "default", "stage": "authored-static-review", "triangles": 15553, "objects": 61, "materials": 1, "height_m": 1.6080000400543213, "original_parts": ["Quetch face", "hands", "neck"], "authored_parts": ["hoodie", "hood", "pocket", "drawcords", "jeans", "sneakers", "short hair"], "rigged": false, "gameplay_integrated": false}
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

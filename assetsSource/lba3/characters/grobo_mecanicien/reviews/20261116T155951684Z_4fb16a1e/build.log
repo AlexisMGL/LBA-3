@@ -1,0 +1,26 @@
+00:11.766  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\grobo_mecanicien\reviews\20261116T155951684Z_4fb16a1e\front.png'
+00:18.000  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\grobo_mecanicien\reviews\20261116T155951684Z_4fb16a1e\profile.png'
+00:23.782  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\grobo_mecanicien\reviews\20261116T155951684Z_4fb16a1e\back.png'
+00:29.375  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\grobo_mecanicien\reviews\20261116T155951684Z_4fb16a1e\three_quarter.png'
+00:29.422  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\AlexisLallement\.thumbnails\large\blender_18348_bfd71c8031cae423118d231e362a2ca8.png.png"
+Info: Saved as "character.blend"
+LBA3_REVIEW_COMPLETE
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+C:\amgl-pr\lba2remake\tools\lba3\blender\review_character.py:34: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  material.use_nodes = True
+C:\amgl-pr\lba2remake\tools\lba3\blender\review_character.py:50: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  atlas.use_nodes = True
+00:04.312  blend            | Read blend: "C:\amgl-pr\lba2remake\assetsSource\lba3\characters\grobo_mecanicien\reviews\20261116T155951684Z_4fb16a1e\character.blend"
+17:00:37 | INFO: Data are loaded, start creating Blender stuff
+17:00:37 | INFO: Blender create Mesh node 0
+17:00:37 | INFO: glTF import finished in 0.05s
+00:13.234  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\grobo_mecanicien\reviews\20261116T155951684Z_4fb16a1e\animated-export.png'
+00:13.265  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\AlexisLallement\.thumbnails\large\blender_29852_bfd71c8031cae423118d231e362a2ca8.png.png"
+Info: No new files have been packed
+Info: Saved as "character.blend"
+NATIVE_ANIMATION_SOURCE_READY
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

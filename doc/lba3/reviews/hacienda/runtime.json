@@ -1,0 +1,2189 @@
+{
+  "revision": "hacienda-v2-continuous-native-scenery",
+  "checkedAt": "2026-11-16T20:02:57.370Z",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "errors": [],
+  "requests": [
+    {
+      "path": "index.html",
+      "status": 200,
+      "bytes": 10958
+    },
+    {
+      "path": "bundle.js",
+      "status": 200,
+      "bytes": 1549291
+    },
+    {
+      "path": "PatuaOne-Regular.ttf",
+      "status": 200,
+      "bytes": 35624
+    },
+    {
+      "path": "resources/lba2.json",
+      "status": 200,
+      "bytes": 997
+    },
+    {
+      "path": "data/LBA2/RESS.HQR",
+      "status": 200,
+      "bytes": 582473
+    },
+    {
+      "path": "data/LBA2/ANIM.HQR",
+      "status": 200,
+      "bytes": 1197090
+    },
+    {
+      "path": "models/lba2/layouts/DI_011_fountain.glb",
+      "status": 200,
+      "bytes": 1155532
+    },
+    {
+      "path": "models/lba2/layouts/DI_025_plant.glb",
+      "status": 200,
+      "bytes": 1051828
+    },
+    {
+      "path": "models/lba2/layouts/DI_015_pot.glb",
+      "status": 200,
+      "bytes": 1005276
+    },
+    {
+      "path": "models/lba2/layouts/DI_026_027_lamp.glb",
+      "status": 200,
+      "bytes": 1020220
+    },
+    {
+      "path": "models/lba2/layouts/CI_109_classic_wall_lamp.glb",
+      "status": 200,
+      "bytes": 67012
+    },
+    {
+      "path": "models/lba2/layouts/CA_143_wooden_box.glb",
+      "status": 200,
+      "bytes": 57824
+    },
+    {
+      "path": "models/lba2/layouts/CI_102_barrel.glb",
+      "status": 200,
+      "bytes": 75600
+    },
+    {
+      "path": "models/lba2/layouts/CI_047_048_chair.glb",
+      "status": 200,
+      "bytes": 286384
+    },
+    {
+      "path": "models/lba2/layouts/CI_051_table.glb",
+      "status": 200,
+      "bytes": 129196
+    },
+    {
+      "path": "models/lba2/layouts/DI_085_desk.glb",
+      "status": 200,
+      "bytes": 211332
+    },
+    {
+      "path": "models/lba2/layouts/CA_159_simple_bed.glb",
+      "status": 200,
+      "bytes": 28780
+    },
+    {
+      "path": "models/lba2/layouts/CI_104_open_book.glb",
+      "status": 200,
+      "bytes": 506196
+    },
+    {
+      "path": "models/lba2/layouts/CI_065_books.glb",
+      "status": 200,
+      "bytes": 310748
+    },
+    {
+      "path": "models/lba2/layouts/GB_093_094_jars.glb",
+      "status": 200,
+      "bytes": 79340
+    },
+    {
+      "path": "models/lba2/layouts/CA_045_mosaic_column.glb",
+      "status": 200,
+      "bytes": 320100
+    },
+    {
+      "path": "models/lba2/layouts/DI_010_pillar.glb",
+      "status": 200,
+      "bytes": 1407312
+    },
+    {
+      "path": "models/lba2/layouts/CA_073_stone.glb",
+      "status": 200,
+      "bytes": 771892
+    },
+    {
+      "path": "models/lba2/layouts/CA_073_stone_var1.glb",
+      "status": 200,
+      "bytes": 771892
+    },
+    {
+      "path": "models/lba2/layouts/DI_087_window.glb",
+      "status": 200,
+      "bytes": 87652
+    },
+    {
+      "path": "models/lba2/layouts/DI_034_035_open_wall.glb",
+      "status": 200,
+      "bytes": 98728
+    },
+    {
+      "path": "models/lba2/layouts/DI_003_004_006_007_entrance.glb",
+      "status": 200,
+      "bytes": 421060
+    },
+    {
+      "path": "models/lba2/layouts/DI_082_radio_broadcaster.glb",
+      "status": 200,
+      "bytes": 328512
+    },
+    {
+      "path": "models/lba2/layouts/DI_074_telescope.glb",
+      "status": 200,
+      "bytes": 65960
+    },
+    {
+      "path": "models/lba2/layouts/CA_004_005_iron_fence_grid_var1.glb",
+      "status": 200,
+      "bytes": 98212
+    },
+    {
+      "path": "models/lba2/layouts/CA_015_iron_ladder.glb",
+      "status": 200,
+      "bytes": 744660
+    },
+    {
+      "path": "models/lba2/layouts/CA_085_086_railing_straight_rope.glb",
+      "status": 200,
+      "bytes": 2320
+    },
+    {
+      "path": "models/lba2/layouts/CA_186_round_funny_chest.glb",
+      "status": 200,
+      "bytes": 203152
+    },
+    {
+      "path": "lut.dat",
+      "status": 200,
+      "bytes": 2097152
+    },
+    {
+      "path": "data/LBA2/BODY.HQR",
+      "status": 200,
+      "bytes": 2197406
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "bytes": 10958
+    },
+    {
+      "path": "bundle.js",
+      "status": 200,
+      "bytes": 1549291
+    },
+    {
+      "path": "PatuaOne-Regular.ttf",
+      "status": 200,
+      "bytes": 35624
+    },
+    {
+      "path": "resources/lba2.json",
+      "status": 200,
+      "bytes": 997
+    },
+    {
+      "path": "data/LBA2/RESS.HQR",
+      "status": 200,
+      "bytes": 582473
+    },
+    {
+      "path": "data/LBA2/ANIM.HQR",
+      "status": 200,
+      "bytes": 1197090
+    },
+    {
+      "path": "models/lba2/layouts/DI_011_fountain.glb",
+      "status": 200,
+      "bytes": 1155532
+    },
+    {
+      "path": "models/lba2/layouts/DI_025_plant.glb",
+      "status": 200,
+      "bytes": 1051828
+    },
+    {
+      "path": "models/lba2/layouts/DI_015_pot.glb",
+      "status": 200,
+      "bytes": 1005276
+    },
+    {
+      "path": "models/lba2/layouts/DI_026_027_lamp.glb",
+      "status": 200,
+      "bytes": 1020220
+    },
+    {
+      "path": "models/lba2/layouts/CI_109_classic_wall_lamp.glb",
+      "status": 200,
+      "bytes": 67012
+    },
+    {
+      "path": "models/lba2/layouts/CA_143_wooden_box.glb",
+      "status": 200,
+      "bytes": 57824
+    },
+    {
+      "path": "models/lba2/layouts/CI_102_barrel.glb",
+      "status": 200,
+      "bytes": 75600
+    },
+    {
+      "path": "models/lba2/layouts/CI_047_048_chair.glb",
+      "status": 200,
+      "bytes": 286384
+    },
+    {
+      "path": "models/lba2/layouts/CI_051_table.glb",
+      "status": 200,
+      "bytes": 129196
+    },
+    {
+      "path": "models/lba2/layouts/DI_085_desk.glb",
+      "status": 200,
+      "bytes": 211332
+    },
+    {
+      "path": "models/lba2/layouts/CA_159_simple_bed.glb",
+      "status": 200,
+      "bytes": 28780
+    },
+    {
+      "path": "models/lba2/layouts/CI_104_open_book.glb",
+      "status": 200,
+      "bytes": 506196
+    },
+    {
+      "path": "models/lba2/layouts/CI_065_books.glb",
+      "status": 200,
+      "bytes": 310748
+    },
+    {
+      "path": "models/lba2/layouts/GB_093_094_jars.glb",
+      "status": 200,
+      "bytes": 79340
+    },
+    {
+      "path": "models/lba2/layouts/CA_045_mosaic_column.glb",
+      "status": 200,
+      "bytes": 320100
+    },
+    {
+      "path": "models/lba2/layouts/DI_010_pillar.glb",
+      "status": 200,
+      "bytes": 1407312
+    },
+    {
+      "path": "models/lba2/layouts/CA_073_stone.glb",
+      "status": 200,
+      "bytes": 771892
+    },
+    {
+      "path": "models/lba2/layouts/CA_073_stone_var1.glb",
+      "status": 200,
+      "bytes": 771892
+    },
+    {
+      "path": "models/lba2/layouts/DI_087_window.glb",
+      "status": 200,
+      "bytes": 87652
+    },
+    {
+      "path": "models/lba2/layouts/DI_034_035_open_wall.glb",
+      "status": 200,
+      "bytes": 98728
+    },
+    {
+      "path": "models/lba2/layouts/DI_003_004_006_007_entrance.glb",
+      "status": 200,
+      "bytes": 421060
+    },
+    {
+      "path": "models/lba2/layouts/DI_082_radio_broadcaster.glb",
+      "status": 200,
+      "bytes": 328512
+    },
+    {
+      "path": "models/lba2/layouts/DI_074_telescope.glb",
+      "status": 200,
+      "bytes": 65960
+    },
+    {
+      "path": "models/lba2/layouts/CA_004_005_iron_fence_grid_var1.glb",
+      "status": 200,
+      "bytes": 98212
+    },
+    {
+      "path": "models/lba2/layouts/CA_015_iron_ladder.glb",
+      "status": 200,
+      "bytes": 744660
+    },
+    {
+      "path": "models/lba2/layouts/CA_085_086_railing_straight_rope.glb",
+      "status": 200,
+      "bytes": 2320
+    },
+    {
+      "path": "models/lba2/layouts/CA_186_round_funny_chest.glb",
+      "status": 200,
+      "bytes": 203152
+    },
+    {
+      "path": "lut.dat",
+      "status": 200,
+      "bytes": 2097152
+    },
+    {
+      "path": "data/LBA2/BODY.HQR",
+      "status": 200,
+      "bytes": 2197406
+    }
+  ],
+  "checks": {
+    "nativeScenery": {
+      "loaded": [
+        "fountain",
+        "plant",
+        "wallLamp",
+        "crate",
+        "barrel",
+        "bed",
+        "jars",
+        "broadcaster",
+        "telescope",
+        "fence",
+        "ropeRail",
+        "chest",
+        "chair",
+        "table",
+        "desk",
+        "window",
+        "grille",
+        "column",
+        "books",
+        "entrance",
+        "openBook",
+        "pot",
+        "stone",
+        "ladder",
+        "stoneVariant",
+        "lamp",
+        "pillar"
+      ],
+      "instances": [
+        {
+          "name": "LBA2:stoneVariant",
+          "source": "models/lba2/layouts/CA_073_stone_var1.glb"
+        },
+        {
+          "name": "LBA2:stone",
+          "source": "models/lba2/layouts/CA_073_stone.glb"
+        },
+        {
+          "name": "LBA2:stoneVariant",
+          "source": "models/lba2/layouts/CA_073_stone_var1.glb"
+        },
+        {
+          "name": "LBA2:stone",
+          "source": "models/lba2/layouts/CA_073_stone.glb"
+        },
+        {
+          "name": "LBA2:stoneVariant",
+          "source": "models/lba2/layouts/CA_073_stone_var1.glb"
+        },
+        {
+          "name": "LBA2:stone",
+          "source": "models/lba2/layouts/CA_073_stone.glb"
+        },
+        {
+          "name": "LBA2:stoneVariant",
+          "source": "models/lba2/layouts/CA_073_stone_var1.glb"
+        },
+        {
+          "name": "LBA2:stone",
+          "source": "models/lba2/layouts/CA_073_stone.glb"
+        },
+        {
+          "name": "LBA2:stoneVariant",
+          "source": "models/lba2/layouts/CA_073_stone_var1.glb"
+        },
+        {
+          "name": "LBA2:stone",
+          "source": "models/lba2/layouts/CA_073_stone.glb"
+        },
+        {
+          "name": "LBA2:stoneVariant",
+          "source": "models/lba2/layouts/CA_073_stone_var1.glb"
+        },
+        {
+          "name": "LBA2:stone",
+          "source": "models/lba2/layouts/CA_073_stone.glb"
+        },
+        {
+          "name": "LBA2:stoneVariant",
+          "source": "models/lba2/layouts/CA_073_stone_var1.glb"
+        },
+        {
+          "name": "LBA2:stoneVariant",
+          "source": "models/lba2/layouts/CA_073_stone_var1.glb"
+        },
+        {
+          "name": "LBA2:stone",
+          "source": "models/lba2/layouts/CA_073_stone.glb"
+        },
+        {
+          "name": "LBA2:stoneVariant",
+          "source": "models/lba2/layouts/CA_073_stone_var1.glb"
+        },
+        {
+          "name": "LBA2:stone",
+          "source": "models/lba2/layouts/CA_073_stone.glb"
+        },
+        {
+          "name": "LBA2:barrel",
+          "source": "models/lba2/layouts/CI_102_barrel.glb"
+        },
+        {
+          "name": "LBA2:barrel",
+          "source": "models/lba2/layouts/CI_102_barrel.glb"
+        },
+        {
+          "name": "LBA2:pot",
+          "source": "models/lba2/layouts/DI_015_pot.glb"
+        },
+        {
+          "name": "LBA2:jars",
+          "source": "models/lba2/layouts/GB_093_094_jars.glb"
+        },
+        {
+          "name": "LBA2:lamp",
+          "source": "models/lba2/layouts/DI_026_027_lamp.glb"
+        },
+        {
+          "name": "LBA2:lamp",
+          "source": "models/lba2/layouts/DI_026_027_lamp.glb"
+        },
+        {
+          "name": "LBA2:wallLamp",
+          "source": "models/lba2/layouts/CI_109_classic_wall_lamp.glb"
+        },
+        {
+          "name": "LBA2:barrel",
+          "source": "models/lba2/layouts/CI_102_barrel.glb"
+        },
+        {
+          "name": "LBA2:wallLamp",
+          "source": "models/lba2/layouts/CI_109_classic_wall_lamp.glb"
+        },
+        {
+          "name": "LBA2:barrel",
+          "source": "models/lba2/layouts/CI_102_barrel.glb"
+        },
+        {
+          "name": "LBA2:wallLamp",
+          "source": "models/lba2/layouts/CI_109_classic_wall_lamp.glb"
+        },
+        {
+          "name": "LBA2:pillar",
+          "source": "models/lba2/layouts/DI_010_pillar.glb"
+        },
+        {
+          "name": "LBA2:pillar",
+          "source": "models/lba2/layouts/DI_010_pillar.glb"
+        },
+        {
+          "name": "LBA2:pillar",
+          "source": "models/lba2/layouts/DI_010_pillar.glb"
+        },
+        {
+          "name": "LBA2:pillar",
+          "source": "models/lba2/layouts/DI_010_pillar.glb"
+        },
+        {
+          "name": "LBA2:pillar",
+          "source": "models/lba2/layouts/DI_010_pillar.glb"
+        },
+        {
+          "name": "LBA2:pillar",
+          "source": "models/lba2/layouts/DI_010_pillar.glb"
+        },
+        {
+          "name": "LBA2:lamp",
+          "source": "models/lba2/layouts/DI_026_027_lamp.glb"
+        },
+        {
+          "name": "LBA2:lamp",
+          "source": "models/lba2/layouts/DI_026_027_lamp.glb"
+        },
+        {
+          "name": "LBA2:lamp",
+          "source": "models/lba2/layouts/DI_026_027_lamp.glb"
+        },
+        {
+          "name": "LBA2:lamp",
+          "source": "models/lba2/layouts/DI_026_027_lamp.glb"
+        },
+        {
+          "name": "LBA2:wallLamp",
+          "source": "models/lba2/layouts/CI_109_classic_wall_lamp.glb"
+        },
+        {
+          "name": "LBA2:wallLamp",
+          "source": "models/lba2/layouts/CI_109_classic_wall_lamp.glb"
+        },
+        {
+          "name": "LBA2:wallLamp",
+          "source": "models/lba2/layouts/CI_109_classic_wall_lamp.glb"
+        },
+        {
+          "name": "LBA2:wallLamp",
+          "source": "models/lba2/layouts/CI_109_classic_wall_lamp.glb"
+        },
+        {
+          "name": "LBA2:wallLamp",
+          "source": "models/lba2/layouts/CI_109_classic_wall_lamp.glb"
+        },
+        {
+          "name": "LBA2:wallLamp",
+          "source": "models/lba2/layouts/CI_109_classic_wall_lamp.glb"
+        },
+        {
+          "name": "LBA2:pot",
+          "source": "models/lba2/layouts/DI_015_pot.glb"
+        },
+        {
+          "name": "LBA2:wallLamp",
+          "source": "models/lba2/layouts/CI_109_classic_wall_lamp.glb"
+        },
+        {
+          "name": "LBA2:pillar",
+          "source": "models/lba2/layouts/DI_010_pillar.glb"
+        },
+        {
+          "name": "LBA2:pillar",
+          "source": "models/lba2/layouts/DI_010_pillar.glb"
+        },
+        {
+          "name": "LBA2:crate",
+          "source": "models/lba2/layouts/CA_143_wooden_box.glb"
+        },
+        {
+          "name": "LBA2:crate",
+          "source": "models/lba2/layouts/CA_143_wooden_box.glb"
+        },
+        {
+          "name": "LBA2:pot",
+          "source": "models/lba2/layouts/DI_015_pot.glb"
+        },
+        {
+          "name": "LBA2:crate",
+          "source": "models/lba2/layouts/CA_143_wooden_box.glb"
+        },
+        {
+          "name": "LBA2:pot",
+          "source": "models/lba2/layouts/DI_015_pot.glb"
+        },
+        {
+          "name": "LBA2:crate",
+          "source": "models/lba2/layouts/CA_143_wooden_box.glb"
+        },
+        {
+          "name": "LBA2:fountain",
+          "source": "models/lba2/layouts/DI_011_fountain.glb"
+        },
+        {
+          "name": "LBA2:plant",
+          "source": "models/lba2/layouts/DI_025_plant.glb"
+        },
+        {
+          "name": "LBA2:plant",
+          "source": "models/lba2/layouts/DI_025_plant.glb"
+        },
+        {
+          "name": "LBA2:plant",
+          "source": "models/lba2/layouts/DI_025_plant.glb"
+        },
+        {
+          "name": "LBA2:plant",
+          "source": "models/lba2/layouts/DI_025_plant.glb"
+        },
+        {
+          "name": "LBA2:plant",
+          "source": "models/lba2/layouts/DI_025_plant.glb"
+        },
+        {
+          "name": "LBA2:plant",
+          "source": "models/lba2/layouts/DI_025_plant.glb"
+        },
+        {
+          "name": "LBA2:plant",
+          "source": "models/lba2/layouts/DI_025_plant.glb"
+        },
+        {
+          "name": "LBA2:plant",
+          "source": "models/lba2/layouts/DI_025_plant.glb"
+        },
+        {
+          "name": "LBA2:crate",
+          "source": "models/lba2/layouts/CA_143_wooden_box.glb"
+        },
+        {
+          "name": "LBA2:bed",
+          "source": "models/lba2/layouts/CA_159_simple_bed.glb"
+        },
+        {
+          "name": "LBA2:bed",
+          "source": "models/lba2/layouts/CA_159_simple_bed.glb"
+        },
+        {
+          "name": "LBA2:bed",
+          "source": "models/lba2/layouts/CA_159_simple_bed.glb"
+        },
+        {
+          "name": "LBA2:bed",
+          "source": "models/lba2/layouts/CA_159_simple_bed.glb"
+        },
+        {
+          "name": "LBA2:bed",
+          "source": "models/lba2/layouts/CA_159_simple_bed.glb"
+        },
+        {
+          "name": "LBA2:bed",
+          "source": "models/lba2/layouts/CA_159_simple_bed.glb"
+        },
+        {
+          "name": "LBA2:desk",
+          "source": "models/lba2/layouts/DI_085_desk.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:books",
+          "source": "models/lba2/layouts/CI_065_books.glb"
+        },
+        {
+          "name": "LBA2:table",
+          "source": "models/lba2/layouts/CI_051_table.glb"
+        },
+        {
+          "name": "LBA2:openBook",
+          "source": "models/lba2/layouts/CI_104_open_book.glb"
+        },
+        {
+          "name": "LBA2:jars",
+          "source": "models/lba2/layouts/GB_093_094_jars.glb"
+        },
+        {
+          "name": "LBA2:broadcaster",
+          "source": "models/lba2/layouts/DI_082_radio_broadcaster.glb"
+        },
+        {
+          "name": "LBA2:broadcaster",
+          "source": "models/lba2/layouts/DI_082_radio_broadcaster.glb"
+        },
+        {
+          "name": "LBA2:telescope",
+          "source": "models/lba2/layouts/DI_074_telescope.glb"
+        }
+      ],
+      "water": [
+        {
+          "source": {
+            "texture": "LBA2/RESS.HQR#13, palette#0",
+            "shader": "src/game/scenery/island/environment/shaders/sea",
+            "environment": "TWINSUN_SUNNY",
+            "scale": 128,
+            "amplitude": 0.1
+          },
+          "name": "Mer native LBA2 · Twinsun ensoleillé",
+          "time": 0.6612999999999999,
+          "textureWidth": 128,
+          "textureSample": [
+            122,
+            0,
+            0,
+            255,
+            122,
+            0,
+            0,
+            255,
+            0,
+            0,
+            153,
+            255,
+            122,
+            0,
+            0,
+            255,
+            122,
+            0,
+            0,
+            255,
+            122,
+            0,
+            0,
+            255,
+            0,
+            0,
+            153,
+            255,
+            0,
+            0,
+            153,
+            255,
+            0,
+            0,
+            153,
+            255,
+            0,
+            0,
+            153,
+            255,
+            0,
+            0,
+            153,
+            255,
+            0,
+            132,
+            122,
+            255,
+            0,
+            132,
+            122,
+            255,
+            0,
+            132,
+            122,
+            255,
+            0,
+            132,
+            122,
+            255,
+            0,
+            132,
+            122,
+            255,
+            0,
+            132,
+            122,
+            255,
+            0,
+            132,
+            122,
+            255,
+            0,
+            0,
+            153,
+            255,
+            0,
+            0,
+            153,
+            255,
+            0,
+            0,
+            153,
+            255,
+            0,
+            0,
+            153,
+            255,
+            0,
+            0,
+            153,
+            255,
+            0,
+            0,
+            153,
+            255
+          ],
+          "textureType": 1009,
+          "textureFormat": 1023,
+          "nativeWaveShader": true
+        }
+      ]
+    },
+    "walk": {
+      "before": {
+        "ready": true,
+        "started": true,
+        "level": "courtyard",
+        "position": [
+          8,
+          10,
+          14
+        ],
+        "flying": false,
+        "overview": false,
+        "visited": [
+          "arrival",
+          "courtyard"
+        ],
+        "enemies": 0,
+        "allAccessUnlocked": true,
+        "paused": false,
+        "groundY": 10,
+        "validGround": true,
+        "nativeAssets": [
+          "fountain",
+          "plant",
+          "wallLamp",
+          "crate",
+          "barrel",
+          "bed",
+          "jars",
+          "broadcaster",
+          "telescope",
+          "fence",
+          "ropeRail",
+          "chest",
+          "chair",
+          "table",
+          "desk",
+          "window",
+          "grille",
+          "column",
+          "books",
+          "entrance",
+          "openBook",
+          "pot",
+          "stone",
+          "ladder",
+          "stoneVariant",
+          "lamp",
+          "pillar"
+        ],
+        "continuous": true,
+        "bones": 19,
+        "frame": 6,
+        "elapsed": 2.1667000000000005,
+        "nativeGeometry": {
+          "before": 955230117,
+          "after": 955230117
+        },
+        "render": {
+          "calls": 1185,
+          "triangles": 291428
+        }
+      },
+      "after": {
+        "ready": true,
+        "started": true,
+        "level": "courtyard",
+        "position": [
+          6.485722829064994,
+          10,
+          11.530151207141424
+        ],
+        "flying": false,
+        "overview": false,
+        "visited": [
+          "arrival",
+          "courtyard"
+        ],
+        "enemies": 0,
+        "allAccessUnlocked": true,
+        "paused": false,
+        "groundY": 10,
+        "validGround": true,
+        "nativeAssets": [
+          "fountain",
+          "plant",
+          "wallLamp",
+          "crate",
+          "barrel",
+          "bed",
+          "jars",
+          "broadcaster",
+          "telescope",
+          "fence",
+          "ropeRail",
+          "chest",
+          "chair",
+          "table",
+          "desk",
+          "window",
+          "grille",
+          "column",
+          "books",
+          "entrance",
+          "openBook",
+          "pot",
+          "stone",
+          "ladder",
+          "stoneVariant",
+          "lamp",
+          "pillar"
+        ],
+        "continuous": true,
+        "bones": 19,
+        "frame": 2,
+        "elapsed": 3.132399999999997,
+        "nativeGeometry": {
+          "before": 955230117,
+          "after": 955230117
+        },
+        "render": {
+          "calls": 1257,
+          "triangles": 314080
+        }
+      },
+      "distance": 2.8970999999999805,
+      "measuredSpeed": 2.9999999999999907,
+      "nativeBonesChanged": true
+    },
+    "sprint": {
+      "before": {
+        "ready": true,
+        "started": true,
+        "level": "courtyard",
+        "position": [
+          8,
+          10,
+          14
+        ],
+        "flying": false,
+        "overview": false,
+        "visited": [
+          "arrival",
+          "courtyard"
+        ],
+        "enemies": 0,
+        "allAccessUnlocked": true,
+        "paused": false,
+        "groundY": 10,
+        "validGround": true,
+        "nativeAssets": [
+          "fountain",
+          "plant",
+          "wallLamp",
+          "crate",
+          "barrel",
+          "bed",
+          "jars",
+          "broadcaster",
+          "telescope",
+          "fence",
+          "ropeRail",
+          "chest",
+          "chair",
+          "table",
+          "desk",
+          "window",
+          "grille",
+          "column",
+          "books",
+          "entrance",
+          "openBook",
+          "pot",
+          "stone",
+          "ladder",
+          "stoneVariant",
+          "lamp",
+          "pillar"
+        ],
+        "continuous": true,
+        "bones": 19,
+        "frame": 0,
+        "elapsed": 3.2988999999999966,
+        "nativeGeometry": {
+          "before": 955230117,
+          "after": 955230117
+        },
+        "render": {
+          "calls": 1258,
+          "triangles": 314430
+        }
+      },
+      "after": {
+        "ready": true,
+        "started": true,
+        "level": "courtyard",
+        "position": [
+          0.7379927161289856,
+          10,
+          2.155365300314077
+        ],
+        "flying": false,
+        "overview": false,
+        "visited": [
+          "arrival",
+          "courtyard"
+        ],
+        "enemies": 0,
+        "allAccessUnlocked": true,
+        "paused": false,
+        "groundY": 10,
+        "validGround": true,
+        "nativeAssets": [
+          "fountain",
+          "plant",
+          "wallLamp",
+          "crate",
+          "barrel",
+          "bed",
+          "jars",
+          "broadcaster",
+          "telescope",
+          "fence",
+          "ropeRail",
+          "chest",
+          "chair",
+          "table",
+          "desk",
+          "window",
+          "grille",
+          "column",
+          "books",
+          "entrance",
+          "openBook",
+          "pot",
+          "stone",
+          "ladder",
+          "stoneVariant",
+          "lamp",
+          "pillar"
+        ],
+        "continuous": true,
+        "bones": 19,
+        "frame": 3,
+        "elapsed": 5.697899999999995,
+        "nativeGeometry": {
+          "before": 955230117,
+          "after": 955230117
+        },
+        "render": {
+          "calls": 1208,
+          "triangles": 294801
+        }
+      },
+      "distance": 13.893599999999983,
+      "measuredSpeed": 5.791413088786991,
+      "sampledFrames": [
+        1,
+        2,
+        4,
+        2,
+        4,
+        2
+      ],
+      "nativeBonesChanged": true
+    },
+    "jump": {
+      "start": [
+        7,
+        10,
+        12
+      ],
+      "high": [
+        7,
+        10.9945016,
+        12
+      ],
+      "landed": [
+        7,
+        10,
+        12
+      ]
+    },
+    "keyboardStairs": {
+      "start": {
+        "ready": true,
+        "started": true,
+        "level": "courtyard",
+        "position": [
+          8,
+          3.5999999999999996,
+          28
+        ],
+        "flying": false,
+        "overview": false,
+        "visited": [
+          "arrival",
+          "courtyard"
+        ],
+        "enemies": 0,
+        "allAccessUnlocked": true,
+        "paused": false,
+        "groundY": 3.5999999999999996,
+        "validGround": true,
+        "nativeAssets": [
+          "fountain",
+          "plant",
+          "wallLamp",
+          "crate",
+          "barrel",
+          "bed",
+          "jars",
+          "broadcaster",
+          "telescope",
+          "fence",
+          "ropeRail",
+          "chest",
+          "chair",
+          "table",
+          "desk",
+          "window",
+          "grille",
+          "column",
+          "books",
+          "entrance",
+          "openBook",
+          "pot",
+          "stone",
+          "ladder",
+          "stoneVariant",
+          "lamp",
+          "pillar"
+        ],
+        "continuous": true,
+        "bones": 19,
+        "frame": 4,
+        "elapsed": 7.5632999999999955,
+        "nativeGeometry": {
+          "before": 955230117,
+          "after": 955230117
+        },
+        "render": {
+          "calls": 1223,
+          "triangles": 303834
+        }
+      },
+      "finish": {
+        "ready": true,
+        "started": true,
+        "level": "courtyard",
+        "position": [
+          6.641901773069472,
+          4.781394381689171,
+          25.784885534332805
+        ],
+        "flying": false,
+        "overview": false,
+        "visited": [
+          "arrival",
+          "courtyard"
+        ],
+        "enemies": 0,
+        "allAccessUnlocked": true,
+        "paused": false,
+        "groundY": 4.781394381689171,
+        "validGround": true,
+        "nativeAssets": [
+          "fountain",
+          "plant",
+          "wallLamp",
+          "crate",
+          "barrel",
+          "bed",
+          "jars",
+          "broadcaster",
+          "telescope",
+          "fence",
+          "ropeRail",
+          "chest",
+          "chair",
+          "table",
+          "desk",
+          "window",
+          "grille",
+          "column",
+          "books",
+          "entrance",
+          "openBook",
+          "pot",
+          "stone",
+          "ladder",
+          "stoneVariant",
+          "lamp",
+          "pillar"
+        ],
+        "continuous": true,
+        "bones": 19,
+        "frame": 0,
+        "elapsed": 8.512899999999997,
+        "nativeGeometry": {
+          "before": 955230117,
+          "after": 955230117
+        },
+        "render": {
+          "calls": 1161,
+          "triangles": 283621
+        }
+      },
+      "noInteraction": true
+    },
+    "continuousWalk": {
+      "mechanism": "Production moveOnTerrain via reviewMove; real keyboard stair walk tested separately",
+      "zones": [
+        "courtyard",
+        "cellblock",
+        "quarters",
+        "roofs"
+      ],
+      "segments": [
+        {
+          "to": "courtyard",
+          "steps": 84,
+          "start": [
+            0,
+            2,
+            48
+          ],
+          "finish": [
+            7.999999999999988,
+            10,
+            13.999999999999554
+          ]
+        },
+        {
+          "to": "cellblock",
+          "steps": 115,
+          "start": [
+            8,
+            10,
+            14
+          ],
+          "finish": [
+            -20.500000000000025,
+            16,
+            -15.000000000000377
+          ]
+        },
+        {
+          "to": "quarters",
+          "steps": 110,
+          "start": [
+            -20.5,
+            16,
+            -15
+          ],
+          "finish": [
+            11.999999999999972,
+            22,
+            -16.50000000000038
+          ]
+        },
+        {
+          "to": "roofs",
+          "steps": 59,
+          "start": [
+            12,
+            22,
+            -16.5
+          ],
+          "finish": [
+            9.999999999999979,
+            28,
+            -41.000000000000725
+          ]
+        }
+      ],
+      "steps": 368,
+      "horizontalDistance": 184,
+      "maximumFootStep": 0.26666666666667105
+    },
+    "portals": [
+      {
+        "from": "arrival",
+        "portal": "cave-shortcut",
+        "to": "courtyard",
+        "position": [
+          -14,
+          10,
+          13
+        ]
+      },
+      {
+        "from": "courtyard",
+        "portal": "courtyard-lift",
+        "to": "roofs",
+        "position": [
+          10,
+          28,
+          -41
+        ]
+      },
+      {
+        "from": "courtyard",
+        "portal": "courtyard-cave",
+        "to": "arrival",
+        "position": [
+          -20,
+          2,
+          30
+        ]
+      },
+      {
+        "from": "roofs",
+        "portal": "roof-lift",
+        "to": "courtyard",
+        "position": [
+          15,
+          10,
+          12
+        ]
+      }
+    ],
+    "minimap": {
+      "width": 444,
+      "height": 360,
+      "colors": 94,
+      "toggled": true
+    },
+    "help": {
+      "pausedAndResumed": true,
+      "blockedZoneFlightInteractionAndMovement": true,
+      "pausedBefore": {
+        "ready": true,
+        "started": true,
+        "level": "roofs",
+        "position": [
+          10,
+          28,
+          -41
+        ],
+        "flying": false,
+        "overview": false,
+        "visited": [
+          "arrival",
+          "courtyard",
+          "cellblock",
+          "quarters",
+          "roofs"
+        ],
+        "enemies": 0,
+        "allAccessUnlocked": true,
+        "paused": true,
+        "groundY": 28,
+        "validGround": true,
+        "nativeAssets": [
+          "fountain",
+          "plant",
+          "wallLamp",
+          "crate",
+          "barrel",
+          "bed",
+          "jars",
+          "broadcaster",
+          "telescope",
+          "fence",
+          "ropeRail",
+          "chest",
+          "chair",
+          "table",
+          "desk",
+          "window",
+          "grille",
+          "column",
+          "books",
+          "entrance",
+          "openBook",
+          "pot",
+          "stone",
+          "ladder",
+          "stoneVariant",
+          "lamp",
+          "pillar"
+        ],
+        "continuous": true,
+        "bones": 19,
+        "frame": 7,
+        "elapsed": 27.2844000000001,
+        "nativeGeometry": {
+          "before": 955230117,
+          "after": 955230117
+        },
+        "render": {
+          "calls": 1314,
+          "triangles": 294176
+        }
+      },
+      "pausedAfter": {
+        "ready": true,
+        "started": true,
+        "level": "roofs",
+        "position": [
+          10,
+          28,
+          -41
+        ],
+        "flying": false,
+        "overview": false,
+        "visited": [
+          "arrival",
+          "courtyard",
+          "cellblock",
+          "quarters",
+          "roofs"
+        ],
+        "enemies": 0,
+        "allAccessUnlocked": true,
+        "paused": true,
+        "groundY": 28,
+        "validGround": true,
+        "nativeAssets": [
+          "fountain",
+          "plant",
+          "wallLamp",
+          "crate",
+          "barrel",
+          "bed",
+          "jars",
+          "broadcaster",
+          "telescope",
+          "fence",
+          "ropeRail",
+          "chest",
+          "chair",
+          "table",
+          "desk",
+          "window",
+          "grille",
+          "column",
+          "books",
+          "entrance",
+          "openBook",
+          "pot",
+          "stone",
+          "ladder",
+          "stoneVariant",
+          "lamp",
+          "pillar"
+        ],
+        "continuous": true,
+        "bones": 19,
+        "frame": 1,
+        "elapsed": 27.750700000000105,
+        "nativeGeometry": {
+          "before": 955230117,
+          "after": 955230117
+        },
+        "render": {
+          "calls": 1314,
+          "triangles": 294176
+        }
+      },
+      "resumed": {
+        "ready": true,
+        "started": true,
+        "level": "roofs",
+        "position": [
+          9.451805634297518,
+          28,
+          -41.89412771873603
+        ],
+        "flying": false,
+        "overview": false,
+        "visited": [
+          "arrival",
+          "courtyard",
+          "cellblock",
+          "quarters",
+          "roofs"
+        ],
+        "enemies": 0,
+        "allAccessUnlocked": true,
+        "paused": false,
+        "groundY": 28,
+        "validGround": true,
+        "nativeAssets": [
+          "fountain",
+          "plant",
+          "wallLamp",
+          "crate",
+          "barrel",
+          "bed",
+          "jars",
+          "broadcaster",
+          "telescope",
+          "fence",
+          "ropeRail",
+          "chest",
+          "chair",
+          "table",
+          "desk",
+          "window",
+          "grille",
+          "column",
+          "books",
+          "entrance",
+          "openBook",
+          "pot",
+          "stone",
+          "ladder",
+          "stoneVariant",
+          "lamp",
+          "pillar"
+        ],
+        "continuous": true,
+        "bones": 19,
+        "frame": 0,
+        "elapsed": 28.366500000000112,
+        "nativeGeometry": {
+          "before": 955230117,
+          "after": 955230117
+        },
+        "render": {
+          "calls": 1310,
+          "triangles": 294546
+        }
+      }
+    },
+    "flight": {
+      "start": [
+        15,
+        10,
+        12
+      ],
+      "high": [
+        15,
+        14.546499999999948,
+        12
+      ],
+      "down": [
+        15,
+        11.16619999999989,
+        12
+      ],
+      "landed": [
+        15,
+        10,
+        12
+      ],
+      "portalIgnoredWhileFlying": true
+    },
+    "overview": {
+      "toggled": true
+    },
+    "saveReload": {
+      "saved": {
+        "level": "quarters",
+        "x": 12.894127718736023,
+        "y": 22,
+        "z": -17.048194365702486,
+        "visited": [
+          "arrival",
+          "courtyard",
+          "cellblock",
+          "quarters",
+          "roofs"
+        ]
+      },
+      "restored": {
+        "ready": true,
+        "started": false,
+        "level": "quarters",
+        "position": [
+          12.894127718736023,
+          22,
+          -17.048194365702486
+        ],
+        "flying": false,
+        "overview": true,
+        "visited": [
+          "arrival",
+          "courtyard",
+          "cellblock",
+          "quarters",
+          "roofs"
+        ],
+        "enemies": 0,
+        "allAccessUnlocked": true,
+        "paused": false,
+        "groundY": 22,
+        "validGround": true,
+        "nativeAssets": [
+          "fountain",
+          "plant",
+          "wallLamp",
+          "crate",
+          "barrel",
+          "bed",
+          "jars",
+          "broadcaster",
+          "telescope",
+          "fence",
+          "ropeRail",
+          "chest",
+          "chair",
+          "table",
+          "desk",
+          "books",
+          "window",
+          "grille",
+          "openBook",
+          "pot",
+          "column",
+          "entrance",
+          "lamp",
+          "stone",
+          "stoneVariant",
+          "pillar",
+          "ladder"
+        ],
+        "continuous": true,
+        "bones": 19,
+        "frame": 0,
+        "elapsed": 0.067,
+        "nativeGeometry": {
+          "before": 955230117,
+          "after": 955230117
+        },
+        "render": {
+          "calls": 2403,
+          "triangles": 489359
+        }
+      }
+    },
+    "nativeWaterAnimation": {
+      "time": 1.358299999998511,
+      "source": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    "responsive": {
+      "width": 960,
+      "height": 640,
+      "canvasWidth": 960,
+      "canvasHeight": 640,
+      "panels": [
+        {
+          "selector": ".top",
+          "left": 30,
+          "top": 26,
+          "right": 930,
+          "bottom": 111
+        },
+        {
+          "selector": ".left",
+          "left": 30,
+          "top": 284,
+          "right": 292,
+          "bottom": 575
+        },
+        {
+          "selector": ".right",
+          "left": 706,
+          "top": 269,
+          "right": 930,
+          "bottom": 575
+        },
+        {
+          "selector": ".bottom",
+          "left": 0,
+          "top": 592,
+          "right": 960,
+          "bottom": 640
+        }
+      ]
+    }
+  },
+  "screenshots": [
+    "intro.png",
+    "stair-walk.png",
+    "arrival.png",
+    "courtyard.png",
+    "cellblock.png",
+    "quarters.png",
+    "roofs.png",
+    "overview.png",
+    "responsive-960x640.png"
+  ],
+  "bundleSha256": "70ab5108a08a8b9ec133759cdb6a183dd5e8374c58294a13f27eae9e7c641f5d",
+  "ready": {
+    "ready": true,
+    "started": false,
+    "level": "arrival",
+    "position": [
+      0,
+      2,
+      48
+    ],
+    "flying": false,
+    "overview": true,
+    "visited": [
+      "arrival"
+    ],
+    "enemies": 0,
+    "allAccessUnlocked": true,
+    "paused": false,
+    "groundY": 2,
+    "validGround": true,
+    "nativeAssets": [
+      "fountain",
+      "plant",
+      "wallLamp",
+      "crate",
+      "barrel",
+      "bed",
+      "jars",
+      "broadcaster",
+      "telescope",
+      "fence",
+      "ropeRail",
+      "chest",
+      "chair",
+      "table",
+      "desk",
+      "window",
+      "grille",
+      "column",
+      "books",
+      "entrance",
+      "openBook",
+      "pot",
+      "stone",
+      "ladder",
+      "stoneVariant",
+      "lamp",
+      "pillar"
+    ],
+    "continuous": true,
+    "bones": 19,
+    "frame": 0,
+    "elapsed": 0.06680000000000019,
+    "nativeGeometry": {
+      "before": 955230117,
+      "after": 955230117
+    },
+    "render": {
+      "calls": 2403,
+      "triangles": 489359
+    }
+  },
+  "final": {
+    "ready": true,
+    "started": true,
+    "level": "quarters",
+    "position": [
+      12.894127718736023,
+      22,
+      -17.048194365702486
+    ],
+    "flying": false,
+    "overview": false,
+    "visited": [
+      "arrival",
+      "courtyard",
+      "cellblock",
+      "quarters",
+      "roofs"
+    ],
+    "enemies": 0,
+    "allAccessUnlocked": true,
+    "paused": false,
+    "groundY": 22,
+    "validGround": true,
+    "nativeAssets": [
+      "fountain",
+      "plant",
+      "wallLamp",
+      "crate",
+      "barrel",
+      "bed",
+      "jars",
+      "broadcaster",
+      "telescope",
+      "fence",
+      "ropeRail",
+      "chest",
+      "chair",
+      "table",
+      "desk",
+      "books",
+      "window",
+      "grille",
+      "openBook",
+      "pot",
+      "column",
+      "entrance",
+      "lamp",
+      "stone",
+      "stoneVariant",
+      "pillar",
+      "ladder"
+    ],
+    "continuous": true,
+    "bones": 19,
+    "frame": 0,
+    "elapsed": 0.267,
+    "nativeGeometry": {
+      "before": 955230117,
+      "after": 955230117
+    },
+    "render": {
+      "calls": 1330,
+      "triangles": 300642
+    }
+  },
+  "passed": true
+}

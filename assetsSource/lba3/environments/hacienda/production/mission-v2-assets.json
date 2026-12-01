@@ -1,0 +1,77 @@
+{
+  "revision": "mission-v2-assets",
+  "reviewedAt": "2026-11-30",
+  "role": "asset_designer",
+  "sourceEdits": false,
+  "scope": "Réemploi de personnages portuaires natifs pour Basile et de deux décors LBA2 pour le livre de la réserve401 ; aucune refonte de carte ni création de géométrie.",
+  "decision": "reuse_existing_assets",
+  "instructions": ["AGENTS.md", "doc/lba3/equipe-cartes.md"],
+  "fisherman": {
+    "selected": { "bodyArchive": 161, "entity": 106, "bodySlot": 112, "nativeName": "Felix", "variant": "without_hood", "bones": 21 },
+    "recommendation": "Conserver161 : le long ciré olive, ses boutons et ses bottes bleues évoquent une tenue de côte et la silhouette Lapichon distingue immédiatement Basile du docker Grobo. Ne pas présenter le métier de pêcheur comme une métadonnée d'origine prouvée.",
+    "sources": ["www/data/LBA2/SCENE.HQR", "www/metadata/lba2/models.json", "www/metadata/lba2/scene_43.json", "www/metadata/lba2/scene_197.json", "src/game/lba3/nativeCave/prisonPopulation.ts", "doc/lba3/reviews/prison-mission-v2/staging/staging-report.json"],
+    "verifiedOriginalContext": "Les scènes43 et197 nomment leur acteur2 Felix et possèdent fishing_zone_water/fishing_zone_seashore. Le parsage SCENE.HQR confirme entity106 et le body0 d'origine. Le rapport de chargement natif confirme la variante161 au slot112 avec21os.",
+    "uncertainty": "Ces scènes et noms prouvent un contexte portuaire avec activité de pêche ; ils ne prouvent pas que Félix est lui-même nommé pêcheur. Aucun des six costumes examinés ne comporte de canne visible dans ses mains.",
+    "comparisons": [
+      { "body": 59, "entity": 38, "bodySlot": 0, "bones": 22, "appearance": "Grobo marin, marinière et bonnet bleu avec pompon rouge", "assessment": "Lit davantage comme marin que pêcheur en ciré.", "preview": "doc/lba3/reviews/prison-mission-v2/staging/harbour-native-59.png" },
+      { "body": 60, "entity": 38, "bodySlot": 43, "bones": 22, "appearance": "Variante native du marin Paul, bonnet et haut bleu", "assessment": "Même fonction visuelle maritime que59.", "preview": "doc/lba3/reviews/prison-mission-v2/staging/harbour-native-60.png" },
+      { "body": 151, "entity": 102, "bodySlot": 0, "bones": 21, "appearance": "Grobo Bob en ciré vert sombre, avec capuche", "assessment": "Meilleure alternative si une silhouette de pêcheur Grobo en ciré est préférée ; costume immédiatement maritime.", "preview": "doc/lba3/reviews/prison-mission-v2/staging/harbour-native-151.png" },
+      { "body": 152, "entity": 102, "bodySlot": 108, "bones": 21, "appearance": "Grobo Bob sans capuche, même ciré vert", "assessment": "Moins distinctif que151 à cette distance ; garde une silhouette Grobo proche du docker.", "preview": "doc/lba3/reviews/prison-mission-v2/staging/harbour-native-152.png" },
+      { "body": 160, "entity": 106, "bodySlot": 0, "bones": 21, "appearance": "Lapichon Félix en long ciré olive, capuche", "assessment": "Alternative native au même costume161, sans avantage de silhouette évident sur la capture.", "preview": "doc/lba3/reviews/prison-mission-v2/staging/harbour-native-160.png" },
+      { "body": 161, "entity": 106, "bodySlot": 112, "bones": 21, "appearance": "Lapichon Félix en long ciré olive, sans capuche, boutons et bottes bleues", "assessment": "Choix recommandé pour sa distinction avec Mandrin et sa lisibilité sur la côte.", "preview": "doc/lba3/reviews/prison-mission-v2/staging/harbour-native-161.png" }
+    ],
+    "scale": "Échelle native, aucune déformation ni nouveau rig.",
+    "placement": [11.3, 1.875, 13.1],
+    "orientation": "Angle natif3072 de la population extérieure, retournement vers Arthur géré par la conversation si nécessaire.",
+    "collision": "PNJ civil protégé, sans collision offensive ; sol résolu par le système natif.",
+    "rodSearch": {
+      "result": "Aucune canne à pêche identifiée par nom dans les GLB de décors ni les noms du catalogue de modèles local.",
+      "librariesInspected": ["www/models/lba2/layouts/", "www/metadata/lba2/models.json", "www/metadata/lba2/scene_43.json", "www/metadata/lba2/scene_197.json"],
+      "rejectedFalseMatches": ["CA_091_092_railing_straight_pole.glb", "DI_071_072_railing_straight_pole.glb", "OT_163_towel_hooks.glb"],
+      "limit": "Recherche nominale et inspection des six costumes, pas une preuve qu'aucune canne n'existe dans un body ou une sprite anonyme de l'archive.",
+      "action": "Ne pas fabriquer une canne en primitives pour simuler un asset natif absent. La tenue côtière existante suffit à cette révision de mission."
+    }
+  },
+  "bookChest": {
+    "source": "www/models/lba2/layouts/CA_186_round_funny_chest.glb",
+    "library": "CA",
+    "bytes": 203152,
+    "triangles": 5840,
+    "sourceDimensions": [1.6623860400538062, 1.1269764792028933, 1.6708561034926328],
+    "uniformScale": 0.7098639721086614,
+    "runtimeDimensions": [1.180067957570583, 0.8, 1.186080550447281],
+    "scene": 401,
+    "position": [17.5, 1.875, 17.3],
+    "rotationY": 0,
+    "interaction": [17.5, 1.875, 16.2],
+    "interactionRadius": 1.45,
+    "collision": "Grille native : boîte d'emprise du coffre jusqu'à y2.675, quantifiée en cellules de0.625m. L'approche devant le coffre doit encore passer le contrôle QA de marche réel.",
+    "appearanceAssessment": "Petit coffre rond et coloré cohérent avec les accessoires LBA2 et distinct des caisses de la réserve.",
+    "sourceIntegrity": "Topologie, matériaux et proportions source conservés. Placement seulement ; pas de modèle nouveau.",
+    "limit": "Le GLB source est statique, sans clip d'ouverture de couvercle. Le flag ouvert/fouillé et la présentation du livre ne prouvent pas une animation de couvercle.",
+    "alternativeCompared": { "source": "www/models/lba2/layouts/DI_050_chest.glb", "bytes": 21884, "triangles": 444, "dimensions": [0.9349429607391357, 0.7651691072156979, 1.2116684913635254], "assessment": "Coffre de service sobre déjà utilisé dans les salles de prison ; l'actuel coffre rond différencie mieux le secret de grotte." }
+  },
+  "lostBook": {
+    "source": "www/models/lba2/layouts/CI_104_open_book.glb",
+    "library": "CI",
+    "bytes": 506196,
+    "triangles": 2528,
+    "sourceDimensions": [0.9707859946142889, 0.17246562913834995, 0.5627343356609344],
+    "uniformScale": 0.4326391216293491,
+    "runtimeDimensions": [0.42, 0.0746153783016688, 0.24346088869102198],
+    "scene": 401,
+    "position": [17.5, 2.695, 17.3],
+    "rotationY": 0,
+    "collision": "Aucune : présentation visuelle au-dessus du coffre, le coffre porte la collision.",
+    "visibility": "Visible pendant le dialogue de trouvaille via bookPresented ; masqué avant et après pour ne pas laisser un second livre dans le monde après collecte.",
+    "appearanceAssessment": "Livre ouvert natif lisible sur le petit coffre, couleurs et proportions originales conservées.",
+    "alternativeCompared": { "source": "www/models/lba2/layouts/CI_065_books.glb", "bytes": 310748, "triangles": 590, "dimensions": [0.7539185311515755, 0.7468289210697955, 0.5883991221509435], "assessment": "Groupe de cinq livres ; moins précis pour la trouvaille d'un exemplaire unique." }
+  },
+  "validation": {
+    "executed": ["Inspection visuelle de six captures en jeu à caméra comparable", "Lecture des métadonnées et parsage SCENE.HQR43/197", "Mesure des bornes GLB depuis accessors et matrices des nodes avec Three.js local", "Recherche nominale dans plusieurs bibliothèques CA,CI,DI,OT et catalogue natif"],
+    "notClaimed": ["Validation utilisateur du choix de costume", "Métier canonique de Félix ou Bob", "Présence d'une canne originale identifiée", "Animation d'ouverture du coffre", "Parcours QA du nouveau coffre"],
+    "newLicensedOrPaidAssets": false,
+    "allSeventeenRoomsNeedNpcs": false,
+    "populationRule": "La demande actuelle de placement justifié remplace l'ancienne symétrie garde+PNJ dans chaque scène. Réserve401, arène400 et échelle402 vides sont cohérentes avec le trajet clandestin."
+  }
+}

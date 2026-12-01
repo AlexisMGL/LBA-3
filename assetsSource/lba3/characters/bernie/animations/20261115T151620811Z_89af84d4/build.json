@@ -1,0 +1,22 @@
+{
+  "character": "bernie",
+  "source": "C:\\amgl-pr\\lba2remake\\assetsSource\\lba3\\characters\\bernie\\reviews\\20261115T151253202Z_67d6b7de",
+  "sourceRevision": "20261115T151253202Z_67d6b7de",
+  "output": "C:\\amgl-pr\\lba2remake\\assetsSource\\lba3\\characters\\bernie\\animations\\20261115T151620811Z_89af84d4",
+  "profile": {
+    "morphology": "wannie_adult_tall",
+    "height": 1.8,
+    "hip": 0.87,
+    "knee": 0.47,
+    "leg_x": 0.127,
+    "shoulder": 1.368,
+    "elbow": 1.11,
+    "wrist": 0.975,
+    "arm_x": [
+      0.23,
+      0.305,
+      0.304
+    ],
+    "arm_z": 0
+  }
+}

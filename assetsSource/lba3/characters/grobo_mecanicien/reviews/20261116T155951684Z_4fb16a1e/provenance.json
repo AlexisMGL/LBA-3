@@ -1,0 +1,46 @@
+{
+  "workflow": "paint-existing-lba2-model",
+  "native": {
+    "id": "grobo_mecanicien",
+    "name": "Grobo mécanicien",
+    "entity": 33,
+    "body": 0,
+    "base": 54,
+    "scale": [
+      1.03,
+      1.08,
+      1.03
+    ],
+    "idle": 0,
+    "walk": 1,
+    "speed": 0.62,
+    "exportClips": [
+      0,
+      1
+    ],
+    "secondaryBones": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "notes": "Correction : partir du vrai modèle Grobo adulte sans coiffe baggage_grobo #54 (entité 33), conserver toute sa géométrie, ses normales et ses 21 os. Silhouette trapue, tête large, grandes oreilles, trompe native et jambes courtes. Peau gris bleuté des Grobos, tempes et sourcils blancs pour son âge ; chemise bordeaux à poignets clairs, tablier de toile beige à bretelles croisées, poche cousue et outils discrets, pantalon vert sombre et bottines brunes. Aucun bonnet, aucune tête ni proportions Quetch. Attente et marche natives, promenade lente près de Chez Luc.",
+    "preserveNativeGeometry": true
+  },
+  "source": {
+    "game": "LBA2",
+    "archive": "BODY.HQR",
+    "body": 54,
+    "entity": 33,
+    "animation": 356,
+    "rights": "Derived from locally installed LBA2 resources; original rights retained."
+  },
+  "sourceArchiveSHA256": "73efe61b51506e2b64ab88cf9c4846549056bb6435e40e5876587907afad2b77",
+  "paintSHA256": "90b542f1d65e451d7b0a75fdd397a0c609dd815823c96eea93bf37d5bd678cbf",
+  "geometry": "original body, scale only",
+  "animation": "native entity idle/walk, all race bones retained",
+  "export": "character.glb: static review; character-animated.glb and character.blend: complete native hierarchy and clips; game uses native format"
+}

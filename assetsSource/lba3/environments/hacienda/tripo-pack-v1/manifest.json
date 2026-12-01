@@ -1,0 +1,1479 @@
+{
+  "version": 1,
+  "purpose": "Manual Tripo Studio preparation; no API or generation performed",
+  "units": "m",
+  "axes": "Blender Z up; plans N at top (+Y); local room center origin, floor Z=0",
+  "doorClearWidth": 2,
+  "doorClearHeight": 2.8,
+  "wallHeight": 3.6,
+  "wallThickness": 0.4,
+  "rooms": [
+    {
+      "id": "R01",
+      "name": "Sas",
+      "width": 10,
+      "depth": 8,
+      "footprint": [
+        [
+          -3.5,
+          -4
+        ],
+        [
+          3.5,
+          -4
+        ],
+        [
+          5,
+          -2.5
+        ],
+        [
+          5,
+          2.5
+        ],
+        [
+          3.5,
+          4
+        ],
+        [
+          -3.5,
+          4
+        ],
+        [
+          -5,
+          2.5
+        ],
+        [
+          -5,
+          -2.5
+        ]
+      ],
+      "ports": [
+        {
+          "wall": "S",
+          "offset": 0,
+          "id": "E01",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            0,
+            -4
+          ]
+        },
+        {
+          "wall": "N",
+          "offset": 0,
+          "id": "D01",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            0,
+            4
+          ]
+        }
+      ],
+      "asset": "R01_shell.glb",
+      "separateScene": true,
+      "wallHeight": 3.6,
+      "wallThickness": 0.4,
+      "plan": "02_rooms/R01/plan.svg",
+      "views": [
+        "02_rooms/R01/upload_1.png",
+        "02_rooms/R01/upload_2.png"
+      ]
+    },
+    {
+      "id": "R02",
+      "name": "Garde",
+      "width": 12,
+      "depth": 10,
+      "footprint": [
+        [
+          -6,
+          -5
+        ],
+        [
+          6,
+          -5
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          -2,
+          5
+        ],
+        [
+          -2,
+          1
+        ],
+        [
+          -6,
+          1
+        ]
+      ],
+      "ports": [
+        {
+          "wall": "S",
+          "offset": 0,
+          "id": "D01",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            0,
+            -5
+          ]
+        },
+        {
+          "wall": "W",
+          "offset": 0,
+          "id": "D02",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            -6,
+            0
+          ]
+        },
+        {
+          "wall": "E",
+          "offset": 0,
+          "id": "D03",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            6,
+            0
+          ]
+        },
+        {
+          "wall": "N",
+          "offset": 0,
+          "id": "D04",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            0,
+            5
+          ]
+        }
+      ],
+      "asset": "R02_shell.glb",
+      "separateScene": true,
+      "wallHeight": 3.6,
+      "wallThickness": 0.4,
+      "plan": "02_rooms/R02/plan.svg",
+      "views": [
+        "02_rooms/R02/upload_1.png",
+        "02_rooms/R02/upload_2.png"
+      ]
+    },
+    {
+      "id": "R03",
+      "name": "Cantine · K1",
+      "width": 14,
+      "depth": 12,
+      "footprint": [
+        [
+          -7,
+          -6
+        ],
+        [
+          7,
+          -6
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          -2,
+          6
+        ],
+        [
+          -2,
+          1
+        ],
+        [
+          -7,
+          1
+        ]
+      ],
+      "ports": [
+        {
+          "wall": "E",
+          "offset": 0,
+          "id": "D02",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            7,
+            0
+          ]
+        },
+        {
+          "wall": "N",
+          "offset": 2,
+          "id": "E05",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            2,
+            6
+          ]
+        }
+      ],
+      "asset": "R03_shell.glb",
+      "separateScene": true,
+      "wallHeight": 3.6,
+      "wallThickness": 0.4,
+      "plan": "02_rooms/R03/plan.svg",
+      "views": [
+        "02_rooms/R03/upload_1.png",
+        "02_rooms/R03/upload_2.png"
+      ]
+    },
+    {
+      "id": "R04",
+      "name": "Vestiaire · uniforme",
+      "width": 10,
+      "depth": 8,
+      "footprint": [
+        [
+          -5,
+          -4
+        ],
+        [
+          5,
+          -4
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          -2,
+          4
+        ],
+        [
+          -2,
+          1
+        ],
+        [
+          -5,
+          1
+        ]
+      ],
+      "ports": [
+        {
+          "wall": "W",
+          "offset": 0,
+          "id": "D03",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            -5,
+            0
+          ]
+        },
+        {
+          "wall": "N",
+          "offset": 0,
+          "id": "E06",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            0,
+            4
+          ]
+        },
+        {
+          "wall": "S",
+          "offset": 0,
+          "id": "D14",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            0,
+            -4
+          ]
+        }
+      ],
+      "asset": "R04_shell.glb",
+      "separateScene": true,
+      "wallHeight": 3.6,
+      "wallThickness": 0.4,
+      "plan": "02_rooms/R04/plan.svg",
+      "views": [
+        "02_rooms/R04/upload_1.png",
+        "02_rooms/R04/upload_2.png"
+      ]
+    },
+    {
+      "id": "R05",
+      "name": "Palier",
+      "width": 10,
+      "depth": 12,
+      "footprint": [
+        [
+          -5,
+          -6
+        ],
+        [
+          5,
+          -6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          -2,
+          6
+        ],
+        [
+          -2,
+          1
+        ],
+        [
+          -5,
+          1
+        ]
+      ],
+      "ports": [
+        {
+          "wall": "S",
+          "offset": 0,
+          "id": "D04",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            0,
+            -6
+          ]
+        },
+        {
+          "wall": "W",
+          "offset": 0,
+          "id": "D05",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            -5,
+            0
+          ]
+        },
+        {
+          "wall": "N",
+          "offset": 0,
+          "id": "D06",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            0,
+            6
+          ]
+        }
+      ],
+      "asset": "R05_shell.glb",
+      "separateScene": true,
+      "wallHeight": 3.6,
+      "wallThickness": 0.4,
+      "plan": "02_rooms/R05/plan.svg",
+      "views": [
+        "02_rooms/R05/upload_1.png",
+        "02_rooms/R05/upload_2.png"
+      ]
+    },
+    {
+      "id": "R06",
+      "name": "Galerie carcérale",
+      "width": 20,
+      "depth": 12,
+      "footprint": [
+        [
+          -9,
+          -6
+        ],
+        [
+          9,
+          -6
+        ],
+        [
+          10,
+          -5
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          -9,
+          6
+        ],
+        [
+          -10,
+          5
+        ],
+        [
+          -10,
+          -5
+        ]
+      ],
+      "ports": [
+        {
+          "wall": "E",
+          "offset": 0,
+          "id": "D05",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            10,
+            0
+          ]
+        },
+        {
+          "wall": "W",
+          "offset": 0,
+          "id": "D07",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            -10,
+            0
+          ]
+        },
+        {
+          "wall": "N",
+          "offset": 0,
+          "id": "D08",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            0,
+            6
+          ]
+        },
+        {
+          "wall": "N",
+          "offset": -7.5,
+          "id": "C01",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            -7.5,
+            6
+          ]
+        },
+        {
+          "wall": "N",
+          "offset": -2.5,
+          "id": "C02",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            -2.5,
+            6
+          ]
+        },
+        {
+          "wall": "N",
+          "offset": 2.5,
+          "id": "C03",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            2.5,
+            6
+          ]
+        },
+        {
+          "wall": "N",
+          "offset": 7.5,
+          "id": "C04",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            7.5,
+            6
+          ]
+        },
+        {
+          "wall": "S",
+          "offset": -7.5,
+          "id": "C05",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            -7.5,
+            -6
+          ]
+        },
+        {
+          "wall": "S",
+          "offset": -2.5,
+          "id": "C06",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            -2.5,
+            -6
+          ]
+        },
+        {
+          "wall": "S",
+          "offset": 2.5,
+          "id": "C07",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            2.5,
+            -6
+          ]
+        },
+        {
+          "wall": "S",
+          "offset": 7.5,
+          "id": "C08",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            7.5,
+            -6
+          ]
+        }
+      ],
+      "asset": "R06_shell.glb",
+      "separateScene": true,
+      "wallHeight": 3.6,
+      "wallThickness": 0.4,
+      "plan": "02_rooms/R06/plan.svg",
+      "views": [
+        "02_rooms/R06/upload_1.png",
+        "02_rooms/R06/upload_2.png"
+      ]
+    },
+    {
+      "id": "R07",
+      "name": "Cellule ×8",
+      "width": 4,
+      "depth": 5,
+      "footprint": [
+        [
+          -1.4,
+          -2.5
+        ],
+        [
+          1.4,
+          -2.5
+        ],
+        [
+          2,
+          -1.9
+        ],
+        [
+          2,
+          1.9
+        ],
+        [
+          1.4,
+          2.5
+        ],
+        [
+          -1.4,
+          2.5
+        ],
+        [
+          -2,
+          1.9
+        ],
+        [
+          -2,
+          -1.9
+        ]
+      ],
+      "ports": [
+        {
+          "wall": "S",
+          "offset": 0,
+          "id": "C01",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            0,
+            -2.5
+          ]
+        }
+      ],
+      "asset": "R07_shell.glb",
+      "separateScene": true,
+      "wallHeight": 3.6,
+      "wallThickness": 0.4,
+      "plan": "02_rooms/R07/plan.svg",
+      "views": [
+        "02_rooms/R07/upload_1.png",
+        "02_rooms/R07/upload_2.png"
+      ]
+    },
+    {
+      "id": "R08",
+      "name": "Infirmerie",
+      "width": 12,
+      "depth": 9,
+      "footprint": [
+        [
+          -4.5,
+          -4.5
+        ],
+        [
+          4.5,
+          -4.5
+        ],
+        [
+          6,
+          -3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          4.5,
+          4.5
+        ],
+        [
+          -4.5,
+          4.5
+        ],
+        [
+          -6,
+          3
+        ],
+        [
+          -6,
+          -3
+        ]
+      ],
+      "ports": [
+        {
+          "wall": "E",
+          "offset": 0,
+          "id": "D07",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            6,
+            0
+          ]
+        },
+        {
+          "wall": "N",
+          "offset": 0,
+          "id": "E07",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            0,
+            4.5
+          ]
+        },
+        {
+          "wall": "W",
+          "offset": 0,
+          "id": "D13",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            -6,
+            0
+          ]
+        }
+      ],
+      "asset": "R08_shell.glb",
+      "separateScene": true,
+      "wallHeight": 3.6,
+      "wallThickness": 0.4,
+      "plan": "02_rooms/R08/plan.svg",
+      "views": [
+        "02_rooms/R08/upload_1.png",
+        "02_rooms/R08/upload_2.png"
+      ]
+    },
+    {
+      "id": "R09",
+      "name": "Maintenance · K2",
+      "width": 12,
+      "depth": 10,
+      "footprint": [
+        [
+          -6,
+          -5
+        ],
+        [
+          6,
+          -5
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          -2,
+          5
+        ],
+        [
+          -2,
+          1
+        ],
+        [
+          -6,
+          1
+        ]
+      ],
+      "ports": [
+        {
+          "wall": "S",
+          "offset": 0,
+          "id": "D08",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            0,
+            -5
+          ]
+        },
+        {
+          "wall": "W",
+          "offset": 0,
+          "id": "D09",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            -6,
+            0
+          ]
+        },
+        {
+          "wall": "N",
+          "offset": 0,
+          "id": "D10",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            0,
+            5
+          ]
+        },
+        {
+          "wall": "E",
+          "offset": 0,
+          "id": "D14",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            6,
+            0
+          ]
+        }
+      ],
+      "asset": "R09_shell.glb",
+      "separateScene": true,
+      "wallHeight": 3.6,
+      "wallThickness": 0.4,
+      "plan": "02_rooms/R09/plan.svg",
+      "views": [
+        "02_rooms/R09/upload_1.png",
+        "02_rooms/R09/upload_2.png"
+      ]
+    },
+    {
+      "id": "R10",
+      "name": "Grottes",
+      "width": 18,
+      "depth": 12,
+      "footprint": [
+        [
+          -9,
+          -4
+        ],
+        [
+          -6,
+          -6
+        ],
+        [
+          3,
+          -6
+        ],
+        [
+          9,
+          -3
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          -3,
+          6
+        ],
+        [
+          -9,
+          2
+        ]
+      ],
+      "ports": [
+        {
+          "wall": "E",
+          "offset": 0,
+          "id": "D09",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            9,
+            0
+          ]
+        },
+        {
+          "wall": "S",
+          "offset": 0,
+          "id": "E02",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            0,
+            -6
+          ]
+        },
+        {
+          "wall": "N",
+          "offset": 0,
+          "id": "D13",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            0,
+            6
+          ]
+        }
+      ],
+      "asset": "R10_shell.glb",
+      "separateScene": true,
+      "wallHeight": 3.6,
+      "wallThickness": 0.4,
+      "plan": "02_rooms/R10/plan.svg",
+      "views": [
+        "02_rooms/R10/upload_1.png",
+        "02_rooms/R10/upload_2.png"
+      ],
+      "artDirection": "02_rooms/R10/art-v2/01-direction-artistique.png",
+      "tripoInput": "02_rooms/R10/art-v2/02-architecture-pour-tripo.png",
+      "requiresPlanReconciliation": true
+    },
+    {
+      "id": "R11",
+      "name": "Archives",
+      "width": 14,
+      "depth": 12,
+      "footprint": [
+        [
+          -7,
+          -6
+        ],
+        [
+          7,
+          -6
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          -3,
+          2
+        ],
+        [
+          -3,
+          6
+        ],
+        [
+          -7,
+          6
+        ]
+      ],
+      "ports": [
+        {
+          "wall": "S",
+          "offset": 0,
+          "id": "D10",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            0,
+            -6
+          ]
+        },
+        {
+          "wall": "W",
+          "offset": 0,
+          "id": "D06",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            -7,
+            0
+          ]
+        },
+        {
+          "wall": "E",
+          "offset": 0,
+          "id": "D11",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            7,
+            0
+          ]
+        },
+        {
+          "wall": "N",
+          "offset": -5,
+          "id": "E08",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            -5,
+            6
+          ]
+        }
+      ],
+      "asset": "R11_shell.glb",
+      "separateScene": true,
+      "wallHeight": 3.6,
+      "wallThickness": 0.4,
+      "plan": "02_rooms/R11/plan.svg",
+      "views": [
+        "02_rooms/R11/upload_1.png",
+        "02_rooms/R11/upload_2.png"
+      ]
+    },
+    {
+      "id": "R12",
+      "name": "Commandant · K3",
+      "width": 12,
+      "depth": 10,
+      "footprint": [
+        [
+          -4.5,
+          -5
+        ],
+        [
+          4.5,
+          -5
+        ],
+        [
+          6,
+          -3.5
+        ],
+        [
+          6,
+          3.5
+        ],
+        [
+          4.5,
+          5
+        ],
+        [
+          -4.5,
+          5
+        ],
+        [
+          -6,
+          3.5
+        ],
+        [
+          -6,
+          -3.5
+        ]
+      ],
+      "ports": [
+        {
+          "wall": "W",
+          "offset": 0,
+          "id": "D11",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            -6,
+            0
+          ]
+        },
+        {
+          "wall": "N",
+          "offset": 0,
+          "id": "D12",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            0,
+            5
+          ]
+        }
+      ],
+      "asset": "R12_shell.glb",
+      "separateScene": true,
+      "wallHeight": 3.6,
+      "wallThickness": 0.4,
+      "plan": "02_rooms/R12/plan.svg",
+      "views": [
+        "02_rooms/R12/upload_1.png",
+        "02_rooms/R12/upload_2.png"
+      ]
+    },
+    {
+      "id": "R13",
+      "name": "Machinerie",
+      "width": 8,
+      "depth": 9,
+      "footprint": [
+        [
+          -2.5,
+          -4.5
+        ],
+        [
+          2.5,
+          -4.5
+        ],
+        [
+          4,
+          -3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          2.5,
+          4.5
+        ],
+        [
+          -2.5,
+          4.5
+        ],
+        [
+          -4,
+          3
+        ],
+        [
+          -4,
+          -3
+        ]
+      ],
+      "ports": [
+        {
+          "wall": "S",
+          "offset": 0,
+          "id": "D12",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            0,
+            -4.5
+          ]
+        },
+        {
+          "wall": "N",
+          "offset": 0,
+          "id": "E03",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            0,
+            4.5
+          ]
+        }
+      ],
+      "asset": "R13_shell.glb",
+      "separateScene": true,
+      "wallHeight": 3.6,
+      "wallThickness": 0.4,
+      "plan": "02_rooms/R13/plan.svg",
+      "views": [
+        "02_rooms/R13/upload_1.png",
+        "02_rooms/R13/upload_2.png"
+      ]
+    },
+    {
+      "id": "R14",
+      "name": "Contrôle",
+      "width": 12,
+      "depth": 10,
+      "footprint": [
+        [
+          -4.5,
+          -5
+        ],
+        [
+          4.5,
+          -5
+        ],
+        [
+          6,
+          -3.5
+        ],
+        [
+          6,
+          3.5
+        ],
+        [
+          4.5,
+          5
+        ],
+        [
+          -4.5,
+          5
+        ],
+        [
+          -6,
+          3.5
+        ],
+        [
+          -6,
+          -3.5
+        ]
+      ],
+      "ports": [
+        {
+          "wall": "S",
+          "offset": 0,
+          "id": "E04",
+          "clearWidth": 2,
+          "clearHeight": 2.8,
+          "point": [
+            0,
+            -5
+          ]
+        }
+      ],
+      "asset": "R14_shell.glb",
+      "separateScene": true,
+      "wallHeight": 3.6,
+      "wallThickness": 0.4,
+      "plan": "02_rooms/R14/plan.svg",
+      "views": [
+        "02_rooms/R14/upload_1.png",
+        "02_rooms/R14/upload_2.png"
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "id": "E01",
+      "a": "EXT",
+      "b": "R01",
+      "gate": "libre"
+    },
+    {
+      "id": "D01",
+      "a": "R01",
+      "b": "R02",
+      "gate": "libre"
+    },
+    {
+      "id": "D02",
+      "a": "R02",
+      "b": "R03",
+      "gate": "libre"
+    },
+    {
+      "id": "D03",
+      "a": "R02",
+      "b": "R04",
+      "gate": "uniforme optionnel"
+    },
+    {
+      "id": "D04",
+      "a": "R02",
+      "b": "R05",
+      "gate": "libre"
+    },
+    {
+      "id": "D05",
+      "a": "R05",
+      "b": "R06",
+      "gate": "K1"
+    },
+    {
+      "id": "D06",
+      "a": "R05",
+      "b": "R11",
+      "gate": "K2"
+    },
+    {
+      "id": "D07",
+      "a": "R06",
+      "b": "R08",
+      "gate": "libre"
+    },
+    {
+      "id": "D08",
+      "a": "R06",
+      "b": "R09",
+      "gate": "libre"
+    },
+    {
+      "id": "D09",
+      "a": "R09",
+      "b": "R10",
+      "gate": "raccourci"
+    },
+    {
+      "id": "E02",
+      "a": "R10",
+      "b": "EXT",
+      "gate": "raccourci débloqué depuis R10"
+    },
+    {
+      "id": "D10",
+      "a": "R09",
+      "b": "R11",
+      "gate": "K2"
+    },
+    {
+      "id": "D11",
+      "a": "R11",
+      "b": "R12",
+      "gate": "K2"
+    },
+    {
+      "id": "D12",
+      "a": "R12",
+      "b": "R13",
+      "gate": "K3"
+    },
+    {
+      "id": "E03",
+      "a": "R13",
+      "b": "ROOFS",
+      "gate": "K3 + courant"
+    },
+    {
+      "id": "E04",
+      "a": "ROOFS",
+      "b": "R14",
+      "gate": "K3"
+    },
+    {
+      "id": "E05",
+      "a": "EXT",
+      "b": "R03",
+      "gate": "cour de service / N1"
+    },
+    {
+      "id": "E06",
+      "a": "EXT",
+      "b": "R04",
+      "gate": "galerie de cour / N1"
+    },
+    {
+      "id": "E07",
+      "a": "EXT",
+      "b": "R08",
+      "gate": "terrasse intermédiaire / N2"
+    },
+    {
+      "id": "E08",
+      "a": "ROOFS",
+      "b": "R11",
+      "gate": "coursive haute / K2"
+    },
+    {
+      "id": "D13",
+      "a": "R10",
+      "b": "R08",
+      "gate": "passage secret ouvert depuis grottes"
+    },
+    {
+      "id": "D14",
+      "a": "R04",
+      "b": "R09",
+      "gate": "conduit de service / uniforme"
+    }
+  ],
+  "keys": {
+    "K1": "R03 pantry",
+    "K2": "R09 maintenance cabinet",
+    "K3": "R12 safe"
+  },
+  "exterior": "EXT = island, landing quay, outer wall, open courtyard and roof terraces; enclosed rooms are separate scenes",
+  "exteriorAccess": [
+    {
+      "portal": "E01",
+      "terrace": "cour basse",
+      "level": 1
+    },
+    {
+      "portal": "E02",
+      "terrace": "quai / grottes",
+      "level": 0
+    },
+    {
+      "portal": "E05",
+      "terrace": "cour de service",
+      "level": 1
+    },
+    {
+      "portal": "E06",
+      "terrace": "galerie extérieure",
+      "level": 1
+    },
+    {
+      "portal": "E07",
+      "terrace": "terrasse de l’infirmerie",
+      "level": 2
+    },
+    {
+      "portal": "E08",
+      "terrace": "coursive des archives",
+      "level": 3
+    },
+    {
+      "portal": "E03",
+      "terrace": "sortie ascenseur sur les toits",
+      "level": 4
+    },
+    {
+      "portal": "E04",
+      "terrace": "toits vers contrôle",
+      "level": 4
+    }
+  ],
+  "nonLinearLoops": [
+    [
+      "EXT",
+      "R01",
+      "R02",
+      "R03",
+      "EXT"
+    ],
+    [
+      "EXT",
+      "R04",
+      "R09",
+      "R10",
+      "EXT"
+    ],
+    [
+      "R06",
+      "R08",
+      "R10",
+      "R09",
+      "R06"
+    ],
+    [
+      "R05",
+      "R11",
+      "R09",
+      "R06",
+      "R05"
+    ]
+  ],
+  "cellInstances": [
+    {
+      "id": "R07_1",
+      "template": "R07",
+      "portal": "C01",
+      "gallery": "R06",
+      "gate": "K1",
+      "side": "N",
+      "offset": -7.5
+    },
+    {
+      "id": "R07_2",
+      "template": "R07",
+      "portal": "C02",
+      "gallery": "R06",
+      "gate": "K1",
+      "side": "N",
+      "offset": -2.5
+    },
+    {
+      "id": "R07_3",
+      "template": "R07",
+      "portal": "C03",
+      "gallery": "R06",
+      "gate": "K1",
+      "side": "N",
+      "offset": 2.5
+    },
+    {
+      "id": "R07_4",
+      "template": "R07",
+      "portal": "C04",
+      "gallery": "R06",
+      "gate": "K1",
+      "side": "N",
+      "offset": 7.5
+    },
+    {
+      "id": "R07_5",
+      "template": "R07",
+      "portal": "C05",
+      "gallery": "R06",
+      "gate": "K1",
+      "side": "S",
+      "offset": -7.5
+    },
+    {
+      "id": "R07_6",
+      "template": "R07",
+      "portal": "C06",
+      "gallery": "R06",
+      "gate": "K1",
+      "side": "S",
+      "offset": -2.5
+    },
+    {
+      "id": "R07_7",
+      "template": "R07",
+      "portal": "C07",
+      "gallery": "R06",
+      "gate": "K1",
+      "side": "S",
+      "offset": 2.5
+    },
+    {
+      "id": "R07_8",
+      "template": "R07",
+      "portal": "C08",
+      "gallery": "R06",
+      "gate": "K1",
+      "side": "S",
+      "offset": 7.5
+    }
+  ],
+  "portalRule": "Exit source outward normal -> enter target inward normal, 1m behind matching threshold; preserve room-relative lateral offset. Resolve rotation from paired wall normals. Fade transition; no traversal across a sealed wall."
+}

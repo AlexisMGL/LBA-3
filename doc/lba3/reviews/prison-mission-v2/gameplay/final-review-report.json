@@ -1,0 +1,666 @@
+{
+  "passed": true,
+  "started": "2026-11-30T14:54:16.561Z",
+  "errors": [],
+  "missing": [],
+  "steps": [
+    {
+      "name": "initial-native-ui-and-no-book",
+      "passed": true,
+      "result": {
+        "scene": 404,
+        "loading": false,
+        "paused": false,
+        "quest": {
+          "version": 2,
+          "welcomed": false,
+          "fishermanMet": false,
+          "tralusDead": [],
+          "chiefDeparted": false,
+          "bookRequested": false,
+          "bookCollected": false,
+          "chestOpened": false,
+          "antoineMet": false,
+          "collectedBonuses": [],
+          "resources": {
+            "life": 200,
+            "magic": 40,
+            "money": 0
+          },
+          "caveCleared": false,
+          "showersReached": false,
+          "uniformOwned": false,
+          "wearingUniform": false,
+          "hasBook": false,
+          "hasKey": false,
+          "supFreed": false,
+          "radioDestroyed": false,
+          "completed": false,
+          "alert": false,
+          "fishingDone": false,
+          "visitedRooms": [
+            404
+          ]
+        },
+        "life": 200,
+        "magic": 40,
+        "money": 0,
+        "inventory": false,
+        "showMenu": false,
+        "ask": {
+          "choices": []
+        },
+        "choice": null,
+        "extras": [
+          {
+            "id": "quay_heart",
+            "pos": [
+              22.5,
+              1.249755859375,
+              8.8
+            ],
+            "sprite": 4
+          },
+          {
+            "id": "quay_cash",
+            "pos": [
+              22.5,
+              1.359130859375,
+              10.5
+            ],
+            "sprite": 18
+          }
+        ],
+        "hero": [
+          22.5,
+          0.999755859375,
+          6
+        ],
+        "skin": "arthur",
+        "dialogue": "",
+        "actors": [
+          {
+            "i": 0,
+            "base": 0,
+            "bones": 19,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              22.5,
+              0.999755859375,
+              6
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 1,
+            "base": 25,
+            "bones": 4,
+            "life": 0,
+            "dead": false,
+            "visible": false,
+            "pos": [
+              22.5,
+              1,
+              6
+            ],
+            "anim": 0
+          },
+          {
+            "i": 2,
+            "npc": "chief",
+            "kind": "civilian",
+            "base": 228,
+            "bones": 16,
+            "life": 255,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              22,
+              4.375,
+              26
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 3,
+            "npc": "gate_guard",
+            "kind": "guard",
+            "base": 244,
+            "bones": 21,
+            "life": 24,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              21.15,
+              4.375,
+              29.1
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 4,
+            "npc": "courtyard_guard",
+            "kind": "guard",
+            "base": 244,
+            "bones": 21,
+            "life": 24,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              24.5,
+              4.375,
+              29.1
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 5,
+            "npc": "fisherman",
+            "kind": "civilian",
+            "base": 161,
+            "bones": 21,
+            "life": 255,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              11.3,
+              1.875,
+              13.1
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 6,
+            "npc": "dockworker",
+            "kind": "civilian",
+            "base": 54,
+            "bones": 21,
+            "life": 255,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              24.2,
+              0.999755859375,
+              7.9
+            ],
+            "anim": 0,
+            "frame": 0
+          }
+        ],
+        "world": {}
+      }
+    },
+    {
+      "name": "final-chief-voice",
+      "passed": true,
+      "result": {
+        "line": {
+          "id": "prison_octave_welcome",
+          "speaker": "octave",
+          "text": "Bienvenue à l’Hacienda ! Directeur Octave, gardien de cette prison et garant de sa tranquillité. La vue est publique, la prison ne l’est pas. Sans uniforme, personne ne passe ces portes !"
+        },
+        "duration": 8.76,
+        "context": "running",
+        "gain": 1,
+        "subtitle": "Directeur Octave : Bienvenue à l’Hacienda ! Directeur Octave, gardien de cette prison et garant de sa tranquillité. La vue est publique, la prison ne l’est pas. Sans uniforme, personne ne passe ces portes !"
+      }
+    },
+    {
+      "name": "final-chest-prop-and-real-approach",
+      "passed": true,
+      "result": {
+        "walk": {
+          "start": [
+            12.5,
+            1.875,
+            15
+          ],
+          "finish": [
+            17.33315091861134,
+            1.875,
+            15.869967165350063
+          ]
+        },
+        "asset": "models/lba2/layouts/DI_050_chest.glb",
+        "voice": {
+          "line": {
+            "id": "prison_book_chest",
+            "speaker": "arthur",
+            "text": "Les Courants contraires… Le nom d’Eusèbe est écrit sur la première page. Le livre perdu est bien dans ce coffre !"
+          },
+          "duration": 5.29,
+          "context": "running",
+          "gain": 1,
+          "subtitle": "Arthur : Les Courants contraires… Le nom d’Eusèbe est écrit sur la première page. Le livre perdu est bien dans ce coffre !"
+        }
+      }
+    },
+    {
+      "name": "final-fisherman-and-bookworm-voices",
+      "passed": true,
+      "result": {
+        "fisherman": {
+          "line": {
+            "id": "prison_basile_grotte",
+            "speaker": "basile",
+            "text": "Je promenais mon bouchon jusque dans la grotte. Depuis les Tralus, même mon ombre refuse d’y descendre."
+          },
+          "duration": 5.68,
+          "context": "running",
+          "gain": 1,
+          "subtitle": "Basile l’Hameçon : Je promenais mon bouchon jusque dans la grotte. Depuis les Tralus, même mon ombre refuse d’y descendre."
+        },
+        "bookworm": {
+          "line": {
+            "id": "prison_eusebe_lost",
+            "speaker": "eusebe",
+            "text": "J’ai perdu mon livre dans la grotte, en tentant de m’évader ! Les Courants contraires… Avec un titre pareil, j’aurais dû me méfier."
+          },
+          "duration": 6.32,
+          "context": "running",
+          "gain": 1,
+          "subtitle": "Eusèbe : J’ai perdu mon livre dans la grotte, en tentant de m’évader ! Les Courants contraires… Avec un titre pareil, j’aurais dû me méfier."
+        }
+      }
+    },
+    {
+      "name": "final-antoine-position-and-narrative-voice",
+      "passed": true,
+      "result": {
+        "identity": {
+          "line": {
+            "id": "prison_antoine_locked",
+            "speaker": "antoine",
+            "text": "Antoine, magicien esmer… et pensionnaire contre mon gré. Vous cherchez quelqu’un, ou c’est encore une inspection de barreaux ?"
+          },
+          "duration": 7.48,
+          "context": "running",
+          "gain": 1,
+          "subtitle": "Antoine : Antoine, magicien esmer… et pensionnaire contre mon gré. Vous cherchez quelqu’un, ou c’est encore une inspection de barreaux ?"
+        },
+        "geo": {
+          "line": {
+            "id": "prison_antoine_geo",
+            "speaker": "antoine",
+            "text": "Géo a appris que j’étais sur le point de le découvrir. Il m’a convoqué pour une « discussion scientifique ». J’ai apporté mes notes. Lui avait apporté des gardes. Nous n’avions manifestement pas le même programme."
+          },
+          "duration": 12.28,
+          "context": "running",
+          "gain": 1,
+          "subtitle": "Antoine : Géo a appris que j’étais sur le point de le découvrir. Il m’a convoqué pour une « discussion scientifique ». J’ai apporté mes notes. Lui avait apporté des gardes. Nous n’avions manifestement pas le même programme."
+        },
+        "npc": {
+          "i": 4,
+          "npc": "protected_sup",
+          "kind": "protected",
+          "base": 84,
+          "bones": 21,
+          "life": 255,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            17,
+            1.875,
+            16.6
+          ],
+          "anim": 0,
+          "frame": 1
+        }
+      }
+    },
+    {
+      "name": "all-authored-audio-decodes",
+      "passed": true,
+      "result": [
+        {
+          "id": "prison_pompon_welcome",
+          "seconds": 7.99,
+          "channels": 1
+        },
+        {
+          "id": "prison_pompon_fishing",
+          "seconds": 7.46,
+          "channels": 1
+        },
+        {
+          "id": "prison_pompon_uniform",
+          "seconds": 7.2,
+          "channels": 1
+        },
+        {
+          "id": "prison_pompon_alert",
+          "seconds": 5.99,
+          "channels": 1
+        },
+        {
+          "id": "prison_basile_grotte",
+          "seconds": 5.68,
+          "channels": 1
+        },
+        {
+          "id": "prison_basile_echelle",
+          "seconds": 5.9,
+          "channels": 1
+        },
+        {
+          "id": "prison_basile_clear",
+          "seconds": 6.12,
+          "channels": 1
+        },
+        {
+          "id": "prison_basile_fish",
+          "seconds": 5.46,
+          "channels": 1
+        },
+        {
+          "id": "prison_eusebe_lost",
+          "seconds": 6.32,
+          "channels": 1
+        },
+        {
+          "id": "prison_eusebe_chest",
+          "seconds": 8.2,
+          "channels": 1
+        },
+        {
+          "id": "prison_eusebe_offer",
+          "seconds": 7.6,
+          "channels": 1
+        },
+        {
+          "id": "prison_eusebe_book",
+          "seconds": 7.62,
+          "channels": 1
+        },
+        {
+          "id": "prison_eusebe_key",
+          "seconds": 5.32,
+          "channels": 1
+        },
+        {
+          "id": "prison_eusebe_after",
+          "seconds": 5.14,
+          "channels": 1
+        },
+        {
+          "id": "prison_eusebe_free",
+          "seconds": 5.32,
+          "channels": 1
+        },
+        {
+          "id": "prison_eusebe_reminder",
+          "seconds": 6.6,
+          "channels": 1
+        },
+        {
+          "id": "prison_antoine_locked",
+          "seconds": 7.48,
+          "channels": 1
+        },
+        {
+          "id": "prison_arthur_antoine",
+          "seconds": 4.6,
+          "channels": 1
+        },
+        {
+          "id": "prison_antoine_eric",
+          "seconds": 8.92,
+          "channels": 1
+        },
+        {
+          "id": "prison_arthur_artifact",
+          "seconds": 4.82,
+          "channels": 1
+        },
+        {
+          "id": "prison_antoine_artifact",
+          "seconds": 10.16,
+          "channels": 1
+        },
+        {
+          "id": "prison_antoine_hymalayii",
+          "seconds": 12.76,
+          "channels": 1
+        },
+        {
+          "id": "prison_antoine_secret",
+          "seconds": 11.72,
+          "channels": 1
+        },
+        {
+          "id": "prison_antoine_geo",
+          "seconds": 12.28,
+          "channels": 1
+        },
+        {
+          "id": "prison_antoine_capture",
+          "seconds": 11.24,
+          "channels": 1
+        },
+        {
+          "id": "prison_antoine_reason",
+          "seconds": 12.56,
+          "channels": 1
+        },
+        {
+          "id": "prison_antoine_uncertain",
+          "seconds": 12.16,
+          "channels": 1
+        },
+        {
+          "id": "prison_antoine_key",
+          "seconds": 9.52,
+          "channels": 1
+        },
+        {
+          "id": "prison_antoine_free",
+          "seconds": 9.88,
+          "channels": 1
+        },
+        {
+          "id": "prison_antoine_radio",
+          "seconds": 10.76,
+          "channels": 1
+        },
+        {
+          "id": "prison_antoine_done",
+          "seconds": 9.8,
+          "channels": 1
+        },
+        {
+          "id": "prison_octave_welcome",
+          "seconds": 8.76,
+          "channels": 1
+        },
+        {
+          "id": "prison_octave_fishing",
+          "seconds": 7.48,
+          "channels": 1
+        },
+        {
+          "id": "prison_octave_departure",
+          "seconds": 7.2,
+          "channels": 1
+        },
+        {
+          "id": "prison_octave_order",
+          "seconds": 7.01,
+          "channels": 1
+        },
+        {
+          "id": "prison_octave_radio",
+          "seconds": 5.51,
+          "channels": 1
+        },
+        {
+          "id": "prison_gladys_soup",
+          "seconds": 7.24,
+          "channels": 1
+        },
+        {
+          "id": "prison_gladys_hint",
+          "seconds": 7.29,
+          "channels": 1
+        },
+        {
+          "id": "prison_mirette_menu",
+          "seconds": 3.95,
+          "channels": 1
+        },
+        {
+          "id": "prison_mirette_eusebe",
+          "seconds": 4.88,
+          "channels": 1
+        },
+        {
+          "id": "prison_suzette_locker",
+          "seconds": 3.84,
+          "channels": 1
+        },
+        {
+          "id": "prison_suzette_uniform",
+          "seconds": 4.2,
+          "channels": 1
+        },
+        {
+          "id": "prison_boulon_cable",
+          "seconds": 10.14,
+          "channels": 1
+        },
+        {
+          "id": "prison_boulon_ball",
+          "seconds": 9.86,
+          "channels": 1
+        },
+        {
+          "id": "prison_rivet_stairs",
+          "seconds": 6.12,
+          "channels": 1
+        },
+        {
+          "id": "prison_rivet_roof",
+          "seconds": 5.62,
+          "channels": 1
+        },
+        {
+          "id": "prison_tictac_calls",
+          "seconds": 6,
+          "channels": 1
+        },
+        {
+          "id": "prison_tictac_coils",
+          "seconds": 5.32,
+          "channels": 1
+        },
+        {
+          "id": "prison_calliope_archive",
+          "seconds": 10.8,
+          "channels": 1
+        },
+        {
+          "id": "prison_calliope_up",
+          "seconds": 11.52,
+          "channels": 1
+        },
+        {
+          "id": "prison_mandrin_quay",
+          "seconds": 7.22,
+          "channels": 1
+        },
+        {
+          "id": "prison_mandrin_port",
+          "seconds": 6.56,
+          "channels": 1
+        },
+        {
+          "id": "prison_filoche_route",
+          "seconds": 4.38,
+          "channels": 1
+        },
+        {
+          "id": "prison_filoche_uniform",
+          "seconds": 4.56,
+          "channels": 1
+        },
+        {
+          "id": "prison_aglae_visit",
+          "seconds": 9.08,
+          "channels": 1
+        },
+        {
+          "id": "prison_aglae_guard",
+          "seconds": 6.96,
+          "channels": 1
+        },
+        {
+          "id": "prison_gaspard_forms",
+          "seconds": 7.17,
+          "channels": 1
+        },
+        {
+          "id": "prison_gaspard_cells",
+          "seconds": 7.08,
+          "channels": 1
+        },
+        {
+          "id": "prison_meche_decrees",
+          "seconds": 7.83,
+          "channels": 1
+        },
+        {
+          "id": "prison_meche_roof",
+          "seconds": 8.11,
+          "channels": 1
+        },
+        {
+          "id": "prison_tison_song",
+          "seconds": 6.94,
+          "channels": 1
+        },
+        {
+          "id": "prison_tison_free",
+          "seconds": 6.63,
+          "channels": 1
+        },
+        {
+          "id": "prison_loustic_walk",
+          "seconds": 5,
+          "channels": 1
+        },
+        {
+          "id": "prison_loustic_key",
+          "seconds": 5.84,
+          "channels": 1
+        },
+        {
+          "id": "prison_cadence_uniform",
+          "seconds": 6.44,
+          "channels": 1
+        },
+        {
+          "id": "prison_cadence_intruder",
+          "seconds": 6.57,
+          "channels": 1
+        },
+        {
+          "id": "prison_cadence_alert",
+          "seconds": 6.24,
+          "channels": 1
+        },
+        {
+          "id": "prison_book_chest",
+          "seconds": 5.29,
+          "channels": 1
+        }
+      ]
+    }
+  ],
+  "population": [],
+  "finished": "2026-11-30T14:55:08.805Z"
+}

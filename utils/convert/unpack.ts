@@ -202,4 +202,9 @@ const readGameFolderFromArguments = () => {
     };
 };
 
-unpack(readGameFolderFromArguments());
+if (require.main === module) {
+    unpack(readGameFolderFromArguments()).catch((error) => {
+        console.error(error);
+        process.exitCode = 1;
+    });
+}

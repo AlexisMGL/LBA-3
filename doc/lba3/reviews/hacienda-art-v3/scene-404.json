@@ -1,0 +1,567 @@
+{
+  "sceneId": 404,
+  "errors": [],
+  "requests": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/layout.css",
+      "status": 200
+    },
+    {
+      "path": "/bundle.js",
+      "status": 200
+    },
+    {
+      "path": "/resources/lba2.json",
+      "status": 200
+    },
+    {
+      "path": "/images/no-audio.svg",
+      "status": 200
+    },
+    {
+      "path": "/LubalinDemi.otf",
+      "status": 200
+    },
+    {
+      "path": "/images/menubg_lba2.png",
+      "status": 200
+    },
+    {
+      "path": "/images/remake_logo.png",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/ANIM.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/BODY.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/ANIM3DS.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/RESS.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/SAMPLES_AAC.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/SPRITES.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/SPRIRAW.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/SCENE.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/TEXT.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/OBJFIX.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/LBA_BKG.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/MUSIC/LOGADPCM.m4a",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/MUSIC/JADPCM15.m4a",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/MUSIC/TADPCM6.m4a",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/VOX/EN_GAM_AAC.VOX",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/VOX/EN_000_AAC.VOX",
+      "status": 200
+    },
+    {
+      "path": "/metadata/lba2/model_replacements.json",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/exterior-doors.json",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/CITABAU.ILE",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/CITABAU.OBL",
+      "status": 200
+    },
+    {
+      "path": "/lut.dat",
+      "status": 200
+    },
+    {
+      "path": "/images/smoke.png",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/DI_025_plant.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CA_143_wooden_box.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CI_102_barrel.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/DI_015_pot.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CA_157_white_bench_var1.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/DI_074_telescope.glb",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/MUSIC/JADPCM12.m4a",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-411.json",
+      "status": 200
+    },
+    {
+      "path": "/metadata/lba2/grids.json",
+      "status": 200
+    },
+    {
+      "path": "/images/brick_mask.png",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-411.bin",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CA_085_086_railing_straight_rope.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CI_029_tall_lamp.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CA_186_round_funny_chest.glb",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/exterior-doors.json",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-403.json",
+      "status": 200
+    },
+    {
+      "path": "/images/brick_mask.png",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-403.bin",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CI_109_classic_wall_lamp.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CA_073_stone_var1.glb",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-400.json",
+      "status": 200
+    },
+    {
+      "path": "/images/brick_mask.png",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-400.bin",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/GB_093_094_jars.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CA_073_stone.glb",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-403.json",
+      "status": 200
+    },
+    {
+      "path": "/images/brick_mask.png",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-403.bin",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/exterior-doors.json",
+      "status": 200
+    }
+  ],
+  "snapshot": {
+    "index": 404,
+    "physics": "IslandPhysics",
+    "camera": "PerspectiveCamera",
+    "prologue": false,
+    "zones": [
+      {
+        "index": 0,
+        "param": 403,
+        "type": 0,
+        "box": {
+          "xMin": 7.5,
+          "yMin": 1.7,
+          "zMin": 15.7,
+          "xMax": 10,
+          "yMax": 3.9,
+          "zMax": 16.5
+        }
+      },
+      {
+        "index": 1,
+        "param": 411,
+        "type": 0,
+        "box": {
+          "xMin": 21.18,
+          "yMin": 4.025,
+          "zMin": 30.400000000000002,
+          "xMax": 23.82,
+          "yMax": 6.375,
+          "zMax": 31.17
+        }
+      },
+      {
+        "index": 2,
+        "param": 423,
+        "type": 0,
+        "box": {
+          "xMin": 32.89,
+          "yMin": 8.9,
+          "zMin": 36.169999999999995,
+          "xMax": 34.709999999999994,
+          "yMax": 11.25,
+          "zMax": 36.94
+        }
+      },
+      {
+        "index": 3,
+        "param": 424,
+        "type": 0,
+        "box": {
+          "xMin": 35.59,
+          "yMin": 8.9,
+          "zMin": 36.169999999999995,
+          "xMax": 37.41,
+          "yMax": 11.25,
+          "zMax": 36.94
+        }
+      }
+    ],
+    "points": [
+      {
+        "sceneIndex": 404,
+        "index": 0,
+        "pos": [
+          22.5,
+          1,
+          6
+        ]
+      },
+      {
+        "sceneIndex": 404,
+        "index": 1,
+        "pos": [
+          22.5,
+          1,
+          6
+        ]
+      },
+      {
+        "sceneIndex": 404,
+        "index": 2,
+        "pos": [
+          22.5,
+          1,
+          6
+        ]
+      },
+      {
+        "sceneIndex": 404,
+        "index": 3,
+        "pos": [
+          22.5,
+          1,
+          6
+        ]
+      },
+      {
+        "sceneIndex": 404,
+        "index": 4,
+        "pos": [
+          22.5,
+          1,
+          6
+        ]
+      },
+      {
+        "sceneIndex": 404,
+        "index": 5,
+        "pos": [
+          22.5,
+          1,
+          6
+        ]
+      },
+      {
+        "sceneIndex": 404,
+        "index": 6,
+        "pos": [
+          22.5,
+          1,
+          6
+        ]
+      },
+      {
+        "sceneIndex": 404,
+        "index": 7,
+        "pos": [
+          22.5,
+          1,
+          6
+        ]
+      },
+      {
+        "sceneIndex": 404,
+        "index": 8,
+        "pos": [
+          22.5,
+          1,
+          6
+        ]
+      },
+      {
+        "sceneIndex": 404,
+        "index": 9,
+        "pos": [
+          22.5,
+          1,
+          6
+        ]
+      },
+      {
+        "sceneIndex": 404,
+        "index": 10,
+        "pos": [
+          22.5,
+          1,
+          6
+        ]
+      },
+      {
+        "sceneIndex": 404,
+        "index": 11,
+        "pos": [
+          22.5,
+          1,
+          6
+        ]
+      },
+      {
+        "sceneIndex": 404,
+        "index": 12,
+        "pos": [
+          22.5,
+          1,
+          6
+        ]
+      },
+      {
+        "sceneIndex": 404,
+        "index": 13,
+        "pos": [
+          22.5,
+          1,
+          6
+        ]
+      }
+    ],
+    "actors": [
+      {
+        "index": 0,
+        "entity": 0,
+        "body": 0,
+        "position": [
+          22.5,
+          0.999755859375,
+          6
+        ],
+        "visible": true,
+        "scripts": {
+          "life": [
+            {
+              "op": "END"
+            }
+          ],
+          "move": [
+            {
+              "op": "END"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "passed": true,
+  "courtyard": [
+    {
+      "id": 404,
+      "pos": [
+        22.5,
+        1.5530241984080775,
+        12.529226692722638
+      ],
+      "camera": "3DCamera",
+      "physics": "IslandPhysics",
+      "actors": 1,
+      "loading": false
+    },
+    {
+      "id": 404,
+      "pos": [
+        22.5,
+        3.295961761476555,
+        18.547077636724975
+      ],
+      "camera": "3DCamera",
+      "physics": "IslandPhysics",
+      "actors": 1,
+      "loading": false
+    },
+    {
+      "id": 404,
+      "pos": [
+        22.5,
+        4.375,
+        25.558698730482615
+      ],
+      "camera": "3DCamera",
+      "physics": "IslandPhysics",
+      "actors": 1,
+      "loading": false
+    }
+  ],
+  "gateCutaway": true,
+  "mainEntrance": {
+    "id": 411,
+    "pos": [
+      20,
+      1.8749999999999996,
+      23.4375
+    ],
+    "camera": "IsoCamera",
+    "physics": "IsoSceneryPhysics",
+    "actors": 1,
+    "loading": false
+  },
+  "backToCourtyard": {
+    "id": 404,
+    "pos": [
+      22.5,
+      4.375,
+      30.07534179687391
+    ],
+    "camera": "3DCamera",
+    "physics": "IslandPhysics",
+    "actors": 1,
+    "loading": false
+  },
+  "upper": {
+    "id": 404,
+    "pos": [
+      28.981992708326256,
+      6.25,
+      32.02083124707445
+    ],
+    "camera": "3DCamera",
+    "physics": "IslandPhysics",
+    "actors": 1,
+    "loading": false
+  },
+  "intoCave": {
+    "id": 403,
+    "pos": [
+      11.258636361089904,
+      1.875,
+      15.640123398708155
+    ],
+    "camera": "IsoCamera",
+    "physics": "IsoSceneryPhysics",
+    "actors": 7,
+    "loading": false
+  },
+  "mainCave": {
+    "id": 400,
+    "pos": [
+      7.5854979232200925,
+      1.875,
+      20.01673452349067
+    ],
+    "camera": "IsoCamera",
+    "physics": "IsoSceneryPhysics",
+    "actors": 7,
+    "loading": false
+  },
+  "outsideAgain": {
+    "id": 404,
+    "pos": [
+      8.709591281852301,
+      1.9974999999999998,
+      15.377998328926887
+    ],
+    "camera": "3DCamera",
+    "physics": "IslandPhysics",
+    "actors": 1,
+    "loading": false
+  }
+}

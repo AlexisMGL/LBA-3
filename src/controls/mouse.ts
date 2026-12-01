@@ -65,6 +65,10 @@ function pointerLockChanged(controls) {
 }
 
 function handleClick(params, game) {
+    if (game.prologue.enabled) { return; }
+    // This mission uses the native isometric camera and clickable dialogue
+    // controls. Pointer lock would consume later clicks on the book exchange.
+    if (params.nativeCave && params.prisonMission && !game.controlsState.freeCamera) { return; }
     const uiState = game.getUiState();
     if (document.body && document.body.requestPointerLock
         && (!params.editor || game.controlsState.freeCamera) && uiState && !uiState.showMenu) {

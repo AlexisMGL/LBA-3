@@ -21,12 +21,14 @@ export interface ControlsState {
     relativeToCam: boolean;
     firstPerson: boolean;
     action: number;
+    actionTap: number;
     jump: number;
     cancelJump: boolean;
     fight: number;
     crouch: number;
     sideStep: number;
     weapon: number;
+    weaponTap: number;
     up: number;
     down: number;
     left: number;
@@ -59,11 +61,13 @@ export function initControlsState(vr: boolean): ControlsState {
         relativeToCam: vr,
         firstPerson: vr && getSavedVRFirstPersonMode(),
         action: 0,
+        actionTap: 0,
         jump: 0,
         cancelJump: false,
         fight: 0,
         crouch: 0,
         weapon: 0,
+        weaponTap: 0,
         sideStep: 0,
         up: 0,
         down: 0,

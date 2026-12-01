@@ -11,3 +11,12 @@ node_modules
 /yarn.lock
 .DS_Store
 .netlify
+/Little Big Adventure 2.zip
+/Twinsen's Little Big Adventure Classic.zip
+/import-media.log
+/build.log
+/build/hacienda/
+/build/Hacienda-Exploration-v1.zip
+/build/Hacienda-Exploration-v2.zip
+.tools/
+__pycache__/

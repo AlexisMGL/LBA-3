@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "id": "grobo_mecanicien",
+  "base": 59,
+  "skin": "default",
+  "skinName": "Apparence principale",
+  "height": 1.06,
+  "width": 1,
+  "depth": 1,
+  "headScale": 1,
+  "headBone": -1,
+  "palette": {},
+  "notes": "Vieux Grobo mécanicien d'après l'image du 16 novembre 2026 : peau ocre orangée, trompe longue, cheveux et sourcils blancs, petit bonnet rouge, chemise bordeaux à poignets retroussés, tablier beige avec bretelles, poche, clé plate et tournevis peints et légères traces de travail ; pantalon vert sombre, chaussures brunes. Base native Grobo à bonnet BODY.HQR #59, 22 os et animations de trompe et oreilles conservés. Marche lente dans la zone de départ devant Chez Luc."
+}

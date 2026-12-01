@@ -1,0 +1,391 @@
+{
+  "passed": true,
+  "started": "2026-11-29T21:59:25.421Z",
+  "errors": [],
+  "missing": [],
+  "steps": [
+    {
+      "name": "arrival-and-inventory",
+      "passed": true,
+      "result": {
+        "scene": 404,
+        "loading": false,
+        "paused": false,
+        "quest": {
+          "version": 1,
+          "welcomed": false,
+          "fishermanMet": false,
+          "tralusDead": [],
+          "caveCleared": false,
+          "showersReached": false,
+          "uniformOwned": false,
+          "wearingUniform": false,
+          "hasBook": true,
+          "hasKey": false,
+          "supFreed": false,
+          "radioDestroyed": false,
+          "completed": false,
+          "alert": false,
+          "fishingDone": false,
+          "visitedRooms": [
+            404
+          ]
+        },
+        "life": 255,
+        "hero": [
+          22.5,
+          0.999755859375,
+          6
+        ],
+        "skin": "arthur",
+        "dialogue": "",
+        "actors": [
+          {
+            "i": 0,
+            "base": 0,
+            "bones": 19,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              22.5,
+              0.999755859375,
+              6
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 1,
+            "base": 25,
+            "bones": 4,
+            "life": 0,
+            "dead": false,
+            "visible": false,
+            "pos": [
+              22.5,
+              1,
+              6
+            ],
+            "anim": 0
+          },
+          {
+            "i": 2,
+            "npc": "gate_guard",
+            "kind": "guard",
+            "base": 244,
+            "bones": 21,
+            "life": 24,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              21.15,
+              4.375,
+              29.1
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 3,
+            "npc": "courtyard_guard",
+            "kind": "guard",
+            "base": 244,
+            "bones": 21,
+            "life": 24,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              24.5,
+              4.375,
+              29.1
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 4,
+            "npc": "fisherman",
+            "kind": "civilian",
+            "base": 119,
+            "bones": 17,
+            "life": 255,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              11.3,
+              1.875,
+              13.1
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 5,
+            "npc": "dockworker",
+            "kind": "civilian",
+            "base": 54,
+            "bones": 21,
+            "life": 255,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              24.2,
+              0.999755859375,
+              7.9
+            ],
+            "anim": 0,
+            "frame": 0
+          }
+        ],
+        "world": {},
+        "independent": true
+      }
+    },
+    {
+      "name": "showers-native-exit-walk",
+      "passed": true,
+      "result": {
+        "before": [
+          20,
+          1.875,
+          16.200000000000003
+        ],
+        "after": [
+          20,
+          1.875,
+          20.613070507803805
+        ]
+      }
+    },
+    {
+      "name": "locker-floor",
+      "passed": true,
+      "result": [
+        18.8375,
+        1.875,
+        18.45
+      ]
+    },
+    {
+      "name": "grobo-native-hit",
+      "passed": true,
+      "result": {
+        "before": 255,
+        "after": 240,
+        "samples": [
+          {
+            "life": 255,
+            "anim": 1,
+            "frame": 2
+          },
+          {
+            "life": 255,
+            "anim": 162,
+            "frame": 0
+          },
+          {
+            "life": 255,
+            "anim": 162,
+            "frame": 0
+          },
+          {
+            "life": 255,
+            "anim": 162,
+            "frame": 0
+          },
+          {
+            "life": 255,
+            "anim": 162,
+            "frame": 0
+          },
+          {
+            "life": 255,
+            "anim": 162,
+            "frame": 0
+          },
+          {
+            "life": 255,
+            "anim": 162,
+            "frame": 0
+          },
+          {
+            "life": 255,
+            "anim": 162,
+            "frame": 0
+          },
+          {
+            "life": 255,
+            "anim": 162,
+            "frame": 1
+          },
+          {
+            "life": 255,
+            "anim": 162,
+            "frame": 1
+          },
+          {
+            "life": 255,
+            "anim": 162,
+            "frame": 1
+          },
+          {
+            "life": 255,
+            "anim": 162,
+            "frame": 1
+          },
+          {
+            "life": 255,
+            "anim": 162,
+            "frame": 2
+          },
+          {
+            "life": 240,
+            "anim": 162,
+            "frame": 3
+          },
+          {
+            "life": 240,
+            "anim": 162,
+            "frame": 3
+          },
+          {
+            "life": 240,
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "life": 240,
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "life": 240,
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "life": 240,
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "life": 240,
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "life": 240,
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "life": 240,
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "life": 240,
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "life": 240,
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "life": 240,
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "life": 240,
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "life": 240,
+            "anim": 0,
+            "frame": 1
+          },
+          {
+            "life": 240,
+            "anim": 0,
+            "frame": 1
+          },
+          {
+            "life": 240,
+            "anim": 0,
+            "frame": 1
+          },
+          {
+            "life": 240,
+            "anim": 0,
+            "frame": 1
+          },
+          {
+            "life": 240,
+            "anim": 0,
+            "frame": 1
+          },
+          {
+            "life": 240,
+            "anim": 0,
+            "frame": 2
+          },
+          {
+            "life": 240,
+            "anim": 0,
+            "frame": 2
+          },
+          {
+            "life": 240,
+            "anim": 0,
+            "frame": 2
+          },
+          {
+            "life": 240,
+            "anim": 0,
+            "frame": 2
+          },
+          {
+            "life": 240,
+            "anim": 0,
+            "frame": 2
+          },
+          {
+            "life": 240,
+            "anim": 0,
+            "frame": 3
+          },
+          {
+            "life": 240,
+            "anim": 0,
+            "frame": 3
+          },
+          {
+            "life": 240,
+            "anim": 0,
+            "frame": 3
+          },
+          {
+            "life": 240,
+            "anim": 0,
+            "frame": 3
+          }
+        ]
+      }
+    },
+    {
+      "name": "optional-fishing-once",
+      "passed": true,
+      "result": {
+        "before": 240,
+        "first": 255,
+        "second": 255
+      }
+    }
+  ],
+  "population": [],
+  "finished": "2026-11-29T21:59:50.234Z"
+}

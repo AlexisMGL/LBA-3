@@ -1,0 +1,396 @@
+{
+  "passed": false,
+  "started": "2026-12-01T09:16:48.134Z",
+  "errors": [],
+  "missing": [],
+  "steps": [],
+  "population": [],
+  "fixture": {
+    "kind": "legacy-v2-save",
+    "hasKey": true,
+    "resourcesKeysPresent": false,
+    "method": "Browser save fixture, not granted during the fresh gameplay path"
+  },
+  "legacyInputDiagnostics": {
+    "active": true,
+    "clockRunning": true,
+    "clockElapsed": 2.190799999999814,
+    "lastScene": 416,
+    "runtimeScene": 416,
+    "transitioning": false,
+    "controls": {
+      "action": 0
+    },
+    "ui": false
+  },
+  "legacyLongPressRetry": {
+    "scene": 416,
+    "loading": false,
+    "paused": true,
+    "quest": {
+      "version": 2,
+      "welcomed": true,
+      "fishermanMet": true,
+      "tralusDead": [
+        3,
+        6
+      ],
+      "chiefDeparted": true,
+      "bookRequested": true,
+      "bookCollected": true,
+      "chestOpened": true,
+      "antoineMet": false,
+      "collectedBonuses": [],
+      "resources": {
+        "life": 200,
+        "magic": 40,
+        "money": 10,
+        "keys": 0
+      },
+      "caveCleared": true,
+      "showersReached": true,
+      "uniformOwned": true,
+      "wearingUniform": true,
+      "caveGateOpen": true,
+      "caveKeyDropped": false,
+      "caveKeyCollected": false,
+      "caveKeyPosition": null,
+      "hasBook": false,
+      "hasKey": false,
+      "supFreed": true,
+      "radioDestroyed": false,
+      "completed": false,
+      "alert": false,
+      "fishingDone": false,
+      "visitedRooms": [
+        400,
+        401,
+        402,
+        403,
+        404,
+        411,
+        412,
+        414,
+        415,
+        416
+      ]
+    },
+    "life": 200,
+    "magic": 40,
+    "money": 10,
+    "keys": 0,
+    "angle": 2.7367008673047097,
+    "heroState": {
+      "jumping": false,
+      "fighting": false,
+      "crouching": false,
+      "anim": 0,
+      "dir": 0
+    },
+    "ball": {
+      "status": 0
+    },
+    "inventory": false,
+    "showMenu": false,
+    "ask": {
+      "choices": []
+    },
+    "choice": null,
+    "extras": [],
+    "hero": [
+      16.25,
+      1.875,
+      18.35
+    ],
+    "skin": "arthur_prison_guard",
+    "text": "Antoine : Ah ! De l’air sans barreaux ! Merci, Arthur. Dites à Éric que je n’ai pas oublié l’artefact. Dès que nous aurons quitté cette île, je pourrai enfin reprendre mes recherches.",
+    "dialogue": "protected_sup",
+    "actors": [
+      {
+        "i": 0,
+        "base": 0,
+        "bones": 19,
+        "dead": false,
+        "visible": true,
+        "pos": [
+          16.25,
+          1.875,
+          18.35
+        ],
+        "anim": 0,
+        "frame": 0
+      },
+      {
+        "i": 1,
+        "base": 25,
+        "bones": 4,
+        "life": 0,
+        "dead": false,
+        "visible": false,
+        "pos": [
+          20,
+          1.875,
+          19.38
+        ],
+        "anim": 0
+      },
+      {
+        "i": 2,
+        "npc": "garde_cellules",
+        "kind": "guard",
+        "base": 244,
+        "bones": 21,
+        "life": 24,
+        "dead": false,
+        "visible": true,
+        "pos": [
+          28.70000000000001,
+          1.875,
+          20.8
+        ],
+        "anim": 0,
+        "frame": 0
+      },
+      {
+        "i": 3,
+        "npc": "book_prisoner",
+        "kind": "prisoner",
+        "base": 323,
+        "bones": 25,
+        "life": 255,
+        "dead": false,
+        "visible": true,
+        "pos": [
+          23.8,
+          1.875,
+          19.3
+        ],
+        "anim": 0,
+        "frame": 0
+      },
+      {
+        "i": 4,
+        "npc": "protected_sup",
+        "kind": "protected",
+        "base": 84,
+        "bones": 21,
+        "life": 255,
+        "dead": false,
+        "visible": true,
+        "pos": [
+          17.4,
+          1.875,
+          19
+        ],
+        "anim": 0,
+        "frame": 0
+      },
+      {
+        "i": 5,
+        "npc": "prisoner_416",
+        "kind": "prisoner",
+        "base": 222,
+        "bones": 16,
+        "life": 255,
+        "dead": false,
+        "visible": true,
+        "pos": [
+          11.6,
+          1.875,
+          20.3
+        ],
+        "anim": 0,
+        "frame": 0
+      }
+    ],
+    "world": {
+      "protectedCellLocked": false
+    }
+  },
+  "failure": "AssertionError [ERR_ASSERTION]: First Z with old v2 key did not open the cell\n    at C:\\amgl-pr\\lba2remake\\tools\\lba3\\validation\\prison-gameplay-v3.cjs:229:17\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async step (C:\\amgl-pr\\lba2remake\\tools\\lba3\\validation\\prison-gameplay-v3.cjs:99:47)\n    at async C:\\amgl-pr\\lba2remake\\tools\\lba3\\validation\\prison-gameplay-v3.cjs:221:13",
+  "lastState": {
+    "scene": 416,
+    "loading": false,
+    "paused": true,
+    "quest": {
+      "version": 2,
+      "welcomed": true,
+      "fishermanMet": true,
+      "tralusDead": [
+        3,
+        6
+      ],
+      "chiefDeparted": true,
+      "bookRequested": true,
+      "bookCollected": true,
+      "chestOpened": true,
+      "antoineMet": false,
+      "collectedBonuses": [],
+      "resources": {
+        "life": 200,
+        "magic": 40,
+        "money": 10,
+        "keys": 0
+      },
+      "caveCleared": true,
+      "showersReached": true,
+      "uniformOwned": true,
+      "wearingUniform": true,
+      "caveGateOpen": true,
+      "caveKeyDropped": false,
+      "caveKeyCollected": false,
+      "caveKeyPosition": null,
+      "hasBook": false,
+      "hasKey": false,
+      "supFreed": true,
+      "radioDestroyed": false,
+      "completed": false,
+      "alert": false,
+      "fishingDone": false,
+      "visitedRooms": [
+        400,
+        401,
+        402,
+        403,
+        404,
+        411,
+        412,
+        414,
+        415,
+        416
+      ]
+    },
+    "life": 200,
+    "magic": 40,
+    "money": 10,
+    "keys": 0,
+    "angle": 2.7367008673047097,
+    "heroState": {
+      "jumping": false,
+      "fighting": false,
+      "crouching": false,
+      "anim": 0,
+      "dir": 0
+    },
+    "ball": {
+      "status": 0
+    },
+    "inventory": false,
+    "showMenu": false,
+    "ask": {
+      "choices": []
+    },
+    "choice": null,
+    "extras": [],
+    "hero": [
+      16.25,
+      1.875,
+      18.35
+    ],
+    "skin": "arthur_prison_guard",
+    "text": "Antoine : Ah ! De l’air sans barreaux ! Merci, Arthur. Dites à Éric que je n’ai pas oublié l’artefact. Dès que nous aurons quitté cette île, je pourrai enfin reprendre mes recherches.",
+    "dialogue": "protected_sup",
+    "actors": [
+      {
+        "i": 0,
+        "base": 0,
+        "bones": 19,
+        "dead": false,
+        "visible": true,
+        "pos": [
+          16.25,
+          1.875,
+          18.35
+        ],
+        "anim": 0,
+        "frame": 0
+      },
+      {
+        "i": 1,
+        "base": 25,
+        "bones": 4,
+        "life": 0,
+        "dead": false,
+        "visible": false,
+        "pos": [
+          20,
+          1.875,
+          19.38
+        ],
+        "anim": 0
+      },
+      {
+        "i": 2,
+        "npc": "garde_cellules",
+        "kind": "guard",
+        "base": 244,
+        "bones": 21,
+        "life": 24,
+        "dead": false,
+        "visible": true,
+        "pos": [
+          28.70000000000001,
+          1.875,
+          20.8
+        ],
+        "anim": 0,
+        "frame": 0
+      },
+      {
+        "i": 3,
+        "npc": "book_prisoner",
+        "kind": "prisoner",
+        "base": 323,
+        "bones": 25,
+        "life": 255,
+        "dead": false,
+        "visible": true,
+        "pos": [
+          23.8,
+          1.875,
+          19.3
+        ],
+        "anim": 0,
+        "frame": 0
+      },
+      {
+        "i": 4,
+        "npc": "protected_sup",
+        "kind": "protected",
+        "base": 84,
+        "bones": 21,
+        "life": 255,
+        "dead": false,
+        "visible": true,
+        "pos": [
+          17.4,
+          1.875,
+          19
+        ],
+        "anim": 0,
+        "frame": 0
+      },
+      {
+        "i": 5,
+        "npc": "prisoner_416",
+        "kind": "prisoner",
+        "base": 222,
+        "bones": 16,
+        "life": 255,
+        "dead": false,
+        "visible": true,
+        "pos": [
+          11.6,
+          1.875,
+          20.3
+        ],
+        "anim": 0,
+        "frame": 0
+      }
+    ],
+    "world": {
+      "protectedCellLocked": false
+    }
+  },
+  "finished": "2026-12-01T09:16:58.861Z"
+}

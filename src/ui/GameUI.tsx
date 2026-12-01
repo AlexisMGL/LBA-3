@@ -1,4 +1,6 @@
 import * as React from 'react';
+import PrisonMissionUI from './game/PrisonMissionUI';
+import { getPrisonMissionRuntime, isPrisonMission } from '../game/lba3/nativeCave/prisonMissionRuntime';
 
 import {fullscreen} from './styles/index';
 
@@ -21,6 +23,7 @@ import UIState from './UIState';
 import { SceneManager } from '../game/SceneManager';
 import Renderer from '../renderer';
 import Game from '../game/Game';
+import PrologueUI from './game/PrologueUI';
 import { ControlsState } from '../game/ControlsState';
 
 interface GameUIProps {
@@ -87,6 +90,7 @@ export default class GameUI extends React.Component<GameUIProps, GameUIState> {
 
     isInventoryKey(key: string | number, controlsState: ControlsState) {
         return key === 'ShiftLeft' || key === 'ShiftRight' ||
+            (isPrisonMission() && key === 'KeyI') ||
             controlsState?.shift === 1;
     }
 
@@ -169,10 +173,13 @@ export default class GameUI extends React.Component<GameUIProps, GameUIState> {
     }
 
     listenerKeyDown(event) {
+        if (this.props.game.prologue.enabled) { return; }
+        if (isPrisonMission() && event.code === 'KeyI' && event.repeat) { return; }
         this.showHideMenus(event.code, null);
     }
 
     listenerKeyUp(event) {
+        if (this.props.game.prologue.enabled) { return; }
         this.hideBehaviourMenu(event.code, null);
     }
 
@@ -186,7 +193,7 @@ export default class GameUI extends React.Component<GameUIProps, GameUIState> {
         const { game, sceneManager } = this.props;
         game.resume();
         game.resetState();
-        sceneManager.goto(0, true);
+        sceneManager.goto(game.prologue.enabled ? 3 : 0, true);
     }
 
     saveGame() {
@@ -195,7 +202,7 @@ export default class GameUI extends React.Component<GameUIProps, GameUIState> {
         state.save(sceneManager.getScene().actors[0]);
         state.hero.animState = null; // Reset hero anim state
         state.scene.index = sceneManager.getScene().index;
-        localStorage.setItem('game_state', JSON.stringify(state));
+        localStorage.setItem(game.getSaveKey(), JSON.stringify(state));
         game.setUiState({hasSaveGame: true});
     }
 
@@ -212,24 +219,27 @@ export default class GameUI extends React.Component<GameUIProps, GameUIState> {
         switch (item) {
             case 70: { // Resume
                 this.props.hideMenu();
+                if (isPrisonMission() && game.getState().hero.life <= 0) getPrisonMissionRuntime(game).retry();
                 break;
             }
             case 73: { // Save Game
                 if (game.isPaused()) {
                     game.resume();
                 }
-                this.props.setUiState({showMenu: false, inGameMenu: true});
+                this.props.setUiState({showMenu: false, inGameMenu: !isPrisonMission()});
                 this.saveGame();
                 this.props.setUiState({hasSaveGame: true});
                 break;
             }
             case 69: { // Continue
                 this.props.hideMenu();
-                this.continueGameScene();
+                if (isPrisonMission() && game.getState().hero.life <= 0) getPrisonMissionRuntime(game).retry();
+                else this.continueGameScene();
                 break;
             }
             case 71: { // New Game
                 this.props.hideMenu();
+                if (isPrisonMission()) { getPrisonMissionRuntime(game).restart(); break; }
                 const onEnded = () => {
                     this.props.setUiState({video: null});
                     this.startNewGameScene();
@@ -349,6 +359,9 @@ export default class GameUI extends React.Component<GameUIProps, GameUIState> {
     }
 
     render() {
+        if (this.props.game.prologue.enabled) {
+            return <PrologueUI story={this.props.game.prologue} />;
+        }
         const {
             game,
             renderer,
@@ -376,6 +389,7 @@ export default class GameUI extends React.Component<GameUIProps, GameUIState> {
         const scene = sceneManager.getScene();
 
         return <React.Fragment>
+            {isPrisonMission() && <PrisonMissionUI game={game} />}
             <CinemaEffect enabled={cinema} />
             <TextInterjections
                 scene={scene}
@@ -404,7 +418,7 @@ export default class GameUI extends React.Component<GameUIProps, GameUIState> {
             />
             {showMenu && !teleportMenu
                 && <KeyHelpIcon open={this.openKeyHelp}/>}
-            <Ribbon mode={showMenu ? 'menu' : 'game'} />
+            {!isPrisonMission() && <Ribbon mode={showMenu ? 'menu' : 'game'} />}
             {teleportMenu
                 && <TeleportMenu
                     inGameMenu={inGameMenu}
@@ -419,6 +433,7 @@ export default class GameUI extends React.Component<GameUIProps, GameUIState> {
             <div id="stats" style={{position: 'absolute', top: 0, left: 0, width: '50%'}}/>
             {loading ? <Loader/> : null}
             {!showMenu ? <TextBox
+                key={isPrisonMission() ? text?.value : undefined}
                 text={text}
                 skip={skip}
                 textAnimEnded={this.textAnimEndedHandler}

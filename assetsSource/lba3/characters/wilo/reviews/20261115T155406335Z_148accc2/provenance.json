@@ -1,0 +1,32 @@
+{
+  "workflow": "paint-existing-lba2-model",
+  "native": {
+    "id": "wilo",
+    "name": "Wilo",
+    "entity": 90,
+    "body": 0,
+    "base": 136,
+    "scale": [
+      1.04,
+      1.12,
+      1.04
+    ],
+    "idle": 0,
+    "walk": 1,
+    "speed": 0.74,
+    "notes": "Jeune Grobo légèrement grandi, haut vert et bas bleu, trompe et oreilles animées d'origine."
+  },
+  "source": {
+    "game": "LBA2",
+    "archive": "BODY.HQR",
+    "body": 136,
+    "entity": 90,
+    "animation": 702,
+    "rights": "Derived from locally installed LBA2 resources; original rights retained."
+  },
+  "sourceArchiveSHA256": "73efe61b51506e2b64ab88cf9c4846549056bb6435e40e5876587907afad2b77",
+  "paintSHA256": "9a42fd7d827283d5de6da2fea53bb44729fdc6ae686b3da5d2d2ab190527dda6",
+  "geometry": "original body, scale only",
+  "animation": "native entity idle/walk, all race bones retained",
+  "export": "static review only; game uses native format"
+}

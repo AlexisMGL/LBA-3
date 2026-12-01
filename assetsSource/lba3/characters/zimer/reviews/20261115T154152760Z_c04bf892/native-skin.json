@@ -1,0 +1,16 @@
+{
+  "id": "zimer",
+  "name": "Zimer",
+  "entity": 50,
+  "body": 0,
+  "base": 84,
+  "scale": [
+    0.98,
+    1.03,
+    0.98
+  ],
+  "idle": 0,
+  "walk": 1,
+  "speed": 0.78,
+  "notes": "Sup diplomate : tenue anthracite, chemise claire et accent bordeaux peints sur le modèle original."
+}

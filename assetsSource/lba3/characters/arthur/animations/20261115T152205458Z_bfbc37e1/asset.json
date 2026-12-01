@@ -1,0 +1,14 @@
+{
+  "id": "arthur",
+  "name": "Arthur",
+  "revision": "20261115T152205458Z_bfbc37e1",
+  "sourceRevision": "20261115T143913811Z_3ee40432",
+  "url": "/lba3/generated/characters/arthur/20261115T152205458Z_bfbc37e1/character.glb",
+  "sha256": "06d8132767fa103deef82818557309c1ea105fbcb6f3b44750a4827c33a53acd",
+  "height": 1.58,
+  "clips": [
+    "idle",
+    "walk"
+  ],
+  "stride": 0.85
+}

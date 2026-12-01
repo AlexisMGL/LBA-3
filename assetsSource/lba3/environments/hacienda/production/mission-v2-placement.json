@@ -1,0 +1,131 @@
+{
+  "revision": "prison-mission-v2-placement",
+  "reviewedAt": "2026-11-30",
+  "role": "meublier",
+  "status": "sources_controlees_approche_coffre_a_ajuster_qa_marche_en_cours",
+  "scope": "Lecture seule des sources de placement et des grilles natives. Seul ce rapport est écrit. Les retouches gameplay et les captures de QA sont réalisées par les autres agents.",
+  "sources": [
+    "AGENTS.md",
+    "doc/lba3/equipe-cartes.md",
+    "assetsSource/lba3/environments/hacienda/production/mission-v1-meublier.json",
+    "assetsSource/lba3/environments/hacienda/production/mission-v2-assets.json",
+    "src/game/lba3/nativeCave/prison-world.json",
+    "src/game/lba3/nativeCave/prisonWorld.ts",
+    "src/game/lba3/nativeCave/prisonEconomy.ts",
+    "src/game/lba3/nativeCave/prisonPopulation.ts",
+    "src/game/lba3/nativeCave/prisonChief.ts",
+    "src/game/lba3/nativeCave/exterior.ts",
+    "src/game/lba3/hacienda/NativeScenery.ts",
+    "www/lba3/native-cave/exterior-doors.json",
+    "www/lba3/native-cave/room-{401,414,419}.json",
+    "www/lba3/native-cave/grid-{401,414,419}.bin",
+    "www/models/lba2/layouts/*.glb"
+  ],
+  "method": {
+    "floor": "Décodage du RLE des grilles natives. Neuf sondes XZ par implantation : bloc sous les pieds présent, bloc au niveau des pieds absent. Rayon0.6m pour le coffre,0.2m pour son approche et0.15m pour les bonus.",
+    "props": "Dimensions des meshes GLB via accesseurs POSITION min/max et matrices de nodes, puis échelle uniforme NativeScenery, rotationY et AABB après rotation. Comparaison aux décors de la même salle.",
+    "exterior": "Lecture de surface()/groundHeight(), positions des objets extérieurs, gardes et vrai seuil E01. Le terrain est ensuite interpolé et arrondi par le moteur ; la marche doit être confirmée par QA.",
+    "limitations": [
+      "Les AABB sont conservatrices ; elles ne prouvent pas les détails creux de chaque mesh.",
+      "Les sondes RLE sont statiques et ne remplacent pas la simulation des normales, des acteurs et du projectile.",
+      "Aucun test de marche ni de collecte n'est exécuté par ce rôle. Le QA indépendant les réalise actuellement.",
+      "Le coffre est un GLB statique : aucun mouvement de couvercle n'est revendiqué."
+    ]
+  },
+  "placementPlan": [
+    {
+      "usage": "Livre perdu dans la réserve de la grotte",
+      "scene": 401,
+      "asset": "CA_186_round_funny_chest.glb",
+      "position": [17.5, 1.875, 17.3],
+      "rotationY": 0,
+      "dimensions": [1.1800679576, 0.8, 1.1860805504],
+      "visualBounds": [16.9099660212, 1.875, 16.7069597248, 18.0900339788, 2.675, 17.8930402752],
+      "quantizedCollisionBounds": [16.875, 1.875, 16.25, 18.125, 2.675, 18.125],
+      "interactionAudited": [17.5, 1.875, 16.2],
+      "interactionRecommended": [17.5, 1.875, 15.9],
+      "interactionRadius": 1.45,
+      "checks": {
+        "floorNineSamples": "pass",
+        "existingPropAabbIntersections": [],
+        "thresholdIntersection": false,
+        "approachFloorNineSamplesBeforeOverlay": "pass",
+        "recommendedApproachNineSamplesBeforeOverlay": "pass"
+      },
+      "narrativePurpose": "La réserve vide de personnel devient un détour utile : le livre d'Eusèbe est dans ce coffre et n'est plus donné au départ. La sortie service vers419 reste condamnée.",
+      "presentation": "Le livre natif CI_104_open_book.glb est présenté au-dessus du coffre pendant sa réplique de découverte ; cette présentation ne crée ni un second objet de quête ni une preuve d'animation du couvercle."
+    },
+    {
+      "usage": "Bonus du quai sur le chemin d'arrivée",
+      "scene": 404,
+      "objects": [
+        { "id": "quay_heart", "position": [22.5, 1, 8.8], "nativeSprite": "LIFE", "amount": 5 },
+        { "id": "quay_cash", "position": [22.5, 1, 10.5], "nativeSprite": "KASHES", "amount": 5 }
+      ],
+      "checks": "L'axe reste libre des caisses de livraison et du docker. Le premier point est sur la terrasseh1 ; le second est sur la rampe1→1.875. initializePrisonBonuses interroge effectivement le heightmap avant de poser àsol+0.25.",
+      "visualEvidenceInspected": "doc/lba3/reviews/prison-mission-v2/gameplay/02-native-bonuses.png",
+      "visualObservation": "Arthur est sur le chemin du quai, le HUD et les interjections natifs montrent une collecte de5. Cette capture appartient au QA ; ce rôle n'en déduit pas à lui seul la persistance."
+    },
+    {
+      "usage": "Récompenses de détour et réapprovisionnement",
+      "objects": [
+        { "id": "reserve_magic", "scene": 401, "position": [15.5, 1.875, 14.2], "nativeSprite": "MAGIC", "amount": 12 },
+        { "id": "reserve_cash", "scene": 401, "position": [19, 1.875, 15.5], "nativeSprite": "KASHES", "amount": 10 },
+        { "id": "shower_heart", "scene": 414, "position": [22.5, 1.875, 23.5], "nativeSprite": "LIFE", "amount": 5 },
+        { "id": "workshop_magic", "scene": 419, "position": [18.5, 1.875, 23.5], "nativeSprite": "MAGIC", "amount": 15 }
+      ],
+      "checks": { "nineFloorSamplesEach": "pass", "existingPropAabbIntersectionsEach": [] },
+      "rule": "Les bonus sont en poches dégagées, sans boucler un seuil ni obliger à monter sur du mobilier. Les deux bonus401 sont distincts du volume du coffre."
+    },
+    {
+      "usage": "Accueil du directeur puis retour au bureau",
+      "scene": 404,
+      "actor": "chief",
+      "position": [22, 4.375, 26],
+      "route": [[22.5, 4.375, 27.3], [22.5, 4.375, 29.2], [22.5, 4.375, 30.7]],
+      "realEntryBounds": [21.18, 4.025, 30.4, 23.82, 6.375, 31.17],
+      "checks": {
+        "sourceFloor": "Bande native planeh4.375 sur toute la route",
+        "nearestGuardCentreToRoute": 1.35,
+        "routeEndpointInsideActualE01": true,
+        "routeClearOfExteriorPropCentres": true,
+        "officeVisibleOnlyAfterChiefDeparted": true
+      },
+      "rule": "L'accueil se tient sur la place publique avant les deux gardes du portail. La copie du bureau422 reste cachée tant que le vrai seuil n'est pas franchi. Le déplacement, les collisions et le temps de trajet attendent la preuve QA."
+    },
+    {
+      "usage": "Côte et souterrains",
+      "objects": [
+        { "id": "fisherman", "scene": 404, "position": [11.3, 1.875, 13.1], "base": 161, "entity": 106, "body": 112 },
+        { "id": "explorer_403", "scene": 403, "position": [13.4, 1.875, 15.4] }
+      ],
+      "rule": "Basile reste devant la grotte, Filoche se tient en réfugié dans la galerie d'entrée. Aucun garde n'est présent en400..403 ; la salle400 conserve seulement ses Tralus natifs,401 reçoit le coffre et402 est réservée à l'échelle.",
+      "retainedPeople": ["Mèche au secrétariat422", "Mirette à la cantine413", "Eusèbe horscellule416", "Antoine seul en cellule renforcée416"]
+    }
+  ],
+  "findings": [
+    {
+      "id": "CHEST_APPROACH_QUANTIZATION",
+      "severity": "placement_correction_recommended",
+      "observation": "La barrière du coffre couvre des cellules entières0.625m : sa face avant estz16.25, à seulement0.05m du point d'interaction auditéz16.2. L'empreinte du héros peut être repoussée avant ce point.",
+      "consequence": "Le rayon d'interaction1.45m devrait encore permettre Z après repousse, mais le point nominal n'est pas une position libre pour le corps entier du héros.",
+      "recommendation": "Avancer l'approche à[17.5,1.875,15.9], garder le coffre et la barrière à leur place, puis vérifier marche etZ en jeu.",
+      "notified": ["/root", "/root/mission_v2_qa"],
+      "sourceEditedByThisRole": false
+    }
+  ],
+  "executedCheck": {
+    "command": "node tools/lba3/native-cave/prison-mission.cjs --check",
+    "result": "PRISON_MISSION_PLAN_OK",
+    "floorPoints": 7,
+    "reciprocalTransitions": 7,
+    "untouchedOriginalDoors": true
+  },
+  "runtimeProofRequired": [
+    "Marche depuis l'entrée401 jusqu'au devant du coffre, Z, livre présent ensuite dans l'inventaire et absent avant.",
+    "Coffre solide et contournable, interaction après repousse éventuelle, aucune duplication après retour.",
+    "Collecte des bonus natifs, valeurs plafonnées et absence de duplication après changement de scène/rechargement.",
+    "Après les trois répliques d'accueil, marche réelle du chef jusqu'àE01 ; disparition au seuil seulement puis bureau422 visible.",
+    "Contrôle visuel final conservant la secrétaire, la cuisinière et les silhouettes natives."
+  ]
+}

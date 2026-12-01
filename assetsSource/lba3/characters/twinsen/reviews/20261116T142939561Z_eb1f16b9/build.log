@@ -1,0 +1,26 @@
+00:12.813  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\twinsen\reviews\20261116T142939561Z_eb1f16b9\front.png'
+00:15.641  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\twinsen\reviews\20261116T142939561Z_eb1f16b9\profile.png'
+00:18.641  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\twinsen\reviews\20261116T142939561Z_eb1f16b9\back.png'
+00:21.610  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\twinsen\reviews\20261116T142939561Z_eb1f16b9\three_quarter.png'
+00:21.657  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\AlexisLallement\.thumbnails\large\blender_27396_1f9f7921a5a0e09685449c21ef3aff16.png.png"
+Info: Saved as "character.blend"
+LBA3_REVIEW_COMPLETE
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+C:\amgl-pr\lba2remake\tools\lba3\blender\review_character.py:34: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  material.use_nodes = True
+C:\amgl-pr\lba2remake\tools\lba3\blender\review_character.py:50: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  atlas.use_nodes = True
+00:01.453  blend            | Read blend: "C:\amgl-pr\lba2remake\assetsSource\lba3\characters\twinsen\reviews\20261116T142939561Z_eb1f16b9\character.blend"
+15:30:11 | INFO: Data are loaded, start creating Blender stuff
+15:30:11 | INFO: Blender create Mesh node 0
+15:30:11 | INFO: glTF import finished in 0.06s
+00:09.578  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\twinsen\reviews\20261116T142939561Z_eb1f16b9\animated-export.png'
+00:09.594  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\AlexisLallement\.thumbnails\large\blender_13284_1f9f7921a5a0e09685449c21ef3aff16.png.png"
+Info: No new files have been packed
+Info: Saved as "character.blend"
+NATIVE_ANIMATION_SOURCE_READY
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

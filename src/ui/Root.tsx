@@ -45,7 +45,8 @@ export default class Root extends React.Component<RootProps, RootState> {
             loading: true,
             vrSupported: false,
             vrDisabled: false,
-            showDisclaimer: localStorage.getItem('disclaimerShown') !== 'yes'
+            showDisclaimer: !(getParams().story && getParams().game === 'lba2')
+                && localStorage.getItem('disclaimerShown') !== 'yes'
         };
         this.onHashChange = this.onHashChange.bind(this);
         this.closeChangeLog = this.closeChangeLog.bind(this);

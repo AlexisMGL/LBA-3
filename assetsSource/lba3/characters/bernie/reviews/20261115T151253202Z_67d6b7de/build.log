@@ -1,0 +1,18 @@
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+16:12:56 | INFO: Starting glTF 2.0 export
+16:12:56 | INFO: Extracting primitive: Adult_Blafard_head
+16:12:56 | INFO: Primitives created: 1
+16:12:56 | INFO: Finished glTF 2.0 export in 0.06746697425842285 s
+00:10.953  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\bernie\reviews\20261115T151253202Z_67d6b7de\front.png'
+00:19.062  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\bernie\reviews\20261115T151253202Z_67d6b7de\profile.png'
+00:27.719  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\bernie\reviews\20261115T151253202Z_67d6b7de\back.png'
+00:36.547  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\bernie\reviews\20261115T151253202Z_67d6b7de\three_quarter.png'
+00:38.672  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\bernie\reviews\20261115T151253202Z_67d6b7de\game_distance.png'
+00:38.687  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\AlexisLallement\.thumbnails\large\blender_12528_498a7da01466447593794ebd187bb9ba.png.png"
+
+Info: Saved as "character.blend"
+AUTHORED_CHARACTER_COMPLETE {"character": "bernie", "triangles": 12086, "materials": 1, "height_m": 1.7966933250427246, "rigged": false, "gameplay_integrated": false, "authored_parts": ["tall adult silhouette", "open scientist lab coat", "bare Wannie torso with natural fur", "round safety glasses", "pockets and instruments", "trousers and work shoes"]}
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

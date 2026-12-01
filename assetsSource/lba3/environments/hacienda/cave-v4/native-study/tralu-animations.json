@@ -1,0 +1,563 @@
+[
+  {
+    "entity": 20,
+    "anims": [
+      {
+        "index": 0,
+        "offset": 6,
+        "animIndex": 231,
+        "actions": []
+      },
+      {
+        "index": 1,
+        "offset": 6,
+        "animIndex": 232,
+        "actions": []
+      },
+      {
+        "index": 129,
+        "offset": 6,
+        "animIndex": 233,
+        "actions": []
+      },
+      {
+        "index": 132,
+        "offset": 15,
+        "animIndex": 234,
+        "actions": [
+          {
+            "type": 39,
+            "animFrame": 1,
+            "sampleIndex": 181,
+            "frequency": 200
+          }
+        ]
+      },
+      {
+        "index": 133,
+        "offset": 17,
+        "animIndex": 235,
+        "actions": [
+          {
+            "type": 22,
+            "animFrame": 5,
+            "strength": 20
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "offset": 6,
+        "animIndex": 236,
+        "actions": []
+      },
+      {
+        "index": 8,
+        "offset": 15,
+        "animIndex": 237,
+        "actions": [
+          {
+            "type": 39,
+            "animFrame": 1,
+            "sampleIndex": 7,
+            "frequency": 200
+          }
+        ]
+      },
+      {
+        "index": 134,
+        "offset": 42,
+        "animIndex": 238,
+        "actions": [
+          {
+            "type": 39,
+            "animFrame": 10,
+            "sampleIndex": 7,
+            "frequency": 200
+          },
+          {
+            "type": 39,
+            "animFrame": 15,
+            "sampleIndex": 7,
+            "frequency": 200
+          },
+          {
+            "type": 39,
+            "animFrame": 7,
+            "sampleIndex": 183,
+            "frequency": 0
+          },
+          {
+            "type": 39,
+            "animFrame": 5,
+            "sampleIndex": 7,
+            "frequency": 200
+          }
+        ]
+      },
+      {
+        "index": 135,
+        "offset": 9,
+        "animIndex": 231,
+        "actions": [
+          {
+            "type": 28,
+            "animFrame": 0
+          }
+        ]
+      },
+      {
+        "index": 136,
+        "offset": 69,
+        "animIndex": 239,
+        "actions": [
+          {
+            "type": 39,
+            "animFrame": 1,
+            "sampleIndex": 181,
+            "frequency": 200
+          },
+          {
+            "type": 23,
+            "animFrame": 3,
+            "distanceX": -0.00732421875,
+            "distanceY": 1.572265625,
+            "distanceZ": 1.99462890625,
+            "modelIndex": 70,
+            "alpha": 0,
+            "beta": 0,
+            "speed": 88,
+            "weight": 8,
+            "strength": 10
+          },
+          {
+            "type": 23,
+            "animFrame": 3,
+            "distanceX": -0.00732421875,
+            "distanceY": 1.572265625,
+            "distanceZ": 1.99462890625,
+            "modelIndex": 70,
+            "alpha": 0,
+            "beta": 256,
+            "speed": 88,
+            "weight": 7,
+            "strength": 10
+          },
+          {
+            "type": 23,
+            "animFrame": 3,
+            "distanceX": -0.00732421875,
+            "distanceY": 1.572265625,
+            "distanceZ": 1.99462890625,
+            "modelIndex": 70,
+            "alpha": 0,
+            "beta": -256,
+            "speed": 88,
+            "weight": 7,
+            "strength": 10
+          }
+        ]
+      },
+      {
+        "index": 137,
+        "offset": 51,
+        "animIndex": 239,
+        "actions": [
+          {
+            "type": 39,
+            "animFrame": 1,
+            "sampleIndex": 181,
+            "frequency": 200
+          },
+          {
+            "type": 23,
+            "animFrame": 3,
+            "distanceX": -0.00732421875,
+            "distanceY": 1.572265625,
+            "distanceZ": 1.99462890625,
+            "modelIndex": 70,
+            "alpha": 0,
+            "beta": 128,
+            "speed": 88,
+            "weight": 7,
+            "strength": 10
+          },
+          {
+            "type": 23,
+            "animFrame": 3,
+            "distanceX": -0.00732421875,
+            "distanceY": 1.572265625,
+            "distanceZ": 1.99462890625,
+            "modelIndex": 70,
+            "alpha": 0,
+            "beta": -128,
+            "speed": 88,
+            "weight": 7,
+            "strength": 10
+          }
+        ]
+      },
+      {
+        "index": 138,
+        "offset": 51,
+        "animIndex": 239,
+        "actions": [
+          {
+            "type": 39,
+            "animFrame": 1,
+            "sampleIndex": 181,
+            "frequency": 200
+          },
+          {
+            "type": 23,
+            "animFrame": 3,
+            "distanceX": -0.00732421875,
+            "distanceY": 1.572265625,
+            "distanceZ": 1.99462890625,
+            "modelIndex": 70,
+            "alpha": 0,
+            "beta": -64,
+            "speed": 88,
+            "weight": 3,
+            "strength": 10
+          },
+          {
+            "type": 23,
+            "animFrame": 3,
+            "distanceX": -0.00732421875,
+            "distanceY": 1.572265625,
+            "distanceZ": 1.99462890625,
+            "modelIndex": 70,
+            "alpha": 0,
+            "beta": 64,
+            "speed": 88,
+            "weight": 3,
+            "strength": 10
+          }
+        ]
+      },
+      {
+        "index": 139,
+        "offset": 33,
+        "animIndex": 239,
+        "actions": [
+          {
+            "type": 39,
+            "animFrame": 1,
+            "sampleIndex": 181,
+            "frequency": 200
+          },
+          {
+            "type": 23,
+            "animFrame": 3,
+            "distanceX": -0.00732421875,
+            "distanceY": 1.572265625,
+            "distanceZ": 1.99462890625,
+            "modelIndex": 70,
+            "alpha": 0,
+            "beta": 0,
+            "speed": 72,
+            "weight": 9,
+            "strength": 10
+          }
+        ]
+      },
+      {
+        "index": 140,
+        "offset": 33,
+        "animIndex": 239,
+        "actions": [
+          {
+            "type": 39,
+            "animFrame": 1,
+            "sampleIndex": 181,
+            "frequency": 200
+          },
+          {
+            "type": 23,
+            "animFrame": 3,
+            "distanceX": -0.00732421875,
+            "distanceY": 1.572265625,
+            "distanceZ": 1.99462890625,
+            "modelIndex": 70,
+            "alpha": 350,
+            "beta": 0,
+            "speed": 80,
+            "weight": 5,
+            "strength": 10
+          }
+        ]
+      },
+      {
+        "index": 141,
+        "offset": 33,
+        "animIndex": 239,
+        "actions": [
+          {
+            "type": 39,
+            "animFrame": 1,
+            "sampleIndex": 181,
+            "frequency": 200
+          },
+          {
+            "type": 23,
+            "animFrame": 3,
+            "distanceX": -0.00732421875,
+            "distanceY": 1.572265625,
+            "distanceZ": 1.99462890625,
+            "modelIndex": 70,
+            "alpha": 320,
+            "beta": 0,
+            "speed": 64,
+            "weight": 4,
+            "strength": 10
+          }
+        ]
+      },
+      {
+        "index": 142,
+        "offset": 27,
+        "animIndex": 240,
+        "actions": [
+          {
+            "type": 39,
+            "animFrame": 2,
+            "sampleIndex": 182,
+            "frequency": 200
+          },
+          {
+            "type": 39,
+            "animFrame": 1,
+            "sampleIndex": 181,
+            "frequency": 200
+          },
+          {
+            "type": 5,
+            "animFrame": 2,
+            "strength": 15
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "offset": 18,
+        "animIndex": 241,
+        "actions": [
+          {
+            "type": 39,
+            "animFrame": 1,
+            "sampleIndex": 115,
+            "frequency": 200
+          },
+          {
+            "type": 28,
+            "animFrame": 0
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "offset": 15,
+        "animIndex": 242,
+        "actions": [
+          {
+            "type": 39,
+            "animFrame": 1,
+            "sampleIndex": 115,
+            "frequency": 200
+          }
+        ]
+      },
+      {
+        "index": 22,
+        "offset": 15,
+        "animIndex": 243,
+        "actions": [
+          {
+            "type": 39,
+            "animFrame": 1,
+            "sampleIndex": 115,
+            "frequency": 200
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "entity": 65,
+    "anims": [
+      {
+        "index": 0,
+        "offset": 6,
+        "animIndex": 572,
+        "actions": []
+      },
+      {
+        "index": 1,
+        "offset": 6,
+        "animIndex": 573,
+        "actions": []
+      },
+      {
+        "index": 129,
+        "offset": 6,
+        "animIndex": 233,
+        "actions": []
+      },
+      {
+        "index": 132,
+        "offset": 6,
+        "animIndex": 234,
+        "actions": []
+      },
+      {
+        "index": 7,
+        "offset": 6,
+        "animIndex": 236,
+        "actions": []
+      },
+      {
+        "index": 8,
+        "offset": 6,
+        "animIndex": 237,
+        "actions": []
+      },
+      {
+        "index": 134,
+        "offset": 6,
+        "animIndex": 238,
+        "actions": []
+      },
+      {
+        "index": 135,
+        "offset": 9,
+        "animIndex": 231,
+        "actions": [
+          {
+            "type": 28,
+            "animFrame": 0
+          }
+        ]
+      },
+      {
+        "index": 136,
+        "offset": 33,
+        "animIndex": 574,
+        "actions": [
+          {
+            "type": 39,
+            "animFrame": 1,
+            "sampleIndex": 181,
+            "frequency": 200
+          },
+          {
+            "type": 23,
+            "animFrame": 3,
+            "distanceX": 0.045166015625,
+            "distanceY": 0.732421875,
+            "distanceZ": 1.116943359375,
+            "modelIndex": 70,
+            "alpha": 350,
+            "beta": 0,
+            "speed": 72,
+            "weight": 10,
+            "strength": 5
+          }
+        ]
+      },
+      {
+        "index": 142,
+        "offset": 18,
+        "animIndex": 575,
+        "actions": [
+          {
+            "type": 39,
+            "animFrame": 1,
+            "sampleIndex": 181,
+            "frequency": 200
+          },
+          {
+            "type": 5,
+            "animFrame": 3,
+            "strength": 7
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "offset": 33,
+        "animIndex": 576,
+        "actions": [
+          {
+            "type": 39,
+            "animFrame": 1,
+            "sampleIndex": 115,
+            "frequency": 0
+          },
+          {
+            "type": 39,
+            "animFrame": 1,
+            "sampleIndex": 210,
+            "frequency": 0
+          },
+          {
+            "type": 39,
+            "animFrame": 7,
+            "sampleIndex": 7,
+            "frequency": 200
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "offset": 33,
+        "animIndex": 576,
+        "actions": [
+          {
+            "type": 39,
+            "animFrame": 1,
+            "sampleIndex": 115,
+            "frequency": 0
+          },
+          {
+            "type": 39,
+            "animFrame": 1,
+            "sampleIndex": 210,
+            "frequency": 0
+          },
+          {
+            "type": 39,
+            "animFrame": 7,
+            "sampleIndex": 7,
+            "frequency": 200
+          }
+        ]
+      },
+      {
+        "index": 22,
+        "offset": 33,
+        "animIndex": 576,
+        "actions": [
+          {
+            "type": 39,
+            "animFrame": 1,
+            "sampleIndex": 115,
+            "frequency": 0
+          },
+          {
+            "type": 39,
+            "animFrame": 1,
+            "sampleIndex": 210,
+            "frequency": 0
+          },
+          {
+            "type": 39,
+            "animFrame": 7,
+            "sampleIndex": 7,
+            "frequency": 200
+          }
+        ]
+      }
+    ]
+  }
+]

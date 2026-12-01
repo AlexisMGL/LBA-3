@@ -1,0 +1,3628 @@
+{
+  "source": "Original SCENE.HQR + LBA_BKG.HQR, parsed with src/resources/parsers/scene2.ts. No game run implied.",
+  "grid": {
+    "horizontal": 0.625,
+    "vertical": 0.3125
+  },
+  "scenes": [
+    {
+      "index": 2,
+      "sceneryIndex": 2,
+      "libraryIndex": 1,
+      "isOutside": false,
+      "actors": [
+        {
+          "index": 0,
+          "name": null,
+          "entity": 0,
+          "body": 0,
+          "pos": [
+            7.8125,
+            1.875,
+            20.3125
+          ]
+        },
+        {
+          "index": 1,
+          "name": null,
+          "entity": 14,
+          "body": 0,
+          "pos": [
+            40.625,
+            0,
+            0
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 2,
+          "name": "Raph",
+          "entity": 19,
+          "body": 0,
+          "pos": [
+            11.5625,
+            0.625,
+            3.75
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 3,
+          "name": "TraluBoss",
+          "entity": 20,
+          "body": 0,
+          "pos": [
+            18.59375,
+            2.1875,
+            5
+          ],
+          "hitStrength": 0,
+          "life": 72
+        },
+        {
+          "index": 4,
+          "name": "Gate",
+          "entity": -1,
+          "body": 0,
+          "pos": [
+            26.25,
+            1.875,
+            30.3125
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 5,
+          "name": "Snake",
+          "entity": 21,
+          "body": 0,
+          "pos": [
+            12.59765625,
+            1.875,
+            28.06640625
+          ],
+          "hitStrength": 0,
+          "life": 12
+        },
+        {
+          "index": 6,
+          "name": "Switch",
+          "entity": -1,
+          "body": 0,
+          "pos": [
+            30.3125,
+            1.875,
+            30.9375
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 7,
+          "name": "Pointer1",
+          "entity": 16,
+          "body": 0,
+          "pos": [
+            23.125,
+            3.59375,
+            25
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 8,
+          "name": "JailGate",
+          "entity": -1,
+          "body": 0,
+          "pos": [
+            11.875,
+            0.625,
+            9.0625
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 9,
+          "name": "Zoe",
+          "entity": 15,
+          "body": 0,
+          "pos": [
+            13.125,
+            3.37890625,
+            35
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 10,
+          "name": "Skeleton",
+          "entity": 22,
+          "body": 42,
+          "pos": [
+            11.4453125,
+            0,
+            1.2890625
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 11,
+          "name": null,
+          "entity": 16,
+          "body": 255,
+          "pos": [
+            15,
+            2.1875,
+            0.625
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 12,
+          "name": "Rocks1",
+          "entity": -1,
+          "body": 0,
+          "pos": [
+            25.9375,
+            2.1875,
+            2.8125
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 13,
+          "name": "Rocks2",
+          "entity": -1,
+          "body": 0,
+          "pos": [
+            18.3984375,
+            2.1875,
+            2.3828125
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 14,
+          "name": "Rocks3",
+          "entity": -1,
+          "body": 0,
+          "pos": [
+            20.703125,
+            2.1875,
+            8.88671875
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 15,
+          "name": "Rocks4",
+          "entity": -1,
+          "body": 0,
+          "pos": [
+            26.484375,
+            2.1875,
+            10.64453125
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 16,
+          "name": "Rocks5",
+          "entity": -1,
+          "body": 0,
+          "pos": [
+            15.25390625,
+            2.1875,
+            4.39453125
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 17,
+          "name": "Bat1",
+          "entity": 23,
+          "body": 0,
+          "pos": [
+            13.75,
+            2.4462890625,
+            25.625
+          ],
+          "hitStrength": 0,
+          "life": 2
+        },
+        {
+          "index": 18,
+          "name": "Bat2",
+          "entity": 23,
+          "body": 0,
+          "pos": [
+            24.375,
+            1.15234375,
+            36.875
+          ],
+          "hitStrength": 0,
+          "life": 2
+        },
+        {
+          "index": 19,
+          "name": "Pointer2",
+          "entity": 16,
+          "body": 0,
+          "pos": [
+            15.625,
+            4.6875,
+            25
+          ],
+          "hitStrength": 0,
+          "life": 255
+        }
+      ],
+      "zones": [
+        {
+          "index": 0,
+          "name": "blocking_barrels",
+          "type": 2,
+          "box": {
+            "xMin": 19.43359375,
+            "xMax": 20.72265625,
+            "yMin": 1.875,
+            "yMax": 3.37890625,
+            "zMin": 30.625,
+            "zMax": 31.7578125
+          }
+        },
+        {
+          "index": 1,
+          "name": "to_small_tralus_room",
+          "type": 0,
+          "box": {
+            "xMin": 29.375,
+            "xMax": 30,
+            "yMin": 4.0625,
+            "yMax": 5.625,
+            "zMin": 4.375,
+            "zMax": 5.625
+          },
+          "target": 0
+        },
+        {
+          "index": 2,
+          "name": "entrance",
+          "type": 2,
+          "box": {
+            "xMin": 8.75,
+            "xMax": 10,
+            "yMin": 0.3125,
+            "yMax": 1.875,
+            "zMin": 38.75,
+            "zMax": 39.375
+          }
+        },
+        {
+          "index": 3,
+          "name": "raph_gate",
+          "type": 2,
+          "box": {
+            "xMin": 8.75,
+            "xMax": 12.5,
+            "yMin": 0.625,
+            "yMax": 2.1875,
+            "zMin": 9.375,
+            "zMax": 11.25
+          }
+        },
+        {
+          "index": 4,
+          "name": "cam_raph_gate",
+          "type": 1,
+          "box": {
+            "xMin": 8.75,
+            "xMax": 12.5,
+            "yMin": 0.625,
+            "yMax": 2.1875,
+            "zMin": 9.375,
+            "zMax": 11.25
+          }
+        },
+        {
+          "index": 5,
+          "name": "stairs",
+          "type": 2,
+          "box": {
+            "xMin": 4.375,
+            "xMax": 5,
+            "yMin": 0.3125,
+            "yMax": 2.1875,
+            "zMin": 19.375,
+            "zMax": 22.5
+          }
+        },
+        {
+          "index": 6,
+          "name": "fork_entrance",
+          "type": 2,
+          "box": {
+            "xMin": 13.125,
+            "xMax": 13.75,
+            "yMin": 0.3125,
+            "yMax": 1.875,
+            "zMin": 35,
+            "zMax": 36.25
+          }
+        },
+        {
+          "index": 7,
+          "name": "cam_blocking_barrels",
+          "type": 1,
+          "box": {
+            "xMin": 15,
+            "xMax": 23.125,
+            "yMin": 1.875,
+            "yMax": 3.75,
+            "zMin": 30.625,
+            "zMax": 33.125
+          }
+        },
+        {
+          "index": 8,
+          "name": "to_next_cave_room",
+          "type": 0,
+          "box": {
+            "xMin": 30.625,
+            "xMax": 31.25,
+            "yMin": 1.875,
+            "yMax": 3.75,
+            "zMin": 33.125,
+            "zMax": 34.375
+          },
+          "target": 0
+        },
+        {
+          "index": 9,
+          "name": "swirling_spikes1",
+          "type": 8,
+          "box": {
+            "xMin": 20,
+            "xMax": 20.625,
+            "yMin": 0.3125,
+            "yMax": 1.5625,
+            "zMin": 36.25,
+            "zMax": 37.5
+          }
+        },
+        {
+          "index": 10,
+          "name": "swirling_spikes2",
+          "type": 8,
+          "box": {
+            "xMin": 20.625,
+            "xMax": 21.25,
+            "yMin": 0.3125,
+            "yMax": 1.5625,
+            "zMin": 36.25,
+            "zMax": 38.125
+          }
+        },
+        {
+          "index": 11,
+          "name": "swirling_spikes3",
+          "type": 8,
+          "box": {
+            "xMin": 25,
+            "xMax": 26.875,
+            "yMin": 0.3125,
+            "yMax": 1.5625,
+            "zMin": 33.125,
+            "zMax": 34.375
+          }
+        },
+        {
+          "index": 12,
+          "name": "swirling_spikes4",
+          "type": 8,
+          "box": {
+            "xMin": 10.625,
+            "xMax": 11.25,
+            "yMin": 0.3125,
+            "yMax": 1.875,
+            "zMin": 30,
+            "zMax": 31.25
+          }
+        },
+        {
+          "index": 13,
+          "name": "swirling_spikes5",
+          "type": 8,
+          "box": {
+            "xMin": 6.25,
+            "xMax": 6.875,
+            "yMin": 0.3125,
+            "yMax": 1.5625,
+            "zMin": 26.875,
+            "zMax": 27.5
+          }
+        },
+        {
+          "index": 14,
+          "name": "swirling_spikes6",
+          "type": 8,
+          "box": {
+            "xMin": 8.125,
+            "xMax": 8.75,
+            "yMin": 0.3125,
+            "yMax": 1.5625,
+            "zMin": 30.625,
+            "zMax": 31.25
+          }
+        },
+        {
+          "index": 15,
+          "name": "to_outside",
+          "type": 0,
+          "box": {
+            "xMin": 8.75,
+            "xMax": 10,
+            "yMin": 0.3125,
+            "yMax": 2.1875,
+            "zMin": 39.375,
+            "zMax": 40
+          },
+          "target": 0
+        },
+        {
+          "index": 16,
+          "name": "barrel1",
+          "type": 4,
+          "box": {
+            "xMin": 19.375,
+            "xMax": 21.875,
+            "yMin": 1.875,
+            "yMax": 3.125,
+            "zMin": 25,
+            "zMax": 26.875
+          }
+        },
+        {
+          "index": 17,
+          "name": "gate_opener",
+          "type": 2,
+          "box": {
+            "xMin": 29.375,
+            "xMax": 30.625,
+            "yMin": 1.875,
+            "yMax": 3.125,
+            "zMin": 30.625,
+            "zMax": 31.875
+          }
+        },
+        {
+          "index": 18,
+          "name": "raph_room_entrance",
+          "type": 2,
+          "box": {
+            "xMin": 13.9453125,
+            "xMax": 15.15625,
+            "yMin": 1.7578125,
+            "yMax": 4.04296875,
+            "zMin": 1.25,
+            "zMax": 8.125
+          }
+        },
+        {
+          "index": 19,
+          "name": "raph_room",
+          "type": 2,
+          "box": {
+            "xMin": 5.625,
+            "xMax": 13.75,
+            "yMin": 0.625,
+            "yMax": 1.5625,
+            "zMin": 0.625,
+            "zMax": 8.75
+          }
+        },
+        {
+          "index": 20,
+          "name": "swirling_spikes7",
+          "type": 8,
+          "box": {
+            "xMin": 12.5,
+            "xMax": 13.125,
+            "yMin": 0.625,
+            "yMax": 1.875,
+            "zMin": 0.625,
+            "zMax": 1.875
+          }
+        },
+        {
+          "index": 21,
+          "name": "swirling_spikes8",
+          "type": 8,
+          "box": {
+            "xMin": 8.125,
+            "xMax": 8.75,
+            "yMin": 0.625,
+            "yMax": 1.5625,
+            "zMin": 0.625,
+            "zMax": 1.25
+          }
+        },
+        {
+          "index": 22,
+          "name": "spike_trap",
+          "type": 8,
+          "box": {
+            "xMin": 27.5,
+            "xMax": 32.5,
+            "yMin": 0.625,
+            "yMax": 0.9375,
+            "zMin": 39.375,
+            "zMax": 40
+          }
+        },
+        {
+          "index": 23,
+          "name": "swirling_spikes9",
+          "type": 8,
+          "box": {
+            "xMin": 23.75,
+            "xMax": 25,
+            "yMin": 0.3125,
+            "yMax": 1.5625,
+            "zMin": 33.125,
+            "zMax": 33.75
+          }
+        },
+        {
+          "index": 24,
+          "name": "swirling_spikes10",
+          "type": 8,
+          "box": {
+            "xMin": 26.25,
+            "xMax": 26.875,
+            "yMin": 0.3125,
+            "yMax": 1.5625,
+            "zMin": 35.625,
+            "zMax": 36.875
+          }
+        },
+        {
+          "index": 25,
+          "name": "fork_left",
+          "type": 2,
+          "box": {
+            "xMin": 6.875,
+            "xMax": 13.125,
+            "yMin": 0.3125,
+            "yMax": 2.1875,
+            "zMin": 33.125,
+            "zMax": 34.375
+          }
+        },
+        {
+          "index": 26,
+          "name": "sendell_sign",
+          "type": 5,
+          "box": {
+            "xMin": 26.875,
+            "xMax": 27.5,
+            "yMin": 2.1875,
+            "yMax": 4.0625,
+            "zMin": 4.375,
+            "zMax": 5.625
+          }
+        },
+        {
+          "index": 27,
+          "name": "fork_to_raph_gate",
+          "type": 2,
+          "box": {
+            "xMin": 8.75,
+            "xMax": 15,
+            "yMin": 0.625,
+            "yMax": 2.8125,
+            "zMin": 15.625,
+            "zMax": 20
+          }
+        },
+        {
+          "index": 28,
+          "name": "raph_gate_stairs",
+          "type": 2,
+          "box": {
+            "xMin": 8.75,
+            "xMax": 12.5,
+            "yMin": 0.625,
+            "yMax": 2.8125,
+            "zMin": 11.875,
+            "zMax": 15.625
+          }
+        },
+        {
+          "index": 29,
+          "name": null,
+          "type": 2,
+          "box": {
+            "xMin": 22.9296875,
+            "xMax": 23.3984375,
+            "yMin": 0.3125,
+            "yMax": 0.703125,
+            "zMin": 34.55078125,
+            "zMax": 35.01953125
+          }
+        },
+        {
+          "index": 30,
+          "name": "candle",
+          "type": 8,
+          "box": {
+            "xMin": 22.5,
+            "xMax": 23.125,
+            "yMin": 3.75,
+            "yMax": 4.375,
+            "zMin": 25,
+            "zMax": 25.625
+          }
+        },
+        {
+          "index": 31,
+          "name": "barrel2",
+          "type": 4,
+          "box": {
+            "xMin": 22.5,
+            "xMax": 23.75,
+            "yMin": 1.875,
+            "yMax": 3.125,
+            "zMin": 30.625,
+            "zMax": 32.5
+          }
+        },
+        {
+          "index": 32,
+          "name": "barrel3",
+          "type": 4,
+          "box": {
+            "xMin": 20.625,
+            "xMax": 22.5,
+            "yMin": 1.875,
+            "yMax": 3.125,
+            "zMin": 31.875,
+            "zMax": 33.125
+          }
+        },
+        {
+          "index": 33,
+          "name": "tralu_elevated_entrance",
+          "type": 2,
+          "box": {
+            "xMin": 27.5,
+            "xMax": 29.375,
+            "yMin": 4.0625,
+            "yMax": 5.625,
+            "zMin": 3.75,
+            "zMax": 6.25
+          }
+        },
+        {
+          "index": 34,
+          "name": "tralu_lower_entrance",
+          "type": 2,
+          "box": {
+            "xMin": 25,
+            "xMax": 27.5,
+            "yMin": 2.1875,
+            "yMax": 4.0625,
+            "zMin": 3.125,
+            "zMax": 6.875
+          }
+        },
+        {
+          "index": 35,
+          "name": "cam_tralu_elevated_entrance",
+          "type": 1,
+          "box": {
+            "xMin": 27.5,
+            "xMax": 29.375,
+            "yMin": 4.0625,
+            "yMax": 5.3125,
+            "zMin": 4.375,
+            "zMax": 5.625
+          }
+        },
+        {
+          "index": 36,
+          "name": "cam_raph_room",
+          "type": 1,
+          "box": {
+            "xMin": 5.625,
+            "xMax": 13.75,
+            "yMin": 0.625,
+            "yMax": 3.125,
+            "zMin": 0,
+            "zMax": 8.75
+          }
+        },
+        {
+          "index": 37,
+          "name": "fork_right",
+          "type": 2,
+          "box": {
+            "xMin": 11.875,
+            "xMax": 13.125,
+            "yMin": 0.3125,
+            "yMax": 2.1875,
+            "zMin": 34.375,
+            "zMax": 36.875
+          }
+        }
+      ],
+      "points": [
+        {
+          "sceneIndex": 2,
+          "index": 0,
+          "pos": [
+            25.8984375,
+            2.1875,
+            5.1171875
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 1,
+          "pos": [
+            8.14453125,
+            0.625,
+            5.99609375
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 2,
+          "pos": [
+            11.81640625,
+            0.625,
+            6.03515625
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 3,
+          "pos": [
+            7.0703125,
+            0.625,
+            2.6953125
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 4,
+          "pos": [
+            9.296875,
+            0.625,
+            0.625
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 5,
+          "pos": [
+            3.49609375,
+            0.3125,
+            21.328125
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 6,
+          "pos": [
+            4.0625,
+            0.3125,
+            30.3125
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 7,
+          "pos": [
+            11.4453125,
+            0.3125,
+            34.39453125
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 8,
+          "pos": [
+            11.42578125,
+            0.625,
+            8.61328125
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 9,
+          "pos": [
+            12.16796875,
+            0.625,
+            3.53515625
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 10,
+          "pos": [
+            10.52734375,
+            0.625,
+            3.828125
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 11,
+          "pos": [
+            22.8125,
+            3.75,
+            25.3125
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 12,
+          "pos": [
+            7.55859375,
+            0.3125,
+            33.046875
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 13,
+          "pos": [
+            9.4140625,
+            0.3125,
+            39.6484375
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 14,
+          "pos": [
+            12.36328125,
+            0.3125,
+            34.3359375
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 15,
+          "pos": [
+            11.97265625,
+            0.3125,
+            35.9375
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 16,
+          "pos": [
+            11.5625,
+            3.4375,
+            9.0625
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 17,
+          "pos": [
+            14.4140625,
+            1.875,
+            27.1875
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 18,
+          "pos": [
+            12.59765625,
+            1.875,
+            28.06640625
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 19,
+          "pos": [
+            13.4375,
+            1.875,
+            30.3515625
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 20,
+          "pos": [
+            12.36328125,
+            1.875,
+            22.48046875
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 21,
+          "pos": [
+            12.16796875,
+            1.875,
+            24.90234375
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 22,
+          "pos": [
+            9.6875,
+            0.3125,
+            38.125
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 23,
+          "pos": [
+            15.3125,
+            3.546142578125,
+            4.31640625
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 24,
+          "pos": [
+            25.9375,
+            3.546142578125,
+            3.125
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 25,
+          "pos": [
+            26.484375,
+            3.546142578125,
+            10.95703125
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 26,
+          "pos": [
+            20.60546875,
+            3.546142578125,
+            9.27734375
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 27,
+          "pos": [
+            18.3984375,
+            3.546142578125,
+            2.3828125
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 28,
+          "pos": [
+            13.4375,
+            1.875,
+            27.1875
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 29,
+          "pos": [
+            14.0625,
+            1.875,
+            20.9375
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 30,
+          "pos": [
+            25.3125,
+            0.3125,
+            37.8125
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 31,
+          "pos": [
+            25.13671875,
+            0.3125,
+            35.29296875
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 32,
+          "pos": [
+            22.24609375,
+            0.3125,
+            34.375
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 33,
+          "pos": [
+            18.4375,
+            0.3125,
+            34.6875
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 34,
+          "pos": [
+            15.56640625,
+            0.3125,
+            34.0625
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 35,
+          "pos": [
+            22.6953125,
+            0.3125,
+            37.1875
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 36,
+          "pos": [
+            11.42578125,
+            1.875,
+            19.21875
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 37,
+          "pos": [
+            7.8125,
+            1.875,
+            20.9375
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 38,
+          "pos": [
+            9.43359375,
+            0.3125,
+            35.5078125
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 39,
+          "pos": [
+            26.25,
+            1.875,
+            30.3125
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 40,
+          "pos": [
+            10.9375,
+            0.625,
+            7.8125
+          ]
+        },
+        {
+          "sceneIndex": 2,
+          "index": 41,
+          "pos": [
+            11.25,
+            0.625,
+            7.3046875
+          ]
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "sceneryIndex": 19,
+      "libraryIndex": 1,
+      "isOutside": false,
+      "actors": [
+        {
+          "index": 0,
+          "name": null,
+          "entity": 0,
+          "body": 0,
+          "pos": [
+            16.5625,
+            2.8125,
+            29.0625
+          ]
+        },
+        {
+          "index": 1,
+          "name": null,
+          "entity": 14,
+          "body": 0,
+          "pos": [
+            40.625,
+            0,
+            0
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 2,
+          "name": "SkeletonBird",
+          "entity": 64,
+          "body": 0,
+          "pos": [
+            6.6015625,
+            6.904296875,
+            35.6640625
+          ],
+          "hitStrength": 0,
+          "life": 2
+        },
+        {
+          "index": 3,
+          "name": "Tralu1",
+          "entity": 65,
+          "body": 98,
+          "pos": [
+            31.25,
+            2.8125,
+            31.25
+          ],
+          "hitStrength": 0,
+          "life": 45
+        },
+        {
+          "index": 4,
+          "name": "Gate1",
+          "entity": -1,
+          "body": 0,
+          "pos": [
+            12.8125,
+            4.0625,
+            35
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 5,
+          "name": "Gate2",
+          "entity": -1,
+          "body": 0,
+          "pos": [
+            6.6015625,
+            4.0625,
+            35
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 6,
+          "name": "Tralu2",
+          "entity": 65,
+          "body": 98,
+          "pos": [
+            11.7578125,
+            2.8125,
+            26.73828125
+          ],
+          "hitStrength": 0,
+          "life": 45
+        }
+      ],
+      "zones": [
+        {
+          "index": 0,
+          "name": "to_tralu_room",
+          "type": 0,
+          "box": {
+            "xMin": 4.53125,
+            "xMax": 5.15625,
+            "yMin": 4.0625,
+            "yMax": 5.625,
+            "zMin": 35,
+            "zMax": 36.25
+          },
+          "target": 0
+        },
+        {
+          "index": 1,
+          "name": "swirling_spikes1",
+          "type": 8,
+          "box": {
+            "xMin": 20,
+            "xMax": 21.25,
+            "yMin": 2.8125,
+            "yMax": 4.0625,
+            "zMin": 35.625,
+            "zMax": 37.5
+          }
+        },
+        {
+          "index": 2,
+          "name": "swirling_spikes2",
+          "type": 8,
+          "box": {
+            "xMin": 16.875,
+            "xMax": 18.125,
+            "yMin": 2.8125,
+            "yMax": 4.0625,
+            "zMin": 35,
+            "zMax": 37.5
+          }
+        },
+        {
+          "index": 3,
+          "name": "swirling_spikes4",
+          "type": 8,
+          "box": {
+            "xMin": 16.25,
+            "xMax": 16.875,
+            "yMin": 2.8125,
+            "yMax": 4.0625,
+            "zMin": 35,
+            "zMax": 36.875
+          }
+        },
+        {
+          "index": 4,
+          "name": "swirling_spikes5",
+          "type": 8,
+          "box": {
+            "xMin": 22.5,
+            "xMax": 25,
+            "yMin": 2.8125,
+            "yMax": 4.0625,
+            "zMin": 33.125,
+            "zMax": 33.75
+          }
+        },
+        {
+          "index": 5,
+          "name": "swirling_spikes6",
+          "type": 8,
+          "box": {
+            "xMin": 23.75,
+            "xMax": 24.375,
+            "yMin": 2.8125,
+            "yMax": 4.0625,
+            "zMin": 27.5,
+            "zMax": 28.125
+          }
+        },
+        {
+          "index": 6,
+          "name": "swirling_spikes7",
+          "type": 8,
+          "box": {
+            "xMin": 25,
+            "xMax": 25.625,
+            "yMin": 2.8125,
+            "yMax": 4.0625,
+            "zMin": 37.5,
+            "zMax": 38.125
+          }
+        },
+        {
+          "index": 7,
+          "name": "swirling_spikes8",
+          "type": 8,
+          "box": {
+            "xMin": 25,
+            "xMax": 25.625,
+            "yMin": 2.8125,
+            "yMax": 4.0625,
+            "zMin": 31.875,
+            "zMax": 32.5
+          }
+        },
+        {
+          "index": 8,
+          "name": "to_previous_cave_room",
+          "type": 0,
+          "box": {
+            "xMin": 33.75,
+            "xMax": 35.625,
+            "yMin": 4.0625,
+            "yMax": 5.9375,
+            "zMin": 39.375,
+            "zMax": 40
+          },
+          "target": 0
+        },
+        {
+          "index": 9,
+          "name": "spike_trap",
+          "type": 8,
+          "box": {
+            "xMin": 24.375,
+            "xMax": 25,
+            "yMin": 4.0625,
+            "yMax": 4.375,
+            "zMin": 29.375,
+            "zMax": 30
+          }
+        },
+        {
+          "index": 10,
+          "name": "swirling_spikes9",
+          "type": 8,
+          "box": {
+            "xMin": 29.375,
+            "xMax": 30,
+            "yMin": 2.8125,
+            "yMax": 4.0625,
+            "zMin": 36.875,
+            "zMax": 37.5
+          }
+        },
+        {
+          "index": 11,
+          "name": "barrel1",
+          "type": 4,
+          "box": {
+            "xMin": 33.125,
+            "xMax": 35,
+            "yMin": 4.0625,
+            "yMax": 5.3125,
+            "zMin": 33.125,
+            "zMax": 35.625
+          }
+        },
+        {
+          "index": 12,
+          "name": "barrel2",
+          "type": 4,
+          "box": {
+            "xMin": 34.375,
+            "xMax": 36.25,
+            "yMin": 4.0625,
+            "yMax": 5.3125,
+            "zMin": 25,
+            "zMax": 26.875
+          }
+        },
+        {
+          "index": 13,
+          "name": "sendell_sign",
+          "type": 5,
+          "box": {
+            "xMin": 35.625,
+            "xMax": 36.25,
+            "yMin": 4.0625,
+            "yMax": 5.9375,
+            "zMin": 28.125,
+            "zMax": 29.375
+          }
+        },
+        {
+          "index": 14,
+          "name": "stone_bridge",
+          "type": 2,
+          "box": {
+            "xMin": 10.625,
+            "xMax": 12.5,
+            "yMin": 4.0625,
+            "yMax": 5.3125,
+            "zMin": 35,
+            "zMax": 36.25
+          }
+        },
+        {
+          "index": 15,
+          "name": "minitralu1_room",
+          "type": 2,
+          "box": {
+            "xMin": 25,
+            "xMax": 33.125,
+            "yMin": 2.8125,
+            "yMax": 5,
+            "zMin": 30,
+            "zMax": 39.375
+          }
+        },
+        {
+          "index": 16,
+          "name": "room_exit",
+          "type": 2,
+          "box": {
+            "xMin": 5.1953125,
+            "xMax": 6.4453125,
+            "yMin": 4.0625,
+            "yMax": 5.3125,
+            "zMin": 35,
+            "zMax": 36.25
+          }
+        },
+        {
+          "index": 17,
+          "name": "falling_gap",
+          "type": 2,
+          "box": {
+            "xMin": 26.25,
+            "xMax": 31.25,
+            "yMin": 2.1875,
+            "yMax": 3.75,
+            "zMin": 25,
+            "zMax": 30
+          }
+        },
+        {
+          "index": 18,
+          "name": "minitralu2_corridor",
+          "type": 2,
+          "box": {
+            "xMin": 6.875,
+            "xMax": 18.75,
+            "yMin": 2.8125,
+            "yMax": 4.0625,
+            "zMin": 25,
+            "zMax": 28.75
+          }
+        },
+        {
+          "index": 19,
+          "name": "minitralu2_room",
+          "type": 2,
+          "box": {
+            "xMin": 13.125,
+            "xMax": 24.375,
+            "yMin": 2.8125,
+            "yMax": 4.0625,
+            "zMin": 27.5,
+            "zMax": 35.625
+          }
+        },
+        {
+          "index": 20,
+          "name": "swirling_spikes10",
+          "type": 8,
+          "box": {
+            "xMin": 14.375,
+            "xMax": 15,
+            "yMin": 2.8125,
+            "yMax": 4.0625,
+            "zMin": 36.875,
+            "zMax": 37.5
+          }
+        },
+        {
+          "index": 21,
+          "name": "swirling_spikes11",
+          "type": 8,
+          "box": {
+            "xMin": 19.375,
+            "xMax": 20,
+            "yMin": 2.8125,
+            "yMax": 4.0625,
+            "zMin": 31.25,
+            "zMax": 31.875
+          }
+        },
+        {
+          "index": 22,
+          "name": "swirling_spikes12",
+          "type": 8,
+          "box": {
+            "xMin": 13.125,
+            "xMax": 15.625,
+            "yMin": 2.8125,
+            "yMax": 4.0625,
+            "zMin": 33.125,
+            "zMax": 34.375
+          }
+        },
+        {
+          "index": 23,
+          "name": "swirling_spikes13",
+          "type": 8,
+          "box": {
+            "xMin": 16.25,
+            "xMax": 17.5,
+            "yMin": 2.8125,
+            "yMax": 4.0625,
+            "zMin": 33.75,
+            "zMax": 34.375
+          }
+        },
+        {
+          "index": 24,
+          "name": "swirling_spikes14",
+          "type": 8,
+          "box": {
+            "xMin": 15.625,
+            "xMax": 16.25,
+            "yMin": 2.8125,
+            "yMax": 4.0625,
+            "zMin": 33.125,
+            "zMax": 34.375
+          }
+        },
+        {
+          "index": 25,
+          "name": "swirling_spikes15",
+          "type": 8,
+          "box": {
+            "xMin": 9.375,
+            "xMax": 11.875,
+            "yMin": 2.8125,
+            "yMax": 4.0625,
+            "zMin": 25,
+            "zMax": 25.625
+          }
+        },
+        {
+          "index": 26,
+          "name": "swirling_spikes16",
+          "type": 8,
+          "box": {
+            "xMin": 10,
+            "xMax": 10.625,
+            "yMin": 2.8125,
+            "yMax": 4.0625,
+            "zMin": 25.625,
+            "zMax": 26.25
+          }
+        }
+      ],
+      "points": [
+        {
+          "sceneIndex": 19,
+          "index": 0,
+          "pos": [
+            12.55859375,
+            7.1875,
+            35.6640625
+          ]
+        },
+        {
+          "sceneIndex": 19,
+          "index": 1,
+          "pos": [
+            6.6015625,
+            6.904296875,
+            35.6640625
+          ]
+        },
+        {
+          "sceneIndex": 19,
+          "index": 2,
+          "pos": [
+            27.3828125,
+            2.8125,
+            29.27734375
+          ]
+        },
+        {
+          "sceneIndex": 19,
+          "index": 3,
+          "pos": [
+            27.0703125,
+            2.8125,
+            38.41796875
+          ]
+        },
+        {
+          "sceneIndex": 19,
+          "index": 4,
+          "pos": [
+            31.640625,
+            2.8125,
+            38.3203125
+          ]
+        },
+        {
+          "sceneIndex": 19,
+          "index": 5,
+          "pos": [
+            32.1875,
+            2.8125,
+            31.5625
+          ]
+        },
+        {
+          "sceneIndex": 19,
+          "index": 6,
+          "pos": [
+            11.7578125,
+            2.8125,
+            26.73828125
+          ]
+        },
+        {
+          "sceneIndex": 19,
+          "index": 7,
+          "pos": [
+            17.8515625,
+            2.8125,
+            28.0859375
+          ]
+        },
+        {
+          "sceneIndex": 19,
+          "index": 8,
+          "pos": [
+            16.484375,
+            2.8125,
+            31.796875
+          ]
+        },
+        {
+          "sceneIndex": 19,
+          "index": 9,
+          "pos": [
+            15.3125,
+            2.8125,
+            25.703125
+          ]
+        },
+        {
+          "sceneIndex": 19,
+          "index": 10,
+          "pos": [
+            29.1015625,
+            2.8125,
+            33.30078125
+          ]
+        },
+        {
+          "sceneIndex": 19,
+          "index": 11,
+          "pos": [
+            21.5625,
+            2.8125,
+            33.7109375
+          ]
+        },
+        {
+          "sceneIndex": 19,
+          "index": 12,
+          "pos": [
+            23.14453125,
+            2.8125,
+            29.6484375
+          ]
+        },
+        {
+          "sceneIndex": 19,
+          "index": 13,
+          "pos": [
+            16.2890625,
+            2.8125,
+            27.83203125
+          ]
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "sceneryIndex": 20,
+      "libraryIndex": 1,
+      "isOutside": false,
+      "actors": [
+        {
+          "index": 0,
+          "name": null,
+          "entity": 0,
+          "body": 0,
+          "pos": [
+            33.09814453125,
+            5,
+            29.52392578125
+          ]
+        },
+        {
+          "index": 1,
+          "name": null,
+          "entity": 14,
+          "body": 0,
+          "pos": [
+            40.625,
+            0,
+            0
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 2,
+          "name": "Gate",
+          "entity": -1,
+          "body": 0,
+          "pos": [
+            29.0625,
+            5,
+            28.76953125
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 3,
+          "name": "Switch",
+          "entity": -1,
+          "body": 0,
+          "pos": [
+            34.0625,
+            3.4375,
+            32.1875
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 4,
+          "name": "Crow",
+          "entity": 64,
+          "body": 0,
+          "pos": [
+            29.00390625,
+            7.1875,
+            30.3125
+          ],
+          "hitStrength": 0,
+          "life": 12
+        },
+        {
+          "index": 5,
+          "name": "Snake",
+          "entity": 21,
+          "body": 0,
+          "pos": [
+            33.75,
+            1.875,
+            33.125
+          ],
+          "hitStrength": 0,
+          "life": 12
+        },
+        {
+          "index": 6,
+          "name": "Trap1",
+          "entity": 16,
+          "body": 21,
+          "pos": [
+            21.54296875,
+            3.3203125,
+            32.5
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 7,
+          "name": "Trap2",
+          "entity": 16,
+          "body": 21,
+          "pos": [
+            29.0625,
+            3.3203125,
+            33.75
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 8,
+          "name": "Trap3",
+          "entity": 16,
+          "body": 21,
+          "pos": [
+            18.8671875,
+            3.3203125,
+            32.5
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 9,
+          "name": "Bat1",
+          "entity": 23,
+          "body": 0,
+          "pos": [
+            10,
+            2.59765625,
+            33.125
+          ],
+          "hitStrength": 0,
+          "life": 2
+        },
+        {
+          "index": 10,
+          "name": "Bat2",
+          "entity": 23,
+          "body": 0,
+          "pos": [
+            21.25,
+            2.578125,
+            35.625
+          ],
+          "hitStrength": 0,
+          "life": 2
+        },
+        {
+          "index": 11,
+          "name": "Bat3",
+          "entity": 23,
+          "body": 0,
+          "pos": [
+            30.625,
+            2.7734375,
+            35
+          ],
+          "hitStrength": 0,
+          "life": 2
+        },
+        {
+          "index": 12,
+          "name": "Bat4",
+          "entity": 23,
+          "body": 0,
+          "pos": [
+            25.625,
+            5.80078125,
+            29.375
+          ],
+          "hitStrength": 0,
+          "life": 2
+        },
+        {
+          "index": 13,
+          "name": null,
+          "entity": 16,
+          "body": 255,
+          "pos": [
+            29.375,
+            7.1875,
+            28.125
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 14,
+          "name": "Joe",
+          "entity": 66,
+          "body": 255,
+          "pos": [
+            37.8125,
+            5,
+            28.4375
+          ],
+          "hitStrength": 0,
+          "life": 255
+        }
+      ],
+      "zones": [
+        {
+          "index": 0,
+          "name": "to_cave_first_area",
+          "type": 0,
+          "box": {
+            "xMin": 0.625,
+            "xMax": 1.25,
+            "yMin": 1.875,
+            "yMax": 3.75,
+            "zMin": 35,
+            "zMax": 36.25
+          },
+          "target": 0
+        },
+        {
+          "index": 1,
+          "name": "to_cave_last_area",
+          "type": 0,
+          "box": {
+            "xMin": 36.875,
+            "xMax": 38.75,
+            "yMin": 5,
+            "yMax": 6.875,
+            "zMin": 28.125,
+            "zMax": 28.75
+          },
+          "target": 0
+        },
+        {
+          "index": 2,
+          "name": "swirling_spikes1",
+          "type": 8,
+          "box": {
+            "xMin": 8.75,
+            "xMax": 9.375,
+            "yMin": 1.875,
+            "yMax": 3.125,
+            "zMin": 30,
+            "zMax": 31.25
+          }
+        },
+        {
+          "index": 3,
+          "name": "swirling_spikes2",
+          "type": 8,
+          "box": {
+            "xMin": 10,
+            "xMax": 10.625,
+            "yMin": 3.75,
+            "yMax": 4.6875,
+            "zMin": 30.625,
+            "zMax": 31.25
+          }
+        },
+        {
+          "index": 4,
+          "name": "swirling_spikes3",
+          "type": 8,
+          "box": {
+            "xMin": 14.375,
+            "xMax": 15,
+            "yMin": 3.75,
+            "yMax": 4.6875,
+            "zMin": 30.625,
+            "zMax": 31.25
+          }
+        },
+        {
+          "index": 5,
+          "name": "swirling_spikes4",
+          "type": 8,
+          "box": {
+            "xMin": 17.5,
+            "xMax": 18.125,
+            "yMin": 1.875,
+            "yMax": 3.125,
+            "zMin": 31.25,
+            "zMax": 31.875
+          }
+        },
+        {
+          "index": 6,
+          "name": "swirling_spikes5",
+          "type": 8,
+          "box": {
+            "xMin": 18.75,
+            "xMax": 20.625,
+            "yMin": 1.5625,
+            "yMax": 1.875,
+            "zMin": 33.125,
+            "zMax": 35
+          }
+        },
+        {
+          "index": 7,
+          "name": "spike_trap1",
+          "type": 8,
+          "box": {
+            "xMin": 13.75,
+            "xMax": 16.25,
+            "yMin": 0.9375,
+            "yMax": 1.25,
+            "zMin": 39.375,
+            "zMax": 40
+          }
+        },
+        {
+          "index": 8,
+          "name": "swirling_spikes6",
+          "type": 8,
+          "box": {
+            "xMin": 21.875,
+            "xMax": 22.5,
+            "yMin": 3.75,
+            "yMax": 4.6875,
+            "zMin": 31.25,
+            "zMax": 31.875
+          }
+        },
+        {
+          "index": 9,
+          "name": "spike_trap2",
+          "type": 8,
+          "box": {
+            "xMin": 23.125,
+            "xMax": 25.625,
+            "yMin": 0.9375,
+            "yMax": 1.25,
+            "zMin": 39.375,
+            "zMax": 40
+          }
+        },
+        {
+          "index": 10,
+          "name": "barrel1",
+          "type": 4,
+          "box": {
+            "xMin": 4.375,
+            "xMax": 6.25,
+            "yMin": 1.875,
+            "yMax": 3.125,
+            "zMin": 27.5,
+            "zMax": 29.375
+          }
+        },
+        {
+          "index": 11,
+          "name": "barrel2",
+          "type": 4,
+          "box": {
+            "xMin": 1.25,
+            "xMax": 3.125,
+            "yMin": 1.875,
+            "yMax": 3.125,
+            "zMin": 27.5,
+            "zMax": 29.375
+          }
+        },
+        {
+          "index": 12,
+          "name": "barrel3",
+          "type": 4,
+          "box": {
+            "xMin": 26.875,
+            "xMax": 29.375,
+            "yMin": 1.875,
+            "yMax": 3.125,
+            "zMin": 37.5,
+            "zMax": 39.375
+          }
+        },
+        {
+          "index": 13,
+          "name": "barrel4",
+          "type": 4,
+          "box": {
+            "xMin": 34.375,
+            "xMax": 36.25,
+            "yMin": 5,
+            "yMax": 6.25,
+            "zMin": 30,
+            "zMax": 31.875
+          }
+        },
+        {
+          "index": 14,
+          "name": "cam_elevated_lever",
+          "type": 1,
+          "box": {
+            "xMin": 29.375,
+            "xMax": 35.625,
+            "yMin": 1.875,
+            "yMax": 4.0625,
+            "zMin": 33.125,
+            "zMax": 35
+          }
+        },
+        {
+          "index": 15,
+          "name": "swirling_spikes7",
+          "type": 8,
+          "box": {
+            "xMin": 28.125,
+            "xMax": 28.75,
+            "yMin": 3.75,
+            "yMax": 5.3125,
+            "zMin": 31.25,
+            "zMax": 31.875
+          }
+        },
+        {
+          "index": 16,
+          "name": "swirling_spikes8",
+          "type": 8,
+          "box": {
+            "xMin": 18.125,
+            "xMax": 18.75,
+            "yMin": 3.75,
+            "yMax": 4.6875,
+            "zMin": 30.625,
+            "zMax": 31.25
+          }
+        },
+        {
+          "index": 17,
+          "name": "corridor_to_locked_gate",
+          "type": 2,
+          "box": {
+            "xMin": 25.546875,
+            "xMax": 28.75,
+            "yMin": 5,
+            "yMax": 6.5625,
+            "zMin": 28.75,
+            "zMax": 30.625
+          }
+        },
+        {
+          "index": 18,
+          "name": "sendell_sign",
+          "type": 5,
+          "box": {
+            "xMin": 38.75,
+            "xMax": 39.375,
+            "yMin": 5,
+            "yMax": 6.875,
+            "zMin": 29.375,
+            "zMax": 30.625
+          }
+        },
+        {
+          "index": 19,
+          "name": "trap_zone",
+          "type": 2,
+          "box": {
+            "xMin": 17.5,
+            "xMax": 23.125,
+            "yMin": 1.875,
+            "yMax": 3.75,
+            "zMin": 32.5,
+            "zMax": 40
+          }
+        },
+        {
+          "index": 20,
+          "name": "snake_zone",
+          "type": 2,
+          "box": {
+            "xMin": 29.66796875,
+            "xMax": 34.21875,
+            "yMin": 1.875,
+            "yMax": 3.75,
+            "zMin": 32.75390625,
+            "zMax": 39.375
+          }
+        },
+        {
+          "index": 21,
+          "name": "barrel5",
+          "type": 4,
+          "box": {
+            "xMin": 38.125,
+            "xMax": 40,
+            "yMin": 1.875,
+            "yMax": 3.125,
+            "zMin": 36.25,
+            "zMax": 37.5
+          }
+        },
+        {
+          "index": 22,
+          "name": "barrel6",
+          "type": 4,
+          "box": {
+            "xMin": 30,
+            "xMax": 31.25,
+            "yMin": 3.4375,
+            "yMax": 4.6875,
+            "zMin": 31.25,
+            "zMax": 32.5
+          }
+        },
+        {
+          "index": 23,
+          "name": "swirling_spikes9",
+          "type": 8,
+          "box": {
+            "xMin": 33.75,
+            "xMax": 34.375,
+            "yMin": 1.875,
+            "yMax": 3.4375,
+            "zMin": 34.375,
+            "zMax": 35
+          }
+        },
+        {
+          "index": 24,
+          "name": "swirling_spikes10",
+          "type": 8,
+          "box": {
+            "xMin": 36.25,
+            "xMax": 36.875,
+            "yMin": 1.875,
+            "yMax": 3.4375,
+            "zMin": 33.125,
+            "zMax": 34.375
+          }
+        },
+        {
+          "index": 25,
+          "name": "swirling_spikes11",
+          "type": 8,
+          "box": {
+            "xMin": 35.625,
+            "xMax": 36.25,
+            "yMin": 1.875,
+            "yMax": 3.4375,
+            "zMin": 34.375,
+            "zMax": 36.25
+          }
+        },
+        {
+          "index": 26,
+          "name": "swirling_spikes12",
+          "type": 8,
+          "box": {
+            "xMin": 35,
+            "xMax": 35.625,
+            "yMin": 1.875,
+            "yMax": 3.4375,
+            "zMin": 35,
+            "zMax": 35.625
+          }
+        },
+        {
+          "index": 27,
+          "name": "barrel7",
+          "type": 4,
+          "box": {
+            "xMin": 3.125,
+            "xMax": 4.375,
+            "yMin": 1.875,
+            "yMax": 3.125,
+            "zMin": 27.5,
+            "zMax": 29.375
+          }
+        },
+        {
+          "index": 28,
+          "name": "broken_ladder",
+          "type": 6,
+          "box": {
+            "xMin": 10,
+            "xMax": 11.25,
+            "yMin": 2.5,
+            "yMax": 5,
+            "zMin": 27.5,
+            "zMax": 28.75
+          }
+        },
+        {
+          "index": 29,
+          "name": "cam_joe_room",
+          "type": 1,
+          "box": {
+            "xMin": 29.375,
+            "xMax": 39.375,
+            "yMin": 5,
+            "yMax": 6.25,
+            "zMin": 28.75,
+            "zMax": 31.25
+          }
+        },
+        {
+          "index": 30,
+          "name": "next_area_entrance",
+          "type": 2,
+          "box": {
+            "xMin": 36.25,
+            "xMax": 39.375,
+            "yMin": 5,
+            "yMax": 6.875,
+            "zMin": 28.75,
+            "zMax": 29.375
+          }
+        },
+        {
+          "index": 31,
+          "name": "locked_gate",
+          "type": 2,
+          "box": {
+            "xMin": 29.375,
+            "xMax": 30,
+            "yMin": 5,
+            "yMax": 6.25,
+            "zMin": 28.75,
+            "zMax": 30.625
+          }
+        }
+      ],
+      "points": [
+        {
+          "sceneIndex": 20,
+          "index": 0,
+          "pos": [
+            28.917236328125,
+            6.976318359375,
+            30.067138671875
+          ]
+        },
+        {
+          "sceneIndex": 20,
+          "index": 1,
+          "pos": [
+            25.72265625,
+            7.086181640625,
+            28.6865234375
+          ]
+        },
+        {
+          "sceneIndex": 20,
+          "index": 2,
+          "pos": [
+            31.93359375,
+            1.875,
+            37.24609375
+          ]
+        },
+        {
+          "sceneIndex": 20,
+          "index": 3,
+          "pos": [
+            30.0390625,
+            1.875,
+            33.6328125
+          ]
+        },
+        {
+          "sceneIndex": 20,
+          "index": 4,
+          "pos": [
+            34.62890625,
+            1.875,
+            33.4375
+          ]
+        },
+        {
+          "sceneIndex": 20,
+          "index": 5,
+          "pos": [
+            34.6875,
+            1.875,
+            35.9375
+          ]
+        },
+        {
+          "sceneIndex": 20,
+          "index": 6,
+          "pos": [
+            7.03125,
+            1.875,
+            29.98046875
+          ]
+        },
+        {
+          "sceneIndex": 20,
+          "index": 7,
+          "pos": [
+            4.21875,
+            1.875,
+            29.6875
+          ]
+        },
+        {
+          "sceneIndex": 20,
+          "index": 8,
+          "pos": [
+            11.5625,
+            1.875,
+            32.51953125
+          ]
+        },
+        {
+          "sceneIndex": 20,
+          "index": 9,
+          "pos": [
+            6.5625,
+            1.875,
+            38.4375
+          ]
+        },
+        {
+          "sceneIndex": 20,
+          "index": 10,
+          "pos": [
+            5.9375,
+            1.875,
+            32.8125
+          ]
+        },
+        {
+          "sceneIndex": 20,
+          "index": 11,
+          "pos": [
+            11.5625,
+            1.875,
+            35.9375
+          ]
+        },
+        {
+          "sceneIndex": 20,
+          "index": 12,
+          "pos": [
+            17.8125,
+            1.875,
+            34.0625
+          ]
+        },
+        {
+          "sceneIndex": 20,
+          "index": 13,
+          "pos": [
+            22.1875,
+            1.875,
+            37.1875
+          ]
+        },
+        {
+          "sceneIndex": 20,
+          "index": 14,
+          "pos": [
+            17.8125,
+            1.875,
+            37.1875
+          ]
+        },
+        {
+          "sceneIndex": 20,
+          "index": 15,
+          "pos": [
+            12.8125,
+            1.875,
+            37.8125
+          ]
+        },
+        {
+          "sceneIndex": 20,
+          "index": 16,
+          "pos": [
+            13.4375,
+            1.875,
+            32.8125
+          ]
+        },
+        {
+          "sceneIndex": 20,
+          "index": 17,
+          "pos": [
+            27.1875,
+            1.875,
+            37.1875
+          ]
+        },
+        {
+          "sceneIndex": 20,
+          "index": 18,
+          "pos": [
+            26.640625,
+            1.875,
+            32.1875
+          ]
+        },
+        {
+          "sceneIndex": 20,
+          "index": 19,
+          "pos": [
+            22.8125,
+            1.875,
+            33.4375
+          ]
+        },
+        {
+          "sceneIndex": 20,
+          "index": 20,
+          "pos": [
+            15.9375,
+            5,
+            29.0625
+          ]
+        },
+        {
+          "sceneIndex": 20,
+          "index": 21,
+          "pos": [
+            21.5625,
+            5,
+            29.84375
+          ]
+        },
+        {
+          "sceneIndex": 20,
+          "index": 22,
+          "pos": [
+            27.1875,
+            5,
+            29.90234375
+          ]
+        },
+        {
+          "sceneIndex": 20,
+          "index": 23,
+          "pos": [
+            20.3125,
+            5,
+            31.5625
+          ]
+        },
+        {
+          "sceneIndex": 20,
+          "index": 24,
+          "pos": [
+            37.8125,
+            5,
+            28.4375
+          ]
+        },
+        {
+          "sceneIndex": 20,
+          "index": 25,
+          "pos": [
+            37.8125,
+            5,
+            29.6484375
+          ]
+        },
+        {
+          "sceneIndex": 20,
+          "index": 26,
+          "pos": [
+            31.6796875,
+            5,
+            29.6484375
+          ]
+        },
+        {
+          "sceneIndex": 20,
+          "index": 27,
+          "pos": [
+            32.34375,
+            3.4375,
+            31.69921875
+          ]
+        },
+        {
+          "sceneIndex": 20,
+          "index": 28,
+          "pos": [
+            35.01953125,
+            6.25,
+            31.23046875
+          ]
+        },
+        {
+          "sceneIndex": 20,
+          "index": 29,
+          "pos": [
+            34.6875,
+            7.1875,
+            28.4375
+          ]
+        },
+        {
+          "sceneIndex": 20,
+          "index": 30,
+          "pos": [
+            35.01953125,
+            6.943359375,
+            31.23046875
+          ]
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "sceneryIndex": 21,
+      "libraryIndex": 1,
+      "isOutside": false,
+      "actors": [
+        {
+          "index": 0,
+          "name": null,
+          "entity": 0,
+          "body": 0,
+          "pos": [
+            36.1328125,
+            1.25,
+            4.693603515625
+          ]
+        },
+        {
+          "index": 1,
+          "name": null,
+          "entity": 14,
+          "body": 0,
+          "pos": [
+            40.625,
+            0,
+            0
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 2,
+          "name": "WeatherWizard",
+          "entity": 67,
+          "body": 0,
+          "pos": [
+            38.2421875,
+            1.25,
+            4.375
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 3,
+          "name": "Gate",
+          "entity": -1,
+          "body": 0,
+          "pos": [
+            35,
+            1.25,
+            0.9375
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 4,
+          "name": "TabataIllusion",
+          "entity": 68,
+          "body": 0,
+          "pos": [
+            36.03515625,
+            3.125,
+            5.95703125
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 5,
+          "name": "TabataPointer",
+          "entity": 16,
+          "body": 0,
+          "pos": [
+            36.03515625,
+            2.91015625,
+            5.95703125
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 6,
+          "name": "Pot",
+          "entity": 16,
+          "body": 0,
+          "pos": [
+            39.464111328125,
+            1.875,
+            1.768798828125
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 7,
+          "name": "Switch",
+          "entity": -1,
+          "body": 0,
+          "pos": [
+            32.8125,
+            1.25,
+            1.69921875
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 8,
+          "name": "Pointer1",
+          "entity": 16,
+          "body": 0,
+          "pos": [
+            36.38671875,
+            2.5,
+            6.8359375
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 9,
+          "name": "Note",
+          "entity": -1,
+          "body": 0,
+          "pos": [
+            36.6796875,
+            2.1875,
+            8.125
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 10,
+          "name": "Pointer2",
+          "entity": 16,
+          "body": 0,
+          "pos": [
+            40.625,
+            4.0625,
+            2.5
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 11,
+          "name": "Pointer3",
+          "entity": 16,
+          "body": 30,
+          "pos": [
+            38.135986328125,
+            1.8310546875,
+            3.096923828125
+          ],
+          "hitStrength": 0,
+          "life": 255
+        }
+      ],
+      "zones": [
+        {
+          "index": 0,
+          "name": "table",
+          "type": 2,
+          "box": {
+            "xMin": 34.375,
+            "xMax": 38.125,
+            "yMin": 1.25,
+            "yMax": 2.8125,
+            "zMin": 4.375,
+            "zMax": 9.375
+          }
+        },
+        {
+          "index": 1,
+          "name": "gap_to_sewers",
+          "type": 2,
+          "box": {
+            "xMin": 33.75,
+            "xMax": 35,
+            "yMin": 1.25,
+            "yMax": 2.8125,
+            "zMin": 0.625,
+            "zMax": 1.875
+          }
+        },
+        {
+          "index": 2,
+          "name": "to_sewers",
+          "type": 0,
+          "box": {
+            "xMin": 33.75,
+            "xMax": 35,
+            "yMin": 1.25,
+            "yMax": 2.5,
+            "zMin": 0,
+            "zMax": 0.625
+          },
+          "target": 0
+        },
+        {
+          "index": 3,
+          "name": "magical_tabata",
+          "type": 2,
+          "box": {
+            "xMin": 35.625,
+            "xMax": 36.875,
+            "yMin": 1.25,
+            "yMax": 2.8125,
+            "zMin": 4.375,
+            "zMax": 5
+          }
+        },
+        {
+          "index": 4,
+          "name": "cam_entrance",
+          "type": 1,
+          "box": {
+            "xMin": 25,
+            "xMax": 32.5,
+            "yMin": 1.25,
+            "yMax": 3.125,
+            "zMin": 6.875,
+            "zMax": 9.375
+          }
+        },
+        {
+          "index": 5,
+          "name": "pot",
+          "type": 2,
+          "box": {
+            "xMin": 37.5,
+            "xMax": 40,
+            "yMin": 1.25,
+            "yMax": 2.8125,
+            "zMin": 1.25,
+            "zMax": 3.75
+          }
+        },
+        {
+          "index": 6,
+          "name": "entrance_hall",
+          "type": 2,
+          "box": {
+            "xMin": 25,
+            "xMax": 28.75,
+            "yMin": 1.25,
+            "yMax": 3.125,
+            "zMin": 6.875,
+            "zMax": 9.375
+          }
+        },
+        {
+          "index": 7,
+          "name": null,
+          "type": 2,
+          "box": {
+            "xMin": 33.75,
+            "xMax": 35,
+            "yMin": 4.0625,
+            "yMax": 5.9375,
+            "zMin": 0.625,
+            "zMax": 1.25
+          }
+        },
+        {
+          "index": 8,
+          "name": "to_outside",
+          "type": 0,
+          "box": {
+            "xMin": 24.375,
+            "xMax": 25,
+            "yMin": 1.875,
+            "yMax": 3.75,
+            "zMin": 6.875,
+            "zMax": 9.375
+          },
+          "target": 0
+        },
+        {
+          "index": 9,
+          "name": "cam_room",
+          "type": 1,
+          "box": {
+            "xMin": 33.125,
+            "xMax": 40,
+            "yMin": 1.25,
+            "yMax": 4.375,
+            "zMin": 0,
+            "zMax": 10.625
+          }
+        },
+        {
+          "index": 10,
+          "name": "bersimon_diploma",
+          "type": 5,
+          "box": {
+            "xMin": 39.375,
+            "xMax": 40,
+            "yMin": 1.25,
+            "yMax": 3.125,
+            "zMin": 3.75,
+            "zMax": 5
+          }
+        },
+        {
+          "index": 11,
+          "name": "gate_opener",
+          "type": 2,
+          "box": {
+            "xMin": 32.5,
+            "xMax": 33.75,
+            "yMin": 1.25,
+            "yMax": 2.5,
+            "zMin": 1.25,
+            "zMax": 2.5
+          }
+        }
+      ],
+      "points": [
+        {
+          "sceneIndex": 21,
+          "index": 0,
+          "pos": [
+            39.23828125,
+            1.25,
+            7.8515625
+          ]
+        },
+        {
+          "sceneIndex": 21,
+          "index": 1,
+          "pos": [
+            37.48046875,
+            1.25,
+            5.625
+          ]
+        },
+        {
+          "sceneIndex": 21,
+          "index": 2,
+          "pos": [
+            38.828125,
+            1.25,
+            2.59765625
+          ]
+        },
+        {
+          "sceneIndex": 21,
+          "index": 3,
+          "pos": [
+            34.609375,
+            1.25,
+            0.01953125
+          ]
+        },
+        {
+          "sceneIndex": 21,
+          "index": 4,
+          "pos": [
+            34.609375,
+            1.25,
+            2.67578125
+          ]
+        },
+        {
+          "sceneIndex": 21,
+          "index": 5,
+          "pos": [
+            39.0869140625,
+            1.25,
+            8.3837890625
+          ]
+        },
+        {
+          "sceneIndex": 21,
+          "index": 6,
+          "pos": [
+            37.57080078125,
+            1.25,
+            10.09765625
+          ]
+        },
+        {
+          "sceneIndex": 21,
+          "index": 7,
+          "pos": [
+            29.09912109375,
+            1.25,
+            7.18017578125
+          ]
+        },
+        {
+          "sceneIndex": 21,
+          "index": 8,
+          "pos": [
+            24.6875,
+            1.875,
+            7.8125
+          ]
+        },
+        {
+          "sceneIndex": 21,
+          "index": 9,
+          "pos": [
+            34.609375,
+            1.25,
+            0.9375
+          ]
+        },
+        {
+          "sceneIndex": 21,
+          "index": 10,
+          "pos": [
+            37.83203125,
+            1.25,
+            3.359375
+          ]
+        },
+        {
+          "sceneIndex": 21,
+          "index": 11,
+          "pos": [
+            38.828125,
+            1.25,
+            2.65625
+          ]
+        },
+        {
+          "sceneIndex": 21,
+          "index": 12,
+          "pos": [
+            37.5,
+            1.25,
+            6.484375
+          ]
+        },
+        {
+          "sceneIndex": 21,
+          "index": 13,
+          "pos": [
+            38.73046875,
+            1.25,
+            9.94140625
+          ]
+        },
+        {
+          "sceneIndex": 21,
+          "index": 14,
+          "pos": [
+            36.03515625,
+            3.125,
+            5.95703125
+          ]
+        },
+        {
+          "sceneIndex": 21,
+          "index": 15,
+          "pos": [
+            35.3125,
+            2.5,
+            7.1875
+          ]
+        },
+        {
+          "sceneIndex": 21,
+          "index": 16,
+          "pos": [
+            35.3125,
+            3.203125,
+            1.6015625
+          ]
+        },
+        {
+          "sceneIndex": 21,
+          "index": 17,
+          "pos": [
+            39.6875,
+            3.203125,
+            5.9765625
+          ]
+        },
+        {
+          "sceneIndex": 21,
+          "index": 18,
+          "pos": [
+            39.6875,
+            3.203125,
+            9.0625
+          ]
+        },
+        {
+          "sceneIndex": 21,
+          "index": 19,
+          "pos": [
+            38.839111328125,
+            1.527099609375,
+            3.197021484375
+          ]
+        }
+      ]
+    },
+    {
+      "index": 184,
+      "sceneryIndex": 128,
+      "libraryIndex": 3,
+      "isOutside": false,
+      "actors": [
+        {
+          "index": 0,
+          "name": null,
+          "entity": 0,
+          "body": 0,
+          "pos": [
+            23.4375,
+            1.875,
+            14.0625
+          ]
+        },
+        {
+          "index": 1,
+          "name": null,
+          "entity": 14,
+          "body": 0,
+          "pos": [
+            40.625,
+            0,
+            0
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 2,
+          "name": "Monster",
+          "entity": 333,
+          "body": 0,
+          "pos": [
+            29.375,
+            1.875,
+            16.25
+          ],
+          "hitStrength": 0,
+          "life": 90
+        },
+        {
+          "index": 3,
+          "name": "Skeleton1",
+          "entity": 22,
+          "body": 0,
+          "pos": [
+            22.36328125,
+            4.6875,
+            10.37109375
+          ],
+          "hitStrength": 0,
+          "life": 45
+        },
+        {
+          "index": 4,
+          "name": "Skeleton2",
+          "entity": 22,
+          "body": 0,
+          "pos": [
+            14.66796875,
+            4.6875,
+            5.8984375
+          ],
+          "hitStrength": 0,
+          "life": 45
+        },
+        {
+          "index": 5,
+          "name": "IceBarrier1",
+          "entity": -1,
+          "body": 0,
+          "pos": [
+            28.4765625,
+            2.578125,
+            11.875
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 6,
+          "name": "IceBarrier2",
+          "entity": -1,
+          "body": 0,
+          "pos": [
+            28.4765625,
+            3.203125,
+            11.875
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 7,
+          "name": "IceBarrier3",
+          "entity": -1,
+          "body": 0,
+          "pos": [
+            28.4765625,
+            3.828125,
+            11.875
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 8,
+          "name": "IceBarrier4",
+          "entity": -1,
+          "body": 0,
+          "pos": [
+            28.4765625,
+            4.453125,
+            11.875
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 9,
+          "name": "IceBarrier5",
+          "entity": -1,
+          "body": 0,
+          "pos": [
+            28.4765625,
+            5.078125,
+            11.875
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 10,
+          "name": "IceBarrier6",
+          "entity": -1,
+          "body": 0,
+          "pos": [
+            28.4765625,
+            5.703125,
+            11.875
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 11,
+          "name": "IceBarrier7",
+          "entity": -1,
+          "body": 0,
+          "pos": [
+            30,
+            2.578125,
+            13.41796875
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 12,
+          "name": "IceBarrier8",
+          "entity": -1,
+          "body": 0,
+          "pos": [
+            30,
+            3.203125,
+            13.41796875
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 13,
+          "name": "IceBarrier9",
+          "entity": -1,
+          "body": 0,
+          "pos": [
+            30,
+            3.828125,
+            13.41796875
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 14,
+          "name": "IceBarrier10",
+          "entity": -1,
+          "body": 0,
+          "pos": [
+            30,
+            4.453125,
+            13.41796875
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 15,
+          "name": "IceBarrier11",
+          "entity": -1,
+          "body": 0,
+          "pos": [
+            30,
+            5.078125,
+            13.41796875
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 16,
+          "name": "IceBarrier12",
+          "entity": -1,
+          "body": 0,
+          "pos": [
+            30,
+            5.703125,
+            13.41796875
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 17,
+          "name": "ProtectiveSpell",
+          "entity": 334,
+          "body": 0,
+          "pos": [
+            29.86328125,
+            1.875,
+            12.05078125
+          ],
+          "hitStrength": 0,
+          "life": 255
+        },
+        {
+          "index": 18,
+          "name": "Bat1",
+          "entity": 23,
+          "body": 0,
+          "pos": [
+            14.375,
+            0.9375,
+            14.375
+          ],
+          "hitStrength": 0,
+          "life": 2
+        },
+        {
+          "index": 19,
+          "name": "Bat2",
+          "entity": 23,
+          "body": 0,
+          "pos": [
+            12.8125,
+            0.9375,
+            14.2578125
+          ],
+          "hitStrength": 0,
+          "life": 2
+        },
+        {
+          "index": 20,
+          "name": "Pointer",
+          "entity": 16,
+          "body": 0,
+          "pos": [
+            12.5,
+            1.5625,
+            11.875
+          ],
+          "hitStrength": 0,
+          "life": 255
+        }
+      ],
+      "zones": [
+        {
+          "index": 0,
+          "name": "to_cave_first_area",
+          "type": 0,
+          "box": {
+            "xMin": 12.5,
+            "xMax": 13.125,
+            "yMin": 4.6875,
+            "yMax": 5.9375,
+            "zMin": 10,
+            "zMax": 11.25
+          },
+          "target": 0
+        },
+        {
+          "index": 1,
+          "name": "to_cave_first_area_by_water",
+          "type": 0,
+          "box": {
+            "xMin": 6.25,
+            "xMax": 6.875,
+            "yMin": 0.3125,
+            "yMax": 1.5625,
+            "zMin": 20.625,
+            "zMax": 22.5
+          },
+          "target": 0
+        },
+        {
+          "index": 2,
+          "name": "monster_room",
+          "type": 2,
+          "box": {
+            "xMin": 20.625,
+            "xMax": 30,
+            "yMin": 1.875,
+            "yMax": 3.125,
+            "zMin": 11.875,
+            "zMax": 20.625
+          }
+        },
+        {
+          "index": 3,
+          "name": "monster_room_limit",
+          "type": 2,
+          "box": {
+            "xMin": 18.75,
+            "xMax": 20.625,
+            "yMin": 1.875,
+            "yMax": 3.125,
+            "zMin": 14.375,
+            "zMax": 17.5
+          }
+        },
+        {
+          "index": 4,
+          "name": "monster_room_exit",
+          "type": 2,
+          "box": {
+            "xMin": 17.5,
+            "xMax": 20.625,
+            "yMin": 0.3125,
+            "yMax": 3.125,
+            "zMin": 18.125,
+            "zMax": 20.625
+          }
+        },
+        {
+          "index": 5,
+          "name": "skeleton_area",
+          "type": 2,
+          "box": {
+            "xMin": 13.125,
+            "xMax": 20.625,
+            "yMin": 4.6875,
+            "yMax": 5.9375,
+            "zMin": 8.125,
+            "zMax": 11.875
+          }
+        },
+        {
+          "index": 6,
+          "name": "stairs_to_monster_room",
+          "type": 2,
+          "box": {
+            "xMin": 18.75,
+            "xMax": 21.25,
+            "yMin": 3.125,
+            "yMax": 5.9375,
+            "zMin": 11.875,
+            "zMax": 14.375
+          }
+        },
+        {
+          "index": 7,
+          "name": "on_statue_area",
+          "type": 2,
+          "box": {
+            "xMin": 21.875,
+            "xMax": 23.125,
+            "yMin": 3.4375,
+            "yMax": 5.9375,
+            "zMin": 11.875,
+            "zMax": 12.5
+          }
+        }
+      ],
+      "points": [
+        {
+          "sceneIndex": 184,
+          "index": 0,
+          "pos": [
+            28.4765625,
+            1.875,
+            17.8125
+          ]
+        },
+        {
+          "sceneIndex": 184,
+          "index": 1,
+          "pos": [
+            24.16015625,
+            1.875,
+            13.4375
+          ]
+        },
+        {
+          "sceneIndex": 184,
+          "index": 2,
+          "pos": [
+            26.77734375,
+            1.875,
+            18.88671875
+          ]
+        },
+        {
+          "sceneIndex": 184,
+          "index": 3,
+          "pos": [
+            23.515625,
+            1.875,
+            16.4453125
+          ]
+        },
+        {
+          "sceneIndex": 184,
+          "index": 4,
+          "pos": [
+            28.4375,
+            5.703125,
+            11.875
+          ]
+        },
+        {
+          "sceneIndex": 184,
+          "index": 5,
+          "pos": [
+            30,
+            2.578125,
+            13.41796875
+          ]
+        },
+        {
+          "sceneIndex": 184,
+          "index": 6,
+          "pos": [
+            29.86328125,
+            1.875,
+            12.05078125
+          ]
+        },
+        {
+          "sceneIndex": 184,
+          "index": 7,
+          "pos": [
+            16.71875,
+            0.9375,
+            13.0859375
+          ]
+        },
+        {
+          "sceneIndex": 184,
+          "index": 8,
+          "pos": [
+            16.58203125,
+            0.9375,
+            20.3125
+          ]
+        },
+        {
+          "sceneIndex": 184,
+          "index": 9,
+          "pos": [
+            11.5625,
+            0.9375,
+            21.54296875
+          ]
+        },
+        {
+          "sceneIndex": 184,
+          "index": 10,
+          "pos": [
+            12.8125,
+            0.9375,
+            14.2578125
+          ]
+        }
+      ]
+    }
+  ]
+}

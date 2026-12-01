@@ -1,0 +1,31 @@
+{
+  "renderer": "Native LBA2 engine, native shaders and complete animation bindings",
+  "id": "quetch_gardien",
+  "character": "quetch_gardien",
+  "skin": "default",
+  "revision": "20261129T160236727Z_d13a0555",
+  "workflow": "paint-existing-lba2-model",
+  "bundleSHA256": "49ad83d523a999ea3a73f32cadf209ab1a736c9710db1cbb38fa4ffae995a6bb",
+  "bounds": {
+    "min": [
+      -0.30029296875,
+      -0.002218506221735625,
+      -0.220947265625
+    ],
+    "max": [
+      0.32750000059604645,
+      1.544189453125,
+      0.252685546875
+    ],
+    "height": 1.9175458695899523
+  },
+  "images": [
+    "front",
+    "profile",
+    "back",
+    "three_quarter"
+  ],
+  "integration": "Native Actor preview in prison courtyard scene 404; no combat AI implemented",
+  "staticExport": "character.glb is a static review snapshot",
+  "animatedExport": "character-animated.glb includes the native race hierarchy and original idle/walk clips"
+}

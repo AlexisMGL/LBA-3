@@ -1,0 +1,7068 @@
+{
+  "passed": true,
+  "started": "2026-11-30T20:20:50.247Z",
+  "errors": [],
+  "missing": [],
+  "steps": [],
+  "population": [],
+  "baseline": [
+    {
+      "i": 3,
+      "props": {
+        "sceneIndex": 400,
+        "index": 3,
+        "dirMode": 0,
+        "flags": {
+          "hasCollisions": true,
+          "hasCollisionBricks": true,
+          "hasCollisionZone": false,
+          "hasSpriteClipping": false,
+          "hasCollisionLow": false,
+          "hasCollisionFloor": false,
+          "hasMiniZV": false,
+          "hasInvalidPosition": false,
+          "hasSpriteAnim3D": false,
+          "hasZBuffer": false,
+          "hasZBufferInWater": false,
+          "canBePushed": false,
+          "canDrown": false,
+          "canFall": true,
+          "canCarryActor": false,
+          "isVisible": true,
+          "isSprite": false,
+          "isBackgrounded": false,
+          "noShadow": false,
+          "noElectricShock": false,
+          "noPreClipping": false
+        },
+        "entityIndex": 20,
+        "bodyIndex": 0,
+        "animIndex": 1,
+        "spriteIndex": 0,
+        "pos": [
+          23.125,
+          1.875,
+          12.5
+        ],
+        "hitStrength": 0,
+        "extraType": 0,
+        "angle": 0,
+        "speed": 16,
+        "info0": -1,
+        "info1": -1,
+        "info2": -1,
+        "info3": -1,
+        "followActor": -1,
+        "extraAmount": 0,
+        "textColor": "#7f00df",
+        "spriteAnim3D": null,
+        "spriteSizeHit": -1,
+        "armour": 1,
+        "life": 45,
+        "moveScriptSize": 148,
+        "moveScript": {},
+        "lifeScriptSize": 293,
+        "lifeScript": {}
+      },
+      "life": [
+        {
+          "op": "BEHAVIOUR",
+          "args": [
+            {
+              "hide": false,
+              "value": 0,
+              "type": "label"
+            }
+          ]
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 4,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 4,
+              "command": "ZONE_OBJ",
+              "handler": {},
+              "param": "Uint8:actor",
+              "operand": "Uint8:sceneric_zone"
+            },
+            "operandType": "sceneric_zone",
+            "param": {
+              "type": "actor",
+              "value": 0,
+              "hide": false
+            }
+          },
+          "operator": {
+            "op": {
+              "opcode": 0,
+              "command": "==",
+              "handler": {}
+            },
+            "operand": {
+              "type": "sceneric_zone",
+              "value": 2,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "SUICIDE"
+        },
+        {
+          "op": "ELSE",
+          "args": [
+            {
+              "type": "offset",
+              "value": 7,
+              "hide": true
+            }
+          ]
+        },
+        {
+          "op": "SET_TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "SET_BEHAVIOUR",
+          "args": [
+            {
+              "type": "offset",
+              "value": 8,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "END_BEHAVIOUR"
+        },
+        {
+          "op": "BEHAVIOUR",
+          "args": [
+            {
+              "hide": false,
+              "value": 1,
+              "type": "label"
+            }
+          ]
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 19,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 13,
+              "command": "HIT_BY",
+              "handler": {},
+              "operand": "Uint8:actor"
+            },
+            "operandType": "actor"
+          },
+          "operator": {
+            "op": {
+              "opcode": 0,
+              "command": "==",
+              "handler": {}
+            },
+            "operand": {
+              "type": "actor",
+              "value": 0,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 14,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 11,
+              "command": "VAR_CUBE",
+              "handler": {},
+              "param": "Uint8:varcube",
+              "operand": "Uint8:var_value"
+            },
+            "operandType": "var_value",
+            "param": {
+              "type": "varcube",
+              "value": 0,
+              "hide": false
+            }
+          },
+          "operator": {
+            "op": {
+              "opcode": 0,
+              "command": "==",
+              "handler": {}
+            },
+            "operand": {
+              "type": "var_value",
+              "value": 0,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "SAVE_CURRENT_TRACK"
+        },
+        {
+          "op": "SET_VAR_CUBE",
+          "args": [
+            {
+              "type": "varcube",
+              "value": 0,
+              "hide": false
+            },
+            {
+              "type": "var_value",
+              "value": 1,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "SET_DIRMODE",
+          "args": [
+            {
+              "type": "dirmode",
+              "value": 2,
+              "hide": false
+            },
+            {
+              "value": 0,
+              "type": "actor",
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "SET_TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 35,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "SET_BEHAVIOUR",
+          "args": [
+            {
+              "type": "offset",
+              "value": 36,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "RETURN"
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "AND_IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 25,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 4,
+              "command": "ZONE_OBJ",
+              "handler": {},
+              "param": "Uint8:actor",
+              "operand": "Uint8:sceneric_zone"
+            },
+            "operandType": "sceneric_zone",
+            "param": {
+              "type": "actor",
+              "value": 0,
+              "hide": false
+            }
+          },
+          "operator": {
+            "op": {
+              "opcode": 0,
+              "command": "==",
+              "handler": {}
+            },
+            "operand": {
+              "type": "sceneric_zone",
+              "value": 1,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 25,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 12,
+              "command": "CONE_VIEW",
+              "handler": {},
+              "param": "Uint8:actor",
+              "operand": "Uint16:angle"
+            },
+            "operandType": "angle",
+            "param": {
+              "type": "actor",
+              "value": 0,
+              "hide": false
+            }
+          },
+          "operator": {
+            "op": {
+              "opcode": 2,
+              "command": "<",
+              "handler": {}
+            },
+            "operand": {
+              "type": "angle",
+              "value": 5000,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "SET_DIRMODE",
+          "args": [
+            {
+              "type": "dirmode",
+              "value": 2,
+              "hide": false
+            },
+            {
+              "value": 0,
+              "type": "actor",
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "SET_TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 31,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "SET_BEHAVIOUR",
+          "args": [
+            {
+              "type": "offset",
+              "value": 36,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "AND_IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 35,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 4,
+              "command": "ZONE_OBJ",
+              "handler": {},
+              "param": "Uint8:actor",
+              "operand": "Uint8:sceneric_zone"
+            },
+            "operandType": "sceneric_zone",
+            "param": {
+              "type": "actor",
+              "value": 0,
+              "hide": false
+            }
+          },
+          "operator": {
+            "op": {
+              "opcode": 5,
+              "command": "!=",
+              "handler": {}
+            },
+            "operand": {
+              "type": "sceneric_zone",
+              "value": 1,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 35,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 12,
+              "command": "CONE_VIEW",
+              "handler": {},
+              "param": "Uint8:actor",
+              "operand": "Uint16:angle"
+            },
+            "operandType": "angle",
+            "param": {
+              "type": "actor",
+              "value": 0,
+              "hide": false
+            }
+          },
+          "operator": {
+            "op": {
+              "opcode": 2,
+              "command": "<",
+              "handler": {}
+            },
+            "operand": {
+              "type": "angle",
+              "value": 3000,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 31,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 11,
+              "command": "VAR_CUBE",
+              "handler": {},
+              "param": "Uint8:varcube",
+              "operand": "Uint8:var_value"
+            },
+            "operandType": "var_value",
+            "param": {
+              "type": "varcube",
+              "value": 0,
+              "hide": false
+            }
+          },
+          "operator": {
+            "op": {
+              "opcode": 0,
+              "command": "==",
+              "handler": {}
+            },
+            "operand": {
+              "type": "var_value",
+              "value": 0,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "SAVE_CURRENT_TRACK"
+        },
+        {
+          "op": "SET_VAR_CUBE",
+          "args": [
+            {
+              "type": "varcube",
+              "value": 0,
+              "hide": false
+            },
+            {
+              "type": "var_value",
+              "value": 1,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "SET_DIRMODE",
+          "args": [
+            {
+              "type": "dirmode",
+              "value": 2,
+              "hide": false
+            },
+            {
+              "value": 0,
+              "type": "actor",
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "SET_TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 47,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "SET_BEHAVIOUR",
+          "args": [
+            {
+              "type": "offset",
+              "value": 89,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "END_BEHAVIOUR"
+        },
+        {
+          "op": "BEHAVIOUR",
+          "args": [
+            {
+              "hide": false,
+              "value": 2,
+              "type": "label"
+            }
+          ]
+        },
+        {
+          "op": "OR_IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 39,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 9,
+              "command": "CURRENT_TRACK",
+              "handler": {},
+              "operand": "Uint8:track"
+            },
+            "operandType": "track"
+          },
+          "operator": {
+            "op": {
+              "opcode": 0,
+              "command": "==",
+              "handler": {}
+            },
+            "operand": {
+              "type": "track",
+              "value": 50,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 43,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 9,
+              "command": "CURRENT_TRACK",
+              "handler": {},
+              "operand": "Uint8:track"
+            },
+            "operandType": "track"
+          },
+          "operator": {
+            "op": {
+              "opcode": 0,
+              "command": "==",
+              "handler": {}
+            },
+            "operand": {
+              "type": "track",
+              "value": 51,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 42,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 9,
+              "command": "CURRENT_TRACK",
+              "handler": {},
+              "operand": "Uint8:track"
+            },
+            "operandType": "track"
+          },
+          "operator": {
+            "op": {
+              "opcode": 0,
+              "command": "==",
+              "handler": {}
+            },
+            "operand": {
+              "type": "track",
+              "value": 51,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "SET_TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 31,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "ELSE",
+          "args": [
+            {
+              "type": "offset",
+              "value": 66,
+              "hide": true
+            }
+          ]
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 50,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 41,
+              "command": "COL_DECORS",
+              "handler": {},
+              "operand": "Uint8:boolean"
+            },
+            "operandType": "boolean"
+          },
+          "operator": {
+            "op": {
+              "opcode": 5,
+              "command": "!=",
+              "handler": {}
+            },
+            "operand": {
+              "type": "boolean",
+              "value": 0,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "SAVE_CURRENT_TRACK"
+        },
+        {
+          "op": "SET_DIRMODE",
+          "args": [
+            {
+              "type": "dirmode",
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "SET_TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 55,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "SET_BEHAVIOUR",
+          "args": [
+            {
+              "type": "offset",
+              "value": 97,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "RETURN"
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 60,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 2,
+              "command": "DISTANCE",
+              "handler": {},
+              "param": "Uint8:actor",
+              "operand": "Uint16:distance"
+            },
+            "operandType": "distance",
+            "param": {
+              "type": "actor",
+              "value": 0,
+              "hide": false
+            }
+          },
+          "operator": {
+            "op": {
+              "opcode": 2,
+              "command": "<",
+              "handler": {}
+            },
+            "operand": {
+              "type": "distance",
+              "value": 1200,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "OR_IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 54,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 7,
+              "command": "ANIM",
+              "handler": {},
+              "operand": "Uint16:anim"
+            },
+            "operandType": "anim"
+          },
+          "operator": {
+            "op": {
+              "opcode": 0,
+              "command": "==",
+              "handler": {}
+            },
+            "operand": {
+              "type": "anim",
+              "value": 5,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "OR_IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 54,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 7,
+              "command": "ANIM",
+              "handler": {},
+              "operand": "Uint16:anim"
+            },
+            "operandType": "anim"
+          },
+          "operator": {
+            "op": {
+              "opcode": 0,
+              "command": "==",
+              "handler": {}
+            },
+            "operand": {
+              "type": "anim",
+              "value": 6,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 56,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 7,
+              "command": "ANIM",
+              "handler": {},
+              "operand": "Uint16:anim"
+            },
+            "operandType": "anim"
+          },
+          "operator": {
+            "op": {
+              "opcode": 0,
+              "command": "==",
+              "handler": {}
+            },
+            "operand": {
+              "type": "anim",
+              "value": 22,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "SET_TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 15,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ELSE",
+          "args": [
+            {
+              "type": "offset",
+              "value": 58,
+              "hide": true
+            }
+          ]
+        },
+        {
+          "op": "SET_TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 17,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "SET_BEHAVIOUR",
+          "args": [
+            {
+              "type": "offset",
+              "value": 67,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 66,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 4,
+              "command": "ZONE_OBJ",
+              "handler": {},
+              "param": "Uint8:actor",
+              "operand": "Uint8:sceneric_zone"
+            },
+            "operandType": "sceneric_zone",
+            "param": {
+              "type": "actor",
+              "value": 0,
+              "hide": false
+            }
+          },
+          "operator": {
+            "op": {
+              "opcode": 5,
+              "command": "!=",
+              "handler": {}
+            },
+            "operand": {
+              "type": "sceneric_zone",
+              "value": 1,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "SET_DIRMODE",
+          "args": [
+            {
+              "type": "dirmode",
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "SET_TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 25,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "SET_BEHAVIOUR",
+          "args": [
+            {
+              "type": "offset",
+              "value": 78,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "END_BEHAVIOUR"
+        },
+        {
+          "op": "BEHAVIOUR",
+          "args": [
+            {
+              "hide": false,
+              "value": 3,
+              "type": "label"
+            }
+          ]
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 72,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 2,
+              "command": "DISTANCE",
+              "handler": {},
+              "param": "Uint8:actor",
+              "operand": "Uint16:distance"
+            },
+            "operandType": "distance",
+            "param": {
+              "type": "actor",
+              "value": 0,
+              "hide": false
+            }
+          },
+          "operator": {
+            "op": {
+              "opcode": 1,
+              "command": ">",
+              "handler": {}
+            },
+            "operand": {
+              "type": "distance",
+              "value": 1500,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "SET_TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 31,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "SET_BEHAVIOUR",
+          "args": [
+            {
+              "type": "offset",
+              "value": 36,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 77,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 4,
+              "command": "ZONE_OBJ",
+              "handler": {},
+              "param": "Uint8:actor",
+              "operand": "Uint8:sceneric_zone"
+            },
+            "operandType": "sceneric_zone",
+            "param": {
+              "type": "actor",
+              "value": 0,
+              "hide": false
+            }
+          },
+          "operator": {
+            "op": {
+              "opcode": 5,
+              "command": "!=",
+              "handler": {}
+            },
+            "operand": {
+              "type": "sceneric_zone",
+              "value": 1,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "SET_DIRMODE",
+          "args": [
+            {
+              "type": "dirmode",
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "SET_BEHAVIOUR",
+          "args": [
+            {
+              "type": "offset",
+              "value": 78,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "SET_TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 25,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "END_BEHAVIOUR"
+        },
+        {
+          "op": "BEHAVIOUR",
+          "args": [
+            {
+              "hide": false,
+              "value": 4,
+              "type": "label"
+            }
+          ]
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 88,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 9,
+              "command": "CURRENT_TRACK",
+              "handler": {},
+              "operand": "Uint8:track"
+            },
+            "operandType": "track"
+          },
+          "operator": {
+            "op": {
+              "opcode": 0,
+              "command": "==",
+              "handler": {}
+            },
+            "operand": {
+              "type": "track",
+              "value": 31,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 84,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 11,
+              "command": "VAR_CUBE",
+              "handler": {},
+              "param": "Uint8:varcube",
+              "operand": "Uint8:var_value"
+            },
+            "operandType": "var_value",
+            "param": {
+              "type": "varcube",
+              "value": 0,
+              "hide": false
+            }
+          },
+          "operator": {
+            "op": {
+              "opcode": 5,
+              "command": "!=",
+              "handler": {}
+            },
+            "operand": {
+              "type": "var_value",
+              "value": 0,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "SET_VAR_CUBE",
+          "args": [
+            {
+              "type": "varcube",
+              "value": 0,
+              "hide": false
+            },
+            {
+              "type": "var_value",
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "RESTORE_LAST_TRACK"
+        },
+        {
+          "op": "ELSE",
+          "args": [
+            {
+              "type": "offset",
+              "value": 86,
+              "hide": true
+            }
+          ]
+        },
+        {
+          "op": "SET_TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "SET_BEHAVIOUR",
+          "args": [
+            {
+              "type": "offset",
+              "value": 8,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "END_BEHAVIOUR"
+        },
+        {
+          "op": "BEHAVIOUR",
+          "args": [
+            {
+              "hide": false,
+              "value": 5,
+              "type": "label"
+            }
+          ]
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 96,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 9,
+              "command": "CURRENT_TRACK",
+              "handler": {},
+              "operand": "Uint8:track"
+            },
+            "operandType": "track"
+          },
+          "operator": {
+            "op": {
+              "opcode": 0,
+              "command": "==",
+              "handler": {}
+            },
+            "operand": {
+              "type": "track",
+              "value": 61,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "SET_VAR_CUBE",
+          "args": [
+            {
+              "type": "varcube",
+              "value": 0,
+              "hide": false
+            },
+            {
+              "type": "var_value",
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "SET_DIRMODE",
+          "args": [
+            {
+              "type": "dirmode",
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "RESTORE_LAST_TRACK"
+        },
+        {
+          "op": "SET_BEHAVIOUR",
+          "args": [
+            {
+              "type": "offset",
+              "value": 8,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "END_BEHAVIOUR"
+        },
+        {
+          "op": "BEHAVIOUR",
+          "args": [
+            {
+              "hide": false,
+              "value": 6,
+              "type": "label"
+            }
+          ]
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 104,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 9,
+              "command": "CURRENT_TRACK",
+              "handler": {},
+              "operand": "Uint8:track"
+            },
+            "operandType": "track"
+          },
+          "operator": {
+            "op": {
+              "opcode": 0,
+              "command": "==",
+              "handler": {}
+            },
+            "operand": {
+              "type": "track",
+              "value": 71,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "SET_VAR_CUBE",
+          "args": [
+            {
+              "type": "varcube",
+              "value": 0,
+              "hide": false
+            },
+            {
+              "type": "var_value",
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "SET_DIRMODE",
+          "args": [
+            {
+              "type": "dirmode",
+              "value": 2,
+              "hide": false
+            },
+            {
+              "value": 0,
+              "type": "actor",
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "RESTORE_LAST_TRACK"
+        },
+        {
+          "op": "SET_BEHAVIOUR",
+          "args": [
+            {
+              "type": "offset",
+              "value": 36,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "END_BEHAVIOUR"
+        },
+        {
+          "op": "END"
+        }
+      ],
+      "move": [
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ANIM",
+          "args": [
+            {
+              "type": "anim",
+              "value": 1,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "GOTO_POINT",
+          "args": [
+            {
+              "type": "point",
+              "value": 2,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 1,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ANIM",
+          "args": [
+            {
+              "type": "anim",
+              "value": 1,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "GOTO_POINT",
+          "args": [
+            {
+              "type": "point",
+              "value": 3,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 2,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ANIM",
+          "args": [
+            {
+              "type": "anim",
+              "value": 1,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "GOTO_POINT",
+          "args": [
+            {
+              "type": "point",
+              "value": 4,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 3,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ANIM",
+          "args": [
+            {
+              "type": "anim",
+              "value": 1,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "GOTO_POINT",
+          "args": [
+            {
+              "type": "point",
+              "value": 5,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "GOTO",
+          "args": [
+            {
+              "type": "offset",
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "STOP"
+        },
+        {
+          "op": "REPLACE"
+        },
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 10,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "WAIT_NUM_DSEC",
+          "args": [
+            {
+              "value": 5,
+              "hide": false
+            },
+            {
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 11,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ANIM",
+          "args": [
+            {
+              "type": "anim",
+              "value": 142,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "WAIT_ANIM"
+        },
+        {
+          "op": "ANIM",
+          "args": [
+            {
+              "type": "anim",
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "WAIT_NUM_DSEC",
+          "args": [
+            {
+              "value": 5,
+              "hide": false
+            },
+            {
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "WAIT_NUM_DECIMAL_RND",
+          "args": [
+            {
+              "value": 10,
+              "hide": false
+            },
+            {
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "GOTO",
+          "args": [
+            {
+              "type": "offset",
+              "value": 17,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "REPLACE"
+        },
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 30,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ANIM",
+          "args": [
+            {
+              "type": "anim",
+              "value": 1,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "GOTO_POINT",
+          "args": [
+            {
+              "type": "point",
+              "value": 10,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 31,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "STOP"
+        },
+        {
+          "op": "REPLACE"
+        },
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 40,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ANIM",
+          "args": [
+            {
+              "type": "anim",
+              "value": 1,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "STOP"
+        },
+        {
+          "op": "REPLACE"
+        },
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 50,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "WAIT_ANIM"
+        },
+        {
+          "op": "ANIM",
+          "args": [
+            {
+              "type": "anim",
+              "value": 136,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "WAIT_ANIM"
+        },
+        {
+          "op": "ANIM",
+          "args": [
+            {
+              "type": "anim",
+              "value": 136,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "WAIT_ANIM"
+        },
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 52,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ANIM",
+          "args": [
+            {
+              "type": "anim",
+              "value": 136,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "WAIT_ANIM"
+        },
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 51,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "STOP"
+        },
+        {
+          "op": "REPLACE"
+        },
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 60,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ANIM",
+          "args": [
+            {
+              "type": "anim",
+              "value": 136,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "WAIT_ANIM"
+        },
+        {
+          "op": "ANIM",
+          "args": [
+            {
+              "type": "anim",
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "WAIT_NUM_DSEC",
+          "args": [
+            {
+              "value": 5,
+              "hide": false
+            },
+            {
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "WAIT_NUM_DECIMAL_RND",
+          "args": [
+            {
+              "value": 10,
+              "hide": false
+            },
+            {
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 61,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "STOP"
+        },
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 70,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ANIM",
+          "args": [
+            {
+              "type": "anim",
+              "value": 1,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ANGLE_RND",
+          "args": [
+            {
+              "value": 1024,
+              "hide": false
+            },
+            {
+              "value": 65535,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "WAIT_NUM_DSEC",
+          "args": [
+            {
+              "value": 5,
+              "hide": false
+            },
+            {
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 71,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "END"
+        }
+      ],
+      "anims": [
+        {
+          "index": 0,
+          "offset": 6,
+          "animIndex": 231,
+          "actions": []
+        },
+        {
+          "index": 1,
+          "offset": 6,
+          "animIndex": 232,
+          "actions": []
+        },
+        {
+          "index": 129,
+          "offset": 6,
+          "animIndex": 233,
+          "actions": []
+        },
+        {
+          "index": 132,
+          "offset": 15,
+          "animIndex": 234,
+          "actions": [
+            {
+              "type": 39,
+              "animFrame": 1,
+              "sampleIndex": 181,
+              "frequency": 200
+            }
+          ]
+        },
+        {
+          "index": 133,
+          "offset": 17,
+          "animIndex": 235,
+          "actions": [
+            {
+              "type": 22,
+              "animFrame": 5,
+              "strength": 20
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "offset": 6,
+          "animIndex": 236,
+          "actions": []
+        },
+        {
+          "index": 8,
+          "offset": 15,
+          "animIndex": 237,
+          "actions": [
+            {
+              "type": 39,
+              "animFrame": 1,
+              "sampleIndex": 7,
+              "frequency": 200
+            }
+          ]
+        },
+        {
+          "index": 134,
+          "offset": 42,
+          "animIndex": 238,
+          "actions": [
+            {
+              "type": 39,
+              "animFrame": 10,
+              "sampleIndex": 7,
+              "frequency": 200
+            },
+            {
+              "type": 39,
+              "animFrame": 15,
+              "sampleIndex": 7,
+              "frequency": 200
+            },
+            {
+              "type": 39,
+              "animFrame": 7,
+              "sampleIndex": 183,
+              "frequency": 0
+            },
+            {
+              "type": 39,
+              "animFrame": 5,
+              "sampleIndex": 7,
+              "frequency": 200
+            }
+          ]
+        },
+        {
+          "index": 135,
+          "offset": 9,
+          "animIndex": 231,
+          "actions": [
+            {
+              "type": 28,
+              "animFrame": 0
+            }
+          ]
+        },
+        {
+          "index": 136,
+          "offset": 69,
+          "animIndex": 239,
+          "actions": [
+            {
+              "type": 39,
+              "animFrame": 1,
+              "sampleIndex": 181,
+              "frequency": 200
+            },
+            {
+              "type": 23,
+              "animFrame": 3,
+              "distanceX": -0.00732421875,
+              "distanceY": 1.572265625,
+              "distanceZ": 1.99462890625,
+              "modelIndex": 70,
+              "alpha": 0,
+              "beta": 0,
+              "speed": 88,
+              "weight": 8,
+              "strength": 10
+            },
+            {
+              "type": 23,
+              "animFrame": 3,
+              "distanceX": -0.00732421875,
+              "distanceY": 1.572265625,
+              "distanceZ": 1.99462890625,
+              "modelIndex": 70,
+              "alpha": 0,
+              "beta": 256,
+              "speed": 88,
+              "weight": 7,
+              "strength": 10
+            },
+            {
+              "type": 23,
+              "animFrame": 3,
+              "distanceX": -0.00732421875,
+              "distanceY": 1.572265625,
+              "distanceZ": 1.99462890625,
+              "modelIndex": 70,
+              "alpha": 0,
+              "beta": -256,
+              "speed": 88,
+              "weight": 7,
+              "strength": 10
+            }
+          ]
+        },
+        {
+          "index": 137,
+          "offset": 51,
+          "animIndex": 239,
+          "actions": [
+            {
+              "type": 39,
+              "animFrame": 1,
+              "sampleIndex": 181,
+              "frequency": 200
+            },
+            {
+              "type": 23,
+              "animFrame": 3,
+              "distanceX": -0.00732421875,
+              "distanceY": 1.572265625,
+              "distanceZ": 1.99462890625,
+              "modelIndex": 70,
+              "alpha": 0,
+              "beta": 128,
+              "speed": 88,
+              "weight": 7,
+              "strength": 10
+            },
+            {
+              "type": 23,
+              "animFrame": 3,
+              "distanceX": -0.00732421875,
+              "distanceY": 1.572265625,
+              "distanceZ": 1.99462890625,
+              "modelIndex": 70,
+              "alpha": 0,
+              "beta": -128,
+              "speed": 88,
+              "weight": 7,
+              "strength": 10
+            }
+          ]
+        },
+        {
+          "index": 138,
+          "offset": 51,
+          "animIndex": 239,
+          "actions": [
+            {
+              "type": 39,
+              "animFrame": 1,
+              "sampleIndex": 181,
+              "frequency": 200
+            },
+            {
+              "type": 23,
+              "animFrame": 3,
+              "distanceX": -0.00732421875,
+              "distanceY": 1.572265625,
+              "distanceZ": 1.99462890625,
+              "modelIndex": 70,
+              "alpha": 0,
+              "beta": -64,
+              "speed": 88,
+              "weight": 3,
+              "strength": 10
+            },
+            {
+              "type": 23,
+              "animFrame": 3,
+              "distanceX": -0.00732421875,
+              "distanceY": 1.572265625,
+              "distanceZ": 1.99462890625,
+              "modelIndex": 70,
+              "alpha": 0,
+              "beta": 64,
+              "speed": 88,
+              "weight": 3,
+              "strength": 10
+            }
+          ]
+        },
+        {
+          "index": 139,
+          "offset": 33,
+          "animIndex": 239,
+          "actions": [
+            {
+              "type": 39,
+              "animFrame": 1,
+              "sampleIndex": 181,
+              "frequency": 200
+            },
+            {
+              "type": 23,
+              "animFrame": 3,
+              "distanceX": -0.00732421875,
+              "distanceY": 1.572265625,
+              "distanceZ": 1.99462890625,
+              "modelIndex": 70,
+              "alpha": 0,
+              "beta": 0,
+              "speed": 72,
+              "weight": 9,
+              "strength": 10
+            }
+          ]
+        },
+        {
+          "index": 140,
+          "offset": 33,
+          "animIndex": 239,
+          "actions": [
+            {
+              "type": 39,
+              "animFrame": 1,
+              "sampleIndex": 181,
+              "frequency": 200
+            },
+            {
+              "type": 23,
+              "animFrame": 3,
+              "distanceX": -0.00732421875,
+              "distanceY": 1.572265625,
+              "distanceZ": 1.99462890625,
+              "modelIndex": 70,
+              "alpha": 350,
+              "beta": 0,
+              "speed": 80,
+              "weight": 5,
+              "strength": 10
+            }
+          ]
+        },
+        {
+          "index": 141,
+          "offset": 33,
+          "animIndex": 239,
+          "actions": [
+            {
+              "type": 39,
+              "animFrame": 1,
+              "sampleIndex": 181,
+              "frequency": 200
+            },
+            {
+              "type": 23,
+              "animFrame": 3,
+              "distanceX": -0.00732421875,
+              "distanceY": 1.572265625,
+              "distanceZ": 1.99462890625,
+              "modelIndex": 70,
+              "alpha": 320,
+              "beta": 0,
+              "speed": 64,
+              "weight": 4,
+              "strength": 10
+            }
+          ]
+        },
+        {
+          "index": 142,
+          "offset": 27,
+          "animIndex": 240,
+          "actions": [
+            {
+              "type": 39,
+              "animFrame": 2,
+              "sampleIndex": 182,
+              "frequency": 200
+            },
+            {
+              "type": 39,
+              "animFrame": 1,
+              "sampleIndex": 181,
+              "frequency": 200
+            },
+            {
+              "type": 5,
+              "animFrame": 2,
+              "strength": 15
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "offset": 18,
+          "animIndex": 241,
+          "actions": [
+            {
+              "type": 39,
+              "animFrame": 1,
+              "sampleIndex": 115,
+              "frequency": 200
+            },
+            {
+              "type": 28,
+              "animFrame": 0
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "offset": 15,
+          "animIndex": 242,
+          "actions": [
+            {
+              "type": 39,
+              "animFrame": 1,
+              "sampleIndex": 115,
+              "frequency": 200
+            }
+          ]
+        },
+        {
+          "index": 22,
+          "offset": 15,
+          "animIndex": 243,
+          "actions": [
+            {
+              "type": 39,
+              "animFrame": 1,
+              "sampleIndex": 115,
+              "frequency": 200
+            }
+          ]
+        }
+      ],
+      "state": {
+        "reentryOffset": 8,
+        "offset": 35,
+        "continue": false,
+        "lastOffset": 35,
+        "comportementOffset": 8
+      }
+    },
+    {
+      "i": 6,
+      "props": {
+        "sceneIndex": 400,
+        "index": 6,
+        "dirMode": 0,
+        "flags": {
+          "hasCollisions": true,
+          "hasCollisionBricks": true,
+          "hasCollisionZone": false,
+          "hasSpriteClipping": false,
+          "hasCollisionLow": false,
+          "hasCollisionFloor": false,
+          "hasMiniZV": false,
+          "hasInvalidPosition": false,
+          "hasSpriteAnim3D": false,
+          "hasZBuffer": false,
+          "hasZBufferInWater": false,
+          "canBePushed": false,
+          "canDrown": false,
+          "canFall": true,
+          "canCarryActor": false,
+          "isVisible": true,
+          "isSprite": false,
+          "isBackgrounded": false,
+          "noShadow": false,
+          "noElectricShock": false,
+          "noPreClipping": false
+        },
+        "entityIndex": 65,
+        "bodyIndex": 98,
+        "animIndex": 1,
+        "spriteIndex": 0,
+        "pos": [
+          18.125,
+          3.125,
+          17.5
+        ],
+        "hitStrength": 0,
+        "extraType": 0,
+        "angle": 2048,
+        "speed": 16,
+        "info0": -1,
+        "info1": -1,
+        "info2": -1,
+        "info3": -1,
+        "followActor": -1,
+        "extraAmount": 0,
+        "textColor": "#7f00df",
+        "spriteAnim3D": null,
+        "spriteSizeHit": -1,
+        "armour": 1,
+        "life": 45,
+        "moveScriptSize": 163,
+        "moveScript": {},
+        "lifeScriptSize": 293,
+        "lifeScript": {}
+      },
+      "life": [
+        {
+          "op": "BEHAVIOUR",
+          "args": [
+            {
+              "hide": false,
+              "value": 0,
+              "type": "label"
+            }
+          ]
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 4,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 4,
+              "command": "ZONE_OBJ",
+              "handler": {},
+              "param": "Uint8:actor",
+              "operand": "Uint8:sceneric_zone"
+            },
+            "operandType": "sceneric_zone",
+            "param": {
+              "type": "actor",
+              "value": 0,
+              "hide": false
+            }
+          },
+          "operator": {
+            "op": {
+              "opcode": 0,
+              "command": "==",
+              "handler": {}
+            },
+            "operand": {
+              "type": "sceneric_zone",
+              "value": 2,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "SUICIDE"
+        },
+        {
+          "op": "ELSE",
+          "args": [
+            {
+              "type": "offset",
+              "value": 7,
+              "hide": true
+            }
+          ]
+        },
+        {
+          "op": "SET_TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "SET_BEHAVIOUR",
+          "args": [
+            {
+              "type": "offset",
+              "value": 8,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "END_BEHAVIOUR"
+        },
+        {
+          "op": "BEHAVIOUR",
+          "args": [
+            {
+              "hide": false,
+              "value": 1,
+              "type": "label"
+            }
+          ]
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 19,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 13,
+              "command": "HIT_BY",
+              "handler": {},
+              "operand": "Uint8:actor"
+            },
+            "operandType": "actor"
+          },
+          "operator": {
+            "op": {
+              "opcode": 0,
+              "command": "==",
+              "handler": {}
+            },
+            "operand": {
+              "type": "actor",
+              "value": 0,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 14,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 11,
+              "command": "VAR_CUBE",
+              "handler": {},
+              "param": "Uint8:varcube",
+              "operand": "Uint8:var_value"
+            },
+            "operandType": "var_value",
+            "param": {
+              "type": "varcube",
+              "value": 1,
+              "hide": false
+            }
+          },
+          "operator": {
+            "op": {
+              "opcode": 0,
+              "command": "==",
+              "handler": {}
+            },
+            "operand": {
+              "type": "var_value",
+              "value": 0,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "SAVE_CURRENT_TRACK"
+        },
+        {
+          "op": "SET_VAR_CUBE",
+          "args": [
+            {
+              "type": "varcube",
+              "value": 1,
+              "hide": false
+            },
+            {
+              "type": "var_value",
+              "value": 1,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "SET_DIRMODE",
+          "args": [
+            {
+              "type": "dirmode",
+              "value": 2,
+              "hide": false
+            },
+            {
+              "value": 0,
+              "type": "actor",
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "SET_TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 43,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "SET_BEHAVIOUR",
+          "args": [
+            {
+              "type": "offset",
+              "value": 36,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "RETURN"
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "AND_IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 25,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 4,
+              "command": "ZONE_OBJ",
+              "handler": {},
+              "param": "Uint8:actor",
+              "operand": "Uint8:sceneric_zone"
+            },
+            "operandType": "sceneric_zone",
+            "param": {
+              "type": "actor",
+              "value": 0,
+              "hide": false
+            }
+          },
+          "operator": {
+            "op": {
+              "opcode": 0,
+              "command": "==",
+              "handler": {}
+            },
+            "operand": {
+              "type": "sceneric_zone",
+              "value": 3,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 25,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 12,
+              "command": "CONE_VIEW",
+              "handler": {},
+              "param": "Uint8:actor",
+              "operand": "Uint16:angle"
+            },
+            "operandType": "angle",
+            "param": {
+              "type": "actor",
+              "value": 0,
+              "hide": false
+            }
+          },
+          "operator": {
+            "op": {
+              "opcode": 2,
+              "command": "<",
+              "handler": {}
+            },
+            "operand": {
+              "type": "angle",
+              "value": 5000,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "SET_DIRMODE",
+          "args": [
+            {
+              "type": "dirmode",
+              "value": 2,
+              "hide": false
+            },
+            {
+              "value": 0,
+              "type": "actor",
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "SET_TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 39,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "SET_BEHAVIOUR",
+          "args": [
+            {
+              "type": "offset",
+              "value": 36,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "AND_IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 35,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 4,
+              "command": "ZONE_OBJ",
+              "handler": {},
+              "param": "Uint8:actor",
+              "operand": "Uint8:sceneric_zone"
+            },
+            "operandType": "sceneric_zone",
+            "param": {
+              "type": "actor",
+              "value": 0,
+              "hide": false
+            }
+          },
+          "operator": {
+            "op": {
+              "opcode": 5,
+              "command": "!=",
+              "handler": {}
+            },
+            "operand": {
+              "type": "sceneric_zone",
+              "value": 3,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 35,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 12,
+              "command": "CONE_VIEW",
+              "handler": {},
+              "param": "Uint8:actor",
+              "operand": "Uint16:angle"
+            },
+            "operandType": "angle",
+            "param": {
+              "type": "actor",
+              "value": 0,
+              "hide": false
+            }
+          },
+          "operator": {
+            "op": {
+              "opcode": 2,
+              "command": "<",
+              "handler": {}
+            },
+            "operand": {
+              "type": "angle",
+              "value": 3000,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 31,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 11,
+              "command": "VAR_CUBE",
+              "handler": {},
+              "param": "Uint8:varcube",
+              "operand": "Uint8:var_value"
+            },
+            "operandType": "var_value",
+            "param": {
+              "type": "varcube",
+              "value": 1,
+              "hide": false
+            }
+          },
+          "operator": {
+            "op": {
+              "opcode": 0,
+              "command": "==",
+              "handler": {}
+            },
+            "operand": {
+              "type": "var_value",
+              "value": 0,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "SAVE_CURRENT_TRACK"
+        },
+        {
+          "op": "SET_VAR_CUBE",
+          "args": [
+            {
+              "type": "varcube",
+              "value": 1,
+              "hide": false
+            },
+            {
+              "type": "var_value",
+              "value": 1,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "SET_DIRMODE",
+          "args": [
+            {
+              "type": "dirmode",
+              "value": 2,
+              "hide": false
+            },
+            {
+              "value": 0,
+              "type": "actor",
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "SET_TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 55,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "SET_BEHAVIOUR",
+          "args": [
+            {
+              "type": "offset",
+              "value": 89,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "END_BEHAVIOUR"
+        },
+        {
+          "op": "BEHAVIOUR",
+          "args": [
+            {
+              "hide": false,
+              "value": 2,
+              "type": "label"
+            }
+          ]
+        },
+        {
+          "op": "OR_IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 39,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 9,
+              "command": "CURRENT_TRACK",
+              "handler": {},
+              "operand": "Uint8:track"
+            },
+            "operandType": "track"
+          },
+          "operator": {
+            "op": {
+              "opcode": 0,
+              "command": "==",
+              "handler": {}
+            },
+            "operand": {
+              "type": "track",
+              "value": 50,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 43,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 9,
+              "command": "CURRENT_TRACK",
+              "handler": {},
+              "operand": "Uint8:track"
+            },
+            "operandType": "track"
+          },
+          "operator": {
+            "op": {
+              "opcode": 0,
+              "command": "==",
+              "handler": {}
+            },
+            "operand": {
+              "type": "track",
+              "value": 51,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 42,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 9,
+              "command": "CURRENT_TRACK",
+              "handler": {},
+              "operand": "Uint8:track"
+            },
+            "operandType": "track"
+          },
+          "operator": {
+            "op": {
+              "opcode": 0,
+              "command": "==",
+              "handler": {}
+            },
+            "operand": {
+              "type": "track",
+              "value": 51,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "SET_TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 39,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "ELSE",
+          "args": [
+            {
+              "type": "offset",
+              "value": 66,
+              "hide": true
+            }
+          ]
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 50,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 41,
+              "command": "COL_DECORS",
+              "handler": {},
+              "operand": "Uint8:boolean"
+            },
+            "operandType": "boolean"
+          },
+          "operator": {
+            "op": {
+              "opcode": 5,
+              "command": "!=",
+              "handler": {}
+            },
+            "operand": {
+              "type": "boolean",
+              "value": 0,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "SAVE_CURRENT_TRACK"
+        },
+        {
+          "op": "SET_DIRMODE",
+          "args": [
+            {
+              "type": "dirmode",
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "SET_TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 63,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "SET_BEHAVIOUR",
+          "args": [
+            {
+              "type": "offset",
+              "value": 97,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "RETURN"
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 60,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 2,
+              "command": "DISTANCE",
+              "handler": {},
+              "param": "Uint8:actor",
+              "operand": "Uint16:distance"
+            },
+            "operandType": "distance",
+            "param": {
+              "type": "actor",
+              "value": 0,
+              "hide": false
+            }
+          },
+          "operator": {
+            "op": {
+              "opcode": 2,
+              "command": "<",
+              "handler": {}
+            },
+            "operand": {
+              "type": "distance",
+              "value": 1200,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "OR_IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 54,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 7,
+              "command": "ANIM",
+              "handler": {},
+              "operand": "Uint16:anim"
+            },
+            "operandType": "anim"
+          },
+          "operator": {
+            "op": {
+              "opcode": 0,
+              "command": "==",
+              "handler": {}
+            },
+            "operand": {
+              "type": "anim",
+              "value": 6,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "OR_IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 54,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 7,
+              "command": "ANIM",
+              "handler": {},
+              "operand": "Uint16:anim"
+            },
+            "operandType": "anim"
+          },
+          "operator": {
+            "op": {
+              "opcode": 0,
+              "command": "==",
+              "handler": {}
+            },
+            "operand": {
+              "type": "anim",
+              "value": 22,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 56,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 7,
+              "command": "ANIM",
+              "handler": {},
+              "operand": "Uint16:anim"
+            },
+            "operandType": "anim"
+          },
+          "operator": {
+            "op": {
+              "opcode": 0,
+              "command": "==",
+              "handler": {}
+            },
+            "operand": {
+              "type": "anim",
+              "value": 5,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "SET_TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 23,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ELSE",
+          "args": [
+            {
+              "type": "offset",
+              "value": 58,
+              "hide": true
+            }
+          ]
+        },
+        {
+          "op": "SET_TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 25,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "SET_BEHAVIOUR",
+          "args": [
+            {
+              "type": "offset",
+              "value": 67,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 66,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 4,
+              "command": "ZONE_OBJ",
+              "handler": {},
+              "param": "Uint8:actor",
+              "operand": "Uint8:sceneric_zone"
+            },
+            "operandType": "sceneric_zone",
+            "param": {
+              "type": "actor",
+              "value": 0,
+              "hide": false
+            }
+          },
+          "operator": {
+            "op": {
+              "opcode": 5,
+              "command": "!=",
+              "handler": {}
+            },
+            "operand": {
+              "type": "sceneric_zone",
+              "value": 3,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "SET_DIRMODE",
+          "args": [
+            {
+              "type": "dirmode",
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "SET_TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 33,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "SET_BEHAVIOUR",
+          "args": [
+            {
+              "type": "offset",
+              "value": 78,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "END_BEHAVIOUR"
+        },
+        {
+          "op": "BEHAVIOUR",
+          "args": [
+            {
+              "hide": false,
+              "value": 3,
+              "type": "label"
+            }
+          ]
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 72,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 2,
+              "command": "DISTANCE",
+              "handler": {},
+              "param": "Uint8:actor",
+              "operand": "Uint16:distance"
+            },
+            "operandType": "distance",
+            "param": {
+              "type": "actor",
+              "value": 0,
+              "hide": false
+            }
+          },
+          "operator": {
+            "op": {
+              "opcode": 1,
+              "command": ">",
+              "handler": {}
+            },
+            "operand": {
+              "type": "distance",
+              "value": 1500,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "SET_TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 39,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "SET_BEHAVIOUR",
+          "args": [
+            {
+              "type": "offset",
+              "value": 36,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 77,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 4,
+              "command": "ZONE_OBJ",
+              "handler": {},
+              "param": "Uint8:actor",
+              "operand": "Uint8:sceneric_zone"
+            },
+            "operandType": "sceneric_zone",
+            "param": {
+              "type": "actor",
+              "value": 0,
+              "hide": false
+            }
+          },
+          "operator": {
+            "op": {
+              "opcode": 5,
+              "command": "!=",
+              "handler": {}
+            },
+            "operand": {
+              "type": "sceneric_zone",
+              "value": 3,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "SET_DIRMODE",
+          "args": [
+            {
+              "type": "dirmode",
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "SET_BEHAVIOUR",
+          "args": [
+            {
+              "type": "offset",
+              "value": 78,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "SET_TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 33,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "END_BEHAVIOUR"
+        },
+        {
+          "op": "BEHAVIOUR",
+          "args": [
+            {
+              "hide": false,
+              "value": 4,
+              "type": "label"
+            }
+          ]
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 88,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 9,
+              "command": "CURRENT_TRACK",
+              "handler": {},
+              "operand": "Uint8:track"
+            },
+            "operandType": "track"
+          },
+          "operator": {
+            "op": {
+              "opcode": 0,
+              "command": "==",
+              "handler": {}
+            },
+            "operand": {
+              "type": "track",
+              "value": 31,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 84,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 11,
+              "command": "VAR_CUBE",
+              "handler": {},
+              "param": "Uint8:varcube",
+              "operand": "Uint8:var_value"
+            },
+            "operandType": "var_value",
+            "param": {
+              "type": "varcube",
+              "value": 1,
+              "hide": false
+            }
+          },
+          "operator": {
+            "op": {
+              "opcode": 5,
+              "command": "!=",
+              "handler": {}
+            },
+            "operand": {
+              "type": "var_value",
+              "value": 0,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "SET_VAR_CUBE",
+          "args": [
+            {
+              "type": "varcube",
+              "value": 1,
+              "hide": false
+            },
+            {
+              "type": "var_value",
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "RESTORE_LAST_TRACK"
+        },
+        {
+          "op": "ELSE",
+          "args": [
+            {
+              "type": "offset",
+              "value": 86,
+              "hide": true
+            }
+          ]
+        },
+        {
+          "op": "SET_TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "SET_BEHAVIOUR",
+          "args": [
+            {
+              "type": "offset",
+              "value": 8,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "END_BEHAVIOUR"
+        },
+        {
+          "op": "BEHAVIOUR",
+          "args": [
+            {
+              "hide": false,
+              "value": 5,
+              "type": "label"
+            }
+          ]
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 96,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 9,
+              "command": "CURRENT_TRACK",
+              "handler": {},
+              "operand": "Uint8:track"
+            },
+            "operandType": "track"
+          },
+          "operator": {
+            "op": {
+              "opcode": 0,
+              "command": "==",
+              "handler": {}
+            },
+            "operand": {
+              "type": "track",
+              "value": 61,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "SET_VAR_CUBE",
+          "args": [
+            {
+              "type": "varcube",
+              "value": 1,
+              "hide": false
+            },
+            {
+              "type": "var_value",
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "SET_DIRMODE",
+          "args": [
+            {
+              "type": "dirmode",
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "RESTORE_LAST_TRACK"
+        },
+        {
+          "op": "SET_BEHAVIOUR",
+          "args": [
+            {
+              "type": "offset",
+              "value": 8,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "END_BEHAVIOUR"
+        },
+        {
+          "op": "BEHAVIOUR",
+          "args": [
+            {
+              "hide": false,
+              "value": 6,
+              "type": "label"
+            }
+          ]
+        },
+        {
+          "op": "IF",
+          "args": [
+            {
+              "type": "offset",
+              "value": 104,
+              "hide": true
+            }
+          ],
+          "cond": {
+            "op": {
+              "opcode": 9,
+              "command": "CURRENT_TRACK",
+              "handler": {},
+              "operand": "Uint8:track"
+            },
+            "operandType": "track"
+          },
+          "operator": {
+            "op": {
+              "opcode": 0,
+              "command": "==",
+              "handler": {}
+            },
+            "operand": {
+              "type": "track",
+              "value": 71,
+              "hide": false
+            }
+          }
+        },
+        {
+          "op": "SET_VAR_CUBE",
+          "args": [
+            {
+              "type": "varcube",
+              "value": 1,
+              "hide": false
+            },
+            {
+              "type": "var_value",
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "SET_DIRMODE",
+          "args": [
+            {
+              "type": "dirmode",
+              "value": 2,
+              "hide": false
+            },
+            {
+              "value": 0,
+              "type": "actor",
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "RESTORE_LAST_TRACK"
+        },
+        {
+          "op": "SET_BEHAVIOUR",
+          "args": [
+            {
+              "type": "offset",
+              "value": 36,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ENDIF"
+        },
+        {
+          "op": "END_BEHAVIOUR"
+        },
+        {
+          "op": "END"
+        }
+      ],
+      "move": [
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ANIM",
+          "args": [
+            {
+              "type": "anim",
+              "value": 1,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "GOTO_POINT",
+          "args": [
+            {
+              "type": "point",
+              "value": 7,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 1,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ANIM",
+          "args": [
+            {
+              "type": "anim",
+              "value": 1,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "GOTO_POINT",
+          "args": [
+            {
+              "type": "point",
+              "value": 8,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 2,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ANIM",
+          "args": [
+            {
+              "type": "anim",
+              "value": 1,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "GOTO_POINT",
+          "args": [
+            {
+              "type": "point",
+              "value": 11,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 3,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ANIM",
+          "args": [
+            {
+              "type": "anim",
+              "value": 1,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "GOTO_POINT",
+          "args": [
+            {
+              "type": "point",
+              "value": 12,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 4,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ANIM",
+          "args": [
+            {
+              "type": "anim",
+              "value": 1,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "GOTO_POINT",
+          "args": [
+            {
+              "type": "point",
+              "value": 7,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 5,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ANIM",
+          "args": [
+            {
+              "type": "anim",
+              "value": 1,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "GOTO_POINT",
+          "args": [
+            {
+              "type": "point",
+              "value": 9,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 6,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ANIM",
+          "args": [
+            {
+              "type": "anim",
+              "value": 1,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "GOTO_POINT",
+          "args": [
+            {
+              "type": "point",
+              "value": 6,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "GOTO",
+          "args": [
+            {
+              "type": "offset",
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "REPLACE"
+        },
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 10,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "WAIT_ANIM"
+        },
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 11,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ANIM",
+          "args": [
+            {
+              "type": "anim",
+              "value": 142,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "WAIT_ANIM"
+        },
+        {
+          "op": "ANIM",
+          "args": [
+            {
+              "type": "anim",
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "WAIT_NUM_DSEC",
+          "args": [
+            {
+              "value": 5,
+              "hide": false
+            },
+            {
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "WAIT_NUM_DECIMAL_RND",
+          "args": [
+            {
+              "value": 10,
+              "hide": false
+            },
+            {
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "GOTO",
+          "args": [
+            {
+              "type": "offset",
+              "value": 25,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "REPLACE"
+        },
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 30,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ANIM",
+          "args": [
+            {
+              "type": "anim",
+              "value": 1,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "GOTO_POINT",
+          "args": [
+            {
+              "type": "point",
+              "value": 13,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 31,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "STOP"
+        },
+        {
+          "op": "REPLACE"
+        },
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 40,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ANIM",
+          "args": [
+            {
+              "type": "anim",
+              "value": 1,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "STOP"
+        },
+        {
+          "op": "REPLACE"
+        },
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 50,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "WAIT_ANIM"
+        },
+        {
+          "op": "ANIM",
+          "args": [
+            {
+              "type": "anim",
+              "value": 136,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "WAIT_ANIM"
+        },
+        {
+          "op": "ANIM",
+          "args": [
+            {
+              "type": "anim",
+              "value": 136,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "WAIT_ANIM"
+        },
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 52,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ANIM",
+          "args": [
+            {
+              "type": "anim",
+              "value": 136,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "WAIT_ANIM"
+        },
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 51,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "STOP"
+        },
+        {
+          "op": "REPLACE"
+        },
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 60,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ANIM",
+          "args": [
+            {
+              "type": "anim",
+              "value": 136,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "WAIT_ANIM"
+        },
+        {
+          "op": "ANIM",
+          "args": [
+            {
+              "type": "anim",
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "WAIT_NUM_DSEC",
+          "args": [
+            {
+              "value": 5,
+              "hide": false
+            },
+            {
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "WAIT_NUM_DECIMAL_RND",
+          "args": [
+            {
+              "value": 10,
+              "hide": false
+            },
+            {
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 61,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "STOP"
+        },
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 70,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ANIM",
+          "args": [
+            {
+              "type": "anim",
+              "value": 1,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "ANGLE_RND",
+          "args": [
+            {
+              "value": 1024,
+              "hide": false
+            },
+            {
+              "value": 65535,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "WAIT_NUM_DSEC",
+          "args": [
+            {
+              "value": 5,
+              "hide": false
+            },
+            {
+              "value": 0,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "TRACK",
+          "args": [
+            {
+              "type": "number",
+              "value": 71,
+              "hide": false
+            }
+          ]
+        },
+        {
+          "op": "END"
+        }
+      ],
+      "anims": [
+        {
+          "index": 0,
+          "offset": 6,
+          "animIndex": 572,
+          "actions": []
+        },
+        {
+          "index": 1,
+          "offset": 6,
+          "animIndex": 573,
+          "actions": []
+        },
+        {
+          "index": 129,
+          "offset": 6,
+          "animIndex": 233,
+          "actions": []
+        },
+        {
+          "index": 132,
+          "offset": 6,
+          "animIndex": 234,
+          "actions": []
+        },
+        {
+          "index": 7,
+          "offset": 6,
+          "animIndex": 236,
+          "actions": []
+        },
+        {
+          "index": 8,
+          "offset": 6,
+          "animIndex": 237,
+          "actions": []
+        },
+        {
+          "index": 134,
+          "offset": 6,
+          "animIndex": 238,
+          "actions": []
+        },
+        {
+          "index": 135,
+          "offset": 9,
+          "animIndex": 231,
+          "actions": [
+            {
+              "type": 28,
+              "animFrame": 0
+            }
+          ]
+        },
+        {
+          "index": 136,
+          "offset": 33,
+          "animIndex": 574,
+          "actions": [
+            {
+              "type": 39,
+              "animFrame": 1,
+              "sampleIndex": 181,
+              "frequency": 200
+            },
+            {
+              "type": 23,
+              "animFrame": 3,
+              "distanceX": 0.045166015625,
+              "distanceY": 0.732421875,
+              "distanceZ": 1.116943359375,
+              "modelIndex": 70,
+              "alpha": 350,
+              "beta": 0,
+              "speed": 72,
+              "weight": 10,
+              "strength": 5
+            }
+          ]
+        },
+        {
+          "index": 142,
+          "offset": 18,
+          "animIndex": 575,
+          "actions": [
+            {
+              "type": 39,
+              "animFrame": 1,
+              "sampleIndex": 181,
+              "frequency": 200
+            },
+            {
+              "type": 5,
+              "animFrame": 3,
+              "strength": 7
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "offset": 33,
+          "animIndex": 576,
+          "actions": [
+            {
+              "type": 39,
+              "animFrame": 1,
+              "sampleIndex": 115,
+              "frequency": 0
+            },
+            {
+              "type": 39,
+              "animFrame": 1,
+              "sampleIndex": 210,
+              "frequency": 0
+            },
+            {
+              "type": 39,
+              "animFrame": 7,
+              "sampleIndex": 7,
+              "frequency": 200
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "offset": 33,
+          "animIndex": 576,
+          "actions": [
+            {
+              "type": 39,
+              "animFrame": 1,
+              "sampleIndex": 115,
+              "frequency": 0
+            },
+            {
+              "type": 39,
+              "animFrame": 1,
+              "sampleIndex": 210,
+              "frequency": 0
+            },
+            {
+              "type": 39,
+              "animFrame": 7,
+              "sampleIndex": 7,
+              "frequency": 200
+            }
+          ]
+        },
+        {
+          "index": 22,
+          "offset": 33,
+          "animIndex": 576,
+          "actions": [
+            {
+              "type": 39,
+              "animFrame": 1,
+              "sampleIndex": 115,
+              "frequency": 0
+            },
+            {
+              "type": 39,
+              "animFrame": 1,
+              "sampleIndex": 210,
+              "frequency": 0
+            },
+            {
+              "type": 39,
+              "animFrame": 7,
+              "sampleIndex": 7,
+              "frequency": 200
+            }
+          ]
+        }
+      ],
+      "state": {
+        "reentryOffset": 8,
+        "offset": 35,
+        "continue": false,
+        "lastOffset": 35,
+        "comportementOffset": 8
+      }
+    }
+  ],
+  "samples": [
+    {
+      "heroLife": 200,
+      "hero": [
+        24.000000000000004,
+        1.875,
+        13.3
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "entity": 20,
+          "pos": [
+            23.13606579325111,
+            1.875,
+            12.515514647993445
+          ],
+          "anim": 142,
+          "frame": 0,
+          "state": {
+            "reentryOffset": 67,
+            "offset": 77,
+            "continue": false,
+            "lastOffset": 77,
+            "comportementOffset": 67
+          },
+          "moveState": {
+            "reentryOffset": 19,
+            "stopped": false,
+            "trackIndex": 11,
+            "sampleLoopCount": 0,
+            "offset": 19,
+            "continue": false,
+            "lastOffset": 19,
+            "trackOffset": 17,
+            "goingToPoint": true
+          },
+          "walking": true,
+          "sightPatched": true,
+          "sawHero": true,
+          "dirMode": 2
+        },
+        {
+          "i": 6,
+          "entity": 65,
+          "pos": [
+            18.080163791790028,
+            3.125,
+            17.457932454258078
+          ],
+          "anim": 1,
+          "frame": 0,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          },
+          "moveState": {
+            "reentryOffset": 2,
+            "stopped": false,
+            "trackIndex": 0,
+            "sampleLoopCount": 0,
+            "offset": 2,
+            "continue": false,
+            "lastOffset": 2,
+            "trackOffset": 0,
+            "goingToPoint": true
+          },
+          "walking": true,
+          "sightPatched": true,
+          "dirMode": 0
+        }
+      ]
+    },
+    {
+      "heroLife": 185,
+      "hero": [
+        24.01677126708865,
+        1.875,
+        13.3
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "entity": 20,
+          "pos": [
+            23.22331423583865,
+            1.875,
+            13.178972931488953
+          ],
+          "anim": 142,
+          "frame": 2,
+          "state": {
+            "reentryOffset": 67,
+            "offset": 77,
+            "continue": false,
+            "lastOffset": 77,
+            "comportementOffset": 67
+          },
+          "moveState": {
+            "reentryOffset": 19,
+            "stopped": false,
+            "trackIndex": 11,
+            "sampleLoopCount": 0,
+            "offset": 19,
+            "continue": false,
+            "lastOffset": 19,
+            "trackOffset": 17,
+            "goingToPoint": true
+          },
+          "walking": true,
+          "sightPatched": true,
+          "sawHero": true,
+          "dirMode": 2
+        },
+        {
+          "i": 6,
+          "entity": 65,
+          "pos": [
+            17.437648759986324,
+            3.125,
+            17.013505471342274
+          ],
+          "anim": 1,
+          "frame": 2,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          },
+          "moveState": {
+            "reentryOffset": 2,
+            "stopped": false,
+            "trackIndex": 0,
+            "sampleLoopCount": 0,
+            "offset": 2,
+            "continue": false,
+            "lastOffset": 2,
+            "trackOffset": 0,
+            "goingToPoint": true
+          },
+          "walking": true,
+          "sightPatched": true,
+          "dirMode": 0
+        }
+      ]
+    },
+    {
+      "heroLife": 185,
+      "hero": [
+        24.86891746124561,
+        1.875,
+        13.3
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "entity": 20,
+          "pos": [
+            22.438954781226172,
+            1.875,
+            13.03540858670396
+          ],
+          "anim": 1,
+          "frame": 0,
+          "state": {
+            "reentryOffset": 36,
+            "offset": 66,
+            "continue": false,
+            "lastOffset": 66,
+            "comportementOffset": 36
+          },
+          "moveState": {
+            "reentryOffset": -1,
+            "stopped": true,
+            "trackIndex": 40,
+            "sampleLoopCount": 0,
+            "offset": -1,
+            "continue": false,
+            "lastOffset": 33,
+            "trackOffset": 31,
+            "goingToPoint": true
+          },
+          "walking": true,
+          "sightPatched": true,
+          "sawHero": true,
+          "dirMode": 2
+        },
+        {
+          "i": 6,
+          "entity": 65,
+          "pos": [
+            16.812959798852766,
+            3.125,
+            16.61097917711856
+          ],
+          "anim": 1,
+          "frame": 4,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          },
+          "moveState": {
+            "reentryOffset": 2,
+            "stopped": false,
+            "trackIndex": 0,
+            "sampleLoopCount": 0,
+            "offset": 2,
+            "continue": false,
+            "lastOffset": 2,
+            "trackOffset": 0,
+            "goingToPoint": true
+          },
+          "walking": true,
+          "sightPatched": true,
+          "dirMode": 0
+        }
+      ]
+    },
+    {
+      "heroLife": 185,
+      "hero": [
+        25.157722935491236,
+        1.875,
+        13.3
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "entity": 20,
+          "pos": [
+            22.875897616370594,
+            1.875,
+            13.08002907736266
+          ],
+          "anim": 1,
+          "frame": 1,
+          "state": {
+            "reentryOffset": 36,
+            "offset": 66,
+            "continue": false,
+            "lastOffset": 66,
+            "comportementOffset": 36
+          },
+          "moveState": {
+            "reentryOffset": -1,
+            "stopped": true,
+            "trackIndex": 40,
+            "sampleLoopCount": 0,
+            "offset": -1,
+            "continue": false,
+            "lastOffset": 33,
+            "trackOffset": 31,
+            "goingToPoint": true
+          },
+          "walking": true,
+          "sightPatched": true,
+          "sawHero": true,
+          "dirMode": 2
+        },
+        {
+          "i": 6,
+          "entity": 65,
+          "pos": [
+            17.279161955287286,
+            3.125,
+            16.258126777488894
+          ],
+          "anim": 1,
+          "frame": 2,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          },
+          "moveState": {
+            "reentryOffset": 5,
+            "stopped": false,
+            "trackIndex": 1,
+            "sampleLoopCount": 0,
+            "offset": 5,
+            "continue": false,
+            "lastOffset": 5,
+            "trackOffset": 3,
+            "goingToPoint": true
+          },
+          "walking": true,
+          "sightPatched": true,
+          "dirMode": 0
+        }
+      ]
+    },
+    {
+      "heroLife": 185,
+      "hero": [
+        25.157722935491236,
+        1.875,
+        13.3
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "entity": 20,
+          "pos": [
+            23.758225650192486,
+            1.875,
+            13.165921085288687
+          ],
+          "anim": 142,
+          "frame": 0,
+          "state": {
+            "reentryOffset": 67,
+            "offset": 77,
+            "continue": false,
+            "lastOffset": 77,
+            "comportementOffset": 67
+          },
+          "moveState": {
+            "reentryOffset": 19,
+            "stopped": false,
+            "trackIndex": 11,
+            "sampleLoopCount": 0,
+            "offset": 19,
+            "continue": false,
+            "lastOffset": 19,
+            "trackOffset": 17,
+            "goingToPoint": true
+          },
+          "walking": true,
+          "sightPatched": true,
+          "sawHero": true,
+          "dirMode": 2
+        },
+        {
+          "i": 6,
+          "entity": 65,
+          "pos": [
+            17.97168552912921,
+            3.125,
+            16.238408857402916
+          ],
+          "anim": 1,
+          "frame": 3,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          },
+          "moveState": {
+            "reentryOffset": 5,
+            "stopped": false,
+            "trackIndex": 1,
+            "sampleLoopCount": 0,
+            "offset": 5,
+            "continue": false,
+            "lastOffset": 5,
+            "trackOffset": 3,
+            "goingToPoint": true
+          },
+          "walking": true,
+          "sightPatched": true,
+          "dirMode": 0
+        }
+      ]
+    },
+    {
+      "heroLife": 185,
+      "hero": [
+        25.157722935491236,
+        1.875,
+        13.3
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "entity": 20,
+          "pos": [
+            24.096889481142014,
+            1.875,
+            13.19838619375801
+          ],
+          "anim": 142,
+          "frame": 0,
+          "state": {
+            "reentryOffset": 67,
+            "offset": 77,
+            "continue": false,
+            "lastOffset": 77,
+            "comportementOffset": 67
+          },
+          "moveState": {
+            "reentryOffset": 19,
+            "stopped": false,
+            "trackIndex": 11,
+            "sampleLoopCount": 0,
+            "offset": 19,
+            "continue": false,
+            "lastOffset": 19,
+            "trackOffset": 17,
+            "goingToPoint": true
+          },
+          "walking": true,
+          "sightPatched": true,
+          "sawHero": true,
+          "dirMode": 2
+        },
+        {
+          "i": 6,
+          "entity": 65,
+          "pos": [
+            18.654448355415067,
+            3.125,
+            16.2404702260473
+          ],
+          "anim": 1,
+          "frame": 5,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          },
+          "moveState": {
+            "reentryOffset": 5,
+            "stopped": false,
+            "trackIndex": 1,
+            "sampleLoopCount": 0,
+            "offset": 5,
+            "continue": false,
+            "lastOffset": 5,
+            "trackOffset": 3,
+            "goingToPoint": true
+          },
+          "walking": true,
+          "sightPatched": true,
+          "dirMode": 0
+        }
+      ]
+    },
+    {
+      "heroLife": 170,
+      "hero": [
+        25.49471647400996,
+        1.875,
+        13.3
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "entity": 20,
+          "pos": [
+            24.168437904284232,
+            1.875,
+            13.271512286181537
+          ],
+          "anim": 142,
+          "frame": 3,
+          "state": {
+            "reentryOffset": 67,
+            "offset": 77,
+            "continue": false,
+            "lastOffset": 77,
+            "comportementOffset": 67
+          },
+          "moveState": {
+            "reentryOffset": 19,
+            "stopped": false,
+            "trackIndex": 11,
+            "sampleLoopCount": 0,
+            "offset": 19,
+            "continue": false,
+            "lastOffset": 19,
+            "trackOffset": 17,
+            "goingToPoint": true
+          },
+          "walking": true,
+          "sightPatched": true,
+          "sawHero": true,
+          "dirMode": 2
+        },
+        {
+          "i": 6,
+          "entity": 65,
+          "pos": [
+            19.397009060569236,
+            3.125,
+            16.244014625292298
+          ],
+          "anim": 1,
+          "frame": 3,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          },
+          "moveState": {
+            "reentryOffset": 5,
+            "stopped": false,
+            "trackIndex": 1,
+            "sampleLoopCount": 0,
+            "offset": 5,
+            "continue": false,
+            "lastOffset": 5,
+            "trackOffset": 3,
+            "goingToPoint": true
+          },
+          "walking": true,
+          "sightPatched": true,
+          "dirMode": 0
+        }
+      ]
+    },
+    {
+      "heroLife": 170,
+      "hero": [
+        25.94482421875,
+        1.875,
+        13.3
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "entity": 20,
+          "pos": [
+            23.57458443731148,
+            1.875,
+            13.255808981380019
+          ],
+          "anim": 1,
+          "frame": 0,
+          "state": {
+            "reentryOffset": 36,
+            "offset": 66,
+            "continue": false,
+            "lastOffset": 66,
+            "comportementOffset": 36
+          },
+          "moveState": {
+            "reentryOffset": -1,
+            "stopped": true,
+            "trackIndex": 40,
+            "sampleLoopCount": 0,
+            "offset": -1,
+            "continue": false,
+            "lastOffset": 33,
+            "trackOffset": 31,
+            "goingToPoint": true
+          },
+          "walking": true,
+          "sightPatched": true,
+          "sawHero": true,
+          "dirMode": 2
+        },
+        {
+          "i": 6,
+          "entity": 65,
+          "pos": [
+            20.105262634361353,
+            3.125,
+            16.304128852391173
+          ],
+          "anim": 1,
+          "frame": 5,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          },
+          "moveState": {
+            "reentryOffset": 8,
+            "stopped": false,
+            "trackIndex": 2,
+            "sampleLoopCount": 0,
+            "offset": 8,
+            "continue": false,
+            "lastOffset": 8,
+            "trackOffset": 6,
+            "goingToPoint": true
+          },
+          "walking": true,
+          "sightPatched": true,
+          "dirMode": 0
+        }
+      ]
+    },
+    {
+      "heroLife": 170,
+      "hero": [
+        25.94482421875,
+        1.875,
+        13.3
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "entity": 20,
+          "pos": [
+            24.442805648641883,
+            1.875,
+            13.272099541490396
+          ],
+          "anim": 1,
+          "frame": 1,
+          "state": {
+            "reentryOffset": 36,
+            "offset": 66,
+            "continue": false,
+            "lastOffset": 66,
+            "comportementOffset": 36
+          },
+          "moveState": {
+            "reentryOffset": -1,
+            "stopped": true,
+            "trackIndex": 40,
+            "sampleLoopCount": 0,
+            "offset": -1,
+            "continue": false,
+            "lastOffset": 33,
+            "trackOffset": 31,
+            "goingToPoint": true
+          },
+          "walking": true,
+          "sightPatched": true,
+          "sawHero": true,
+          "dirMode": 2
+        },
+        {
+          "i": 6,
+          "entity": 65,
+          "pos": [
+            20.411964325947775,
+            3.125,
+            16.982151416854595
+          ],
+          "anim": 1,
+          "frame": 3,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          },
+          "moveState": {
+            "reentryOffset": 8,
+            "stopped": false,
+            "trackIndex": 2,
+            "sampleLoopCount": 0,
+            "offset": 8,
+            "continue": false,
+            "lastOffset": 8,
+            "trackOffset": 6,
+            "goingToPoint": true
+          },
+          "walking": true,
+          "sightPatched": true,
+          "dirMode": 0
+        }
+      ]
+    },
+    {
+      "heroLife": 170,
+      "hero": [
+        25.94482421875,
+        1.875,
+        13.3
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "entity": 20,
+          "pos": [
+            24.92482398851009,
+            1.875,
+            13.281060451693666
+          ],
+          "anim": 142,
+          "frame": 0,
+          "state": {
+            "reentryOffset": 67,
+            "offset": 77,
+            "continue": false,
+            "lastOffset": 77,
+            "comportementOffset": 67
+          },
+          "moveState": {
+            "reentryOffset": 19,
+            "stopped": false,
+            "trackIndex": 11,
+            "sampleLoopCount": 0,
+            "offset": 19,
+            "continue": false,
+            "lastOffset": 19,
+            "trackOffset": 17,
+            "goingToPoint": true
+          },
+          "walking": true,
+          "sightPatched": true,
+          "sawHero": true,
+          "dirMode": 2
+        },
+        {
+          "i": 6,
+          "entity": 65,
+          "pos": [
+            20.42987655182921,
+            3.125,
+            17.68769167487994
+          ],
+          "anim": 1,
+          "frame": 4,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          },
+          "moveState": {
+            "reentryOffset": 11,
+            "stopped": false,
+            "trackIndex": 3,
+            "sampleLoopCount": 0,
+            "offset": 11,
+            "continue": false,
+            "lastOffset": 11,
+            "trackOffset": 9,
+            "goingToPoint": true
+          },
+          "walking": true,
+          "sightPatched": true,
+          "dirMode": 0
+        }
+      ]
+    },
+    {
+      "heroLife": 155,
+      "hero": [
+        25.94482421875,
+        1.875,
+        13.3
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "entity": 20,
+          "pos": [
+            25.125323674972574,
+            1.875,
+            13.298112220167859
+          ],
+          "anim": 142,
+          "frame": 2,
+          "state": {
+            "reentryOffset": 67,
+            "offset": 77,
+            "continue": false,
+            "lastOffset": 77,
+            "comportementOffset": 67
+          },
+          "moveState": {
+            "reentryOffset": 19,
+            "stopped": false,
+            "trackIndex": 11,
+            "sampleLoopCount": 0,
+            "offset": 19,
+            "continue": false,
+            "lastOffset": 19,
+            "trackOffset": 17,
+            "goingToPoint": true
+          },
+          "walking": true,
+          "sightPatched": true,
+          "sawHero": true,
+          "dirMode": 2
+        },
+        {
+          "i": 6,
+          "entity": 65,
+          "pos": [
+            19.729759609960187,
+            3.125,
+            17.941640687110276
+          ],
+          "anim": 1,
+          "frame": 2,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          },
+          "moveState": {
+            "reentryOffset": 11,
+            "stopped": false,
+            "trackIndex": 3,
+            "sampleLoopCount": 0,
+            "offset": 11,
+            "continue": false,
+            "lastOffset": 11,
+            "trackOffset": 9,
+            "goingToPoint": true
+          },
+          "walking": true,
+          "sightPatched": true,
+          "dirMode": 0
+        }
+      ]
+    },
+    {
+      "heroLife": 155,
+      "hero": [
+        25.94482421875,
+        1.875,
+        13.3
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "entity": 20,
+          "pos": [
+            24.151738483260452,
+            1.875,
+            13.294175263535951
+          ],
+          "anim": 0,
+          "frame": 0,
+          "state": {
+            "reentryOffset": 67,
+            "offset": 77,
+            "continue": false,
+            "lastOffset": 77,
+            "comportementOffset": 67
+          },
+          "moveState": {
+            "reentryOffset": 21,
+            "stopped": false,
+            "trackIndex": 11,
+            "sampleLoopCount": 0,
+            "offset": 21,
+            "continue": false,
+            "lastOffset": 21,
+            "trackOffset": 17,
+            "goingToPoint": true,
+            "waitUntil": 7.418100000001493
+          },
+          "walking": true,
+          "sightPatched": true,
+          "sawHero": true,
+          "dirMode": 2
+        },
+        {
+          "i": 6,
+          "entity": 65,
+          "pos": [
+            18.98959507864803,
+            3.125,
+            17.953965475710426
+          ],
+          "anim": 1,
+          "frame": 4,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          },
+          "moveState": {
+            "reentryOffset": 14,
+            "stopped": false,
+            "trackIndex": 4,
+            "sampleLoopCount": 0,
+            "offset": 14,
+            "continue": false,
+            "lastOffset": 14,
+            "trackOffset": 12,
+            "goingToPoint": true
+          },
+          "walking": true,
+          "sightPatched": true,
+          "dirMode": 0
+        }
+      ]
+    },
+    {
+      "heroLife": 155,
+      "hero": [
+        25.94482421875,
+        1.875,
+        13.3
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "entity": 20,
+          "pos": [
+            23.997917487541773,
+            1.875,
+            13.293670671937042
+          ],
+          "anim": 1,
+          "frame": 0,
+          "state": {
+            "reentryOffset": 36,
+            "offset": 66,
+            "continue": false,
+            "lastOffset": 66,
+            "comportementOffset": 36
+          },
+          "moveState": {
+            "reentryOffset": -1,
+            "stopped": true,
+            "trackIndex": 40,
+            "sampleLoopCount": 0,
+            "offset": -1,
+            "continue": false,
+            "lastOffset": 33,
+            "trackOffset": 31,
+            "goingToPoint": true,
+            "waitUntil": 7.418100000001493
+          },
+          "walking": true,
+          "sightPatched": true,
+          "sawHero": true,
+          "dirMode": 2
+        },
+        {
+          "i": 6,
+          "entity": 65,
+          "pos": [
+            18.351508148108767,
+            3.125,
+            17.58702102687451
+          ],
+          "anim": 1,
+          "frame": 2,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          },
+          "moveState": {
+            "reentryOffset": 14,
+            "stopped": false,
+            "trackIndex": 4,
+            "sampleLoopCount": 0,
+            "offset": 14,
+            "continue": false,
+            "lastOffset": 14,
+            "trackOffset": 12,
+            "goingToPoint": true
+          },
+          "walking": true,
+          "sightPatched": true,
+          "dirMode": 0
+        }
+      ]
+    },
+    {
+      "heroLife": 155,
+      "hero": [
+        25.94482421875,
+        1.875,
+        13.3
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "entity": 20,
+          "pos": [
+            24.76089619439086,
+            1.875,
+            13.296151367353328
+          ],
+          "anim": 142,
+          "frame": 0,
+          "state": {
+            "reentryOffset": 67,
+            "offset": 77,
+            "continue": false,
+            "lastOffset": 77,
+            "comportementOffset": 67
+          },
+          "moveState": {
+            "reentryOffset": 19,
+            "stopped": false,
+            "trackIndex": 11,
+            "sampleLoopCount": 0,
+            "offset": 19,
+            "continue": false,
+            "lastOffset": 19,
+            "trackOffset": 17,
+            "goingToPoint": true,
+            "waitUntil": 7.418100000001493
+          },
+          "walking": true,
+          "sightPatched": true,
+          "sawHero": true,
+          "dirMode": 2
+        },
+        {
+          "i": 6,
+          "entity": 65,
+          "pos": [
+            17.716970664435006,
+            3.125,
+            17.18468239094935
+          ],
+          "anim": 1,
+          "frame": 4,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          },
+          "moveState": {
+            "reentryOffset": 14,
+            "stopped": false,
+            "trackIndex": 4,
+            "sampleLoopCount": 0,
+            "offset": 14,
+            "continue": false,
+            "lastOffset": 14,
+            "trackOffset": 12,
+            "goingToPoint": true
+          },
+          "walking": true,
+          "sightPatched": true,
+          "dirMode": 0
+        }
+      ]
+    },
+    {
+      "heroLife": 155,
+      "hero": [
+        25.94482421875,
+        1.875,
+        13.3
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "entity": 20,
+          "pos": [
+            25.1513671875,
+            1.875,
+            13.29807586475751
+          ],
+          "anim": 142,
+          "frame": 1,
+          "state": {
+            "reentryOffset": 67,
+            "offset": 77,
+            "continue": false,
+            "lastOffset": 77,
+            "comportementOffset": 67
+          },
+          "moveState": {
+            "reentryOffset": 19,
+            "stopped": false,
+            "trackIndex": 11,
+            "sampleLoopCount": 0,
+            "offset": 19,
+            "continue": false,
+            "lastOffset": 19,
+            "trackOffset": 17,
+            "goingToPoint": true,
+            "waitUntil": 7.418100000001493
+          },
+          "walking": true,
+          "sightPatched": true,
+          "sawHero": true,
+          "dirMode": 2
+        },
+        {
+          "i": 6,
+          "entity": 65,
+          "pos": [
+            17.108594776423,
+            3.125,
+            16.797114899111946
+          ],
+          "anim": 1,
+          "frame": 2,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          },
+          "moveState": {
+            "reentryOffset": 14,
+            "stopped": false,
+            "trackIndex": 4,
+            "sampleLoopCount": 0,
+            "offset": 14,
+            "continue": false,
+            "lastOffset": 14,
+            "trackOffset": 12,
+            "goingToPoint": true
+          },
+          "walking": true,
+          "sightPatched": true,
+          "dirMode": 0
+        }
+      ]
+    },
+    {
+      "heroLife": 140,
+      "hero": [
+        25.94482421875,
+        1.875,
+        13.3
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "entity": 20,
+          "pos": [
+            24.624554508205698,
+            1.875,
+            13.299111427746414
+          ],
+          "anim": 142,
+          "frame": 3,
+          "state": {
+            "reentryOffset": 67,
+            "offset": 77,
+            "continue": false,
+            "lastOffset": 77,
+            "comportementOffset": 67
+          },
+          "moveState": {
+            "reentryOffset": 19,
+            "stopped": false,
+            "trackIndex": 11,
+            "sampleLoopCount": 0,
+            "offset": 19,
+            "continue": false,
+            "lastOffset": 19,
+            "trackOffset": 17,
+            "goingToPoint": true,
+            "waitUntil": 7.418100000001493
+          },
+          "walking": true,
+          "sightPatched": true,
+          "sawHero": true,
+          "dirMode": 2
+        },
+        {
+          "i": 6,
+          "entity": 65,
+          "pos": [
+            16.462889929934622,
+            3.125,
+            16.711731441515525
+          ],
+          "anim": 1,
+          "frame": 4,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          },
+          "moveState": {
+            "reentryOffset": 17,
+            "stopped": false,
+            "trackIndex": 5,
+            "sampleLoopCount": 0,
+            "offset": 17,
+            "continue": false,
+            "lastOffset": 17,
+            "trackOffset": 15,
+            "goingToPoint": true
+          },
+          "walking": true,
+          "sightPatched": true,
+          "dirMode": 0
+        }
+      ]
+    },
+    {
+      "heroLife": 140,
+      "hero": [
+        25.94482421875,
+        1.875,
+        13.3
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "entity": 20,
+          "pos": [
+            24.017771049313446,
+            1.875,
+            13.298677242767765
+          ],
+          "anim": 1,
+          "frame": 0,
+          "state": {
+            "reentryOffset": 36,
+            "offset": 66,
+            "continue": false,
+            "lastOffset": 66,
+            "comportementOffset": 36
+          },
+          "moveState": {
+            "reentryOffset": -1,
+            "stopped": true,
+            "trackIndex": 40,
+            "sampleLoopCount": 0,
+            "offset": -1,
+            "continue": false,
+            "lastOffset": 33,
+            "trackOffset": 31,
+            "goingToPoint": true,
+            "waitUntil": 9.636900000005983
+          },
+          "walking": true,
+          "sightPatched": true,
+          "sawHero": true,
+          "dirMode": 2
+        },
+        {
+          "i": 6,
+          "entity": 65,
+          "pos": [
+            16.7248513757822,
+            3.125,
+            17.080489481154792
+          ],
+          "anim": 1,
+          "frame": 5,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          },
+          "moveState": {
+            "reentryOffset": 20,
+            "stopped": false,
+            "trackIndex": 6,
+            "sampleLoopCount": 0,
+            "offset": 20,
+            "continue": false,
+            "lastOffset": 20,
+            "trackOffset": 18,
+            "goingToPoint": true
+          },
+          "walking": true,
+          "sightPatched": true,
+          "dirMode": 0
+        }
+      ]
+    },
+    {
+      "heroLife": 140,
+      "hero": [
+        25.94482421875,
+        1.875,
+        13.3
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "entity": 20,
+          "pos": [
+            24.270113158682527,
+            1.875,
+            13.298850454870303
+          ],
+          "anim": 1,
+          "frame": 0,
+          "state": {
+            "reentryOffset": 36,
+            "offset": 66,
+            "continue": false,
+            "lastOffset": 66,
+            "comportementOffset": 36
+          },
+          "moveState": {
+            "reentryOffset": -1,
+            "stopped": true,
+            "trackIndex": 40,
+            "sampleLoopCount": 0,
+            "offset": -1,
+            "continue": false,
+            "lastOffset": 33,
+            "trackOffset": 31,
+            "goingToPoint": true,
+            "waitUntil": 9.636900000005983
+          },
+          "walking": true,
+          "sightPatched": true,
+          "sawHero": true,
+          "dirMode": 2
+        },
+        {
+          "i": 6,
+          "entity": 65,
+          "pos": [
+            16.853882174028218,
+            3.125,
+            16.643076288361613
+          ],
+          "anim": 1,
+          "frame": 3,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          },
+          "moveState": {
+            "reentryOffset": 2,
+            "stopped": false,
+            "trackIndex": 0,
+            "sampleLoopCount": 0,
+            "offset": 2,
+            "continue": false,
+            "lastOffset": 2,
+            "trackOffset": 0,
+            "goingToPoint": true
+          },
+          "walking": true,
+          "sightPatched": true,
+          "dirMode": 0
+        }
+      ]
+    },
+    {
+      "heroLife": 140,
+      "hero": [
+        25.94482421875,
+        1.875,
+        13.3
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "entity": 20,
+          "pos": [
+            24.842980321998176,
+            1.875,
+            13.299243699302117
+          ],
+          "anim": 142,
+          "frame": 0,
+          "state": {
+            "reentryOffset": 67,
+            "offset": 77,
+            "continue": false,
+            "lastOffset": 77,
+            "comportementOffset": 67
+          },
+          "moveState": {
+            "reentryOffset": 19,
+            "stopped": false,
+            "trackIndex": 11,
+            "sampleLoopCount": 0,
+            "offset": 19,
+            "continue": false,
+            "lastOffset": 19,
+            "trackOffset": 17,
+            "goingToPoint": true,
+            "waitUntil": 9.636900000005983
+          },
+          "walking": true,
+          "sightPatched": true,
+          "sawHero": true,
+          "dirMode": 2
+        },
+        {
+          "i": 6,
+          "entity": 65,
+          "pos": [
+            17.15533759201175,
+            3.125,
+            16.19692936051593
+          ],
+          "anim": 1,
+          "frame": 5,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          },
+          "moveState": {
+            "reentryOffset": 5,
+            "stopped": false,
+            "trackIndex": 1,
+            "sampleLoopCount": 0,
+            "offset": 5,
+            "continue": false,
+            "lastOffset": 5,
+            "trackOffset": 3,
+            "goingToPoint": true
+          },
+          "walking": true,
+          "sightPatched": true,
+          "dirMode": 0
+        }
+      ]
+    },
+    {
+      "heroLife": 125,
+      "hero": [
+        25.94482421875,
+        1.875,
+        13.3
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "entity": 20,
+          "pos": [
+            25.15115925294261,
+            1.875,
+            13.299896747219318
+          ],
+          "anim": 142,
+          "frame": 2,
+          "state": {
+            "reentryOffset": 67,
+            "offset": 77,
+            "continue": false,
+            "lastOffset": 77,
+            "comportementOffset": 67
+          },
+          "moveState": {
+            "reentryOffset": 19,
+            "stopped": false,
+            "trackIndex": 11,
+            "sampleLoopCount": 0,
+            "offset": 19,
+            "continue": false,
+            "lastOffset": 19,
+            "trackOffset": 17,
+            "goingToPoint": true,
+            "waitUntil": 9.636900000005983
+          },
+          "walking": true,
+          "sightPatched": true,
+          "sawHero": true,
+          "dirMode": 2
+        },
+        {
+          "i": 6,
+          "entity": 65,
+          "pos": [
+            17.883005412312833,
+            3.125,
+            16.182315940815375
+          ],
+          "anim": 1,
+          "frame": 3,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          },
+          "moveState": {
+            "reentryOffset": 5,
+            "stopped": false,
+            "trackIndex": 1,
+            "sampleLoopCount": 0,
+            "offset": 5,
+            "continue": false,
+            "lastOffset": 5,
+            "trackOffset": 3,
+            "goingToPoint": true
+          },
+          "walking": true,
+          "sightPatched": true,
+          "dirMode": 0
+        }
+      ]
+    }
+  ],
+  "samplesUpper": [
+    {
+      "heroLife": 118,
+      "hero": [
+        19.3165294470227,
+        3.125,
+        17.4
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "pos": [
+            22.3370870687765,
+            1.875,
+            11.9200548888445
+          ],
+          "anim": 1,
+          "frame": 2,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          }
+        },
+        {
+          "i": 6,
+          "pos": [
+            18.627148047895183,
+            3.125,
+            17.326726016074346
+          ],
+          "anim": 142,
+          "frame": 3,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 67,
+            "offset": 77,
+            "continue": false,
+            "lastOffset": 77,
+            "comportementOffset": 67
+          }
+        }
+      ]
+    },
+    {
+      "heroLife": 118,
+      "hero": [
+        20.178976549676687,
+        3.125,
+        17.4
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "pos": [
+            21.78454989286267,
+            1.875,
+            11.502542247987044
+          ],
+          "anim": 1,
+          "frame": 3,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          }
+        },
+        {
+          "i": 6,
+          "pos": [
+            17.937660075512408,
+            3.125,
+            17.27788045834209
+          ],
+          "anim": 1,
+          "frame": 0,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 36,
+            "offset": 66,
+            "continue": false,
+            "lastOffset": 66,
+            "comportementOffset": 36
+          }
+        }
+      ]
+    },
+    {
+      "heroLife": 118,
+      "hero": [
+        20.479499398798687,
+        3.125,
+        17.4
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "pos": [
+            21.169246161257508,
+            1.875,
+            11.036902182644573
+          ],
+          "anim": 1,
+          "frame": 4,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          }
+        },
+        {
+          "i": 6,
+          "pos": [
+            18.262312538087222,
+            3.125,
+            17.294434470646415
+          ],
+          "anim": 1,
+          "frame": 1,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 36,
+            "offset": 66,
+            "continue": false,
+            "lastOffset": 66,
+            "comportementOffset": 36
+          }
+        }
+      ]
+    },
+    {
+      "heroLife": 118,
+      "hero": [
+        20.479499398798687,
+        3.125,
+        17.4
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "pos": [
+            20.788899536413624,
+            1.875,
+            11.467916202233159
+          ],
+          "anim": 1,
+          "frame": 5,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          }
+        },
+        {
+          "i": 6,
+          "pos": [
+            19.02785684620776,
+            3.125,
+            17.331265817820213
+          ],
+          "anim": 142,
+          "frame": 0,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 67,
+            "offset": 77,
+            "continue": false,
+            "lastOffset": 77,
+            "comportementOffset": 67
+          }
+        }
+      ]
+    },
+    {
+      "heroLife": 111,
+      "hero": [
+        20.495509675897722,
+        3.125,
+        17.4
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "pos": [
+            20.72108512607917,
+            1.875,
+            12.354521866875691
+          ],
+          "anim": 1,
+          "frame": 3,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          }
+        },
+        {
+          "i": 6,
+          "pos": [
+            19.81516646580203,
+            3.125,
+            17.370145810751346
+          ],
+          "anim": 142,
+          "frame": 3,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 67,
+            "offset": 77,
+            "continue": false,
+            "lastOffset": 77,
+            "comportementOffset": 67
+          }
+        }
+      ]
+    },
+    {
+      "heroLife": 111,
+      "hero": [
+        21.372540901184003,
+        3.125,
+        17.4
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "pos": [
+            20.684088736176353,
+            1.875,
+            13.12491457376793
+          ],
+          "anim": 1,
+          "frame": 4,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          }
+        },
+        {
+          "i": 6,
+          "pos": [
+            19.037370530173124,
+            3.125,
+            17.336822649430978
+          ],
+          "anim": 1,
+          "frame": 0,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 36,
+            "offset": 66,
+            "continue": false,
+            "lastOffset": 66,
+            "comportementOffset": 36
+          }
+        }
+      ]
+    },
+    {
+      "heroLife": 111,
+      "hero": [
+        21.669155550843485,
+        3.125,
+        17.4
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "pos": [
+            20.68560247747491,
+            1.875,
+            13.832693315028186
+          ],
+          "anim": 1,
+          "frame": 5,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          }
+        },
+        {
+          "i": 6,
+          "pos": [
+            19.457951520178018,
+            3.125,
+            17.347627430197836
+          ],
+          "anim": 1,
+          "frame": 1,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 36,
+            "offset": 66,
+            "continue": false,
+            "lastOffset": 66,
+            "comportementOffset": 36
+          }
+        }
+      ]
+    },
+    {
+      "heroLife": 111,
+      "hero": [
+        21.669155550843485,
+        3.125,
+        17.4
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "pos": [
+            21.31704423760923,
+            1.875,
+            14.09106366574357
+          ],
+          "anim": 1,
+          "frame": 3,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          }
+        },
+        {
+          "i": 6,
+          "pos": [
+            20.188638113709704,
+            3.125,
+            17.365127485305948
+          ],
+          "anim": 1,
+          "frame": 3,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 36,
+            "offset": 66,
+            "continue": false,
+            "lastOffset": 66,
+            "comportementOffset": 36
+          }
+        }
+      ]
+    },
+    {
+      "heroLife": 111,
+      "hero": [
+        21.669155550843485,
+        3.125,
+        17.4
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "pos": [
+            22.081600687316218,
+            1.875,
+            14.157326596432753
+          ],
+          "anim": 1,
+          "frame": 4,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          }
+        },
+        {
+          "i": 6,
+          "pos": [
+            21.11389588493394,
+            3.125,
+            17.386926090117434
+          ],
+          "anim": 142,
+          "frame": 2,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 67,
+            "offset": 77,
+            "continue": false,
+            "lastOffset": 77,
+            "comportementOffset": 67
+          }
+        }
+      ]
+    },
+    {
+      "heroLife": 104,
+      "hero": [
+        22.34316692138996,
+        3.125,
+        17.4
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "pos": [
+            22.749589173107424,
+            1.875,
+            14.207435445435054
+          ],
+          "anim": 1,
+          "frame": 5,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          }
+        },
+        {
+          "i": 6,
+          "pos": [
+            20.431846734041713,
+            3.125,
+            17.15671172429753
+          ],
+          "anim": 1,
+          "frame": 0,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 78,
+            "offset": 88,
+            "continue": false,
+            "lastOffset": 88,
+            "comportementOffset": 78
+          }
+        }
+      ]
+    },
+    {
+      "heroLife": 104,
+      "hero": [
+        22.812020608216216,
+        2.9689896958918927,
+        17.4
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "pos": [
+            23.13083345318581,
+            1.875,
+            14.38156124761571
+          ],
+          "anim": 136,
+          "frame": 0,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 89,
+            "offset": 96,
+            "continue": false,
+            "lastOffset": 96,
+            "comportementOffset": 89
+          }
+        },
+        {
+          "i": 6,
+          "pos": [
+            20.09771259785239,
+            3.125,
+            17.208423258357453
+          ],
+          "anim": 1,
+          "frame": 1,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 78,
+            "offset": 88,
+            "continue": false,
+            "lastOffset": 88,
+            "comportementOffset": 78
+          }
+        }
+      ]
+    },
+    {
+      "heroLife": 104,
+      "hero": [
+        22.8883122891247,
+        2.9308438554376504,
+        17.4
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "pos": [
+            23.13083345318581,
+            1.875,
+            14.38156124761571
+          ],
+          "anim": 136,
+          "frame": 2,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 89,
+            "offset": 96,
+            "continue": false,
+            "lastOffset": 96,
+            "comportementOffset": 89
+          }
+        },
+        {
+          "i": 6,
+          "pos": [
+            19.343268634557948,
+            3.125,
+            17.29994369620437
+          ],
+          "anim": 1,
+          "frame": 3,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 78,
+            "offset": 88,
+            "continue": false,
+            "lastOffset": 88,
+            "comportementOffset": 78
+          }
+        }
+      ]
+    },
+    {
+      "heroLife": 104,
+      "hero": [
+        22.8883122891247,
+        2.9308438554376504,
+        17.4
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "pos": [
+            23.13083345318581,
+            1.875,
+            14.38156124761571
+          ],
+          "anim": 0,
+          "frame": 0,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 89,
+            "offset": 96,
+            "continue": false,
+            "lastOffset": 96,
+            "comportementOffset": 89
+          }
+        },
+        {
+          "i": 6,
+          "pos": [
+            18.612679290953125,
+            3.125,
+            17.37950735892631
+          ],
+          "anim": 1,
+          "frame": 5,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 78,
+            "offset": 88,
+            "continue": false,
+            "lastOffset": 88,
+            "comportementOffset": 78
+          }
+        }
+      ]
+    },
+    {
+      "heroLife": 104,
+      "hero": [
+        22.8883122891247,
+        2.9308438554376504,
+        17.4
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "pos": [
+            23.13083345318581,
+            1.875,
+            14.38156124761571
+          ],
+          "anim": 0,
+          "frame": 0,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 89,
+            "offset": 96,
+            "continue": false,
+            "lastOffset": 96,
+            "comportementOffset": 89
+          }
+        },
+        {
+          "i": 6,
+          "pos": [
+            17.895884834706823,
+            3.125,
+            17.380133076787132
+          ],
+          "anim": 1,
+          "frame": 2,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          }
+        }
+      ]
+    },
+    {
+      "heroLife": 104,
+      "hero": [
+        22.8883122891247,
+        2.9308438554376504,
+        17.4
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "pos": [
+            23.13083345318581,
+            1.875,
+            14.38156124761571
+          ],
+          "anim": 136,
+          "frame": 0,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 89,
+            "offset": 96,
+            "continue": false,
+            "lastOffset": 96,
+            "comportementOffset": 89
+          }
+        },
+        {
+          "i": 6,
+          "pos": [
+            17.263618315334874,
+            3.125,
+            16.982439870281855
+          ],
+          "anim": 1,
+          "frame": 4,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          }
+        }
+      ]
+    },
+    {
+      "heroLife": 104,
+      "hero": [
+        22.8883122891247,
+        2.9308438554376504,
+        17.4
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "pos": [
+            23.13083345318581,
+            1.875,
+            14.38156124761571
+          ],
+          "anim": 136,
+          "frame": 0,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 89,
+            "offset": 96,
+            "continue": false,
+            "lastOffset": 96,
+            "comportementOffset": 89
+          }
+        },
+        {
+          "i": 6,
+          "pos": [
+            16.728505391222118,
+            3.125,
+            16.490750001553135
+          ],
+          "anim": 1,
+          "frame": 2,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          }
+        }
+      ]
+    },
+    {
+      "heroLife": 104,
+      "hero": [
+        22.8883122891247,
+        2.9308438554376504,
+        17.4
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "pos": [
+            23.13083345318581,
+            1.875,
+            14.38156124761571
+          ],
+          "anim": 136,
+          "frame": 3,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 89,
+            "offset": 96,
+            "continue": false,
+            "lastOffset": 96,
+            "comportementOffset": 89
+          }
+        },
+        {
+          "i": 6,
+          "pos": [
+            17.39360945880889,
+            3.125,
+            16.263449193834482
+          ],
+          "anim": 1,
+          "frame": 4,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          }
+        }
+      ]
+    },
+    {
+      "heroLife": 104,
+      "hero": [
+        22.8883122891247,
+        2.9308438554376504,
+        17.4
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "pos": [
+            23.13083345318581,
+            1.875,
+            14.38156124761571
+          ],
+          "anim": 0,
+          "frame": 0,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 89,
+            "offset": 96,
+            "continue": false,
+            "lastOffset": 96,
+            "comportementOffset": 89
+          }
+        },
+        {
+          "i": 6,
+          "pos": [
+            18.109278804533037,
+            3.125,
+            16.251752136019412
+          ],
+          "anim": 1,
+          "frame": 2,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          }
+        }
+      ]
+    },
+    {
+      "heroLife": 104,
+      "hero": [
+        22.8883122891247,
+        2.9308438554376504,
+        17.4
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "pos": [
+            23.13083345318581,
+            1.875,
+            14.38156124761571
+          ],
+          "anim": 136,
+          "frame": 0,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 89,
+            "offset": 96,
+            "continue": false,
+            "lastOffset": 96,
+            "comportementOffset": 89
+          }
+        },
+        {
+          "i": 6,
+          "pos": [
+            18.827330883489818,
+            3.125,
+            16.25082578553262
+          ],
+          "anim": 1,
+          "frame": 4,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 8,
+            "offset": 35,
+            "continue": false,
+            "lastOffset": 35,
+            "comportementOffset": 8
+          }
+        }
+      ]
+    },
+    {
+      "heroLife": 104,
+      "hero": [
+        22.8883122891247,
+        2.9308438554376504,
+        17.4
+      ],
+      "actors": [
+        {
+          "i": 3,
+          "pos": [
+            23.13083345318581,
+            1.875,
+            14.38156124761571
+          ],
+          "anim": 136,
+          "frame": 2,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 89,
+            "offset": 96,
+            "continue": false,
+            "lastOffset": 96,
+            "comportementOffset": 89
+          }
+        },
+        {
+          "i": 6,
+          "pos": [
+            19.485197286930287,
+            3.125,
+            16.264511082720222
+          ],
+          "anim": 136,
+          "frame": 0,
+          "sawHero": true,
+          "state": {
+            "reentryOffset": 89,
+            "offset": 96,
+            "continue": false,
+            "lastOffset": 96,
+            "comportementOffset": 89
+          }
+        }
+      ]
+    }
+  ]
+}

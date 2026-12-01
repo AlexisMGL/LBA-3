@@ -1,0 +1,872 @@
+{
+  "passed": true,
+  "started": "2026-11-30T08:28:26.690Z",
+  "errors": [],
+  "missing": [],
+  "steps": [
+    {
+      "name": "initial-native-ui-and-no-book",
+      "passed": true,
+      "result": {
+        "scene": 404,
+        "loading": false,
+        "paused": false,
+        "quest": {
+          "version": 2,
+          "welcomed": false,
+          "fishermanMet": false,
+          "tralusDead": [],
+          "chiefDeparted": false,
+          "bookRequested": false,
+          "bookCollected": false,
+          "chestOpened": false,
+          "antoineMet": false,
+          "collectedBonuses": [],
+          "resources": {
+            "life": 200,
+            "magic": 40,
+            "money": 0
+          },
+          "caveCleared": false,
+          "showersReached": false,
+          "uniformOwned": false,
+          "wearingUniform": false,
+          "hasBook": false,
+          "hasKey": false,
+          "supFreed": false,
+          "radioDestroyed": false,
+          "completed": false,
+          "alert": false,
+          "fishingDone": false,
+          "visitedRooms": [
+            404
+          ]
+        },
+        "life": 200,
+        "magic": 40,
+        "money": 0,
+        "inventory": false,
+        "showMenu": false,
+        "ask": {
+          "choices": []
+        },
+        "choice": null,
+        "extras": [
+          {
+            "id": "quay_heart",
+            "pos": [
+              22.5,
+              1.249755859375,
+              8.8
+            ],
+            "sprite": 4
+          },
+          {
+            "id": "quay_cash",
+            "pos": [
+              22.5,
+              1.359130859375,
+              10.5
+            ],
+            "sprite": 18
+          }
+        ],
+        "hero": [
+          22.5,
+          0.999755859375,
+          6
+        ],
+        "skin": "arthur",
+        "dialogue": "",
+        "actors": [
+          {
+            "i": 0,
+            "base": 0,
+            "bones": 19,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              22.5,
+              0.999755859375,
+              6
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 1,
+            "base": 25,
+            "bones": 4,
+            "life": 0,
+            "dead": false,
+            "visible": false,
+            "pos": [
+              22.5,
+              1,
+              6
+            ],
+            "anim": 0
+          },
+          {
+            "i": 2,
+            "npc": "chief",
+            "kind": "civilian",
+            "base": 228,
+            "bones": 16,
+            "life": 255,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              22,
+              4.375,
+              26
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 3,
+            "npc": "gate_guard",
+            "kind": "guard",
+            "base": 244,
+            "bones": 21,
+            "life": 24,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              21.15,
+              4.375,
+              29.1
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 4,
+            "npc": "courtyard_guard",
+            "kind": "guard",
+            "base": 244,
+            "bones": 21,
+            "life": 24,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              24.5,
+              4.375,
+              29.1
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 5,
+            "npc": "fisherman",
+            "kind": "civilian",
+            "base": 161,
+            "bones": 21,
+            "life": 255,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              11.3,
+              1.875,
+              13.1
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 6,
+            "npc": "dockworker",
+            "kind": "civilian",
+            "base": 54,
+            "bones": 21,
+            "life": 255,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              24.2,
+              0.999755859375,
+              7.9
+            ],
+            "anim": 0,
+            "frame": 0
+          }
+        ],
+        "world": {}
+      }
+    },
+    {
+      "name": "native-heart-and-cash-pickups",
+      "passed": true,
+      "result": {
+        "heart": {
+          "id": "quay_heart",
+          "before": {
+            "life": 200,
+            "magic": 40,
+            "money": 0
+          },
+          "after": {
+            "life": 225,
+            "magic": 40,
+            "money": 0
+          }
+        },
+        "cash": {
+          "id": "quay_cash",
+          "before": {
+            "life": 225,
+            "magic": 40,
+            "money": 0
+          },
+          "after": {
+            "life": 225,
+            "magic": 40,
+            "money": 5
+          }
+        }
+      }
+    },
+    {
+      "name": "sphero-chief-greeting-and-native-departure",
+      "passed": true,
+      "result": {
+        "texts": [
+          "Directeur Octave : Bienvenue à l’Hacienda ! Directeur Octave, gardien de cette prison et garant de sa tranquillité. La vue est publique, la prison ne l’est pas. Sans uniforme, personne ne passe ces portes !",
+          "Directeur Octave : Vous pouvez pêcher, en revanche. Les poissons n’ont pas encore rempli leur demande de mise en liberté. Ha ! Celle-là est de moi. Notez-la… enfin, admirez la vue.",
+          "Directeur Octave : Sur ce, je remonte dans mon bureau. Une pile de documents attend ma signature… et je n’aime pas laisser les documents sans surveillance. Bonne promenade !"
+        ],
+        "trajectory": [
+          {
+            "pos": [
+              22,
+              4.375,
+              26
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22,
+              4.375,
+              26
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22,
+              4.375,
+              26
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22,
+              4.375,
+              26
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22,
+              4.375,
+              26
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22,
+              4.375,
+              26
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22,
+              4.375,
+              26
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22,
+              4.375,
+              26
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22,
+              4.375,
+              26
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22,
+              4.375,
+              26
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.00186137881122,
+              4.375,
+              26.00465764071768
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.01695485755206,
+              4.375,
+              26.042874814026774
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.045345900025957,
+              4.375,
+              26.115510782086556
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.071592585911826,
+              4.375,
+              26.183107870941633
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.101902095804906,
+              4.375,
+              26.261523863660365
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.132203685387744,
+              4.375,
+              26.340175164609082
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.164624068799185,
+              4.375,
+              26.424511717812692
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.190819932037275,
+              4.375,
+              26.49274780559679
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.220978925671734,
+              4.375,
+              26.571376547316795
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.25114694508732,
+              4.375,
+              26.65007918071935
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.281329395294037,
+              4.375,
+              26.728853630887027
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.31576619414916,
+              4.375,
+              26.818759937130743
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.34593467006693,
+              4.375,
+              26.897539740170004
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.37178662951223,
+              4.375,
+              26.96505681587569
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.406287060594966,
+              4.375,
+              27.055170773302724
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.436426801646874,
+              4.375,
+              27.134731150257505
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.45837672571873,
+              4.375,
+              27.215235393517204
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.472584473355326,
+              4.375,
+              27.298295449322527
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.481684022297205,
+              4.375,
+              27.382226530615107
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.487511593898837,
+              4.375,
+              27.466308119794643
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.491273395587335,
+              4.375,
+              27.550509346271294
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.49343381583865,
+              4.375,
+              27.622773874937952
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.495145335124764,
+              4.375,
+              27.707114995131803
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.496149430219354,
+              4.375,
+              27.779332884992648
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.49696941511863,
+              4.375,
+              27.86361534967917
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.497540366670197,
+              4.375,
+              27.947899895925513
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.49789976365474,
+              4.375,
+              28.02019615719676
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.498178151602477,
+              4.375,
+              28.092492778542525
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.49846631957437,
+              4.375,
+              28.18927375970499
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.498638763519434,
+              4.375,
+              28.261209587717843
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.498810746047806,
+              4.375,
+              28.345351460773742
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.498941476262267,
+              4.375,
+              28.418009627569447
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.49907871701495,
+              4.375,
+              28.50207933969224
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.49920619257655,
+              4.375,
+              28.58658241733416
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.4993090416781,
+              4.375,
+              28.65859060396446
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.49942471974932,
+              4.375,
+              28.742949248600937
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.499520714996866,
+              4.375,
+              28.81517411969915
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.499630174580734,
+              4.375,
+              28.899532772639656
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.499752460369876,
+              4.375,
+              28.99588075818462
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.499830244354634,
+              4.375,
+              29.068177875677744
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.49989073871705,
+              4.375,
+              29.153114377221716
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.499924571393635,
+              4.375,
+              29.224833729502212
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.4999511247638,
+              4.375,
+              29.309047999340056
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.499968371379527,
+              4.375,
+              29.393478946445146
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.499979574707773,
+              4.375,
+              29.47776544471311
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.499986902522444,
+              4.375,
+              29.56212416834843
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.49999170710698,
+              4.375,
+              29.646410667233116
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.49999487338489,
+              4.375,
+              29.73076939113105
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.499996959727245,
+              4.375,
+              29.815055890128775
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.499998170942305,
+              4.375,
+              29.887280825014347
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.499999126863294,
+              4.375,
+              29.971567324032076
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.499999672576468,
+              4.375,
+              30.043936708795755
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.500000085538513,
+              4.375,
+              30.128150982883326
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.500000330398613,
+              4.375,
+              30.212726381645716
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.500000442592807,
+              4.375,
+              30.2847346417369
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.50000049070258,
+              4.375,
+              30.36909336569508
+            ],
+            "visible": true,
+            "anim": 1
+          },
+          {
+            "pos": [
+              22.500000481926858,
+              4.375,
+              30.45345208965261
+            ],
+            "visible": false,
+            "anim": 0
+          }
+        ],
+        "proof": [
+          22.50000048920401,
+          4.375,
+          30.405205833142997
+        ],
+        "office": {
+          "i": 2,
+          "npc": "chief",
+          "kind": "civilian",
+          "base": 228,
+          "bones": 16,
+          "life": 255,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            21.8,
+            1.875,
+            19.2
+          ],
+          "anim": 0,
+          "frame": 0
+        }
+      }
+    }
+  ],
+  "population": [],
+  "finished": "2026-11-30T08:29:05.411Z"
+}

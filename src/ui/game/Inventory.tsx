@@ -10,6 +10,7 @@ import {
     GetItemResourceIndex,
     MapItem,
     CanUseItem,
+    LBA2Items,
 } from '../../game/data/inventory';
 import { getText } from '../../resources';
 import '../styles/inventory.scss';
@@ -49,6 +50,7 @@ const Inventory = ({ game, closeInventory }: any) => {
 
     const resolveItem = (slot: number) => {
         const rawItemId = GetInventoryMapping()[slot];
+        if (getParams().nativeCave && getParams().prisonMission && rawItemId === LBA2Items.KASHES) return LBA2Items.KASHES;
         const inventoryFlags = game.getState().flags.inventory;
         const state = inventoryFlags[rawItemId];
         const itemId = MapItem(rawItemId, state);
@@ -278,6 +280,18 @@ const Inventory = ({ game, closeInventory }: any) => {
         const rawItemId = GetInventoryMapping()[selectedSlot];
         const resourceId = resolveItemResource(selectedSlot);
         if (questFlags[rawItemId]) {
+            if (getParams().nativeCave && getParams().prisonMission) {
+                const missionDescriptions = {
+                    [LBA2Items.BURGERMASTER_NOTES]: 'Les Courants contraires — livre perdu par Eusèbe dans la grotte.',
+                    [LBA2Items.BURGERMASTER_KEY]: 'Clé de la cellule renforcée d’Antoine.',
+                    [LBA2Items.TUNIC]: 'Tenue de garde — Entrée pour enfiler ou retirer.',
+                    [LBA2Items.KASHES]: 'Kashes — monnaie de Twinsun.'
+                };
+                if (missionDescriptions[rawItemId]) {
+                    setInvText(missionDescriptions[rawItemId]);
+                    return;
+                }
+            }
             getText(InventoryObjectsIndex).then((res) => {
                 setInvText(res[InventoryTextOffset + resourceId].value);
             });

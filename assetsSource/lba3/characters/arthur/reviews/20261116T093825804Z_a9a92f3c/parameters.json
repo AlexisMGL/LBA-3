@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "id": "arthur",
+  "base": 0,
+  "skin": "default",
+  "skinName": "Apparence principale",
+  "height": 0.97,
+  "width": 0.96,
+  "depth": 0.96,
+  "headScale": 1,
+  "headBone": -1,
+  "palette": {},
+  "notes": "Référence utilisateur du 16 novembre 2026 : jeune Quetch sur la base native Twinsen, teint clair, queue de cheval brune, hoodie jaune avec col, cordons et poche, bretelles et sac bruns peints, pantalon cargo bleu violet, chaussures brunes à semelles crème. Topologie, normales, squelette et animations Quetch conservés."
+}

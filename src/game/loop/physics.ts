@@ -173,6 +173,15 @@ function processCollisionsWithActors(scene: Scene, actor: Actor) {
     DIFF.set(0, YSTEP, 0);
     ACTOR_BOX.translate(DIFF);
     for (const otherActor of scene.actors) {
+        if (scene.game.prologue.enabled && (
+            otherActor.props.lba3Role === 'resident' || otherActor.props.lba3Role === 'sailor'
+            || actor.props.lba3Role === 'resident' || actor.props.lba3Role === 'sailor'
+        )) { continue; }
+        // The escort and player must not block each other in narrow doorways.
+        if (scene.game.prologue.enabled && (
+            (actor.index === 0 && otherActor.index === scene.actors.length - 1)
+            || (otherActor.index === 0 && actor.index === scene.actors.length - 1)
+        )) { continue; }
         if (otherActor.index === actor.index
             || otherActor.state.isDead
             || !otherActor.state.isVisible

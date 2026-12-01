@@ -1,0 +1,631 @@
+{
+  "errors": [],
+  "requests": [
+    {
+      "file": "index.html",
+      "status": 200
+    },
+    {
+      "file": "bundle.js",
+      "status": 200
+    },
+    {
+      "file": "PatuaOne-Regular.ttf",
+      "status": 200
+    },
+    {
+      "file": "resources\\lba2.json",
+      "status": 200
+    },
+    {
+      "file": "data\\LBA2\\ANIM.HQR",
+      "status": 200
+    },
+    {
+      "file": "data\\LBA2\\BODY.HQR",
+      "status": 200
+    },
+    {
+      "file": "data\\LBA2\\RESS.HQR",
+      "status": 200
+    },
+    {
+      "file": "collisions.json",
+      "status": 200
+    },
+    {
+      "file": "cave.glb",
+      "status": 200
+    },
+    {
+      "file": "lut.dat",
+      "status": 200
+    }
+  ],
+  "loaded": {
+    "ready": true,
+    "modelReady": true,
+    "loadedBytes": 2878256,
+    "position": [
+      28.125,
+      0,
+      12.5
+    ],
+    "hp": 8,
+    "unlocked": false,
+    "grounded": true,
+    "peaceful": false,
+    "elapsed": 0.36899999997615834,
+    "geometry": {
+      "before": 955230117,
+      "after": 955230117
+    },
+    "bones": 19,
+    "enemies": [
+      {
+        "id": "Tralu",
+        "entity": 20,
+        "body": 33,
+        "bones": 24,
+        "position": [
+          21.80268,
+          0.014,
+          8.69576
+        ],
+        "hp": 5,
+        "state": "patrol",
+        "frame": 0,
+        "elapsed": 0.11300000000000024
+      },
+      {
+        "id": "Petit Tralu",
+        "entity": 65,
+        "body": 109,
+        "bones": 24,
+        "position": [
+          17.409599999999998,
+          1.257,
+          14.375
+        ],
+        "hp": 3,
+        "state": "patrol",
+        "frame": 0,
+        "elapsed": 0.11300000000000024
+      }
+    ],
+    "render": {
+      "calls": 63,
+      "triangles": 33420
+    },
+    "water": {
+      "texture": "LBA2/RESS.HQR#13, palette#0",
+      "shader": "src/game/scenery/island/environment/shaders/sea",
+      "environment": "TWINSUN_SUNNY",
+      "scale": 128,
+      "amplitude": 0.1
+    }
+  },
+  "jump": {
+    "ready": true,
+    "modelReady": true,
+    "loadedBytes": 2878256,
+    "position": [
+      28.125,
+      0.9133323200000001,
+      12.5
+    ],
+    "hp": 8,
+    "unlocked": false,
+    "grounded": false,
+    "peaceful": true,
+    "elapsed": 4.481499999976165,
+    "geometry": {
+      "before": 955230117,
+      "after": 955230117
+    },
+    "bones": 19,
+    "enemies": [
+      {
+        "id": "Tralu",
+        "entity": 20,
+        "body": 33,
+        "bones": 24,
+        "position": [
+          21.766647999999996,
+          0.014,
+          8.668736
+        ],
+        "hp": 5,
+        "state": "patrol",
+        "frame": 8,
+        "elapsed": 4.225500000000006
+      },
+      {
+        "id": "Petit Tralu",
+        "entity": 65,
+        "body": 109,
+        "bones": 24,
+        "position": [
+          17.364559999999997,
+          1.257,
+          14.375
+        ],
+        "hp": 3,
+        "state": "patrol",
+        "frame": 10,
+        "elapsed": 4.225500000000006
+      }
+    ],
+    "render": {
+      "calls": 46,
+      "triangles": 26940
+    },
+    "water": {
+      "texture": "LBA2/RESS.HQR#13, palette#0",
+      "shader": "src/game/scenery/island/environment/shaders/sea",
+      "environment": "TWINSUN_SUNNY",
+      "scale": 128,
+      "amplitude": 0.1
+    }
+  },
+  "keyboardMove": 0.8402799999999866,
+  "routes": [
+    {
+      "to": [
+        7.5,
+        2.5,
+        3.125
+      ],
+      "success": true,
+      "actual": [
+        7.499999999999999,
+        2.5,
+        3.125
+      ],
+      "nodes": 97
+    },
+    {
+      "to": [
+        11.25,
+        2.5,
+        1.25
+      ],
+      "success": true,
+      "actual": [
+        11.25,
+        2.5,
+        1.2500000000000002
+      ],
+      "nodes": 91
+    },
+    {
+      "to": [
+        1.25,
+        0,
+        17.5
+      ],
+      "success": true,
+      "actual": [
+        1.2500000000000002,
+        0,
+        17.500000000000004
+      ],
+      "nodes": 103
+    }
+  ],
+  "geometryContact": [
+    {
+      "point": {
+        "x": 28.125,
+        "z": 12.5,
+        "y": 0
+      },
+      "heights": [
+        -0.05999999865889549,
+        -1.5
+      ],
+      "expected": 0
+    },
+    {
+      "point": {
+        "x": 25.625,
+        "z": 12.5,
+        "y": 0.125
+      },
+      "heights": [
+        0.09500000346451998,
+        -0.05999999865889549,
+        -0.10000000149011612,
+        -1.5
+      ],
+      "expected": 0.125
+    },
+    {
+      "point": {
+        "x": 23.125,
+        "z": 12.5,
+        "y": 0.625
+      },
+      "heights": [
+        0.5950000146403909,
+        -0.05999999865889549,
+        -0.10000000149011612,
+        -1.5
+      ],
+      "expected": 0.625
+    },
+    {
+      "point": {
+        "x": 20.625,
+        "z": 12.5,
+        "y": 1.125
+      },
+      "heights": [
+        1.0950000258162618,
+        -0.05999999865889549,
+        -0.10000000149011612,
+        -1.5
+      ],
+      "expected": 1.125
+    },
+    {
+      "point": {
+        "x": 18.125,
+        "z": 12.5,
+        "y": 1.25
+      },
+      "heights": [
+        1.2350000143051147,
+        1.2200000286102295,
+        0.9375,
+        0.9225000143051147,
+        0.625,
+        0.6100000143051147,
+        0.3125,
+        0.29750001430511475,
+        0,
+        -0.05999999865889549,
+        -0.10000000149011612,
+        -1.5
+      ],
+      "expected": 1.25
+    },
+    {
+      "point": {
+        "x": 15.625,
+        "z": 12.5,
+        "y": 1.25
+      },
+      "heights": [
+        1.2350000143051147,
+        1.2200000286102295,
+        0.9375,
+        0.9225000143051147,
+        0.625,
+        0.6100000143051147,
+        0.3125,
+        0.29750001430511475,
+        0,
+        -0.05999999865889549,
+        -0.10000000149011612,
+        -1.5
+      ],
+      "expected": 1.25
+    },
+    {
+      "point": {
+        "x": 13.125,
+        "z": 12.5,
+        "y": 1.25
+      },
+      "heights": [
+        1.2200000286102295,
+        1.2200000286102295,
+        -0.05999999865889549,
+        -0.10000000149011612,
+        -0.10000000149011612,
+        -1.5
+      ],
+      "expected": 1.25
+    },
+    {
+      "point": {
+        "x": 11.875,
+        "z": 11.25,
+        "y": 1.5
+      },
+      "heights": [
+        1.4700000286102295,
+        -0.05999999865889549,
+        -0.10000000149011612,
+        -1.5
+      ],
+      "expected": 1.5
+    },
+    {
+      "point": {
+        "x": 11.875,
+        "z": 8.75,
+        "y": 2
+      },
+      "heights": [
+        1.9700000286102295,
+        -0.05999999865889549,
+        -0.10000000149011612,
+        -1.5
+      ],
+      "expected": 2
+    },
+    {
+      "point": {
+        "x": 11.25,
+        "z": 6.875,
+        "y": 2.375
+      },
+      "heights": [
+        2.3450000286102295,
+        -0.05999999865889549,
+        -0.10000000149011612,
+        -1.5
+      ],
+      "expected": 2.375
+    },
+    {
+      "point": {
+        "x": 9.375,
+        "z": 6.25,
+        "y": 2.5
+      },
+      "heights": [
+        2.484999895095825,
+        2.4700000286102295,
+        2.1875,
+        2.172499895095825,
+        1.875,
+        1.8600000143051147,
+        1.5625,
+        1.5475000143051147,
+        1.25,
+        1.2350000143051147,
+        0.9375,
+        0.9225000143051147,
+        0.625,
+        0.6100000143051147,
+        0.3125,
+        0.29750001430511475,
+        0,
+        -0.05999999865889549,
+        -0.10000000149011612,
+        -1.5
+      ],
+      "expected": 2.5
+    },
+    {
+      "point": {
+        "x": 7.5,
+        "z": 5.625,
+        "y": 2.5
+      },
+      "heights": [
+        2.4700000286102295,
+        -0.05999999865889549,
+        -0.10000000149011612,
+        -1.5
+      ],
+      "expected": 2.5
+    },
+    {
+      "point": {
+        "x": 7.5,
+        "z": 3.125,
+        "y": 2.5
+      },
+      "heights": [
+        3.4539492163581453,
+        3.259135706177288,
+        3.1500000953674316,
+        2.5,
+        2.4700000286102295,
+        -0.05999999865889549,
+        -0.10000000149011612,
+        -1.5
+      ],
+      "expected": 2.5
+    }
+  ],
+  "nativeIndependence": true,
+  "combat": {
+    "ready": true,
+    "modelReady": true,
+    "loadedBytes": 2878256,
+    "position": [
+      21.875,
+      0,
+      10.625
+    ],
+    "hp": 8,
+    "unlocked": true,
+    "grounded": true,
+    "peaceful": true,
+    "elapsed": 7.178299999976172,
+    "geometry": {
+      "before": 955230117,
+      "after": 955230117
+    },
+    "bones": 19,
+    "enemies": [
+      {
+        "id": "Tralu",
+        "entity": 20,
+        "body": 33,
+        "bones": 24,
+        "position": [
+          21.766647999999996,
+          0.014,
+          8.668736
+        ],
+        "hp": 4,
+        "state": "hit",
+        "frame": 20,
+        "elapsed": 6.922300000000012
+      },
+      {
+        "id": "Petit Tralu",
+        "entity": 65,
+        "body": 109,
+        "bones": 24,
+        "position": [
+          17.364559999999997,
+          1.257,
+          14.375
+        ],
+        "hp": 3,
+        "state": "patrol",
+        "frame": 17,
+        "elapsed": 6.922300000000012
+      }
+    ],
+    "render": {
+      "calls": 63,
+      "triangles": 33420
+    },
+    "water": {
+      "texture": "LBA2/RESS.HQR#13, palette#0",
+      "shader": "src/game/scenery/island/environment/shaders/sea",
+      "environment": "TWINSUN_SUNNY",
+      "scale": 128,
+      "amplitude": 0.1
+    }
+  },
+  "patrolMoves": [
+    0.9864000000000335,
+    0.9864000000000352
+  ],
+  "contactDamage": {
+    "ready": true,
+    "modelReady": true,
+    "loadedBytes": 2878256,
+    "position": [
+      21.875,
+      0,
+      9.5
+    ],
+    "hp": 7,
+    "unlocked": true,
+    "grounded": true,
+    "peaceful": false,
+    "elapsed": 10.994699999976172,
+    "geometry": {
+      "before": 955230117,
+      "after": 955230117
+    },
+    "bones": 19,
+    "enemies": [
+      {
+        "id": "Tralu",
+        "entity": 20,
+        "body": 33,
+        "bones": 24,
+        "position": [
+          21.08587999999996,
+          0.014,
+          8.158159999999997
+        ],
+        "hp": 5,
+        "state": "attack",
+        "frame": 5,
+        "elapsed": 10.738700000000017
+      },
+      {
+        "id": "Petit Tralu",
+        "entity": 65,
+        "body": 109,
+        "bones": 24,
+        "position": [
+          17.59352000000002,
+          1.257,
+          14.375
+        ],
+        "hp": 3,
+        "state": "patrol",
+        "frame": 3,
+        "elapsed": 10.738700000000017
+      }
+    ],
+    "render": {
+      "calls": 57,
+      "triangles": 32029
+    },
+    "water": {
+      "texture": "LBA2/RESS.HQR#13, palette#0",
+      "shader": "src/game/scenery/island/environment/shaders/sea",
+      "environment": "TWINSUN_SUNNY",
+      "scale": 128,
+      "amplitude": 0.1
+    }
+  },
+  "final": {
+    "ready": true,
+    "modelReady": true,
+    "loadedBytes": 2878256,
+    "position": [
+      28.125,
+      0,
+      12.5
+    ],
+    "hp": 8,
+    "unlocked": true,
+    "grounded": true,
+    "peaceful": false,
+    "elapsed": 9.49469999997618,
+    "geometry": {
+      "before": 955230117,
+      "after": 955230117
+    },
+    "bones": 19,
+    "enemies": [
+      {
+        "id": "Tralu",
+        "entity": 20,
+        "body": 33,
+        "bones": 24,
+        "position": [
+          21.08587999999996,
+          0.014,
+          8.158159999999997
+        ],
+        "hp": 5,
+        "state": "patrol",
+        "frame": 2,
+        "elapsed": 9.238700000000026
+      },
+      {
+        "id": "Petit Tralu",
+        "entity": 65,
+        "body": 109,
+        "bones": 24,
+        "position": [
+          16.513599999999965,
+          1.257,
+          14.375
+        ],
+        "hp": 3,
+        "state": "patrol",
+        "frame": 3,
+        "elapsed": 9.238700000000026
+      }
+    ],
+    "render": {
+      "calls": 36,
+      "triangles": 23925
+    },
+    "water": {
+      "texture": "LBA2/RESS.HQR#13, palette#0",
+      "shader": "src/game/scenery/island/environment/shaders/sea",
+      "environment": "TWINSUN_SUNNY",
+      "scale": 128,
+      "amplitude": 0.1
+    }
+  },
+  "passed": true
+}

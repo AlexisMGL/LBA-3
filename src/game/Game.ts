@@ -9,6 +9,7 @@ import { registerResources, preloadResources, getText } from '../resources';
 import { getParams } from '../params';
 import { pure } from '../utils/decorators';
 import Renderer from '../renderer';
+import Prologue from './lba3/Prologue';
 import Scene from './Scene';
 
 const placeholderVRScene = {
@@ -26,6 +27,7 @@ interface LoopFunction {
 }
 
 export default class Game {
+    readonly prologue: Prologue;
     readonly setUiState: Function;
     readonly getUiState: Function;
     readonly vr: boolean;
@@ -41,6 +43,8 @@ export default class Game {
     private _elapsedTimeBase: number = 0;
     menuTexts: any;
     texts: any;
+    /** Optional scene adapter; returning true consumes a native inventory action. */
+    inventoryItemHandler?: (rawItemId: number, itemId: number) => boolean;
 
     constructor(setUiState: Function, getUiState: Function, vr: boolean) {
         this.setUiState = setUiState;
@@ -55,9 +59,11 @@ export default class Game {
         this._cinema = false;
         this._audio = createAudioManager(this._gameState);
         this._loopFunctions = [];
+        this.prologue = new Prologue(this);
     }
 
     dispose() {
+        this.prologue.dispose();
         this._audio.dispose();
     }
 
@@ -126,12 +132,17 @@ export default class Game {
 
     resetState() {
         this._gameState = createGameState();
+        this.prologue.reset();
         this.resetControlsState();
+    }
+
+    getSaveKey() {
+        return getParams().nativeCave && getParams().prisonMission ? 'lba3:hacienda:native-save:v2' : 'game_state';
     }
 
     continueState() {
         this._gameState = createGameState();
-        const newState = localStorage.getItem('game_state');
+        const newState = localStorage.getItem(this.getSaveKey());
         if (newState) {
             this._gameState = {
                 ...this._gameState,
@@ -144,10 +155,12 @@ export default class Game {
     resetControlsState() {
         this.controlsState.controlVector.set(0, 0),
         this.controlsState.action = 0;
+        this.controlsState.actionTap = 0;
         this.controlsState.jump = 0;
         this.controlsState.fight = 0;
         this.controlsState.crouch = 0;
         this.controlsState.weapon = 0;
+        this.controlsState.weaponTap = 0;
     }
 
     loading(index: number) {

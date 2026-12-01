@@ -1,0 +1,23 @@
+id;source;cible;condition
+E01;EXT;R01;libre
+D01;R01;R02;libre
+D02;R02;R03;libre
+D03;R02;R04;uniforme optionnel
+D04;R02;R05;libre
+D05;R05;R06;K1
+D06;R05;R11;K2
+D07;R06;R08;libre
+D08;R06;R09;libre
+D09;R09;R10;raccourci
+E02;R10;EXT;raccourci débloqué depuis R10
+D10;R09;R11;K2
+D11;R11;R12;K2
+D12;R12;R13;K3
+E03;R13;ROOFS;K3 + courant
+E04;ROOFS;R14;K3
+E05;EXT;R03;cour de service / N1
+E06;EXT;R04;galerie de cour / N1
+E07;EXT;R08;terrasse intermédiaire / N2
+E08;ROOFS;R11;coursive haute / K2
+D13;R10;R08;passage secret ouvert depuis grottes
+D14;R04;R09;conduit de service / uniforme

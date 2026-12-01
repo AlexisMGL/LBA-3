@@ -1,0 +1,35 @@
+Demande utilisateur — 29 novembre 2026
+
+essaye de desginer des ennemis qui collent au scenario
+Il faut :
+Des pirates grobos et lapichons
+Des robots soldats assume (et leur version gardien de prison mais meme robot)
+Des robots deguises en quetch
+Des robots mineurs/soldats
+Les hussards (comme ceux de lba2)
+
+Précision prioritaire : Artworks seulement pour l instant.
+
+Première proposition visuelle, produite avec ImageGen intégré, inspectée par Codex.
+Aucune validation artistique utilisateur acquise. Aucun personnage fabriqué ou
+livré dans l'atelier, aucun GLB ni gameplay ajouté. Le scénario complet n'a pas
+été trouvé dans le dépôt ; les fonctions suggérées sont des propositions.
+
+01 : Pirates Grobo et Lapichon, anatomies natives contrastées, textiles délavés,
+     tons indigo, brique et écru, petit signe de nœud partagé.
+02 : Soldat olive et gardien bleu gris sur un même châssis mécanique apparent.
+     Le gardien se distingue par ses clés, son badge, sa lampe et sa matraque.
+03 : Infiltré d'apparence Quetch civile, puis même individu au masque abîmé.
+04 : Robot de chantier ocre, puis conversion armée conservant sa fonction lisible.
+05 : Hussards troupe et gradé, directement inspirés de la silhouette locale LBA2.
+
+Les artworks explorent des détails peints et des accessoires ; ils ne prouvent
+pas leur réalisabilité sans changement de géométrie sur les modèles natifs.
+Le soldat et le mineur ont une parenté industrielle, mais des proportions distinctes.
+Les deux versions de chaque robot sont visuellement cohérentes sur les planches.
+
+Sources des silhouettes : ressources LBA2 locales, BODY.HQR, corps
+54 (Grobo), 56 (Lapichon), 157 (robot Esmer), 180 (Quetch), 260 (hussard).
+Le rendu de référence est une étude de silhouettes, pas une création de personnage.
+Les droits originaux LBA2 restent attachés aux références et à leurs dérivés.
+Prompts exacts : prompts.json. Images générées conservées comme propositions v1.

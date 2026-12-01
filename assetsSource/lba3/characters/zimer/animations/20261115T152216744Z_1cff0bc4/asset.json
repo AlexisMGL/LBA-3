@@ -1,0 +1,14 @@
+{
+  "id": "zimer",
+  "name": "Zimer",
+  "revision": "20261115T152216744Z_1cff0bc4",
+  "sourceRevision": "20261115T150205174Z_60d07a45",
+  "url": "/lba3/generated/characters/zimer/20261115T152216744Z_1cff0bc4/character.glb",
+  "sha256": "2c9b1b6615b418cbb99d9c95fc6da65cd97510dbe69520b6f54ea0b90caf102d",
+  "height": 1.79,
+  "clips": [
+    "idle",
+    "walk"
+  ],
+  "stride": 0.85
+}

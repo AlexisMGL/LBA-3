@@ -1,0 +1,16 @@
+{
+  "id": "zimer",
+  "name": "Zimer",
+  "entity": 50,
+  "body": 0,
+  "base": 84,
+  "scale": [
+    0.98,
+    1.03,
+    0.98
+  ],
+  "idle": 0,
+  "walk": 1,
+  "speed": 0.78,
+  "notes": "Sup élégant et discret : blazer bleu grisé à revers et poches, chemise écrue, cravate pétrole, pantalon pierre et regard brun ; traits du visage adoucis par la peinture."
+}

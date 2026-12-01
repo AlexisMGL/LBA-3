@@ -128,6 +128,18 @@ export default class Skeleton {
         this.updateBone(0);
     }
 
+    applyPose(rotations: Array<{ bone: number; x?: number; y?: number; z?: number }>, weight: number) {
+        const target = new THREE.Quaternion();
+        for (const rotation of rotations) {
+            const bone = this.bones[rotation.bone];
+            if (!bone) { continue; }
+            target.setFromEuler(new THREE.Euler(rotation.x || 0, rotation.y || 0, rotation.z || 0));
+            bone.type = BoneType.ROTATION;
+            bone.quat.slerp(target, weight);
+        }
+        this.updateHierarchy();
+    }
+
     private updateBone(index: number) {
         const bone = this.bones[index];
         const parent = bone.parent !== 0xFFFF

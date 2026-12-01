@@ -9,6 +9,8 @@ import { getParams } from '../../../params';
 import Game from '../../Game';
 import { loadMesh } from './mesh';
 import { loadBrickMask } from './mask';
+import { nativeCaveGrid, nativeCaveVisualGrid } from '../../lba3/nativeCave';
+import { dressHaciendaRoom, dressHaciendaWayfinding, finishHaciendaFloor } from '../../lba3/nativeCave/decor';
 
 export default class IsoScenery {
     props: any;
@@ -46,19 +48,22 @@ export default class IsoScenery {
             loadBrickMask()
         ]);
 
-        const grid = await getGrid(sceneryIndex, {
+        const gridParameters = {
             bricks,
             mask,
             palette,
             is3D,
             gridMetadata,
             noCache: isGridEditor
-        });
+        };
+        const grid = data.nativeCaveDefinition
+            ? await nativeCaveGrid(data.nativeCaveDefinition, gridParameters)
+            : await getGrid(sceneryIndex, gridParameters);
 
         const editorData = isGridEditor ? {} : null;
 
         const mesh = await loadMesh(
-            grid,
+            data.nativeCaveDefinition ? nativeCaveVisualGrid(grid, data.nativeCaveDefinition) : grid,
             sceneryIndex,
             ambience,
             gridMetadata,
@@ -66,6 +71,23 @@ export default class IsoScenery {
             editorData,
             numActors
         );
+        const definition = data.nativeCaveDefinition;
+        if (definition?.decor?.length || definition?.surfaces) {
+            // The brick mesh uses rotated grid coordinates; authored props use
+            // the same world axes as actors and collision columns.
+            const world = new THREE.Group();
+            world.name = 'Salle de l’Hacienda';
+            world.add(mesh.threeObject);
+            mesh.threeObject = world;
+            if (definition.decor?.length) await dressHaciendaRoom(world, definition.decor);
+            if (definition.surfaces) {
+                finishHaciendaFloor(world, definition.room, definition.surfaces, definition.landmarks);
+            }
+            if (definition.landmarks?.length || definition.surfaces) {
+                dressHaciendaWayfinding(world, definition.room, definition.landmarks || [],
+                    definition.cellFronts || [], definition.cellwork, definition.conduit);
+            }
+        }
 
         // Dome of the slate
         let domeEnv = null;

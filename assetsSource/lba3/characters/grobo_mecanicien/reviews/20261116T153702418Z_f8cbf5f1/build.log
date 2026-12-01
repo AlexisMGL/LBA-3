@@ -1,0 +1,34 @@
+00:05.156  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\AlexisLallement\.thumbnails\large\blender_1560_0f1cb032dae60d418b6dfe56aceed22b.png.png"
+Info: Saved as "authoring.blend"
+AUTHORED_GROBO_READY 7629 vertices 14705 triangles 85 parts
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+C:\amgl-pr\lba2remake\assetsSource\lba3\characters\grobo_mecanicien\reviews\20261116T153702418Z_f8cbf5f1\build_character_v2.py:38: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  material.use_nodes = True
+00:11.250  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\grobo_mecanicien\reviews\20261116T153702418Z_f8cbf5f1\front.png'
+00:16.750  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\grobo_mecanicien\reviews\20261116T153702418Z_f8cbf5f1\profile.png'
+00:22.156  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\grobo_mecanicien\reviews\20261116T153702418Z_f8cbf5f1\back.png'
+00:27.906  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\grobo_mecanicien\reviews\20261116T153702418Z_f8cbf5f1\three_quarter.png'
+00:27.937  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\AlexisLallement\.thumbnails\large\blender_27200_cf672a50c19aed0365beb60647449c81.png.png"
+Info: Saved as "character.blend"
+LBA3_REVIEW_COMPLETE
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+C:\amgl-pr\lba2remake\tools\lba3\blender\review_character.py:34: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  material.use_nodes = True
+C:\amgl-pr\lba2remake\tools\lba3\blender\review_character.py:50: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  atlas.use_nodes = True
+00:05.375  blend            | Read blend: "C:\amgl-pr\lba2remake\assetsSource\lba3\characters\grobo_mecanicien\reviews\20261116T153702418Z_f8cbf5f1\character.blend"
+16:37:47 | INFO: Data are loaded, start creating Blender stuff
+16:37:47 | INFO: Blender create Mesh node 0
+16:37:48 | INFO: glTF import finished in 0.47s
+00:13.688  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\grobo_mecanicien\reviews\20261116T153702418Z_f8cbf5f1\animated-export.png'
+00:13.735  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\AlexisLallement\.thumbnails\large\blender_12996_cf672a50c19aed0365beb60647449c81.png.png"
+Info: No new files have been packed
+Info: Saved as "character.blend"
+NATIVE_ANIMATION_SOURCE_READY
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

@@ -1,0 +1,7961 @@
+{
+  "errors": [],
+  "requests": [
+    {
+      "file": "index.html",
+      "status": 200
+    },
+    {
+      "file": "bundle.js",
+      "status": 200
+    },
+    {
+      "file": "PatuaOne-Regular.ttf",
+      "status": 200
+    },
+    {
+      "file": "resources\\lba2.json",
+      "status": 200
+    },
+    {
+      "file": "data\\LBA2\\ANIM.HQR",
+      "status": 200
+    },
+    {
+      "file": "data\\LBA2\\BODY.HQR",
+      "status": 200
+    },
+    {
+      "file": "data\\LBA2\\RESS.HQR",
+      "status": 200
+    },
+    {
+      "file": "collisions.json",
+      "status": 200
+    },
+    {
+      "file": "cave.glb",
+      "status": 200
+    },
+    {
+      "file": "lut.dat",
+      "status": 200
+    }
+  ],
+  "loaded": {
+    "ready": true,
+    "modelReady": true,
+    "loadedBytes": 11779116,
+    "position": [
+      28.125,
+      0,
+      12.5
+    ],
+    "hp": 8,
+    "unlocked": false,
+    "grounded": true,
+    "peaceful": false,
+    "elapsed": 0.6780000000238414,
+    "nativeJump": false,
+    "heroAnimation": {
+      "entity": 0,
+      "requested": 0,
+      "archive": 0,
+      "frame": 0
+    },
+    "geometry": {
+      "before": 955230117,
+      "after": 955230117
+    },
+    "bones": 19,
+    "enemies": [
+      {
+        "id": "Tralu",
+        "entity": 20,
+        "body": 33,
+        "bones": 24,
+        "position": [
+          21.850913520507813,
+          0.014,
+          8.73193514038086
+        ],
+        "up": [
+          0,
+          1.0000000000000004,
+          0
+        ],
+        "posedMinY": 0.008000000000000007,
+        "visible": true,
+        "hp": 5,
+        "state": "patrol",
+        "frame": 0,
+        "elapsed": 0.10639999999999963
+      },
+      {
+        "id": "Petit Tralu",
+        "entity": 65,
+        "body": 109,
+        "bones": 24,
+        "position": [
+          17.4817571085612,
+          1.257,
+          14.375
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "posedMinY": 1.258,
+        "visible": true,
+        "hp": 3,
+        "state": "patrol",
+        "frame": 0,
+        "elapsed": 0.10639999999999963
+      }
+    ],
+    "render": {
+      "calls": 47,
+      "triangles": 32525
+    },
+    "water": {
+      "texture": "LBA2/RESS.HQR#13, palette#0",
+      "shader": "src/game/scenery/island/environment/shaders/sea",
+      "environment": "TWINSUN_SUNNY",
+      "scale": 128,
+      "amplitude": 0.1
+    }
+  },
+  "jump": [
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": false,
+      "peaceful": true,
+      "elapsed": 3.874800000023842,
+      "nativeJump": true,
+      "heroAnimation": {
+        "entity": 1,
+        "requested": 14,
+        "archive": 71,
+        "frame": 0
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 6,
+          "elapsed": 3.3032000000000004
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 8,
+          "elapsed": 3.3032000000000004
+        }
+      ],
+      "render": {
+        "calls": 47,
+        "triangles": 32924
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": false,
+      "peaceful": true,
+      "elapsed": 3.9914000000238428,
+      "nativeJump": true,
+      "heroAnimation": {
+        "entity": 1,
+        "requested": 14,
+        "archive": 71,
+        "frame": 0
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 6,
+          "elapsed": 3.4198000000000013
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 8,
+          "elapsed": 3.4198000000000013
+        }
+      ],
+      "render": {
+        "calls": 27,
+        "triangles": 26868
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": false,
+      "peaceful": true,
+      "elapsed": 4.091400000023842,
+      "nativeJump": true,
+      "heroAnimation": {
+        "entity": 1,
+        "requested": 14,
+        "archive": 71,
+        "frame": 0
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 7,
+          "elapsed": 3.519800000000002
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 8,
+          "elapsed": 3.519800000000002
+        }
+      ],
+      "render": {
+        "calls": 27,
+        "triangles": 26868
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": false,
+      "peaceful": true,
+      "elapsed": 4.2080000000238424,
+      "nativeJump": true,
+      "heroAnimation": {
+        "entity": 1,
+        "requested": 14,
+        "archive": 71,
+        "frame": 1
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 7,
+          "elapsed": 3.6364000000000027
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 9,
+          "elapsed": 3.6364000000000027
+        }
+      ],
+      "render": {
+        "calls": 27,
+        "triangles": 26868
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": false,
+      "peaceful": true,
+      "elapsed": 4.324600000023842,
+      "nativeJump": true,
+      "heroAnimation": {
+        "entity": 1,
+        "requested": 14,
+        "archive": 71,
+        "frame": 1
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 7,
+          "elapsed": 3.7530000000000014
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 9,
+          "elapsed": 3.7530000000000014
+        }
+      ],
+      "render": {
+        "calls": 27,
+        "triangles": 26868
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0.02066298484802246,
+        12.549591163635254
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": false,
+      "peaceful": true,
+      "elapsed": 4.424700000023843,
+      "nativeJump": true,
+      "heroAnimation": {
+        "entity": 1,
+        "requested": 14,
+        "archive": 71,
+        "frame": 2
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 7,
+          "elapsed": 3.8531000000000017
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 10,
+          "elapsed": 3.8531000000000017
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0.18115628242492676,
+        12.934775077819825
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": false,
+      "peaceful": true,
+      "elapsed": 4.541200000023844,
+      "nativeJump": true,
+      "heroAnimation": {
+        "entity": 1,
+        "requested": 14,
+        "archive": 71,
+        "frame": 3
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 8,
+          "elapsed": 3.9696000000000016
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 10,
+          "elapsed": 3.9696000000000016
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0.37418649238586554,
+        13.305614482116702
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": false,
+      "peaceful": true,
+      "elapsed": 4.6579000000238455,
+      "nativeJump": true,
+      "heroAnimation": {
+        "entity": 1,
+        "requested": 14,
+        "archive": 71,
+        "frame": 3
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 8,
+          "elapsed": 4.086300000000003
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 10,
+          "elapsed": 4.086300000000003
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0.5491142853546155,
+        13.524287796325686
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": false,
+      "peaceful": true,
+      "elapsed": 4.757900000023845,
+      "nativeJump": true,
+      "heroAnimation": {
+        "entity": 1,
+        "requested": 14,
+        "archive": 71,
+        "frame": 4
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 8,
+          "elapsed": 4.186300000000003
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 10,
+          "elapsed": 4.186300000000003
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0.7186591461944578,
+        13.774935821838378
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": false,
+      "peaceful": true,
+      "elapsed": 4.874600000023843,
+      "nativeJump": true,
+      "heroAnimation": {
+        "entity": 1,
+        "requested": 14,
+        "archive": 71,
+        "frame": 4
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 9,
+          "elapsed": 4.303000000000001
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 11,
+          "elapsed": 4.303000000000001
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        14.912558177490233
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": true,
+      "peaceful": true,
+      "elapsed": 5.541300000023847,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 0
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 12,
+          "elapsed": 4.969700000000005
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 13,
+          "elapsed": 4.969700000000005
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        14.912558177490233
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": true,
+      "peaceful": true,
+      "elapsed": 5.657900000023848,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 0
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 12,
+          "elapsed": 5.086300000000006
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 13,
+          "elapsed": 5.086300000000006
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        14.912558177490233
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": true,
+      "peaceful": true,
+      "elapsed": 5.75790000002385,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 0
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 13,
+          "elapsed": 5.186300000000007
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 13,
+          "elapsed": 5.186300000000007
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        14.912558177490233
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": true,
+      "peaceful": true,
+      "elapsed": 5.8746000000238485,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 0
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 13,
+          "elapsed": 5.303000000000006
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 13,
+          "elapsed": 5.303000000000006
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        14.912558177490233
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": true,
+      "peaceful": true,
+      "elapsed": 5.99130000002385,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 0
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 14,
+          "elapsed": 5.419700000000008
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 14,
+          "elapsed": 5.419700000000008
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        14.912558177490233
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": true,
+      "peaceful": true,
+      "elapsed": 6.091200000023851,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 0
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 14,
+          "elapsed": 5.5196000000000085
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 14,
+          "elapsed": 5.5196000000000085
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        14.912558177490233
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": true,
+      "peaceful": true,
+      "elapsed": 6.207900000023852,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 1
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 15,
+          "elapsed": 5.636300000000009
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 14,
+          "elapsed": 5.636300000000009
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        14.912558177490233
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": true,
+      "peaceful": true,
+      "elapsed": 6.324600000023851,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 1
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 15,
+          "elapsed": 5.753000000000009
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 15,
+          "elapsed": 5.753000000000009
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        14.912558177490233
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": true,
+      "peaceful": true,
+      "elapsed": 6.424700000023852,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 1
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 15,
+          "elapsed": 5.853100000000009
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 15,
+          "elapsed": 5.853100000000009
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        14.912558177490233
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": true,
+      "peaceful": true,
+      "elapsed": 6.541200000023852,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 2
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 15,
+          "elapsed": 5.96960000000001
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 15,
+          "elapsed": 5.96960000000001
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        14.912558177490233
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": true,
+      "peaceful": true,
+      "elapsed": 6.658000000023853,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 2
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 16,
+          "elapsed": 6.086400000000011
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 15,
+          "elapsed": 6.086400000000011
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        14.912558177490233
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": true,
+      "peaceful": true,
+      "elapsed": 6.774700000023854,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 3
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 17,
+          "elapsed": 6.203100000000012
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 16,
+          "elapsed": 6.203100000000012
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        14.912558177490233
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": true,
+      "peaceful": true,
+      "elapsed": 6.874700000023854,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 3
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 17,
+          "elapsed": 6.303100000000011
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 16,
+          "elapsed": 6.303100000000011
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        14.912558177490233
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": true,
+      "peaceful": true,
+      "elapsed": 6.9913000000238545,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 3
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 18,
+          "elapsed": 6.419700000000012
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 16,
+          "elapsed": 6.419700000000012
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    }
+  ],
+  "jumpCaptured": true,
+  "runningJump": [
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        23.410973936211747,
+        0.00840942382812537,
+        17.02701798256238
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": false,
+      "peaceful": true,
+      "elapsed": 7.2912000000238555,
+      "nativeJump": true,
+      "heroAnimation": {
+        "entity": 1,
+        "requested": 25,
+        "archive": 73,
+        "frame": 0
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 19,
+          "elapsed": 6.719600000000013
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 17,
+          "elapsed": 6.719600000000013
+        }
+      ],
+      "render": {
+        "calls": 27,
+        "triangles": 26868
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        23.775274284809374,
+        0.20329925537109783,
+        16.64799807451873
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": false,
+      "peaceful": true,
+      "elapsed": 7.391300000023855,
+      "nativeJump": true,
+      "heroAnimation": {
+        "entity": 1,
+        "requested": 25,
+        "archive": 73,
+        "frame": 1
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 20,
+          "elapsed": 6.8197000000000125
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 17,
+          "elapsed": 6.8197000000000125
+        }
+      ],
+      "render": {
+        "calls": 27,
+        "triangles": 26868
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        24.021645220054477,
+        0.40851923950195723,
+        16.538427150367315
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": false,
+      "peaceful": true,
+      "elapsed": 7.507800000023856,
+      "nativeJump": true,
+      "heroAnimation": {
+        "entity": 1,
+        "requested": 25,
+        "archive": 73,
+        "frame": 1
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 20,
+          "elapsed": 6.936200000000014
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 17,
+          "elapsed": 6.936200000000014
+        }
+      ],
+      "render": {
+        "calls": 27,
+        "triangles": 26868
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        24.269587120429485,
+        0.6571764746093806,
+        16.28046715487991
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": false,
+      "peaceful": true,
+      "elapsed": 7.624500000023858,
+      "nativeJump": true,
+      "heroAnimation": {
+        "entity": 1,
+        "requested": 25,
+        "archive": 73,
+        "frame": 2
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 21,
+          "elapsed": 7.052900000000015
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 18,
+          "elapsed": 7.052900000000015
+        }
+      ],
+      "render": {
+        "calls": 27,
+        "triangles": 26868
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        24.51228261941115,
+        0.8220228808593804,
+        16.027965541689753
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": false,
+      "peaceful": true,
+      "elapsed": 7.724500000023858,
+      "nativeJump": true,
+      "heroAnimation": {
+        "entity": 1,
+        "requested": 25,
+        "archive": 73,
+        "frame": 2
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 21,
+          "elapsed": 7.152900000000016
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 18,
+          "elapsed": 7.152900000000016
+        }
+      ],
+      "render": {
+        "calls": 27,
+        "triangles": 26868
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        24.844726011023937,
+        0.9203265344238332,
+        15.682089771315544
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": false,
+      "peaceful": true,
+      "elapsed": 7.841400000023859,
+      "nativeJump": true,
+      "heroAnimation": {
+        "entity": 1,
+        "requested": 25,
+        "archive": 73,
+        "frame": 3
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 0,
+          "elapsed": 7.269800000000017
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 18,
+          "elapsed": 7.269800000000017
+        }
+      ],
+      "render": {
+        "calls": 27,
+        "triangles": 26868
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        25.12355742935764,
+        0.9369990808105524,
+        15.391992166568953
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": false,
+      "peaceful": true,
+      "elapsed": 7.941200000023859,
+      "nativeJump": true,
+      "heroAnimation": {
+        "entity": 1,
+        "requested": 25,
+        "archive": 73,
+        "frame": 3
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 0,
+          "elapsed": 7.369600000000017
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 18,
+          "elapsed": 7.369600000000017
+        }
+      ],
+      "render": {
+        "calls": 27,
+        "triangles": 26868
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        25.433097146680335,
+        0.8706867333984427,
+        15.069945493687264
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": false,
+      "peaceful": true,
+      "elapsed": 8.05790000002386,
+      "nativeJump": true,
+      "heroAnimation": {
+        "entity": 1,
+        "requested": 25,
+        "archive": 73,
+        "frame": 4
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 0,
+          "elapsed": 7.486300000000019
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 19,
+          "elapsed": 7.486300000000019
+        }
+      ],
+      "render": {
+        "calls": 27,
+        "triangles": 26868
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        25.70244324664613,
+        0.6422339972149906,
+        14.789716461697761
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": false,
+      "peaceful": true,
+      "elapsed": 8.174500000023862,
+      "nativeJump": true,
+      "heroAnimation": {
+        "entity": 1,
+        "requested": 25,
+        "archive": 73,
+        "frame": 4
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 0,
+          "elapsed": 7.602900000000019
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 20,
+          "elapsed": 7.602900000000019
+        }
+      ],
+      "render": {
+        "calls": 27,
+        "triangles": 26868
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        25.873028258982366,
+        0.3091914170754997,
+        14.612238960130181
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": false,
+      "peaceful": true,
+      "elapsed": 8.27450000002386,
+      "nativeJump": true,
+      "heroAnimation": {
+        "entity": 1,
+        "requested": 25,
+        "archive": 73,
+        "frame": 5
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 1,
+          "elapsed": 7.70290000000002
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 20,
+          "elapsed": 7.70290000000002
+        }
+      ],
+      "render": {
+        "calls": 27,
+        "triangles": 26868
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        25.935513081595484,
+        0.06663238558898843,
+        14.547229437597151
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": true,
+      "peaceful": true,
+      "elapsed": 8.391200000023856,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 0
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 1,
+          "elapsed": 7.819600000000021
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 21,
+          "elapsed": 7.819600000000021
+        }
+      ],
+      "render": {
+        "calls": 27,
+        "triangles": 26868
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        25.935513081595484,
+        0.06663238558898843,
+        14.547229437597151
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": true,
+      "peaceful": true,
+      "elapsed": 8.507900000023858,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 0
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 1,
+          "elapsed": 7.9363000000000214
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 21,
+          "elapsed": 7.9363000000000214
+        }
+      ],
+      "render": {
+        "calls": 27,
+        "triangles": 26868
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        25.935513081595484,
+        0.06663238558898843,
+        14.547229437597151
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": true,
+      "peaceful": true,
+      "elapsed": 8.607800000023857,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 0
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 1,
+          "elapsed": 8.036200000000022
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 22,
+          "elapsed": 8.036200000000022
+        }
+      ],
+      "render": {
+        "calls": 27,
+        "triangles": 26868
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        25.935513081595484,
+        0.06663238558898843,
+        14.547229437597151
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": true,
+      "peaceful": true,
+      "elapsed": 8.724400000023856,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 0
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 2,
+          "elapsed": 8.15280000000002
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 22,
+          "elapsed": 8.15280000000002
+        }
+      ],
+      "render": {
+        "calls": 27,
+        "triangles": 26868
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        25.935513081595484,
+        0.06663238558898843,
+        14.547229437597151
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": true,
+      "peaceful": true,
+      "elapsed": 8.841200000023854,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 0
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 2,
+          "elapsed": 8.269600000000018
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 23,
+          "elapsed": 8.269600000000018
+        }
+      ],
+      "render": {
+        "calls": 27,
+        "triangles": 26868
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        25.935513081595484,
+        0.06663238558898843,
+        14.547229437597151
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": true,
+      "peaceful": true,
+      "elapsed": 8.941200000023853,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 0
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 2,
+          "elapsed": 8.369600000000018
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 23,
+          "elapsed": 8.369600000000018
+        }
+      ],
+      "render": {
+        "calls": 27,
+        "triangles": 26868
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        25.935513081595484,
+        0.06663238558898843,
+        14.547229437597151
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": true,
+      "peaceful": true,
+      "elapsed": 9.057900000023853,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 1
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 3,
+          "elapsed": 8.486300000000018
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 24,
+          "elapsed": 8.486300000000018
+        }
+      ],
+      "render": {
+        "calls": 27,
+        "triangles": 26868
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        25.935513081595484,
+        0.06663238558898843,
+        14.547229437597151
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": true,
+      "peaceful": true,
+      "elapsed": 9.174500000023853,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 1
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 3,
+          "elapsed": 8.602900000000018
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 24,
+          "elapsed": 8.602900000000018
+        }
+      ],
+      "render": {
+        "calls": 27,
+        "triangles": 26868
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        25.935513081595484,
+        0.06663238558898843,
+        14.547229437597151
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": true,
+      "peaceful": true,
+      "elapsed": 9.291100000023851,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 1
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 3,
+          "elapsed": 8.719500000000016
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 25,
+          "elapsed": 8.719500000000016
+        }
+      ],
+      "render": {
+        "calls": 27,
+        "triangles": 26868
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        25.935513081595484,
+        0.06663238558898843,
+        14.547229437597151
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": true,
+      "peaceful": true,
+      "elapsed": 9.391200000023852,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 2
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 3,
+          "elapsed": 8.819600000000017
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 25,
+          "elapsed": 8.819600000000017
+        }
+      ],
+      "render": {
+        "calls": 27,
+        "triangles": 26868
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        25.935513081595484,
+        0.06663238558898843,
+        14.547229437597151
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": true,
+      "peaceful": true,
+      "elapsed": 9.507700000023853,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 2
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 4,
+          "elapsed": 8.936100000000017
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 25,
+          "elapsed": 8.936100000000017
+        }
+      ],
+      "render": {
+        "calls": 27,
+        "triangles": 26868
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        25.935513081595484,
+        0.06663238558898843,
+        14.547229437597151
+      ],
+      "hp": 8,
+      "unlocked": false,
+      "grounded": true,
+      "peaceful": true,
+      "elapsed": 9.607800000023852,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 2
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.850913520507813,
+            0.014,
+            8.73193514038086
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 4,
+          "elapsed": 9.036200000000017
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.4817571085612,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 25,
+          "elapsed": 9.036200000000017
+        }
+      ],
+      "render": {
+        "calls": 27,
+        "triangles": 26868
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    }
+  ],
+  "keyboardMove": 0.3387620000000081,
+  "routes": [
+    {
+      "to": [
+        7.5,
+        2.5,
+        3.125
+      ],
+      "success": true,
+      "actual": [
+        7.499999999999999,
+        2.5,
+        3.125
+      ],
+      "nodes": 97
+    },
+    {
+      "to": [
+        11.25,
+        2.5,
+        1.25
+      ],
+      "success": true,
+      "actual": [
+        11.25,
+        2.5,
+        1.2500000000000002
+      ],
+      "nodes": 91
+    },
+    {
+      "to": [
+        1.25,
+        0,
+        17.5
+      ],
+      "success": true,
+      "actual": [
+        1.2500000000000002,
+        0,
+        17.500000000000004
+      ],
+      "nodes": 103
+    }
+  ],
+  "geometryContact": [
+    {
+      "point": {
+        "x": 28.125,
+        "z": 12.5,
+        "y": 0
+      },
+      "heights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -0.05999999865889549,
+        -1.5
+      ],
+      "expected": 0
+    },
+    {
+      "point": {
+        "x": 25.625,
+        "z": 12.5,
+        "y": 0.125
+      },
+      "heights": [
+        0.1273999959230423,
+        0.1225999966263771,
+        0.1225999966263771,
+        0.09500000346451998,
+        0,
+        0,
+        0,
+        -0.05999999865889549,
+        -0.10000000149011612,
+        -1.5
+      ],
+      "expected": 0.125
+    },
+    {
+      "point": {
+        "x": 23.125,
+        "z": 12.5,
+        "y": 0.625
+      },
+      "heights": [
+        0.6273999810218811,
+        0.6226000189781189,
+        0.6226000189781189,
+        0.5950000146403909,
+        0,
+        0,
+        0,
+        -0.05999999865889549,
+        -0.10000000149011612,
+        -1.5
+      ],
+      "expected": 0.625
+    },
+    {
+      "point": {
+        "x": 20.625,
+        "z": 12.5,
+        "y": 1.125
+      },
+      "heights": [
+        1.1274000406265259,
+        1.1225999593734741,
+        1.1225999593734741,
+        1.0950000258162618,
+        0,
+        0,
+        0,
+        -0.05999999865889549,
+        -0.10000000149011612,
+        -1.5
+      ],
+      "expected": 1.125
+    },
+    {
+      "point": {
+        "x": 18.125,
+        "z": 12.5,
+        "y": 1.25
+      },
+      "heights": [
+        1.25,
+        1.25,
+        1.25,
+        1.2350000143051147,
+        1.2200000286102295,
+        0.9375,
+        0.9225000143051147,
+        0.625,
+        0.6100000143051147,
+        0.3125,
+        0.29750001430511475,
+        0,
+        0,
+        0,
+        0,
+        -0.05999999865889549,
+        -0.10000000149011612,
+        -1.5
+      ],
+      "expected": 1.25
+    },
+    {
+      "point": {
+        "x": 15.625,
+        "z": 12.5,
+        "y": 1.25
+      },
+      "heights": [
+        1.25,
+        1.25,
+        1.25,
+        1.2350000143051147,
+        1.2200000286102295,
+        0.9375,
+        0.9225000143051147,
+        0.625,
+        0.6100000143051147,
+        0.3125,
+        0.29750001430511475,
+        0,
+        0,
+        0,
+        0,
+        -0.05999999865889549,
+        -0.10000000149011612,
+        -1.5
+      ],
+      "expected": 1.25
+    },
+    {
+      "point": {
+        "x": 13.125,
+        "z": 12.5,
+        "y": 1.25
+      },
+      "heights": [
+        1.2524000406265259,
+        1.2524000406265259,
+        1.2524000406265259,
+        1.25,
+        1.25,
+        1.25,
+        1.2200000286102295,
+        1.2200000286102295,
+        -0.05999999865889549,
+        -0.10000000149011612,
+        -0.10000000149011612,
+        -1.5
+      ],
+      "expected": 1.25
+    },
+    {
+      "point": {
+        "x": 11.875,
+        "z": 11.25,
+        "y": 1.5
+      },
+      "heights": [
+        1.5024000406265259,
+        1.5024000406265259,
+        1.5024000406265259,
+        1.4975999593734741,
+        1.4975999593734741,
+        1.4975999593734741,
+        1.4700000286102295,
+        -0.05999999865889549,
+        -0.10000000149011612,
+        -1.5
+      ],
+      "expected": 1.5
+    },
+    {
+      "point": {
+        "x": 11.875,
+        "z": 8.75,
+        "y": 2
+      },
+      "heights": [
+        2.0023999214172363,
+        2.0023999214172363,
+        2.0023999214172363,
+        1.9975999593734741,
+        1.9975999593734741,
+        1.9975999593734741,
+        1.9700000286102295,
+        -0.05999999865889549,
+        -0.10000000149011612,
+        -1.5
+      ],
+      "expected": 2
+    },
+    {
+      "point": {
+        "x": 11.25,
+        "z": 6.875,
+        "y": 2.375
+      },
+      "heights": [
+        2.3773999214172363,
+        2.3726000785827637,
+        2.3726000785827637,
+        2.3450000286102295,
+        0,
+        0,
+        0,
+        -0.05999999865889549,
+        -0.10000000149011612,
+        -1.5
+      ],
+      "expected": 2.375
+    },
+    {
+      "point": {
+        "x": 9.375,
+        "z": 6.25,
+        "y": 2.5
+      },
+      "heights": [
+        2.5,
+        2.5,
+        2.5,
+        2.484999895095825,
+        2.4700000286102295,
+        2.1875,
+        2.172499895095825,
+        1.875,
+        1.8600000143051147,
+        1.5625,
+        1.5475000143051147,
+        1.25,
+        1.2350000143051147,
+        0.9375,
+        0.9225000143051147,
+        0.625,
+        0.6100000143051147,
+        0.3125,
+        0.29750001430511475,
+        0,
+        0,
+        0,
+        0,
+        -0.05999999865889549,
+        -0.10000000149011612,
+        -1.5
+      ],
+      "expected": 2.5
+    },
+    {
+      "point": {
+        "x": 7.5,
+        "z": 5.625,
+        "y": 2.5
+      },
+      "heights": [
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.4700000286102295,
+        -0.05999999865889549,
+        -0.10000000149011612,
+        -1.5
+      ],
+      "expected": 2.5
+    },
+    {
+      "point": {
+        "x": 7.5,
+        "z": 3.125,
+        "y": 2.5
+      },
+      "heights": [
+        3.4539492163581453,
+        3.259135706177288,
+        3.1500000953674316,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.5,
+        2.4700000286102295,
+        -0.05999999865889549,
+        -0.10000000149011612,
+        -1.5
+      ],
+      "expected": 2.5
+    }
+  ],
+  "nativeIndependence": true,
+  "combat": {
+    "ready": true,
+    "modelReady": true,
+    "loadedBytes": 11779116,
+    "position": [
+      21.875,
+      0,
+      10.625
+    ],
+    "hp": 8,
+    "unlocked": true,
+    "grounded": true,
+    "peaceful": true,
+    "elapsed": 11.72090000002384,
+    "nativeJump": false,
+    "heroAnimation": {
+      "entity": 0,
+      "requested": 0,
+      "archive": 0,
+      "frame": 0
+    },
+    "geometry": {
+      "before": 955230117,
+      "after": 955230117
+    },
+    "bones": 19,
+    "enemies": [
+      {
+        "id": "Tralu",
+        "entity": 20,
+        "body": 33,
+        "bones": 24,
+        "position": [
+          21.875,
+          0.014,
+          8.75
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "posedMinY": 0.008,
+        "visible": true,
+        "hp": 4,
+        "state": "hit",
+        "frame": 9,
+        "elapsed": 11.149300000000006
+      },
+      {
+        "id": "Petit Tralu",
+        "entity": 65,
+        "body": 109,
+        "bones": 24,
+        "position": [
+          17.5,
+          1.257,
+          14.375
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "posedMinY": 1.258,
+        "visible": true,
+        "hp": 3,
+        "state": "patrol",
+        "frame": 0,
+        "elapsed": 11.149300000000006
+      }
+    ],
+    "render": {
+      "calls": 50,
+      "triangles": 33420
+    },
+    "water": {
+      "texture": "LBA2/RESS.HQR#13, palette#0",
+      "shader": "src/game/scenery/island/environment/shaders/sea",
+      "environment": "TWINSUN_SUNNY",
+      "scale": 128,
+      "amplitude": 0.1
+    }
+  },
+  "traluStability": [
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 13.421000000023833,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 4
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.871003999999996,
+            0.014,
+            8.747003
+          ],
+          "up": [
+            0,
+            0.9999999999999998,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 0,
+          "elapsed": 12.849399999999997
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.495005000000003,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1.0000000000000002,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 0,
+          "elapsed": 12.849399999999997
+        }
+      ],
+      "render": {
+        "calls": 29,
+        "triangles": 26033
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 13.537700000023827,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 5
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.86633599999999,
+            0.014,
+            8.743502
+          ],
+          "up": [
+            0,
+            0.9999999999999993,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 0,
+          "elapsed": 12.966099999999992
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.48917000000001,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            0.9999999999999999,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 0,
+          "elapsed": 12.966099999999992
+        }
+      ],
+      "render": {
+        "calls": 27,
+        "triangles": 26868
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 13.65480000002383,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 5
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.860816388020826,
+            0.014,
+            8.739362291015622
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 0.008000000000000007,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 0,
+          "elapsed": 13.083199999999994
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.483038122829868,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 0,
+          "elapsed": 13.083199999999994
+        }
+      ],
+      "render": {
+        "calls": 24,
+        "triangles": 25973
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 13.77080000002383,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 5
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.808405460286444,
+            0.014,
+            8.70005409521484
+          ],
+          "up": [
+            0,
+            0.9999999999999998,
+            0
+          ],
+          "posedMinY": 0.008000000000000007,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 0,
+          "elapsed": 13.199199999999994
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.44406991807726,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1.0000000000000002,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 0,
+          "elapsed": 13.199199999999994
+        }
+      ],
+      "render": {
+        "calls": 24,
+        "triangles": 25973
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 13.887700000023829,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 6
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.681625116210927,
+            0.014,
+            8.604968837158202
+          ],
+          "up": [
+            0,
+            0.9999999999999998,
+            0
+          ],
+          "posedMinY": 0.007999999999999993,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 0,
+          "elapsed": 13.316099999999993
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.349807087402354,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            0.9999999999999996,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 0,
+          "elapsed": 13.316099999999993
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 14.00430000002383,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 6
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.49557157183158,
+            0.014,
+            8.465428678873694
+          ],
+          "up": [
+            0,
+            0.9999999999999997,
+            0
+          ],
+          "posedMinY": 0.008000000000000007,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 1,
+          "elapsed": 13.432699999999995
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.186942273356127,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 1.2843426576578736,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 1,
+          "elapsed": 13.432699999999995
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 14.104300000023832,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 6
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.32907567046439,
+            0.014,
+            8.340556752848304
+          ],
+          "up": [
+            0,
+            0.9999999999999998,
+            0
+          ],
+          "posedMinY": 0.008000000000000007,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 1,
+          "elapsed": 13.532699999999997
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.00482710446676,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 1.328768372583675,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 1,
+          "elapsed": 13.532699999999997
+        }
+      ],
+      "render": {
+        "calls": 23,
+        "triangles": 23925
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 14.220900000023828,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 7
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.13096767871092,
+            0.014,
+            8.1919757590332
+          ],
+          "up": [
+            0,
+            0.9999999999999998,
+            0
+          ],
+          "posedMinY": 0.007999999999999993,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 1,
+          "elapsed": 13.649299999999993
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            16.774044414596567,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            0.9999999999999997,
+            0
+          ],
+          "posedMinY": 1.3977062197575065,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 2,
+          "elapsed": 13.649299999999993
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 14.32100000002383,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 7
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            20.988449231825065,
+            0.014,
+            8.085086923868808
+          ],
+          "up": [
+            0,
+            0.9999999999999997,
+            0
+          ],
+          "posedMinY": 0.007999999999999993,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 2,
+          "elapsed": 13.749399999999994
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            16.621204226337017,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            0.9999999999999998,
+            0
+          ],
+          "posedMinY": 1.3449703814594942,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 2,
+          "elapsed": 13.749399999999994
+        }
+      ],
+      "render": {
+        "calls": 23,
+        "triangles": 23925
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 14.437700000023826,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 1
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            20.84825312708874,
+            0.014,
+            7.979939845316563
+          ],
+          "up": [
+            0,
+            1.0000000000000002,
+            0
+          ],
+          "posedMinY": 0.008000000000000007,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 2,
+          "elapsed": 13.86609999999999
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            16.48128286525304,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.2780956737722153,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 2,
+          "elapsed": 13.86609999999999
+        }
+      ],
+      "render": {
+        "calls": 23,
+        "triangles": 23925
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 14.537600000023826,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 1
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            20.736824896497918,
+            0.014,
+            7.8963686723734465
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 2,
+          "elapsed": 13.96599999999999
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            16.530284654312144,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            0.9999999999999997,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 3,
+          "elapsed": 13.96599999999999
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 14.654200000023824,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 1
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            20.616784153089718,
+            0.014,
+            7.8063381148172954
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 2,
+          "elapsed": 14.082599999999989
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            16.699527357643984,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1.0000000000000002,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 3,
+          "elapsed": 14.082599999999989
+        }
+      ],
+      "render": {
+        "calls": 23,
+        "triangles": 23925
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 14.770900000023824,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 2
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            20.49951193446179,
+            0.014,
+            7.718383950846348
+          ],
+          "up": [
+            0,
+            0.9999999999999996,
+            0
+          ],
+          "posedMinY": 0.008000000000000007,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 3,
+          "elapsed": 14.199299999999988
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            16.925143158289604,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.3461208279927592,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 4,
+          "elapsed": 14.199299999999988
+        }
+      ],
+      "render": {
+        "calls": 23,
+        "triangles": 23925
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 14.870900000023823,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 2
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            20.390615056410027,
+            0.014,
+            7.636711292307528
+          ],
+          "up": [
+            0,
+            0.9999999999999999,
+            0
+          ],
+          "posedMinY": 0.008000000000000007,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 3,
+          "elapsed": 14.299299999999988
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.08286379427593,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            0.9999999999999996,
+            0
+          ],
+          "posedMinY": 1.3591632903923143,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 4,
+          "elapsed": 14.299299999999988
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 14.987600000023823,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 2
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            20.253499794569205,
+            0.014,
+            7.533874845926912
+          ],
+          "up": [
+            0,
+            0.9999999999999996,
+            0
+          ],
+          "posedMinY": 0.008000000000000007,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 3,
+          "elapsed": 14.415999999999988
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.228679828618375,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.2863419015111863,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 4,
+          "elapsed": 14.415999999999988
+        }
+      ],
+      "render": {
+        "calls": 23,
+        "triangles": 23925
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 15.087700000023823,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 3
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            20.127279308119014,
+            0.014,
+            7.439209481089266
+          ],
+          "up": [
+            0,
+            0.9999999999999999,
+            0
+          ],
+          "posedMinY": 0.007999999999999993,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 4,
+          "elapsed": 14.516099999999987
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.330174945127702,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1.0000000000000002,
+            0
+          ],
+          "posedMinY": 1.2801590452559815,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 5,
+          "elapsed": 14.516099999999987
+        }
+      ],
+      "render": {
+        "calls": 23,
+        "triangles": 23925
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 15.204200000023823,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 3
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            19.981149933119017,
+            0.014,
+            7.329612449839265
+          ],
+          "up": [
+            0,
+            0.9999999999999998,
+            0
+          ],
+          "posedMinY": 0.008000000000000007,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 4,
+          "elapsed": 14.632599999999988
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.49930391453214,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1.0000000000000007,
+            0
+          ],
+          "posedMinY": 1.3159674345011676,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 5,
+          "elapsed": 14.632599999999988
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 15.307000000023825,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 3
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            19.861126300916865,
+            0.014,
+            7.239594725687652
+          ],
+          "up": [
+            0,
+            0.9999999999999996,
+            0
+          ],
+          "posedMinY": 0.008000000000000007,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 4,
+          "elapsed": 14.73539999999999
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.701681688876693,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.3957812584907678,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 2,
+          "elapsed": 14.73539999999999
+        }
+      ],
+      "render": {
+        "calls": 23,
+        "triangles": 23925
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 15.420800000023826,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 4
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            19.738078763075066,
+            0.014,
+            7.147309072306303
+          ],
+          "up": [
+            0,
+            0.9999999999999998,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 4,
+          "elapsed": 14.84919999999999
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.884478738572874,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1.0000000000000002,
+            0
+          ],
+          "posedMinY": 1.3595033583719254,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 2,
+          "elapsed": 14.84919999999999
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 15.537500000023828,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 4
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            19.6216731502821,
+            0.014,
+            7.060004862711576
+          ],
+          "up": [
+            0,
+            0.9999999999999998,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 5,
+          "elapsed": 14.965899999999992
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            18.031318459303126,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            0.9999999999999998,
+            0
+          ],
+          "posedMinY": 1.2871658263692092,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 2,
+          "elapsed": 14.965899999999992
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 15.654200000023824,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 4
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            19.558292757652886,
+            0.014,
+            6.994965757435045
+          ],
+          "up": [
+            0,
+            0.9999999999999997,
+            0
+          ],
+          "posedMinY": 0.007999999999999993,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 5,
+          "elapsed": 15.082599999999989
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            18.14753236301847,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            0.9999999999999998,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 3,
+          "elapsed": 15.082599999999989
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 15.770900000023824,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 5
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            19.723859748516308,
+            0.014,
+            6.990842116851174
+          ],
+          "up": [
+            0,
+            0.9999999999999997,
+            0
+          ],
+          "posedMinY": 0.008000000000000007,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 5,
+          "elapsed": 15.199299999999988
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            18.316888563978416,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 3,
+          "elapsed": 15.199299999999988
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 15.871200000023823,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 5
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            19.87694733301014,
+            0.014,
+            6.987029290556429
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 0.008000000000000007,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 5,
+          "elapsed": 15.299599999999987
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            18.513864908404887,
+            1.257,
+            14.375
+          ],
+          "up": [
+            0,
+            1.0000000000000007,
+            0
+          ],
+          "posedMinY": 1.3422340886610018,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 4,
+          "elapsed": 15.299599999999987
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 15.987800000023825,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 6
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            20.06191297733277,
+            0.014,
+            6.982422503698897
+          ],
+          "up": [
+            0,
+            0.9999999999999996,
+            0
+          ],
+          "posedMinY": 0.007999999999999993,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 2,
+          "elapsed": 15.41619999999999
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            18.583254899074248,
+            1.257,
+            14.497874470286119
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.359239086647812,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 4,
+          "elapsed": 15.41619999999999
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 16.087500000023827,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 6
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            20.21077024680052,
+            0.014,
+            6.978715038373953
+          ],
+          "up": [
+            0,
+            0.9999999999999998,
+            0
+          ],
+          "posedMinY": 0.008000000000000007,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 2,
+          "elapsed": 15.515899999999991
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            18.62333030407762,
+            1.257,
+            14.618554981162264
+          ],
+          "up": [
+            0,
+            0.9999999999999993,
+            0
+          ],
+          "posedMinY": 1.2951918145453054,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 4,
+          "elapsed": 15.515899999999991
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 16.20420000002382,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 6
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            20.372492484223425,
+            0.014,
+            6.974687155895243
+          ],
+          "up": [
+            0,
+            0.9999999999999998,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 2,
+          "elapsed": 15.63259999999999
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            18.659571862272244,
+            1.257,
+            14.727690491021935
+          ],
+          "up": [
+            0,
+            0.9999999999999994,
+            0
+          ],
+          "posedMinY": 1.2710840761423667,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 5,
+          "elapsed": 15.63259999999999
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 16.304200000023823,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 7
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            20.500328620592207,
+            0.014,
+            6.971503246607125
+          ],
+          "up": [
+            0,
+            0.9999999999999997,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 2,
+          "elapsed": 15.732599999999987
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            18.6604291621053,
+            1.257,
+            14.80899620797645
+          ],
+          "up": [
+            0,
+            0.9999999999999998,
+            0
+          ],
+          "posedMinY": 1.2930316659791297,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 5,
+          "elapsed": 15.732599999999987
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 16.420800000023824,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 7
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            20.646744664078064,
+            0.014,
+            6.967856582885693
+          ],
+          "up": [
+            0,
+            1.0000000000000002,
+            0
+          ],
+          "posedMinY": 0.008000000000000007,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 3,
+          "elapsed": 15.849199999999989
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            18.445956993868844,
+            1.257,
+            14.82599110583974
+          ],
+          "up": [
+            0,
+            0.9999999999999999,
+            0
+          ],
+          "posedMinY": 1.3999243189075914,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 5,
+          "elapsed": 15.849199999999989
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 16.52110000002382,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 7
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            20.78323423798639,
+            0.014,
+            6.964457149560798
+          ],
+          "up": [
+            0,
+            1.0000000000000007,
+            0
+          ],
+          "posedMinY": 0.008000000000000007,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 3,
+          "elapsed": 15.949499999999988
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            18.27214995329682,
+            1.257,
+            14.839763675617586
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.3828055209528094,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 2,
+          "elapsed": 15.949499999999988
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 16.637500000023824,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 1
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            20.954142949247707,
+            0.014,
+            6.960200467149533
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008000000000000007,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 3,
+          "elapsed": 16.06589999999999
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            18.11543089314139,
+            1.257,
+            14.852182184007148
+          ],
+          "up": [
+            0,
+            1.0000000000000002,
+            0
+          ],
+          "posedMinY": 1.3030398034812107,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 2,
+          "elapsed": 16.06589999999999
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 16.75420000002382,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 1
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.138425893600772,
+            0.014,
+            6.955610683737473
+          ],
+          "up": [
+            0,
+            1.0000000000000004,
+            0
+          ],
+          "posedMinY": 0.008000000000000007,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 4,
+          "elapsed": 16.182599999999983
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.999310996979165,
+            1.257,
+            14.861383591310481
+          ],
+          "up": [
+            0,
+            0.9999999999999996,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 3,
+          "elapsed": 16.182599999999983
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 16.854500000023823,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 1
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.29314623363097,
+            0.014,
+            6.9517571917462755
+          ],
+          "up": [
+            0,
+            0.9999999999999997,
+            0
+          ],
+          "posedMinY": 0.007999999999999993,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 4,
+          "elapsed": 16.282899999999987
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.873783240391408,
+            1.257,
+            14.871330482880417
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 3,
+          "elapsed": 16.282899999999987
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 16.971500000023827,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 2
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.461025951049216,
+            0.014,
+            6.947575949988214
+          ],
+          "up": [
+            0,
+            1.0000000000000007,
+            0
+          ],
+          "posedMinY": 0.008000000000000007,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 4,
+          "elapsed": 16.39989999999999
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.667477862377496,
+            1.257,
+            14.887678239593207
+          ],
+          "up": [
+            0,
+            1.0000000000000002,
+            0
+          ],
+          "posedMinY": 1.3074327322168475,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 3,
+          "elapsed": 16.39989999999999
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 17.087600000023823,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 2
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.6141902924406,
+            0.014,
+            6.943761211972685
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 4,
+          "elapsed": 16.515999999999988
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.460730039963842,
+            1.257,
+            14.904061055854493
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.3847740149699652,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 4,
+          "elapsed": 16.515999999999988
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 17.187500000023824,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 2
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.73775658670391,
+            0.014,
+            6.940683648122756
+          ],
+          "up": [
+            0,
+            0.9999999999999996,
+            0
+          ],
+          "posedMinY": 0.008,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 5,
+          "elapsed": 16.61589999999999
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.323677731239577,
+            1.257,
+            14.914921159558618
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.3140747833352497,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 4,
+          "elapsed": 16.61589999999999
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 17.304100000023823,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 3
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            21.891604165007706,
+            0.014,
+            6.936851893288562
+          ],
+          "up": [
+            0,
+            1.0000000000000002,
+            0
+          ],
+          "posedMinY": 0.008000000000000007,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 5,
+          "elapsed": 16.732499999999987
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.201771048247974,
+            1.257,
+            14.924581115175847
+          ],
+          "up": [
+            0,
+            0.9999999999999998,
+            0
+          ],
+          "posedMinY": 1.258,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 4,
+          "elapsed": 16.732499999999987
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 17.421000000023827,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 3
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            22.059377337402744,
+            0.014,
+            6.932673305159581
+          ],
+          "up": [
+            0,
+            0.9999999999999996,
+            0
+          ],
+          "posedMinY": 0.008000000000000007,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 5,
+          "elapsed": 16.849399999999992
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            17.06234319253731,
+            1.257,
+            14.935629458588352
+          ],
+          "up": [
+            0,
+            0.9999999999999998,
+            0
+          ],
+          "posedMinY": 1.2915269959536713,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 5,
+          "elapsed": 16.849399999999992
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 17.520900000023822,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 3
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            22.21349210274644,
+            0.014,
+            6.928834895717995
+          ],
+          "up": [
+            0,
+            1.0000000000000002,
+            0
+          ],
+          "posedMinY": 0.007999999999999993,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 5,
+          "elapsed": 16.949299999999987
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            16.89028213386467,
+            1.257,
+            14.949263675757116
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 1.3618239643156207,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 5,
+          "elapsed": 16.949299999999987
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 17.637500000023824,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 4
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            22.397634899673278,
+            0.014,
+            6.924248602842372
+          ],
+          "up": [
+            0,
+            0.9999999999999996,
+            0
+          ],
+          "posedMinY": 0.008000000000000007,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 2,
+          "elapsed": 17.06589999999999
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            16.675204404818896,
+            1.257,
+            14.96630655860694
+          ],
+          "up": [
+            0,
+            0.9999999999999998,
+            0
+          ],
+          "posedMinY": 1.3889027955340834,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 2,
+          "elapsed": 17.06589999999999
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    },
+    {
+      "ready": true,
+      "modelReady": true,
+      "loadedBytes": 11779116,
+      "position": [
+        28.125,
+        0,
+        12.5
+      ],
+      "hp": 8,
+      "unlocked": true,
+      "grounded": true,
+      "peaceful": false,
+      "elapsed": 17.75420000002382,
+      "nativeJump": false,
+      "heroAnimation": {
+        "entity": 0,
+        "requested": 0,
+        "archive": 0,
+        "frame": 4
+      },
+      "geometry": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "bones": 19,
+      "enemies": [
+        {
+          "id": "Tralu",
+          "entity": 20,
+          "body": 33,
+          "bones": 24,
+          "position": [
+            22.56899573207951,
+            0.014,
+            6.919980659822381
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "posedMinY": 0.008000000000000007,
+          "visible": true,
+          "hp": 5,
+          "state": "patrol",
+          "frame": 2,
+          "elapsed": 17.182599999999983
+        },
+        {
+          "id": "Petit Tralu",
+          "entity": 65,
+          "body": 109,
+          "bones": 24,
+          "position": [
+            16.5122855739534,
+            1.257,
+            14.979216340390435
+          ],
+          "up": [
+            0,
+            0.9999999999999998,
+            0
+          ],
+          "posedMinY": 1.312337778296792,
+          "visible": true,
+          "hp": 3,
+          "state": "patrol",
+          "frame": 2,
+          "elapsed": 17.182599999999983
+        }
+      ],
+      "render": {
+        "calls": 26,
+        "triangles": 24820
+      },
+      "water": {
+        "texture": "LBA2/RESS.HQR#13, palette#0",
+        "shader": "src/game/scenery/island/environment/shaders/sea",
+        "environment": "TWINSUN_SUNNY",
+        "scale": 128,
+        "amplitude": 0.1
+      }
+    }
+  ],
+  "patrolMoves": [
+    1.957192086017288,
+    1.1578675111667036
+  ],
+  "contactDamage": {
+    "ready": true,
+    "modelReady": true,
+    "loadedBytes": 11779116,
+    "position": [
+      21.875,
+      0,
+      9.5
+    ],
+    "hp": 7,
+    "unlocked": true,
+    "grounded": true,
+    "peaceful": false,
+    "elapsed": 19.270700000023805,
+    "nativeJump": false,
+    "heroAnimation": {
+      "entity": 0,
+      "requested": 0,
+      "archive": 0,
+      "frame": 2
+    },
+    "geometry": {
+      "before": 955230117,
+      "after": 955230117
+    },
+    "bones": 19,
+    "enemies": [
+      {
+        "id": "Tralu",
+        "entity": 20,
+        "body": 33,
+        "bones": 24,
+        "position": [
+          22.394850492858154,
+          0.014,
+          7.56738822217826
+        ],
+        "up": [
+          0,
+          1.0000000000000007,
+          0
+        ],
+        "posedMinY": 0.008000000000000007,
+        "visible": true,
+        "hp": 5,
+        "state": "attack",
+        "frame": 2,
+        "elapsed": 18.69909999999997
+      },
+      {
+        "id": "Petit Tralu",
+        "entity": 65,
+        "body": 109,
+        "bones": 24,
+        "position": [
+          17.94925363322291,
+          1.257,
+          14.435105805965
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "posedMinY": 1.3524126645759815,
+        "visible": true,
+        "hp": 3,
+        "state": "patrol",
+        "frame": 4,
+        "elapsed": 18.69909999999997
+      }
+    ],
+    "render": {
+      "calls": 44,
+      "triangles": 32029
+    },
+    "water": {
+      "texture": "LBA2/RESS.HQR#13, palette#0",
+      "shader": "src/game/scenery/island/environment/shaders/sea",
+      "environment": "TWINSUN_SUNNY",
+      "scale": 128,
+      "amplitude": 0.1
+    }
+  },
+  "final": {
+    "ready": true,
+    "modelReady": true,
+    "loadedBytes": 11779116,
+    "position": [
+      28.125,
+      0,
+      12.5
+    ],
+    "hp": 8,
+    "unlocked": true,
+    "grounded": true,
+    "peaceful": false,
+    "elapsed": 17.75420000002382,
+    "nativeJump": false,
+    "heroAnimation": {
+      "entity": 0,
+      "requested": 0,
+      "archive": 0,
+      "frame": 4
+    },
+    "geometry": {
+      "before": 955230117,
+      "after": 955230117
+    },
+    "bones": 19,
+    "enemies": [
+      {
+        "id": "Tralu",
+        "entity": 20,
+        "body": 33,
+        "bones": 24,
+        "position": [
+          22.56899573207951,
+          0.014,
+          6.919980659822381
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "posedMinY": 0.008000000000000007,
+        "visible": true,
+        "hp": 5,
+        "state": "patrol",
+        "frame": 2,
+        "elapsed": 17.182599999999983
+      },
+      {
+        "id": "Petit Tralu",
+        "entity": 65,
+        "body": 109,
+        "bones": 24,
+        "position": [
+          16.5122855739534,
+          1.257,
+          14.979216340390435
+        ],
+        "up": [
+          0,
+          0.9999999999999998,
+          0
+        ],
+        "posedMinY": 1.312337778296792,
+        "visible": true,
+        "hp": 3,
+        "state": "patrol",
+        "frame": 2,
+        "elapsed": 17.182599999999983
+      }
+    ],
+    "render": {
+      "calls": 26,
+      "triangles": 24820
+    },
+    "water": {
+      "texture": "LBA2/RESS.HQR#13, palette#0",
+      "shader": "src/game/scenery/island/environment/shaders/sea",
+      "environment": "TWINSUN_SUNNY",
+      "scale": 128,
+      "amplitude": 0.1
+    }
+  },
+  "passed": true
+}

@@ -1,0 +1,32 @@
+{
+  "workflow": "paint-existing-lba2-model",
+  "native": {
+    "id": "arthur",
+    "name": "Arthur",
+    "entity": 121,
+    "body": 0,
+    "base": 180,
+    "scale": [
+      0.96,
+      0.97,
+      0.96
+    ],
+    "idle": 0,
+    "walk": 1,
+    "speed": 0.85,
+    "notes": "Arthur au teint clair : haut jaune, ourlet net, poche peinte et pantalon bleu ; peau, cheveux et vêtements traités séparément."
+  },
+  "source": {
+    "game": "LBA2",
+    "archive": "BODY.HQR",
+    "body": 180,
+    "entity": 121,
+    "animation": 897,
+    "rights": "Derived from locally installed LBA2 resources; original rights retained."
+  },
+  "sourceArchiveSHA256": "73efe61b51506e2b64ab88cf9c4846549056bb6435e40e5876587907afad2b77",
+  "paintSHA256": "783594bfab4882134538589b93c6c676ecf4b45c4bb43d4417cf21dd7b933a2e",
+  "geometry": "original body, scale only",
+  "animation": "native entity idle/walk, all race bones retained",
+  "export": "static review only; game uses native format"
+}

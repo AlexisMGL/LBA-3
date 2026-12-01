@@ -1,0 +1,14 @@
+00:01.578  blend            | Read blend: "C:\amgl-pr\lba2remake\assetsSource\lba3\characters\arthur\reviews\20261115T143913811Z_3ee40432\character.blend"
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+16:16:20 | INFO: Starting glTF 2.0 export
+16:16:20 | INFO: Extracting primitive: Arthur_Quetch_face_and_hands
+16:16:20 | INFO: Primitives created: 1
+16:16:20 | INFO: Finished glTF 2.0 export in 0.1600053310394287 s
+00:02.484  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\AlexisLallement\.thumbnails\large\blender_13356_20e3ce3c4ffc86f0410789d6b49fdd73.png.png"
+
+Info: Saved as "character.blend"
+ANIMATED_CHARACTER_EXPORTED arthur
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

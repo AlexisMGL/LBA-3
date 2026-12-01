@@ -1,0 +1,219 @@
+{
+  "revision": "mission-v3-placement",
+  "reviewedAt": "2026-11-30T20:24:54.115Z",
+  "role": "meublier",
+  "sourceEdits": false,
+  "status": "source-placement-passed-runtime-pending",
+  "scope": "Localized enclosure402 and native-key pickup integration",
+  "sources": [
+    "src/game/lba3/nativeCave/prison-world.json",
+    "src/game/lba3/nativeCave/prisonWorld.ts",
+    "src/game/lba3/nativeCave/prisonMissionRuntime.ts",
+    "src/game/lba3/nativeCave/prisonKeys.ts",
+    "www/lba3/native-cave/grid-402.bin"
+  ],
+  "floorProbes": [
+    {
+      "point": [
+        16.25,
+        4.375,
+        15
+      ],
+      "floor": true,
+      "clear": true
+    },
+    {
+      "point": [
+        16.25,
+        4.375,
+        13.4
+      ],
+      "floor": true,
+      "clear": true
+    },
+    {
+      "point": [
+        16.25,
+        4.375,
+        12.5
+      ],
+      "floor": true,
+      "clear": true
+    },
+    {
+      "point": [
+        16.25,
+        4.375,
+        15.2
+      ],
+      "floor": true,
+      "clear": true
+    },
+    {
+      "point": [
+        16.25,
+        4.375,
+        11.6
+      ],
+      "floor": true,
+      "clear": true
+    },
+    {
+      "point": [
+        16.25,
+        4.375,
+        14.7
+      ],
+      "floor": true,
+      "clear": true
+    },
+    {
+      "point": [
+        16.25,
+        4.375,
+        13
+      ],
+      "floor": true,
+      "clear": true
+    },
+    {
+      "point": [
+        16.25,
+        4.375,
+        12
+      ],
+      "floor": true,
+      "clear": true
+    },
+    {
+      "point": [
+        16.25,
+        4.375,
+        11.3
+      ],
+      "floor": true,
+      "clear": true
+    }
+  ],
+  "nativeFence": {
+    "asset": "CA_004_005_iron_fence_grid_var1.glb",
+    "originalDimensions": [
+      2.4251380700114873,
+      2.838331351042576,
+      0.21516341059074282
+    ],
+    "fittedHeight": 2.05,
+    "fittedThickness": 0.15540292416845672,
+    "originalGeometryAndMaterialsPreserved": true
+  },
+  "rotatedPanels": [
+    {
+      "name": "west",
+      "angle": 1.5707963267948966,
+      "bounds": [
+        15.234798537915772,
+        4.375,
+        10.625,
+        15.390201462084228,
+        6.425,
+        14.0625
+      ]
+    },
+    {
+      "name": "east",
+      "angle": 1.5707963267948966,
+      "bounds": [
+        18.359798537915772,
+        4.375,
+        10.625,
+        18.515201462084228,
+        6.425,
+        14.0625
+      ]
+    },
+    {
+      "name": "south-east",
+      "angle": 0,
+      "bounds": [
+        16.875,
+        4.375,
+        13.984798537915772,
+        18.4375,
+        6.425,
+        14.140201462084228
+      ]
+    },
+    {
+      "name": "closed-gate",
+      "angle": 0,
+      "bounds": [
+        15.625,
+        4.375,
+        13.984798537915772,
+        16.875,
+        6.425,
+        14.140201462084228
+      ]
+    },
+    {
+      "name": "opened-gate",
+      "angle": 1.5707963267948966,
+      "bounds": [
+        15.547298537915772,
+        4.375,
+        12.8125,
+        15.702701462084228,
+        6.425,
+        14.0625
+      ]
+    }
+  ],
+  "door": {
+    "width": 1.25,
+    "collisionColumns": 2,
+    "collisionRows": 1,
+    "collision": [
+      15.625,
+      4.375,
+      13.75,
+      16.875,
+      6.425,
+      14.375
+    ],
+    "outsideCenterClearance": 0.625,
+    "insideCenterClearance": 0.34999999999999964,
+    "openLeafFreeWidth": 1.1722985379157715,
+    "doesNotReplaceLadderLock": true
+  },
+  "interactions": {
+    "closedGatePrioritized": true,
+    "openGateDoesNotConsumeLadderAction": true,
+    "ladderPoint": [
+      16.25,
+      4.375,
+      11.6
+    ],
+    "insideDoorPoint": [
+      16.25,
+      4.375,
+      13.4
+    ],
+    "pointDistance": 1.8000000000000007,
+    "note": "Interaction spheres overlap in an intermediate area; source runtime skips open-gate interception so the ladder stays usable."
+  },
+  "nativeKey": {
+    "sprite": 6,
+    "nativeExtra": true,
+    "customInventoryItem": false,
+    "touchAndBallCallback": true,
+    "source": "prisonKeys.ts creates Extra.bonus(SpriteType.KEY,1) and persists native hero.keys after collection"
+  },
+  "findings": [],
+  "runtimeReviewRequired": [
+    "Walk from outside into locked barrier, then unlock and walk through",
+    "Unlock from inside if returning from414 into a closed pen",
+    "Confirm no jump or side gap bypass and usable ladder at11.6",
+    "Confirm native key survives400→402 and old-v2 cell key migration"
+  ],
+  "evidenceLimit": "Read-only RLE and transformed asset-bounds audit; no independent game input or final capture is claimed."
+}

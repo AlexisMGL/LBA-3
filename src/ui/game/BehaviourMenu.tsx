@@ -145,7 +145,7 @@ const BehaviourMode = ({ game, behaviour }) => {
     );
 };
 
-const BehaviourCount = ({ type, value }: { type: 'keys' | 'money', value: number}) => {
+export const BehaviourCount = ({ type, value }: { type: 'keys' | 'money', value: number}) => {
     // TODO zlitos
     const imgType = type === 'keys' ? 'keys' : 'kashes';
     return (
@@ -156,7 +156,7 @@ const BehaviourCount = ({ type, value }: { type: 'keys' | 'money', value: number
     );
 };
 
-const BehavourPointProgress = ({ type, value, maxValue, size }
+export const BehavourPointProgress = ({ type, value, maxValue, size }
     : { type: 'magic' | 'life', value: number, maxValue: number, size?: number }) => {
         let maxWidth = useMedia(
             ['(max-width: 768px)', '(max-width: 1024px)'],

@@ -1,0 +1,36 @@
+{
+  "voices": {
+    "Twinsen": { "instruct": "male, middle-aged, moderate pitch", "speed": 1.0, "requires_reference": true },
+    "Arthur": { "instruct": "male, teenager, moderate pitch", "speed": 1.02, "requires_reference": true },
+    "Le Grobo": { "instruct": "male, middle-aged, very low pitch", "speed": 0.94, "requires_reference": true },
+    "Un matelot": { "instruct": "male, middle-aged, low pitch", "speed": 1.0 },
+    "Le pharmacien": { "instruct": "male, middle-aged, moderate pitch", "speed": 1.0 },
+    "Bazoo": { "instruct": "male, middle-aged, high pitch", "speed": 1.0 },
+    "Une habitante": { "instruct": "female, middle-aged, moderate pitch", "speed": 1.0 },
+    "Luc": { "instruct": "male, middle-aged, very low pitch", "speed": 1.0 },
+    "Un habitant": { "instruct": "male, young adult, moderate pitch", "speed": 1.0 }
+  },
+  "opening": [
+    { "id": "grobo-01", "speaker": "Le Grobo", "text": "Vingt ans déjà… Et Luc raconte toujours les mêmes histoires. Tu ne t’en lasses pas, Arthur ?" },
+    { "id": "arthur-01", "speaker": "Arthur", "text": "Pas quand il parle de Twinsen. Avec lui, il y a toujours un détail nouveau." },
+    { "id": "grobo-02", "speaker": "Le Grobo", "text": "Ah ! En parlant de lui… Je crois que quelqu’un vient te chercher." }
+  ],
+  "invitation": [
+    { "id": "twinsen-01", "speaker": "Twinsen", "text": "Ah, Arthur ! Te voilà. Je te cherchais." },
+    { "id": "arthur-02", "speaker": "Arthur", "text": "Je discutais, c’est tout. Tu as l’air bien sérieux…" },
+    { "id": "twinsen-02", "speaker": "Twinsen", "text": "Rentrons à la maison. J’ai quelque chose à te montrer." },
+    { "id": "arthur-03", "speaker": "Arthur", "text": "Qu’est-ce que c’est ?" },
+    { "id": "twinsen-03", "speaker": "Twinsen", "text": "Tu verras. Viens avec moi." }
+  ],
+  "residents": [
+    { "id": "resident-harbour", "speaker": "Un matelot", "text": "Salut Arthur ! La mer est belle aujourd’hui. Si tu restes sur le quai, prends garde aux amarres." },
+    { "id": "resident-pharmacy", "speaker": "Le pharmacien", "text": "Bonjour Arthur. Tout va bien ? N’oublie pas de saluer Twinsen de ma part." },
+    { "id": "resident-bazoo", "speaker": "Bazoo", "text": "Entre donc, Arthur ! Tu peux regarder, mais attention à ne rien casser." },
+    { "id": "resident-school", "speaker": "Une habitante", "text": "Tu as bien grandi, Arthur. Tu me rappelles Twinsen quand il avait ton âge." },
+    { "id": "resident-tavern", "speaker": "Luc", "text": "Installe-toi, Arthur. Chez Luc, il y a toujours une place pour les amis." },
+    { "id": "resident-citadel", "speaker": "Un habitant", "text": "Bonjour Arthur ! Une belle journée pour se promener sur la Citadelle." }
+  ],
+  "home": [
+    { "id": "twinsen-04", "speaker": "Twinsen", "text": "Nous voilà. Attends-moi ici, Arthur, je vais te montrer ça." }
+  ]
+}

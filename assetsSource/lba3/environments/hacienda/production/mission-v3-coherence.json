@@ -1,0 +1,38 @@
+{
+  "revision": "mission-v3-enclosure-initial-review",
+  "reviewer": "prison_v3_coherence",
+  "independent": true,
+  "sourceEdits": false,
+  "scope": "Localized enclosure402 and immediate key opening of Antoine's cell; no revalidation of the historical Hacienda island",
+  "decision": "final-visual-review-pending",
+  "instructionsRead": ["AGENTS.md", "doc/lba3/equipe-cartes.md"],
+  "references": [
+    {"scene": 19, "view": "doc/lba3/reviews/hacienda-art-v3/scene-19.png", "observation": "Original native cave uses heavy masonry, iron fences and small cell openings; the maintenance enclosure reuses this material vocabulary."},
+    {"scene": 402, "view": "doc/lba3/reviews/hacienda-art-v3/scene-402.png", "observation": "Existing upper-room rock floor, arch and independent threshold are retained. The enclosure is an addition inside the room rather than a replacement room."}
+  ],
+  "neutralBlockout": {
+    "decision": "plan-readable-capture-pending",
+    "observations": [
+      "U-shaped boundary is supported by the existing northern rock wall at z10.625.",
+      "The southern door is separated from the ladder and uses a recognizable native ironwork leaf.",
+      "Door interaction exists on both sides; physical barriers remain after opening except the door columns.",
+      "The original room-to-room threshold and the ladder destinations are retained."
+    ],
+    "limit": "No neutral in-engine image of the new enclosure was available in this first review; source geometry and measurements do not constitute a visual visa."
+  },
+  "finalBuild": {
+    "decision": "pending",
+    "requiredViews": [
+      "Room402 enclosure closed from the exterior approach, with the ladder visibly inside",
+      "Room402 enclosure opened after a native key is consumed, same camera",
+      "Hero traversing the opened doorway and using the ladder",
+      "Antoine's cell open immediately after key use, without a dialogue prerequisite"
+    ],
+    "findings": [
+      {"view": "source:prisonWorld.ts and prison-world.json", "gap": "Final enclosure render not yet captured", "consequence": "Fence scale, seams, silhouette and the ladder's readability cannot be accepted from the plan alone", "expectedCorrection": "Provide closed/opened in-engine views; correct any clipping or ambiguous door opening if visible."}
+    ],
+    "technicalObservation": "The first legacy-cell-report.json currently reports a missing migrated native key. This is a functional QA issue and is not certified by the visual review."
+  },
+  "nonBlockingReservations": [],
+  "nextReview": "Coordinator should request a follow-up when the closed/opened enclosure views and final key-cell proof are available."
+}

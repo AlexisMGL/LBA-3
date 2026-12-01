@@ -1,0 +1,33 @@
+{
+  "recipe": {
+    "version": 1,
+    "id": "wilo",
+    "base": 136,
+    "skin": "default",
+    "skinName": "Apparence principale",
+    "height": 1.12,
+    "width": 1.04,
+    "depth": 1.04,
+    "headScale": 1,
+    "headBone": -1,
+    "palette": {},
+    "notes": "Jeune Grobo légèrement grandi, haut vert et bas bleu, trompe et oreilles animées d'origine."
+  },
+  "name": "Wilo",
+  "race": "grobo",
+  "reason": "Modèle LBA2 natif #136, entité 90, body 0.",
+  "prompt": "Un jeune grobos aux traits d adolescant c est l ami d arthur",
+  "status": "generated",
+  "stage": "native-skin-in-prologue",
+  "next": "Review du skin peint dans le prologue. Conserver le modèle, les shaders, les normales, tous les os et les animations de race pour les prochaines variantes.",
+  "createdAt": "2026-11-15T12:29:19.780Z",
+  "revision": "20261115T161025122Z_eaaa354f",
+  "animation": {
+    "format": "LBA2-native",
+    "entity": 90,
+    "body": 0,
+    "idle": 0,
+    "walk": 1
+  },
+  "workflow": "paint-existing-lba2-model"
+}

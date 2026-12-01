@@ -90,6 +90,7 @@ function handleBodyChanges(game: Game, scene: Scene, hero: Actor) {
 }
 
 export function getBodyFromGameState(game: Game): number {
+    if (getParams().nativeCave && getParams().prisonMission) return 0;
     const equippedItem = game.getState().hero.equippedItemId;
     if (equippedItem < 0) {
         // Corner case for when Twinsen hasn't yet picked up the magic ball.
@@ -726,6 +727,7 @@ export function heroUseItem(game: Game, rawItemId: number, itemId?: number) {
     if (!itemId) {
         itemId = rawItemId;
     }
+    if (game.inventoryItemHandler?.(rawItemId, itemId)) return;
 
     // Use the raw item ID here as it will be passed to scripts.
     game.getState().hero.usingItemId = rawItemId;

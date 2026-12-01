@@ -1,0 +1,9 @@
+{
+  "kind": "authored-character",
+  "character": "bernie",
+  "prompt": "Blafard grand, il est ingenieur (tenue de scientifique)",
+  "reference": "Local LBA2 BODY.HQR entry 323",
+  "rights": "Derived reference remains subject to original LBA2 rights.",
+  "sourceSHA256": "2cbf7545a101752100c044245babe90b9de1f30f0922dcadfd0d278f061d4c30",
+  "helperSHA256": "356f7fc1b4379e26f287d2196b9ad5060d0d4e1711766318f992a4634d0324bb"
+}

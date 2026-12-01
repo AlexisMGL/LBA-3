@@ -1,0 +1,4773 @@
+{
+  "sceneId": 400,
+  "errors": [],
+  "requests": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/layout.css",
+      "status": 200
+    },
+    {
+      "path": "/bundle.js",
+      "status": 200
+    },
+    {
+      "path": "/resources/lba2.json",
+      "status": 200
+    },
+    {
+      "path": "/images/no-audio.svg",
+      "status": 200
+    },
+    {
+      "path": "/LubalinDemi.otf",
+      "status": 200
+    },
+    {
+      "path": "/images/menubg_lba2.png",
+      "status": 200
+    },
+    {
+      "path": "/images/remake_logo.png",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/ANIM.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/BODY.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/ANIM3DS.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/RESS.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/SAMPLES_AAC.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/SPRITES.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/SPRIRAW.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/SCENE.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/TEXT.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/OBJFIX.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/LBA_BKG.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/MUSIC/LOGADPCM.m4a",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/MUSIC/JADPCM15.m4a",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/MUSIC/TADPCM6.m4a",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/VOX/EN_GAM_AAC.VOX",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/VOX/EN_000_AAC.VOX",
+      "status": 200
+    },
+    {
+      "path": "/metadata/lba2/model_replacements.json",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-400.json",
+      "status": 200
+    },
+    {
+      "path": "/metadata/lba2/grids.json",
+      "status": 200
+    },
+    {
+      "path": "/images/brick_mask.png",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-400.bin",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CA_143_wooden_box.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/GB_093_094_jars.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CI_109_classic_wall_lamp.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CA_085_086_railing_straight_rope.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CA_073_stone.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/DI_015_pot.glb",
+      "status": 200
+    },
+    {
+      "path": "/lut.dat",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/MUSIC/JADPCM12.m4a",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-401.json",
+      "status": 200
+    },
+    {
+      "path": "/images/brick_mask.png",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-401.bin",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/DI_057_three_shelfs_with_items.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CI_029_tall_lamp.glb",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-400.json",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-400.bin",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-402.json",
+      "status": 200
+    },
+    {
+      "path": "/images/brick_mask.png",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-402.bin",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-400.json",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-400.bin",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-403.json",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-403.bin",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CA_073_stone_var1.glb",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-400.json",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-400.bin",
+      "status": 200
+    }
+  ],
+  "snapshot": {
+    "index": 400,
+    "physics": "IsoSceneryPhysics",
+    "camera": "OrthographicCamera",
+    "prologue": false,
+    "zones": [
+      {
+        "index": 0,
+        "param": 1,
+        "type": 2,
+        "box": {
+          "xMin": 19.375,
+          "yMin": 1.5,
+          "zMin": 9.375,
+          "xMax": 26.25,
+          "yMax": 3.5,
+          "zMax": 15.625
+        }
+      },
+      {
+        "index": 1,
+        "param": 3,
+        "type": 2,
+        "box": {
+          "xMin": 11.25,
+          "yMin": 2.9,
+          "zMin": 15.625,
+          "xMax": 21.875,
+          "yMax": 4.5,
+          "zMax": 18.75
+        }
+      },
+      {
+        "index": 2,
+        "param": 401,
+        "type": 0,
+        "box": {
+          "xMin": 27.8125,
+          "yMin": 1.5,
+          "zMin": 13.75,
+          "xMax": 28.75,
+          "yMax": 4,
+          "zMax": 16.25
+        }
+      },
+      {
+        "index": 3,
+        "param": 402,
+        "type": 0,
+        "box": {
+          "xMin": 13.75,
+          "yMin": 4,
+          "zMin": 6.25,
+          "xMax": 16.25,
+          "yMax": 6,
+          "zMax": 7.1875
+        }
+      },
+      {
+        "index": 4,
+        "param": 403,
+        "type": 0,
+        "box": {
+          "xMin": 6.25,
+          "yMin": 1.5,
+          "zMin": 18.75,
+          "xMax": 7.1875,
+          "yMax": 4,
+          "zMax": 21.25
+        }
+      }
+    ],
+    "points": [
+      {
+        "sceneIndex": 400,
+        "index": 0,
+        "pos": [
+          15,
+          4.375,
+          7.5
+        ]
+      },
+      {
+        "sceneIndex": 400,
+        "index": 1,
+        "pos": [
+          15,
+          4.375,
+          8.75
+        ]
+      },
+      {
+        "sceneIndex": 400,
+        "index": 2,
+        "pos": [
+          20.625,
+          1.875,
+          10.625
+        ]
+      },
+      {
+        "sceneIndex": 400,
+        "index": 3,
+        "pos": [
+          20.625,
+          1.875,
+          14.375
+        ]
+      },
+      {
+        "sceneIndex": 400,
+        "index": 4,
+        "pos": [
+          25,
+          1.875,
+          14.375
+        ]
+      },
+      {
+        "sceneIndex": 400,
+        "index": 5,
+        "pos": [
+          25,
+          1.875,
+          10.625
+        ]
+      },
+      {
+        "sceneIndex": 400,
+        "index": 6,
+        "pos": [
+          17.5,
+          3.125,
+          16.875
+        ]
+      },
+      {
+        "sceneIndex": 400,
+        "index": 7,
+        "pos": [
+          16.25,
+          3.125,
+          16.25
+        ]
+      },
+      {
+        "sceneIndex": 400,
+        "index": 8,
+        "pos": [
+          20.625,
+          3.125,
+          16.25
+        ]
+      },
+      {
+        "sceneIndex": 400,
+        "index": 9,
+        "pos": [
+          16.25,
+          3.125,
+          17.5
+        ]
+      },
+      {
+        "sceneIndex": 400,
+        "index": 10,
+        "pos": [
+          22.5,
+          1.875,
+          12.5
+        ]
+      },
+      {
+        "sceneIndex": 400,
+        "index": 11,
+        "pos": [
+          20.625,
+          3.125,
+          18.125
+        ]
+      },
+      {
+        "sceneIndex": 400,
+        "index": 12,
+        "pos": [
+          18.75,
+          3.125,
+          18.125
+        ]
+      },
+      {
+        "sceneIndex": 400,
+        "index": 13,
+        "pos": [
+          17.5,
+          3.125,
+          17.5
+        ]
+      }
+    ],
+    "actors": [
+      {
+        "index": 0,
+        "entity": 0,
+        "body": 0,
+        "position": [
+          27.1875,
+          1.875,
+          15
+        ],
+        "visible": true,
+        "scripts": {
+          "life": [
+            {
+              "op": "END"
+            }
+          ],
+          "move": [
+            {
+              "op": "END"
+            }
+          ]
+        }
+      },
+      {
+        "index": 1,
+        "entity": 14,
+        "body": 0,
+        "life": 255,
+        "position": [
+          40.625,
+          0,
+          0
+        ],
+        "visible": false,
+        "scripts": {
+          "life": [
+            {
+              "op": "END"
+            }
+          ],
+          "move": [
+            {
+              "op": "END"
+            }
+          ]
+        }
+      },
+      {
+        "index": 2,
+        "entity": 64,
+        "body": 0,
+        "life": 2,
+        "position": [
+          6.6015625,
+          6.904296875,
+          35.6640625
+        ],
+        "visible": false,
+        "scripts": {
+          "life": [
+            {
+              "op": "END"
+            }
+          ],
+          "move": [
+            {
+              "op": "END"
+            }
+          ]
+        }
+      },
+      {
+        "index": 3,
+        "entity": 20,
+        "body": 0,
+        "life": 45,
+        "position": [
+          23.125,
+          1.875,
+          12.5
+        ],
+        "visible": true,
+        "scripts": {
+          "life": [
+            {
+              "op": "BEHAVIOUR",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "IF",
+              "args": [
+                4
+              ],
+              "condition": {
+                "op": "ZONE_OBJ",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "sceneric_zone",
+                  "value": 2,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SUICIDE"
+            },
+            {
+              "op": "ELSE",
+              "args": [
+                7
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                8
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "END_BEHAVIOUR"
+            },
+            {
+              "op": "BEHAVIOUR",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "IF",
+              "args": [
+                19
+              ],
+              "condition": {
+                "op": "HIT_BY"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "IF",
+              "args": [
+                14
+              ],
+              "condition": {
+                "op": "VAR_CUBE",
+                "param": {
+                  "type": "varcube",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "var_value",
+                  "value": 0,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SAVE_CURRENT_TRACK"
+            },
+            {
+              "op": "SET_VAR_CUBE",
+              "args": [
+                0,
+                1
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "SET_DIRMODE",
+              "args": [
+                2,
+                0
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                35
+              ]
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                36
+              ]
+            },
+            {
+              "op": "RETURN"
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "AND_IF",
+              "args": [
+                25
+              ],
+              "condition": {
+                "op": "ZONE_OBJ",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "sceneric_zone",
+                  "value": 1,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "IF",
+              "args": [
+                25
+              ],
+              "condition": {
+                "op": "CONE_VIEW",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "<",
+                "operand": {
+                  "type": "angle",
+                  "value": 5000,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_DIRMODE",
+              "args": [
+                2,
+                0
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                31
+              ]
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                36
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "AND_IF",
+              "args": [
+                35
+              ],
+              "condition": {
+                "op": "ZONE_OBJ",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "!=",
+                "operand": {
+                  "type": "sceneric_zone",
+                  "value": 1,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "IF",
+              "args": [
+                35
+              ],
+              "condition": {
+                "op": "CONE_VIEW",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "<",
+                "operand": {
+                  "type": "angle",
+                  "value": 3000,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "IF",
+              "args": [
+                31
+              ],
+              "condition": {
+                "op": "VAR_CUBE",
+                "param": {
+                  "type": "varcube",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "var_value",
+                  "value": 0,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SAVE_CURRENT_TRACK"
+            },
+            {
+              "op": "SET_VAR_CUBE",
+              "args": [
+                0,
+                1
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "SET_DIRMODE",
+              "args": [
+                2,
+                0
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                47
+              ]
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                89
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "END_BEHAVIOUR"
+            },
+            {
+              "op": "BEHAVIOUR",
+              "args": [
+                2
+              ]
+            },
+            {
+              "op": "OR_IF",
+              "args": [
+                39
+              ],
+              "condition": {
+                "op": "CURRENT_TRACK"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "track",
+                  "value": 50,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "IF",
+              "args": [
+                43
+              ],
+              "condition": {
+                "op": "CURRENT_TRACK"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "track",
+                  "value": 51,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "IF",
+              "args": [
+                42
+              ],
+              "condition": {
+                "op": "CURRENT_TRACK"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "track",
+                  "value": 51,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                31
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "ELSE",
+              "args": [
+                66
+              ]
+            },
+            {
+              "op": "IF",
+              "args": [
+                50
+              ],
+              "condition": {
+                "op": "COL_DECORS"
+              },
+              "operator": {
+                "op": "!=",
+                "operand": {
+                  "type": "boolean",
+                  "value": 0,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SAVE_CURRENT_TRACK"
+            },
+            {
+              "op": "SET_DIRMODE",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                55
+              ]
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                97
+              ]
+            },
+            {
+              "op": "RETURN"
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "IF",
+              "args": [
+                60
+              ],
+              "condition": {
+                "op": "DISTANCE",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "<",
+                "operand": {
+                  "type": "distance",
+                  "value": 1200,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "OR_IF",
+              "args": [
+                54
+              ],
+              "condition": {
+                "op": "ANIM"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "anim",
+                  "value": 5,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "OR_IF",
+              "args": [
+                54
+              ],
+              "condition": {
+                "op": "ANIM"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "anim",
+                  "value": 6,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "IF",
+              "args": [
+                56
+              ],
+              "condition": {
+                "op": "ANIM"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "anim",
+                  "value": 22,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                15
+              ]
+            },
+            {
+              "op": "ELSE",
+              "args": [
+                58
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                17
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                67
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "IF",
+              "args": [
+                66
+              ],
+              "condition": {
+                "op": "ZONE_OBJ",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "!=",
+                "operand": {
+                  "type": "sceneric_zone",
+                  "value": 1,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_DIRMODE",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                25
+              ]
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                78
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "END_BEHAVIOUR"
+            },
+            {
+              "op": "BEHAVIOUR",
+              "args": [
+                3
+              ]
+            },
+            {
+              "op": "IF",
+              "args": [
+                72
+              ],
+              "condition": {
+                "op": "DISTANCE",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": ">",
+                "operand": {
+                  "type": "distance",
+                  "value": 1500,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                31
+              ]
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                36
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "IF",
+              "args": [
+                77
+              ],
+              "condition": {
+                "op": "ZONE_OBJ",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "!=",
+                "operand": {
+                  "type": "sceneric_zone",
+                  "value": 1,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_DIRMODE",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                78
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                25
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "END_BEHAVIOUR"
+            },
+            {
+              "op": "BEHAVIOUR",
+              "args": [
+                4
+              ]
+            },
+            {
+              "op": "IF",
+              "args": [
+                88
+              ],
+              "condition": {
+                "op": "CURRENT_TRACK"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "track",
+                  "value": 31,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "IF",
+              "args": [
+                84
+              ],
+              "condition": {
+                "op": "VAR_CUBE",
+                "param": {
+                  "type": "varcube",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "!=",
+                "operand": {
+                  "type": "var_value",
+                  "value": 0,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_VAR_CUBE",
+              "args": [
+                0,
+                0
+              ]
+            },
+            {
+              "op": "RESTORE_LAST_TRACK"
+            },
+            {
+              "op": "ELSE",
+              "args": [
+                86
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                8
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "END_BEHAVIOUR"
+            },
+            {
+              "op": "BEHAVIOUR",
+              "args": [
+                5
+              ]
+            },
+            {
+              "op": "IF",
+              "args": [
+                96
+              ],
+              "condition": {
+                "op": "CURRENT_TRACK"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "track",
+                  "value": 61,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_VAR_CUBE",
+              "args": [
+                0,
+                0
+              ]
+            },
+            {
+              "op": "SET_DIRMODE",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "RESTORE_LAST_TRACK"
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                8
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "END_BEHAVIOUR"
+            },
+            {
+              "op": "BEHAVIOUR",
+              "args": [
+                6
+              ]
+            },
+            {
+              "op": "IF",
+              "args": [
+                104
+              ],
+              "condition": {
+                "op": "CURRENT_TRACK"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "track",
+                  "value": 71,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_VAR_CUBE",
+              "args": [
+                0,
+                0
+              ]
+            },
+            {
+              "op": "SET_DIRMODE",
+              "args": [
+                2,
+                0
+              ]
+            },
+            {
+              "op": "RESTORE_LAST_TRACK"
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                36
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "END_BEHAVIOUR"
+            },
+            {
+              "op": "END"
+            }
+          ],
+          "move": [
+            {
+              "op": "TRACK",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "GOTO_POINT",
+              "args": [
+                2
+              ]
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "GOTO_POINT",
+              "args": [
+                3
+              ]
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                2
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "GOTO_POINT",
+              "args": [
+                4
+              ]
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                3
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "GOTO_POINT",
+              "args": [
+                5
+              ]
+            },
+            {
+              "op": "GOTO",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "STOP"
+            },
+            {
+              "op": "REPLACE"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                10
+              ]
+            },
+            {
+              "op": "WAIT_NUM_DSEC",
+              "args": [
+                5,
+                0
+              ]
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                11
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                142
+              ]
+            },
+            {
+              "op": "WAIT_ANIM"
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "WAIT_NUM_DSEC",
+              "args": [
+                5,
+                0
+              ]
+            },
+            {
+              "op": "WAIT_NUM_DECIMAL_RND",
+              "args": [
+                10,
+                0
+              ]
+            },
+            {
+              "op": "GOTO",
+              "args": [
+                17
+              ]
+            },
+            {
+              "op": "REPLACE"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                30
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "GOTO_POINT",
+              "args": [
+                10
+              ]
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                31
+              ]
+            },
+            {
+              "op": "STOP"
+            },
+            {
+              "op": "REPLACE"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                40
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "STOP"
+            },
+            {
+              "op": "REPLACE"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                50
+              ]
+            },
+            {
+              "op": "WAIT_ANIM"
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                136
+              ]
+            },
+            {
+              "op": "WAIT_ANIM"
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                136
+              ]
+            },
+            {
+              "op": "WAIT_ANIM"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                52
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                136
+              ]
+            },
+            {
+              "op": "WAIT_ANIM"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                51
+              ]
+            },
+            {
+              "op": "STOP"
+            },
+            {
+              "op": "REPLACE"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                60
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                136
+              ]
+            },
+            {
+              "op": "WAIT_ANIM"
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "WAIT_NUM_DSEC",
+              "args": [
+                5,
+                0
+              ]
+            },
+            {
+              "op": "WAIT_NUM_DECIMAL_RND",
+              "args": [
+                10,
+                0
+              ]
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                61
+              ]
+            },
+            {
+              "op": "STOP"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                70
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "ANGLE_RND",
+              "args": [
+                1024,
+                65535
+              ]
+            },
+            {
+              "op": "WAIT_NUM_DSEC",
+              "args": [
+                5,
+                0
+              ]
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                71
+              ]
+            },
+            {
+              "op": "END"
+            }
+          ]
+        }
+      },
+      {
+        "index": 4,
+        "entity": -1,
+        "body": 0,
+        "life": 255,
+        "position": [
+          12.8125,
+          4.0625,
+          35
+        ],
+        "visible": false,
+        "scripts": {
+          "life": [
+            {
+              "op": "END"
+            }
+          ],
+          "move": [
+            {
+              "op": "END"
+            }
+          ]
+        }
+      },
+      {
+        "index": 5,
+        "entity": -1,
+        "body": 0,
+        "life": 255,
+        "position": [
+          6.6015625,
+          4.0625,
+          35
+        ],
+        "visible": false,
+        "scripts": {
+          "life": [
+            {
+              "op": "END"
+            }
+          ],
+          "move": [
+            {
+              "op": "END"
+            }
+          ]
+        }
+      },
+      {
+        "index": 6,
+        "entity": 65,
+        "body": 98,
+        "life": 45,
+        "position": [
+          18.125,
+          3.125,
+          17.5
+        ],
+        "visible": true,
+        "scripts": {
+          "life": [
+            {
+              "op": "BEHAVIOUR",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "IF",
+              "args": [
+                4
+              ],
+              "condition": {
+                "op": "ZONE_OBJ",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "sceneric_zone",
+                  "value": 2,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SUICIDE"
+            },
+            {
+              "op": "ELSE",
+              "args": [
+                7
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                8
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "END_BEHAVIOUR"
+            },
+            {
+              "op": "BEHAVIOUR",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "IF",
+              "args": [
+                19
+              ],
+              "condition": {
+                "op": "HIT_BY"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "IF",
+              "args": [
+                14
+              ],
+              "condition": {
+                "op": "VAR_CUBE",
+                "param": {
+                  "type": "varcube",
+                  "value": 1,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "var_value",
+                  "value": 0,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SAVE_CURRENT_TRACK"
+            },
+            {
+              "op": "SET_VAR_CUBE",
+              "args": [
+                1,
+                1
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "SET_DIRMODE",
+              "args": [
+                2,
+                0
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                43
+              ]
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                36
+              ]
+            },
+            {
+              "op": "RETURN"
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "AND_IF",
+              "args": [
+                25
+              ],
+              "condition": {
+                "op": "ZONE_OBJ",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "sceneric_zone",
+                  "value": 3,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "IF",
+              "args": [
+                25
+              ],
+              "condition": {
+                "op": "CONE_VIEW",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "<",
+                "operand": {
+                  "type": "angle",
+                  "value": 5000,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_DIRMODE",
+              "args": [
+                2,
+                0
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                39
+              ]
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                36
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "AND_IF",
+              "args": [
+                35
+              ],
+              "condition": {
+                "op": "ZONE_OBJ",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "!=",
+                "operand": {
+                  "type": "sceneric_zone",
+                  "value": 3,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "IF",
+              "args": [
+                35
+              ],
+              "condition": {
+                "op": "CONE_VIEW",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "<",
+                "operand": {
+                  "type": "angle",
+                  "value": 3000,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "IF",
+              "args": [
+                31
+              ],
+              "condition": {
+                "op": "VAR_CUBE",
+                "param": {
+                  "type": "varcube",
+                  "value": 1,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "var_value",
+                  "value": 0,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SAVE_CURRENT_TRACK"
+            },
+            {
+              "op": "SET_VAR_CUBE",
+              "args": [
+                1,
+                1
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "SET_DIRMODE",
+              "args": [
+                2,
+                0
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                55
+              ]
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                89
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "END_BEHAVIOUR"
+            },
+            {
+              "op": "BEHAVIOUR",
+              "args": [
+                2
+              ]
+            },
+            {
+              "op": "OR_IF",
+              "args": [
+                39
+              ],
+              "condition": {
+                "op": "CURRENT_TRACK"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "track",
+                  "value": 50,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "IF",
+              "args": [
+                43
+              ],
+              "condition": {
+                "op": "CURRENT_TRACK"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "track",
+                  "value": 51,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "IF",
+              "args": [
+                42
+              ],
+              "condition": {
+                "op": "CURRENT_TRACK"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "track",
+                  "value": 51,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                39
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "ELSE",
+              "args": [
+                66
+              ]
+            },
+            {
+              "op": "IF",
+              "args": [
+                50
+              ],
+              "condition": {
+                "op": "COL_DECORS"
+              },
+              "operator": {
+                "op": "!=",
+                "operand": {
+                  "type": "boolean",
+                  "value": 0,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SAVE_CURRENT_TRACK"
+            },
+            {
+              "op": "SET_DIRMODE",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                63
+              ]
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                97
+              ]
+            },
+            {
+              "op": "RETURN"
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "IF",
+              "args": [
+                60
+              ],
+              "condition": {
+                "op": "DISTANCE",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "<",
+                "operand": {
+                  "type": "distance",
+                  "value": 1200,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "OR_IF",
+              "args": [
+                54
+              ],
+              "condition": {
+                "op": "ANIM"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "anim",
+                  "value": 6,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "OR_IF",
+              "args": [
+                54
+              ],
+              "condition": {
+                "op": "ANIM"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "anim",
+                  "value": 22,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "IF",
+              "args": [
+                56
+              ],
+              "condition": {
+                "op": "ANIM"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "anim",
+                  "value": 5,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                23
+              ]
+            },
+            {
+              "op": "ELSE",
+              "args": [
+                58
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                25
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                67
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "IF",
+              "args": [
+                66
+              ],
+              "condition": {
+                "op": "ZONE_OBJ",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "!=",
+                "operand": {
+                  "type": "sceneric_zone",
+                  "value": 3,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_DIRMODE",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                33
+              ]
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                78
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "END_BEHAVIOUR"
+            },
+            {
+              "op": "BEHAVIOUR",
+              "args": [
+                3
+              ]
+            },
+            {
+              "op": "IF",
+              "args": [
+                72
+              ],
+              "condition": {
+                "op": "DISTANCE",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": ">",
+                "operand": {
+                  "type": "distance",
+                  "value": 1500,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                39
+              ]
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                36
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "IF",
+              "args": [
+                77
+              ],
+              "condition": {
+                "op": "ZONE_OBJ",
+                "param": {
+                  "type": "actor",
+                  "value": 0,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "!=",
+                "operand": {
+                  "type": "sceneric_zone",
+                  "value": 3,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_DIRMODE",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                78
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                33
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "END_BEHAVIOUR"
+            },
+            {
+              "op": "BEHAVIOUR",
+              "args": [
+                4
+              ]
+            },
+            {
+              "op": "IF",
+              "args": [
+                88
+              ],
+              "condition": {
+                "op": "CURRENT_TRACK"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "track",
+                  "value": 31,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "IF",
+              "args": [
+                84
+              ],
+              "condition": {
+                "op": "VAR_CUBE",
+                "param": {
+                  "type": "varcube",
+                  "value": 1,
+                  "hide": false
+                }
+              },
+              "operator": {
+                "op": "!=",
+                "operand": {
+                  "type": "var_value",
+                  "value": 0,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_VAR_CUBE",
+              "args": [
+                1,
+                0
+              ]
+            },
+            {
+              "op": "RESTORE_LAST_TRACK"
+            },
+            {
+              "op": "ELSE",
+              "args": [
+                86
+              ]
+            },
+            {
+              "op": "SET_TRACK",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                8
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "END_BEHAVIOUR"
+            },
+            {
+              "op": "BEHAVIOUR",
+              "args": [
+                5
+              ]
+            },
+            {
+              "op": "IF",
+              "args": [
+                96
+              ],
+              "condition": {
+                "op": "CURRENT_TRACK"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "track",
+                  "value": 61,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_VAR_CUBE",
+              "args": [
+                1,
+                0
+              ]
+            },
+            {
+              "op": "SET_DIRMODE",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "RESTORE_LAST_TRACK"
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                8
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "END_BEHAVIOUR"
+            },
+            {
+              "op": "BEHAVIOUR",
+              "args": [
+                6
+              ]
+            },
+            {
+              "op": "IF",
+              "args": [
+                104
+              ],
+              "condition": {
+                "op": "CURRENT_TRACK"
+              },
+              "operator": {
+                "op": "==",
+                "operand": {
+                  "type": "track",
+                  "value": 71,
+                  "hide": false
+                }
+              }
+            },
+            {
+              "op": "SET_VAR_CUBE",
+              "args": [
+                1,
+                0
+              ]
+            },
+            {
+              "op": "SET_DIRMODE",
+              "args": [
+                2,
+                0
+              ]
+            },
+            {
+              "op": "RESTORE_LAST_TRACK"
+            },
+            {
+              "op": "SET_BEHAVIOUR",
+              "args": [
+                36
+              ]
+            },
+            {
+              "op": "ENDIF"
+            },
+            {
+              "op": "END_BEHAVIOUR"
+            },
+            {
+              "op": "END"
+            }
+          ],
+          "move": [
+            {
+              "op": "TRACK",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "GOTO_POINT",
+              "args": [
+                7
+              ]
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "GOTO_POINT",
+              "args": [
+                8
+              ]
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                2
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "GOTO_POINT",
+              "args": [
+                11
+              ]
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                3
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "GOTO_POINT",
+              "args": [
+                12
+              ]
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                4
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "GOTO_POINT",
+              "args": [
+                7
+              ]
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                5
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "GOTO_POINT",
+              "args": [
+                9
+              ]
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                6
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "GOTO_POINT",
+              "args": [
+                6
+              ]
+            },
+            {
+              "op": "GOTO",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "REPLACE"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                10
+              ]
+            },
+            {
+              "op": "WAIT_ANIM"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                11
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                142
+              ]
+            },
+            {
+              "op": "WAIT_ANIM"
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "WAIT_NUM_DSEC",
+              "args": [
+                5,
+                0
+              ]
+            },
+            {
+              "op": "WAIT_NUM_DECIMAL_RND",
+              "args": [
+                10,
+                0
+              ]
+            },
+            {
+              "op": "GOTO",
+              "args": [
+                25
+              ]
+            },
+            {
+              "op": "REPLACE"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                30
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "GOTO_POINT",
+              "args": [
+                13
+              ]
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                31
+              ]
+            },
+            {
+              "op": "STOP"
+            },
+            {
+              "op": "REPLACE"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                40
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "STOP"
+            },
+            {
+              "op": "REPLACE"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                50
+              ]
+            },
+            {
+              "op": "WAIT_ANIM"
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                136
+              ]
+            },
+            {
+              "op": "WAIT_ANIM"
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                136
+              ]
+            },
+            {
+              "op": "WAIT_ANIM"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                52
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                136
+              ]
+            },
+            {
+              "op": "WAIT_ANIM"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                51
+              ]
+            },
+            {
+              "op": "STOP"
+            },
+            {
+              "op": "REPLACE"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                60
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                136
+              ]
+            },
+            {
+              "op": "WAIT_ANIM"
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                0
+              ]
+            },
+            {
+              "op": "WAIT_NUM_DSEC",
+              "args": [
+                5,
+                0
+              ]
+            },
+            {
+              "op": "WAIT_NUM_DECIMAL_RND",
+              "args": [
+                10,
+                0
+              ]
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                61
+              ]
+            },
+            {
+              "op": "STOP"
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                70
+              ]
+            },
+            {
+              "op": "ANIM",
+              "args": [
+                1
+              ]
+            },
+            {
+              "op": "ANGLE_RND",
+              "args": [
+                1024,
+                65535
+              ]
+            },
+            {
+              "op": "WAIT_NUM_DSEC",
+              "args": [
+                5,
+                0
+              ]
+            },
+            {
+              "op": "TRACK",
+              "args": [
+                71
+              ]
+            },
+            {
+              "op": "END"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "passed": true,
+  "integration": {
+    "scene": 400,
+    "loading": false,
+    "position": [
+      27.1875,
+      1.875,
+      15
+    ],
+    "behaviour": 0,
+    "entity": 0,
+    "anim": 0,
+    "archive": 0,
+    "jumping": false,
+    "floor": true,
+    "camera": "IsoCamera",
+    "controller": "Actor",
+    "physics": "IsoSceneryPhysics",
+    "oldPrototype": false,
+    "originalScriptProof": [
+      {
+        "actor": 3,
+        "sourceScene": 19,
+        "life": 1644310256,
+        "move": 2863511776
+      },
+      {
+        "actor": 6,
+        "sourceScene": 19,
+        "life": 1900038353,
+        "move": 2885281
+      }
+    ],
+    "enemies": [
+      {
+        "index": 3,
+        "entity": 20,
+        "dead": false,
+        "visible": true,
+        "position": [
+          21.031991433360307,
+          1.875,
+          11.006218312315335
+        ],
+        "lifeBytes": 1644310256,
+        "moveBytes": 2863511776
+      },
+      {
+        "index": 6,
+        "entity": 65,
+        "dead": false,
+        "visible": true,
+        "position": [
+          17.339915372184304,
+          3.125,
+          16.257701811383857
+        ],
+        "lifeBytes": 1900038353,
+        "moveBytes": 2885281
+      }
+    ]
+  },
+  "keyboard": {
+    "scene": 400,
+    "loading": false,
+    "position": [
+      21.608851627592237,
+      1.875,
+      13.125
+    ],
+    "behaviour": 0,
+    "entity": 0,
+    "anim": 1,
+    "archive": 1,
+    "jumping": false,
+    "floor": true,
+    "camera": "IsoCamera",
+    "controller": "Actor",
+    "physics": "IsoSceneryPhysics",
+    "oldPrototype": false,
+    "originalScriptProof": [
+      {
+        "actor": 3,
+        "sourceScene": 19,
+        "life": 1644310256,
+        "move": 2863511776
+      },
+      {
+        "actor": 6,
+        "sourceScene": 19,
+        "life": 1900038353,
+        "move": 2885281
+      }
+    ],
+    "enemies": [
+      {
+        "index": 3,
+        "entity": 20,
+        "dead": false,
+        "visible": true,
+        "position": [
+          21.31874401462476,
+          1.875,
+          14.098591034620682
+        ],
+        "lifeBytes": 1644310256,
+        "moveBytes": 2863511776
+      },
+      {
+        "index": 6,
+        "entity": 65,
+        "dead": false,
+        "visible": true,
+        "position": [
+          20.419163061636652,
+          3.125,
+          17.08203349281519
+        ],
+        "lifeBytes": 1900038353,
+        "moveBytes": 2885281
+      }
+    ]
+  },
+  "jump": [
+    {
+      "scene": 400,
+      "loading": false,
+      "position": [
+        21.584681705717237,
+        1.875,
+        13.125
+      ],
+      "behaviour": 1,
+      "entity": 1,
+      "anim": 14,
+      "archive": 71,
+      "jumping": true,
+      "floor": false,
+      "camera": "IsoCamera",
+      "controller": "Actor",
+      "physics": "IsoSceneryPhysics",
+      "oldPrototype": false,
+      "originalScriptProof": [
+        {
+          "actor": 3,
+          "sourceScene": 19,
+          "life": 1644310256,
+          "move": 2863511776
+        },
+        {
+          "actor": 6,
+          "sourceScene": 19,
+          "life": 1900038353,
+          "move": 2885281
+        }
+      ],
+      "enemies": [
+        {
+          "index": 3,
+          "entity": 20,
+          "dead": false,
+          "visible": true,
+          "position": [
+            22.621636089071334,
+            1.875,
+            14.20311216588763
+          ],
+          "lifeBytes": 1644310256,
+          "moveBytes": 2863511776
+        },
+        {
+          "index": 6,
+          "entity": 65,
+          "dead": false,
+          "visible": true,
+          "position": [
+            19.6963268203172,
+            3.125,
+            17.944650693750592
+          ],
+          "lifeBytes": 1900038353,
+          "moveBytes": 2885281
+        }
+      ]
+    },
+    {
+      "scene": 400,
+      "loading": false,
+      "position": [
+        21.584681705717237,
+        1.875,
+        13.125
+      ],
+      "behaviour": 1,
+      "entity": 1,
+      "anim": 14,
+      "archive": 71,
+      "jumping": true,
+      "floor": false,
+      "camera": "IsoCamera",
+      "controller": "Actor",
+      "physics": "IsoSceneryPhysics",
+      "oldPrototype": false,
+      "originalScriptProof": [
+        {
+          "actor": 3,
+          "sourceScene": 19,
+          "life": 1644310256,
+          "move": 2863511776
+        },
+        {
+          "actor": 6,
+          "sourceScene": 19,
+          "life": 1900038353,
+          "move": 2885281
+        }
+      ],
+      "enemies": [
+        {
+          "index": 3,
+          "entity": 20,
+          "dead": false,
+          "visible": true,
+          "position": [
+            22.75631714147389,
+            1.875,
+            14.21286017821582
+          ],
+          "lifeBytes": 1644310256,
+          "moveBytes": 2863511776
+        },
+        {
+          "index": 6,
+          "entity": 65,
+          "dead": false,
+          "visible": true,
+          "position": [
+            19.595881573223014,
+            3.125,
+            17.96583300266057
+          ],
+          "lifeBytes": 1900038353,
+          "moveBytes": 2885281
+        }
+      ]
+    },
+    {
+      "scene": 400,
+      "loading": false,
+      "position": [
+        21.584681705717237,
+        1.875,
+        13.125
+      ],
+      "behaviour": 1,
+      "entity": 1,
+      "anim": 14,
+      "archive": 71,
+      "jumping": true,
+      "floor": false,
+      "camera": "IsoCamera",
+      "controller": "Actor",
+      "physics": "IsoSceneryPhysics",
+      "oldPrototype": false,
+      "originalScriptProof": [
+        {
+          "actor": 3,
+          "sourceScene": 19,
+          "life": 1644310256,
+          "move": 2863511776
+        },
+        {
+          "actor": 6,
+          "sourceScene": 19,
+          "life": 1900038353,
+          "move": 2885281
+        }
+      ],
+      "enemies": [
+        {
+          "index": 3,
+          "entity": 20,
+          "dead": false,
+          "visible": true,
+          "position": [
+            22.924634293065573,
+            1.875,
+            14.225032988513433
+          ],
+          "lifeBytes": 1644310256,
+          "moveBytes": 2863511776
+        },
+        {
+          "index": 6,
+          "entity": 65,
+          "dead": false,
+          "visible": true,
+          "position": [
+            19.459380024356623,
+            3.125,
+            17.99295329913963
+          ],
+          "lifeBytes": 1900038353,
+          "moveBytes": 2885281
+        }
+      ]
+    },
+    {
+      "scene": 400,
+      "loading": false,
+      "position": [
+        21.584681705717237,
+        1.875,
+        13.125
+      ],
+      "behaviour": 1,
+      "entity": 1,
+      "anim": 14,
+      "archive": 71,
+      "jumping": true,
+      "floor": false,
+      "camera": "IsoCamera",
+      "controller": "Actor",
+      "physics": "IsoSceneryPhysics",
+      "oldPrototype": false,
+      "originalScriptProof": [
+        {
+          "actor": 3,
+          "sourceScene": 19,
+          "life": 1644310256,
+          "move": 2863511776
+        },
+        {
+          "actor": 6,
+          "sourceScene": 19,
+          "life": 1900038353,
+          "move": 2885281
+        }
+      ],
+      "enemies": [
+        {
+          "index": 3,
+          "entity": 20,
+          "dead": false,
+          "visible": true,
+          "position": [
+            23.080506282407534,
+            1.875,
+            14.236300952587095
+          ],
+          "lifeBytes": 1644310256,
+          "moveBytes": 2863511776
+        },
+        {
+          "index": 6,
+          "entity": 65,
+          "dead": false,
+          "visible": true,
+          "position": [
+            19.288050021419238,
+            3.125,
+            18.013578601247644
+          ],
+          "lifeBytes": 1900038353,
+          "moveBytes": 2885281
+        }
+      ]
+    },
+    {
+      "scene": 400,
+      "loading": false,
+      "position": [
+        21.584681705717237,
+        1.875,
+        13.125
+      ],
+      "behaviour": 1,
+      "entity": 1,
+      "anim": 14,
+      "archive": 71,
+      "jumping": true,
+      "floor": false,
+      "camera": "IsoCamera",
+      "controller": "Actor",
+      "physics": "IsoSceneryPhysics",
+      "oldPrototype": false,
+      "originalScriptProof": [
+        {
+          "actor": 3,
+          "sourceScene": 19,
+          "life": 1644310256,
+          "move": 2863511776
+        },
+        {
+          "actor": 6,
+          "sourceScene": 19,
+          "life": 1900038353,
+          "move": 2885281
+        }
+      ],
+      "enemies": [
+        {
+          "index": 3,
+          "entity": 20,
+          "dead": false,
+          "visible": true,
+          "position": [
+            23.262987196880452,
+            1.875,
+            14.24948954354072
+          ],
+          "lifeBytes": 1644310256,
+          "moveBytes": 2863511776
+        },
+        {
+          "index": 6,
+          "entity": 65,
+          "dead": false,
+          "visible": true,
+          "position": [
+            19.07597547787094,
+            3.125,
+            17.975534647911473
+          ],
+          "lifeBytes": 1900038353,
+          "moveBytes": 2885281
+        }
+      ]
+    },
+    {
+      "scene": 400,
+      "loading": false,
+      "position": [
+        21.576482517483342,
+        1.8784163284307893,
+        13.125
+      ],
+      "behaviour": 1,
+      "entity": 1,
+      "anim": 14,
+      "archive": 71,
+      "jumping": true,
+      "floor": false,
+      "camera": "IsoCamera",
+      "controller": "Actor",
+      "physics": "IsoSceneryPhysics",
+      "oldPrototype": false,
+      "originalScriptProof": [
+        {
+          "actor": 3,
+          "sourceScene": 19,
+          "life": 1644310256,
+          "move": 2863511776
+        },
+        {
+          "actor": 6,
+          "sourceScene": 19,
+          "life": 1900038353,
+          "move": 2885281
+        }
+      ],
+      "enemies": [
+        {
+          "index": 3,
+          "entity": 20,
+          "dead": false,
+          "visible": true,
+          "position": [
+            23.408077096195143,
+            1.875,
+            14.259974456481359
+          ],
+          "lifeBytes": 1644310256,
+          "moveBytes": 2863511776
+        },
+        {
+          "index": 6,
+          "entity": 65,
+          "dead": false,
+          "visible": true,
+          "position": [
+            18.943563553047206,
+            3.125,
+            17.924337941472245
+          ],
+          "lifeBytes": 1900038353,
+          "moveBytes": 2885281
+        }
+      ]
+    },
+    {
+      "scene": 400,
+      "loading": false,
+      "position": [
+        21.285934421775107,
+        1.9994780349758878,
+        13.125
+      ],
+      "behaviour": 1,
+      "entity": 1,
+      "anim": 14,
+      "archive": 71,
+      "jumping": true,
+      "floor": false,
+      "camera": "IsoCamera",
+      "controller": "Actor",
+      "physics": "IsoSceneryPhysics",
+      "oldPrototype": false,
+      "originalScriptProof": [
+        {
+          "actor": 3,
+          "sourceScene": 19,
+          "life": 1644310256,
+          "move": 2863511776
+        },
+        {
+          "actor": 6,
+          "sourceScene": 19,
+          "life": 1900038353,
+          "move": 2885281
+        }
+      ],
+      "enemies": [
+        {
+          "index": 3,
+          "entity": 20,
+          "dead": false,
+          "visible": true,
+          "position": [
+            23.565972479551505,
+            1.875,
+            14.271384016870172
+          ],
+          "lifeBytes": 1644310256,
+          "moveBytes": 2863511776
+        },
+        {
+          "index": 6,
+          "entity": 65,
+          "dead": false,
+          "visible": true,
+          "position": [
+            18.82861445798436,
+            3.125,
+            17.866926276684076
+          ],
+          "lifeBytes": 1900038353,
+          "moveBytes": 2885281
+        }
+      ]
+    },
+    {
+      "scene": 400,
+      "loading": false,
+      "position": [
+        20.920145565270364,
+        2.1656923877739978,
+        13.125
+      ],
+      "behaviour": 1,
+      "entity": 1,
+      "anim": 14,
+      "archive": 71,
+      "jumping": true,
+      "floor": false,
+      "camera": "IsoCamera",
+      "controller": "Actor",
+      "physics": "IsoSceneryPhysics",
+      "oldPrototype": false,
+      "originalScriptProof": [
+        {
+          "actor": 3,
+          "sourceScene": 19,
+          "life": 1644310256,
+          "move": 2863511776
+        },
+        {
+          "actor": 6,
+          "sourceScene": 19,
+          "life": 1900038353,
+          "move": 2885281
+        }
+      ],
+      "enemies": [
+        {
+          "index": 3,
+          "entity": 20,
+          "dead": false,
+          "visible": true,
+          "position": [
+            23.690472564140215,
+            1.875,
+            14.280380103020995
+          ],
+          "lifeBytes": 1644310256,
+          "moveBytes": 2863511776
+        },
+        {
+          "index": 6,
+          "entity": 65,
+          "dead": false,
+          "visible": true,
+          "position": [
+            18.735114710851853,
+            3.125,
+            17.81399228485419
+          ],
+          "lifeBytes": 1900038353,
+          "moveBytes": 2885281
+        }
+      ]
+    },
+    {
+      "scene": 400,
+      "loading": false,
+      "position": [
+        20.622675387051395,
+        2.366931339187435,
+        13.125
+      ],
+      "behaviour": 1,
+      "entity": 1,
+      "anim": 14,
+      "archive": 71,
+      "jumping": true,
+      "floor": false,
+      "camera": "IsoCamera",
+      "controller": "Actor",
+      "physics": "IsoSceneryPhysics",
+      "oldPrototype": false,
+      "originalScriptProof": [
+        {
+          "actor": 3,
+          "sourceScene": 19,
+          "life": 1644310256,
+          "move": 2863511776
+        },
+        {
+          "actor": 6,
+          "sourceScene": 19,
+          "life": 1900038353,
+          "move": 2885281
+        }
+      ],
+      "enemies": [
+        {
+          "index": 3,
+          "entity": 20,
+          "dead": false,
+          "visible": true,
+          "position": [
+            23.840526885533812,
+            1.875,
+            14.291222471809313
+          ],
+          "lifeBytes": 1644310256,
+          "moveBytes": 2863511776
+        },
+        {
+          "index": 6,
+          "entity": 65,
+          "dead": false,
+          "visible": true,
+          "position": [
+            18.573623475484847,
+            3.125,
+            17.717456265111487
+          ],
+          "lifeBytes": 1900038353,
+          "moveBytes": 2885281
+        }
+      ]
+    },
+    {
+      "scene": 400,
+      "loading": false,
+      "position": [
+        20.42297951760325,
+        2.5345714130429235,
+        13.125
+      ],
+      "behaviour": 1,
+      "entity": 1,
+      "anim": 14,
+      "archive": 71,
+      "jumping": true,
+      "floor": false,
+      "camera": "IsoCamera",
+      "controller": "Actor",
+      "physics": "IsoSceneryPhysics",
+      "oldPrototype": false,
+      "originalScriptProof": [
+        {
+          "actor": 3,
+          "sourceScene": 19,
+          "life": 1644310256,
+          "move": 2863511776
+        },
+        {
+          "actor": 6,
+          "sourceScene": 19,
+          "life": 1900038353,
+          "move": 2885281
+        }
+      ],
+      "enemies": [
+        {
+          "index": 3,
+          "entity": 20,
+          "dead": false,
+          "visible": true,
+          "position": [
+            23.979759761855057,
+            1.875,
+            14.30128281848016
+          ],
+          "lifeBytes": 1644310256,
+          "moveBytes": 2863511776
+        },
+        {
+          "index": 6,
+          "entity": 65,
+          "dead": false,
+          "visible": true,
+          "position": [
+            18.40840022809325,
+            3.125,
+            17.615922984277486
+          ],
+          "lifeBytes": 1900038353,
+          "moveBytes": 2885281
+        }
+      ]
+    },
+    {
+      "scene": 400,
+      "loading": false,
+      "position": [
+        20.30517578125,
+        2.679835614702697,
+        13.125
+      ],
+      "behaviour": 1,
+      "entity": 1,
+      "anim": 14,
+      "archive": 71,
+      "jumping": true,
+      "floor": false,
+      "camera": "IsoCamera",
+      "controller": "Actor",
+      "physics": "IsoSceneryPhysics",
+      "oldPrototype": false,
+      "originalScriptProof": [
+        {
+          "actor": 3,
+          "sourceScene": 19,
+          "life": 1644310256,
+          "move": 2863511776
+        },
+        {
+          "actor": 6,
+          "sourceScene": 19,
+          "life": 1900038353,
+          "move": 2885281
+        }
+      ],
+      "enemies": [
+        {
+          "index": 3,
+          "entity": 20,
+          "dead": false,
+          "visible": true,
+          "position": [
+            24.153814145124205,
+            1.875,
+            14.31385913958769
+          ],
+          "lifeBytes": 1644310256,
+          "moveBytes": 2863511776
+        },
+        {
+          "index": 6,
+          "entity": 65,
+          "dead": false,
+          "visible": true,
+          "position": [
+            18.26039413623821,
+            3.125,
+            17.523608438844555
+          ],
+          "lifeBytes": 1900038353,
+          "moveBytes": 2885281
+        }
+      ]
+    },
+    {
+      "scene": 400,
+      "loading": false,
+      "position": [
+        20.30517578125,
+        2.721356312945051,
+        13.125
+      ],
+      "behaviour": 1,
+      "entity": 1,
+      "anim": 14,
+      "archive": 71,
+      "jumping": true,
+      "floor": false,
+      "camera": "IsoCamera",
+      "controller": "Actor",
+      "physics": "IsoSceneryPhysics",
+      "oldPrototype": false,
+      "originalScriptProof": [
+        {
+          "actor": 3,
+          "sourceScene": 19,
+          "life": 1644310256,
+          "move": 2863511776
+        },
+        {
+          "actor": 6,
+          "sourceScene": 19,
+          "life": 1900038353,
+          "move": 2885281
+        }
+      ],
+      "enemies": [
+        {
+          "index": 3,
+          "entity": 20,
+          "dead": false,
+          "visible": true,
+          "position": [
+            24.31304585422311,
+            1.875,
+            14.325364407707681
+          ],
+          "lifeBytes": 1644310256,
+          "moveBytes": 2863511776
+        },
+        {
+          "index": 6,
+          "entity": 65,
+          "dead": false,
+          "visible": true,
+          "position": [
+            18.161079826949955,
+            3.125,
+            17.461167395440036
+          ],
+          "lifeBytes": 1900038353,
+          "moveBytes": 2885281
+        }
+      ]
+    },
+    {
+      "scene": 400,
+      "loading": false,
+      "position": [
+        20.30517578125,
+        2.626255160599276,
+        13.125
+      ],
+      "behaviour": 1,
+      "entity": 1,
+      "anim": 14,
+      "archive": 71,
+      "jumping": true,
+      "floor": false,
+      "camera": "IsoCamera",
+      "controller": "Actor",
+      "physics": "IsoSceneryPhysics",
+      "oldPrototype": false,
+      "originalScriptProof": [
+        {
+          "actor": 3,
+          "sourceScene": 19,
+          "life": 1644310256,
+          "move": 2863511776
+        },
+        {
+          "actor": 6,
+          "sourceScene": 19,
+          "life": 1900038353,
+          "move": 2885281
+        }
+      ],
+      "enemies": [
+        {
+          "index": 3,
+          "entity": 20,
+          "dead": false,
+          "visible": true,
+          "position": [
+            24.462576791053735,
+            1.875,
+            14.302378656494332
+          ],
+          "lifeBytes": 1644310256,
+          "moveBytes": 2863511776
+        },
+        {
+          "index": 6,
+          "entity": 65,
+          "dead": false,
+          "visible": true,
+          "position": [
+            18.078179338620394,
+            3.125,
+            17.40884004886272
+          ],
+          "lifeBytes": 1900038353,
+          "moveBytes": 2885281
+        }
+      ]
+    },
+    {
+      "scene": 400,
+      "loading": false,
+      "position": [
+        20.30517578125,
+        2.4037221695694684,
+        13.125
+      ],
+      "behaviour": 1,
+      "entity": 1,
+      "anim": 14,
+      "archive": 71,
+      "jumping": true,
+      "floor": false,
+      "camera": "IsoCamera",
+      "controller": "Actor",
+      "physics": "IsoSceneryPhysics",
+      "oldPrototype": false,
+      "originalScriptProof": [
+        {
+          "actor": 3,
+          "sourceScene": 19,
+          "life": 1644310256,
+          "move": 2863511776
+        },
+        {
+          "actor": 6,
+          "sourceScene": 19,
+          "life": 1900038353,
+          "move": 2885281
+        }
+      ],
+      "enemies": [
+        {
+          "index": 3,
+          "entity": 20,
+          "dead": false,
+          "visible": true,
+          "position": [
+            24.58003662390027,
+            1.875,
+            14.18514112028856
+          ],
+          "lifeBytes": 1644310256,
+          "moveBytes": 2863511776
+        },
+        {
+          "index": 6,
+          "entity": 65,
+          "dead": false,
+          "visible": true,
+          "position": [
+            17.934919116046373,
+            3.125,
+            17.318215134751018
+          ],
+          "lifeBytes": 1900038353,
+          "moveBytes": 2885281
+        }
+      ]
+    },
+    {
+      "scene": 400,
+      "loading": false,
+      "position": [
+        20.30517578125,
+        2.1677818943048073,
+        13.125
+      ],
+      "behaviour": 1,
+      "entity": 1,
+      "anim": 14,
+      "archive": 71,
+      "jumping": true,
+      "floor": false,
+      "camera": "IsoCamera",
+      "controller": "Actor",
+      "physics": "IsoSceneryPhysics",
+      "oldPrototype": false,
+      "originalScriptProof": [
+        {
+          "actor": 3,
+          "sourceScene": 19,
+          "life": 1644310256,
+          "move": 2863511776
+        },
+        {
+          "actor": 6,
+          "sourceScene": 19,
+          "life": 1900038353,
+          "move": 2885281
+        }
+      ],
+      "enemies": [
+        {
+          "index": 3,
+          "entity": 20,
+          "dead": false,
+          "visible": true,
+          "position": [
+            24.636768145544117,
+            1.875,
+            14.065481689234218
+          ],
+          "lifeBytes": 1644310256,
+          "moveBytes": 2863511776
+        },
+        {
+          "index": 6,
+          "entity": 65,
+          "dead": false,
+          "visible": true,
+          "position": [
+            17.769217105196972,
+            3.125,
+            17.213276044827115
+          ],
+          "lifeBytes": 1900038353,
+          "moveBytes": 2885281
+        }
+      ]
+    },
+    {
+      "scene": 400,
+      "loading": false,
+      "position": [
+        20.30517578125,
+        1.875,
+        13.125
+      ],
+      "behaviour": 1,
+      "entity": 1,
+      "anim": 0,
+      "archive": 66,
+      "jumping": false,
+      "floor": true,
+      "camera": "IsoCamera",
+      "controller": "Actor",
+      "physics": "IsoSceneryPhysics",
+      "oldPrototype": false,
+      "originalScriptProof": [
+        {
+          "actor": 3,
+          "sourceScene": 19,
+          "life": 1644310256,
+          "move": 2863511776
+        },
+        {
+          "actor": 6,
+          "sourceScene": 19,
+          "life": 1900038353,
+          "move": 2885281
+        }
+      ],
+      "enemies": [
+        {
+          "index": 3,
+          "entity": 20,
+          "dead": false,
+          "visible": true,
+          "position": [
+            24.675667129324847,
+            1.875,
+            13.925269960355964
+          ],
+          "lifeBytes": 1644310256,
+          "moveBytes": 2863511776
+        },
+        {
+          "index": 6,
+          "entity": 65,
+          "dead": false,
+          "visible": true,
+          "position": [
+            17.611453972581785,
+            3.125,
+            17.113305189181798
+          ],
+          "lifeBytes": 1900038353,
+          "moveBytes": 2885281
+        }
+      ]
+    },
+    {
+      "scene": 400,
+      "loading": false,
+      "position": [
+        20.30517578125,
+        1.875,
+        13.125
+      ],
+      "behaviour": 1,
+      "entity": 1,
+      "anim": 0,
+      "archive": 66,
+      "jumping": false,
+      "floor": true,
+      "camera": "IsoCamera",
+      "controller": "Actor",
+      "physics": "IsoSceneryPhysics",
+      "oldPrototype": false,
+      "originalScriptProof": [
+        {
+          "actor": 3,
+          "sourceScene": 19,
+          "life": 1644310256,
+          "move": 2863511776
+        },
+        {
+          "actor": 6,
+          "sourceScene": 19,
+          "life": 1900038353,
+          "move": 2885281
+        }
+      ],
+      "enemies": [
+        {
+          "index": 3,
+          "entity": 20,
+          "dead": false,
+          "visible": true,
+          "position": [
+            24.69962306380937,
+            1.875,
+            13.794841738366422
+          ],
+          "lifeBytes": 1644310256,
+          "moveBytes": 2863511776
+        },
+        {
+          "index": 6,
+          "entity": 65,
+          "dead": false,
+          "visible": true,
+          "position": [
+            17.503924185953352,
+            3.125,
+            17.045142466179126
+          ],
+          "lifeBytes": 1900038353,
+          "moveBytes": 2885281
+        }
+      ]
+    },
+    {
+      "scene": 400,
+      "loading": false,
+      "position": [
+        20.30517578125,
+        1.875,
+        13.125
+      ],
+      "behaviour": 1,
+      "entity": 1,
+      "anim": 0,
+      "archive": 66,
+      "jumping": false,
+      "floor": true,
+      "camera": "IsoCamera",
+      "controller": "Actor",
+      "physics": "IsoSceneryPhysics",
+      "oldPrototype": false,
+      "originalScriptProof": [
+        {
+          "actor": 3,
+          "sourceScene": 19,
+          "life": 1644310256,
+          "move": 2863511776
+        },
+        {
+          "actor": 6,
+          "sourceScene": 19,
+          "life": 1900038353,
+          "move": 2885281
+        }
+      ],
+      "enemies": [
+        {
+          "index": 3,
+          "entity": 20,
+          "dead": false,
+          "visible": true,
+          "position": [
+            24.72255401109232,
+            1.875,
+            13.628808302088204
+          ],
+          "lifeBytes": 1644310256,
+          "moveBytes": 2863511776
+        },
+        {
+          "index": 6,
+          "entity": 65,
+          "dead": false,
+          "visible": true,
+          "position": [
+            17.402833454440497,
+            3.125,
+            16.981049632564808
+          ],
+          "lifeBytes": 1900038353,
+          "moveBytes": 2885281
+        }
+      ]
+    },
+    {
+      "scene": 400,
+      "loading": false,
+      "position": [
+        20.30517578125,
+        1.875,
+        13.125
+      ],
+      "behaviour": 1,
+      "entity": 1,
+      "anim": 0,
+      "archive": 66,
+      "jumping": false,
+      "floor": true,
+      "camera": "IsoCamera",
+      "controller": "Actor",
+      "physics": "IsoSceneryPhysics",
+      "oldPrototype": false,
+      "originalScriptProof": [
+        {
+          "actor": 3,
+          "sourceScene": 19,
+          "life": 1644310256,
+          "move": 2863511776
+        },
+        {
+          "actor": 6,
+          "sourceScene": 19,
+          "life": 1900038353,
+          "move": 2885281
+        }
+      ],
+      "enemies": [
+        {
+          "index": 3,
+          "entity": 20,
+          "dead": false,
+          "visible": true,
+          "position": [
+            24.740098742588362,
+            1.875,
+            13.475713216975187
+          ],
+          "lifeBytes": 1644310256,
+          "moveBytes": 2863511776
+        },
+        {
+          "index": 6,
+          "entity": 65,
+          "dead": false,
+          "visible": true,
+          "position": [
+            17.283879265086885,
+            3.125,
+            16.905623665495668
+          ],
+          "lifeBytes": 1900038353,
+          "moveBytes": 2885281
+        }
+      ]
+    },
+    {
+      "scene": 400,
+      "loading": false,
+      "position": [
+        20.30517578125,
+        1.875,
+        13.125
+      ],
+      "behaviour": 1,
+      "entity": 1,
+      "anim": 0,
+      "archive": 66,
+      "jumping": false,
+      "floor": true,
+      "camera": "IsoCamera",
+      "controller": "Actor",
+      "physics": "IsoSceneryPhysics",
+      "oldPrototype": false,
+      "originalScriptProof": [
+        {
+          "actor": 3,
+          "sourceScene": 19,
+          "life": 1644310256,
+          "move": 2863511776
+        },
+        {
+          "actor": 6,
+          "sourceScene": 19,
+          "life": 1900038353,
+          "move": 2885281
+        }
+      ],
+      "enemies": [
+        {
+          "index": 3,
+          "entity": 20,
+          "dead": false,
+          "visible": true,
+          "position": [
+            24.75647491917677,
+            1.875,
+            13.31724080229801
+          ],
+          "lifeBytes": 1644310256,
+          "moveBytes": 2863511776
+        },
+        {
+          "index": 6,
+          "entity": 65,
+          "dead": false,
+          "visible": true,
+          "position": [
+            17.125460000490207,
+            3.125,
+            16.805168972812204
+          ],
+          "lifeBytes": 1900038353,
+          "moveBytes": 2885281
+        }
+      ]
+    },
+    {
+      "scene": 400,
+      "loading": false,
+      "position": [
+        20.30517578125,
+        1.875,
+        13.125
+      ],
+      "behaviour": 1,
+      "entity": 1,
+      "anim": 0,
+      "archive": 66,
+      "jumping": false,
+      "floor": true,
+      "camera": "IsoCamera",
+      "controller": "Actor",
+      "physics": "IsoSceneryPhysics",
+      "oldPrototype": false,
+      "originalScriptProof": [
+        {
+          "actor": 3,
+          "sourceScene": 19,
+          "life": 1644310256,
+          "move": 2863511776
+        },
+        {
+          "actor": 6,
+          "sourceScene": 19,
+          "life": 1900038353,
+          "move": 2885281
+        }
+      ],
+      "enemies": [
+        {
+          "index": 3,
+          "entity": 20,
+          "dead": false,
+          "visible": true,
+          "position": [
+            24.77338893616904,
+            1.875,
+            13.14251107153709
+          ],
+          "lifeBytes": 1644310256,
+          "moveBytes": 2863511776
+        },
+        {
+          "index": 6,
+          "entity": 65,
+          "dead": false,
+          "visible": true,
+          "position": [
+            16.957378031785566,
+            3.125,
+            16.698583867040366
+          ],
+          "lifeBytes": 1900038353,
+          "moveBytes": 2885281
+        }
+      ]
+    },
+    {
+      "scene": 400,
+      "loading": false,
+      "position": [
+        20.30517578125,
+        1.875,
+        13.125
+      ],
+      "behaviour": 1,
+      "entity": 1,
+      "anim": 0,
+      "archive": 66,
+      "jumping": false,
+      "floor": true,
+      "camera": "IsoCamera",
+      "controller": "Actor",
+      "physics": "IsoSceneryPhysics",
+      "oldPrototype": false,
+      "originalScriptProof": [
+        {
+          "actor": 3,
+          "sourceScene": 19,
+          "life": 1644310256,
+          "move": 2863511776
+        },
+        {
+          "actor": 6,
+          "sourceScene": 19,
+          "life": 1900038353,
+          "move": 2885281
+        }
+      ],
+      "enemies": [
+        {
+          "index": 3,
+          "entity": 20,
+          "dead": false,
+          "visible": true,
+          "position": [
+            24.78635407775758,
+            1.875,
+            13.00356724035282
+          ],
+          "lifeBytes": 1644310256,
+          "moveBytes": 2863511776
+        },
+        {
+          "index": 6,
+          "entity": 65,
+          "dead": false,
+          "visible": true,
+          "position": [
+            16.84545587284623,
+            3.125,
+            16.627609736527972
+          ],
+          "lifeBytes": 1900038353,
+          "moveBytes": 2885281
+        }
+      ]
+    }
+  ],
+  "eastStairs": {
+    "scene": 400,
+    "loading": false,
+    "position": [
+      22.518488233596827,
+      3.1157558832015875,
+      16.875
+    ],
+    "behaviour": 1,
+    "entity": 1,
+    "anim": 1,
+    "archive": 67,
+    "jumping": false,
+    "floor": true,
+    "camera": "IsoCamera",
+    "controller": "Actor",
+    "physics": "IsoSceneryPhysics",
+    "oldPrototype": false,
+    "originalScriptProof": [
+      {
+        "actor": 3,
+        "sourceScene": 19,
+        "life": 1644310256,
+        "move": 2863511776
+      },
+      {
+        "actor": 6,
+        "sourceScene": 19,
+        "life": 1900038353,
+        "move": 2885281
+      }
+    ],
+    "enemies": [
+      {
+        "index": 3,
+        "entity": 20,
+        "dead": false,
+        "visible": true,
+        "position": [
+          22.06059645640973,
+          1.875,
+          10.795582743869819
+        ],
+        "lifeBytes": 1644310256,
+        "moveBytes": 2863511776
+      },
+      {
+        "index": 6,
+        "entity": 65,
+        "dead": false,
+        "visible": true,
+        "position": [
+          19.428876147267168,
+          3.125,
+          16.212525436478234
+        ],
+        "lifeBytes": 1900038353,
+        "moveBytes": 2885281
+      }
+    ]
+  },
+  "northStairs": {
+    "scene": 400,
+    "loading": false,
+    "position": [
+      14.375,
+      4.375,
+      10.693589063734484
+    ],
+    "behaviour": 1,
+    "entity": 1,
+    "anim": 1,
+    "archive": 67,
+    "jumping": false,
+    "floor": true,
+    "camera": "IsoCamera",
+    "controller": "Actor",
+    "physics": "IsoSceneryPhysics",
+    "oldPrototype": false,
+    "originalScriptProof": [
+      {
+        "actor": 3,
+        "sourceScene": 19,
+        "life": 1644310256,
+        "move": 2863511776
+      },
+      {
+        "actor": 6,
+        "sourceScene": 19,
+        "life": 1900038353,
+        "move": 2885281
+      }
+    ],
+    "enemies": [
+      {
+        "index": 3,
+        "entity": 20,
+        "dead": false,
+        "visible": true,
+        "position": [
+          20.79714703636658,
+          1.875,
+          12.524350062333607
+        ],
+        "lifeBytes": 1644310256,
+        "moveBytes": 2863511776
+      },
+      {
+        "index": 6,
+        "entity": 65,
+        "dead": false,
+        "visible": true,
+        "position": [
+          19.91161928857284,
+          3.125,
+          17.942246000909435
+        ],
+        "lifeBytes": 1900038353,
+        "moveBytes": 2885281
+      }
+    ]
+  },
+  "transitions": [
+    {
+      "scene": 401,
+      "loading": false,
+      "position": [
+        11.25,
+        1.875,
+        15
+      ],
+      "behaviour": 1,
+      "entity": 1,
+      "anim": 0,
+      "archive": 66,
+      "jumping": false,
+      "floor": true,
+      "camera": "IsoCamera",
+      "controller": "Actor",
+      "physics": "IsoSceneryPhysics",
+      "oldPrototype": false,
+      "originalScriptProof": [],
+      "enemies": [
+        {
+          "index": 3,
+          "entity": 65,
+          "dead": false,
+          "visible": false,
+          "position": [
+            31.25,
+            2.8125,
+            31.25
+          ],
+          "lifeBytes": 84696351,
+          "moveBytes": 84696351
+        },
+        {
+          "index": 6,
+          "entity": 65,
+          "dead": false,
+          "visible": false,
+          "position": [
+            11.7578125,
+            2.8125,
+            26.73828125
+          ],
+          "lifeBytes": 84696351,
+          "moveBytes": 84696351
+        }
+      ]
+    },
+    {
+      "scene": 402,
+      "loading": false,
+      "position": [
+        15,
+        4.375,
+        20
+      ],
+      "behaviour": 1,
+      "entity": 1,
+      "anim": 0,
+      "archive": 66,
+      "jumping": false,
+      "floor": true,
+      "camera": "IsoCamera",
+      "controller": "Actor",
+      "physics": "IsoSceneryPhysics",
+      "oldPrototype": false,
+      "originalScriptProof": [],
+      "enemies": [
+        {
+          "index": 3,
+          "entity": 65,
+          "dead": false,
+          "visible": false,
+          "position": [
+            31.25,
+            2.8125,
+            31.25
+          ],
+          "lifeBytes": 84696351,
+          "moveBytes": 84696351
+        },
+        {
+          "index": 6,
+          "entity": 65,
+          "dead": false,
+          "visible": false,
+          "position": [
+            11.7578125,
+            2.8125,
+            26.73828125
+          ],
+          "lifeBytes": 84696351,
+          "moveBytes": 84696351
+        }
+      ]
+    },
+    {
+      "scene": 403,
+      "loading": false,
+      "position": [
+        20,
+        1.875,
+        15
+      ],
+      "behaviour": 1,
+      "entity": 1,
+      "anim": 0,
+      "archive": 66,
+      "jumping": false,
+      "floor": true,
+      "camera": "IsoCamera",
+      "controller": "Actor",
+      "physics": "IsoSceneryPhysics",
+      "oldPrototype": false,
+      "originalScriptProof": [],
+      "enemies": [
+        {
+          "index": 3,
+          "entity": 65,
+          "dead": false,
+          "visible": false,
+          "position": [
+            31.25,
+            2.8125,
+            31.25
+          ],
+          "lifeBytes": 84696351,
+          "moveBytes": 84696351
+        },
+        {
+          "index": 6,
+          "entity": 65,
+          "dead": false,
+          "visible": false,
+          "position": [
+            11.7578125,
+            2.8125,
+            26.73828125
+          ],
+          "lifeBytes": 84696351,
+          "moveBytes": 84696351
+        }
+      ]
+    }
+  ],
+  "final": {
+    "scene": 400,
+    "loading": false,
+    "position": [
+      7.5,
+      1.875,
+      20
+    ],
+    "behaviour": 1,
+    "entity": 1,
+    "anim": 0,
+    "archive": 66,
+    "jumping": false,
+    "floor": true,
+    "camera": "IsoCamera",
+    "controller": "Actor",
+    "physics": "IsoSceneryPhysics",
+    "oldPrototype": false,
+    "originalScriptProof": [
+      {
+        "actor": 3,
+        "sourceScene": 19,
+        "life": 1644310256,
+        "move": 2863511776
+      },
+      {
+        "actor": 6,
+        "sourceScene": 19,
+        "life": 1900038353,
+        "move": 2885281
+      }
+    ],
+    "enemies": [
+      {
+        "index": 3,
+        "entity": 20,
+        "dead": false,
+        "visible": true,
+        "position": [
+          23.125,
+          1.875,
+          12.5
+        ],
+        "lifeBytes": 1644310256,
+        "moveBytes": 2863511776
+      },
+      {
+        "index": 6,
+        "entity": 65,
+        "dead": false,
+        "visible": true,
+        "position": [
+          18.125,
+          3.125,
+          17.5
+        ],
+        "lifeBytes": 1900038353,
+        "moveBytes": 2885281
+      }
+    ]
+  }
+}

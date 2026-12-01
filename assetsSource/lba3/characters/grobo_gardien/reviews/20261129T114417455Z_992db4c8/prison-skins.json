@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "workflow": "paint-existing-lba2-model",
+  "artwork": "assetsSource/lba3/artworks/enemies/v1/06-personnel-prison.png",
+  "characters": [
+    {
+      "id": "grobo_gardien_cac",
+      "character": "grobo_gardien",
+      "skin": "cac",
+      "name": "Grobo gardien — corps à corps",
+      "race": "grobo",
+      "entity": 172,
+      "body": 0,
+      "base": 244,
+      "scale": [1, 1, 1],
+      "idle": 0,
+      "walk": 1,
+      "speed": 0.62,
+      "exportClips": [0, 1],
+      "preserveNativeGeometry": true,
+      "notes": "Gardien de prison Grobo CAC d'après l'artwork 06. Base native security_grobo BODY 244, casquette, boutons, clé/menottes et 21 os conservés. Veste bleu gris à ourlet net, chemise et brassards écrus, insigne ocre à trois barrettes, ceinture de cuir, pantalon marine, chaussures brunes. Teint gris violet peint comme l'artwork ; géométrie et yeux natifs, trompe et oreilles animées préservés. Différenciation CAC par accessoires de matraque et bouclier attachés séparément, sans remplacer la morphologie. Même identité que le skin distance."
+    },
+    {
+      "id": "grobo_gardien_distance",
+      "character": "grobo_gardien",
+      "skin": "distance",
+      "name": "Grobo gardien — tir à distance",
+      "race": "grobo",
+      "entity": 172,
+      "body": 0,
+      "base": 244,
+      "scale": [1, 1, 1],
+      "idle": 0,
+      "walk": 1,
+      "speed": 0.62,
+      "exportClips": [0, 1],
+      "preserveNativeGeometry": true,
+      "notes": "Gardien de prison Grobo à distance d'après l'artwork 06. Même base security_grobo BODY 244 et proportions que le gardien CAC, même casquette, clé/menottes, yeux, trompe, oreilles et squelette de 21 os. Uniforme bleu gris, col et brassards écrus, patch ocre porté sur l'autre côté de la poitrine, pantalon marine et cuir brun. Peau gris violet peinte comme l'artwork, sans modifier l'anatomie. Carabine rétro et radio traitées en accessoires séparés, sans refonte du corps ni du rig."
+    },
+    {
+      "id": "sphero_chef_prison",
+      "character": "sphero_chef_prison",
+      "skin": "default",
+      "name": "Sphéro — chef de prison",
+      "race": "sphero",
+      "entity": 158,
+      "body": 0,
+      "base": 228,
+      "scale": [1, 1, 1],
+      "idle": 0,
+      "walk": 1,
+      "speed": 0.48,
+      "exportClips": [0, 1],
+      "preserveNativeGeometry": true,
+      "notes": "Chef de prison Sphéro d'après l'artwork 06, sur elderly_sphero BODY 228 avec casquette native, sphère tête-corps unique, bras fins, petites jambes et 16 os conservés. Costume marine sur le bas de la sphère, col écru natif, double rangée de boutons laiton peints, insignes et bande de casquette ocre, cheveux gris natifs repeints. Conserver visage, yeux et peau du modèle d'origine. Registre bordeaux et passe-partout éventuels en accessoires attachés séparément. Aucun torse humain ajouté sous la tête."
+    }
+  ]
+}

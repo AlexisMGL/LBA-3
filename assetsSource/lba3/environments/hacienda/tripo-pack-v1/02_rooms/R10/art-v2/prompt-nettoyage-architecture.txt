@@ -1,0 +1,5 @@
+Edit 01-direction-artistique.png into a clean architecture-only image-to-3D input. Preserve the exact camera, framing, irregular cavern silhouette, sculpted rock, central spur, masonry arches, blue mosaic fragments, dry connected paths and three passage openings. Do not simplify the design.
+
+Remove all water and the distant scenery beyond the foreground sea cave, leaving a dry recessed stone channel and plain warm-gray studio background beyond the threshold. Remove detachable lanterns/brackets, barrels, crates, pots, rope, bollards, door leaf, teal pipe and valve, and furnishings inside the workshop. Keep short bare stone thresholds and true passage openings.
+
+Retain all fixed rock, masonry, damaged mosaic plaster, niches and drainage masonry. Use even diffuse lighting preserving warm cream stone and violet rock colors, without lantern glow baked into surfaces. Entire asset visible with margins on plain light gray. No roof, pedestal, labels or added items.

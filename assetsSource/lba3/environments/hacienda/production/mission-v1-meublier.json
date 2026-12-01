@@ -1,0 +1,362 @@
+{
+  "schemaVersion": 1,
+  "revision": "prison-mission-v1",
+  "role": "meublier",
+  "reviewedAt": "2026-11-29T22:28:00+01:00",
+  "scope": "Lecture seule des sources de placement, grilles RLE natives et empreintes des GLB locaux. Seul ce rapport est écrit.",
+  "status": "corrections_de_pose_demandees_et_controle_en_jeu_attendu",
+  "sources": [
+    "src/game/lba3/nativeCave/prisonPopulation.ts",
+    "src/game/lba3/nativeCave/prisonWorld.ts",
+    "src/game/lba3/nativeCave/prison-world.json",
+    "src/game/lba3/hacienda/NativeScenery.ts",
+    "www/lba3/native-cave/room-{400..424}.json",
+    "www/lba3/native-cave/grid-{400..424}.bin",
+    "www/models/lba2/layouts/*.glb"
+  ],
+  "method": {
+    "floor": "Décodage RLE du grid natif. Pour une position y: case pieds vide et case immédiatement dessous présente. Neuf sondes XZ pour l'empreinte.",
+    "prop": "Dimensions min/max POSITION des meshes GLB, matrices des nodes incluses, échelle uniforme NativeScenery et rotation Y, AABB après rotation.",
+    "limitations": [
+      "Les AABB de décors sont conservatrices : elles peuvent inclure des espaces creux.",
+      "Le test RLE statique ne simule pas les normales ou les pentes. Le petit probe runtime de placement peut corriger certaines positions.",
+      "Les civils ignorent les collisions acteurs : cela évite de boucher le parcours mais ne corrige pas une intersection visuelle avec une table.",
+      "Aucune capture ni visite en jeu de la mission n'a encore été fournie à ce rôle. Aucun visa moteur ou artistique affirmé."
+    ]
+  },
+  "population": {
+    "totalActors": 39,
+    "rooms": 17,
+    "guards": 18,
+    "otherPeople": 20,
+    "radioTargets": 1,
+    "allRoomsHaveGuardAndOtherPerson": true,
+    "roomsDetail": {
+      "400": {
+        "guards": 1,
+        "people": 1
+      },
+      "401": {
+        "guards": 1,
+        "people": 1
+      },
+      "402": {
+        "guards": 1,
+        "people": 1
+      },
+      "403": {
+        "guards": 1,
+        "people": 1
+      },
+      "404": {
+        "guards": 2,
+        "people": 2
+      },
+      "411": {
+        "guards": 1,
+        "people": 1
+      },
+      "412": {
+        "guards": 1,
+        "people": 1
+      },
+      "413": {
+        "guards": 1,
+        "people": 1
+      },
+      "414": {
+        "guards": 1,
+        "people": 1
+      },
+      "415": {
+        "guards": 1,
+        "people": 1
+      },
+      "416": {
+        "guards": 1,
+        "people": 3
+      },
+      "418": {
+        "guards": 1,
+        "people": 1
+      },
+      "419": {
+        "guards": 1,
+        "people": 1
+      },
+      "421": {
+        "guards": 1,
+        "people": 1
+      },
+      "422": {
+        "guards": 1,
+        "people": 1
+      },
+      "423": {
+        "guards": 1,
+        "people": 1
+      },
+      "424": {
+        "guards": 1,
+        "people": 1
+      }
+    }
+  },
+  "usageGroups": [
+    {
+      "usage": "Accueil et rive",
+      "actors": [
+        "gate_guard",
+        "courtyard_guard",
+        "fisherman",
+        "dockworker"
+      ],
+      "rule": "Les gardes restent hors seuil de la porte404 ; Basile près de la grotte. Mandrin est très proche du point pêche : priorité d'interaction à tester."
+    },
+    {
+      "usage": "Grottes et échelle",
+      "actors": [
+        "garde_grotte",
+        "explorer_400",
+        "garde_reserve",
+        "explorer_401",
+        "garde_palier_grotte",
+        "explorer_402",
+        "garde_galerie",
+        "explorer_403"
+      ],
+      "rule": "Échelle402 et approche hors implantation PNJ ; conserver Tralus natifs."
+    },
+    {
+      "usage": "Prison et quartier libre",
+      "actors": [
+        "book_prisoner",
+        "protected_sup",
+        "prisoner_416",
+        "prisoner_415"
+      ],
+      "rule": "Seul Nacre est enfermé ; Eusèbe et les autres restent atteignables depuis les couloirs."
+    },
+    {
+      "usage": "Tour radio",
+      "actors": [
+        "radio_guard",
+        "technician_424",
+        "radio_target"
+      ],
+      "rule": "Deux personnes dans424 en plus de la machine. Machine au devant du pupitre, sur caisse native de0.75m."
+    }
+  ],
+  "findings": [
+    {
+      "id": "P412_TABLE",
+      "severity": "correction",
+      "scene": 412,
+      "actor": "clerk",
+      "observed": [
+        23.9,
+        1.875,
+        16.5
+      ],
+      "issue": "Centre du PNJ dans l'AABB de la table, et près du livre posé dessus.",
+      "propBounds": {
+        "min": [
+          21.8131,
+          1.875,
+          15.1878
+        ],
+        "max": [
+          25.3119,
+          3.625,
+          18.6872
+        ]
+      },
+      "recommended": [
+        25.8375,
+        1.875,
+        16.25
+      ],
+      "proof": "9 sondes ±0.45 sur sol RLE ; hors AABB décors élargies0.45 et seuils élargis0.6.",
+      "notified": "native_combat_cast"
+    },
+    {
+      "id": "P413_TABLE",
+      "severity": "correction",
+      "scene": 413,
+      "actor": "cook",
+      "observed": [
+        20.8,
+        1.875,
+        15.3
+      ],
+      "issue": "Centre du PNJ dans l'AABB de la table.",
+      "propBounds": {
+        "min": [
+          20.3305,
+          1.875,
+          13.8928
+        ],
+        "max": [
+          23.1695,
+          3.295,
+          16.7322
+        ]
+      },
+      "recommended": [
+        19.6125,
+        1.875,
+        15.675
+      ],
+      "proof": "9 sondes ±0.45 sur sol RLE ; hors AABB décors élargies0.45 et seuils élargis0.6.",
+      "notified": "native_combat_cast"
+    },
+    {
+      "id": "P421_SHELF",
+      "severity": "correction",
+      "scene": 421,
+      "actor": "garde_archives",
+      "observed": [
+        24.9,
+        1.875,
+        21.8
+      ],
+      "issue": "Garde dans empreinte de la bibliothèque tournée.",
+      "propBounds": {
+        "min": [
+          23.7768,
+          1.875,
+          20.7517
+        ],
+        "max": [
+          24.9732,
+          3.655,
+          25.4983
+        ]
+      },
+      "recommended": [
+        22.6,
+        1.875,
+        21
+      ],
+      "alternative": [
+        25.5875,
+        1.875,
+        21.8625
+      ],
+      "proof": "Recommandation : 9 sondes ±0.4 au sol et hors décors ; alternative ±0.45.",
+      "notified": "native_combat_cast"
+    },
+    {
+      "id": "P415_FEET",
+      "severity": "correction",
+      "scene": 415,
+      "actor": "prisoner_415",
+      "observed": [
+        23.4,
+        1.875,
+        24.4
+      ],
+      "issue": "9/9 sondes occupées au niveau des pieds dans la grille. Le résolveur runtime ne cherche pas plus de1.25m alors que le repli statique trouvé est à2.45m.",
+      "recommended": [
+        21.9,
+        1.875,
+        26.3375
+      ],
+      "proof": "9 sondes ±0.45 au sol RLE et hors empreintes/portes.",
+      "notified": "native_combat_cast"
+    },
+    {
+      "id": "P400_423_EDGE",
+      "severity": "controle",
+      "issue": "Pieds de garde_grotte, explorer_400 et garde_machinerie sur bord de brique dans certaines sondes ; résolution native runtime possible.",
+      "recommendations": [
+        {
+          "scene": 400,
+          "actor": "garde_grotte",
+          "position": [
+            27.4,
+            1.875,
+            18.2625
+          ]
+        },
+        {
+          "scene": 400,
+          "actor": "explorer_400",
+          "position": [
+            27.3875,
+            1.875,
+            17.075
+          ]
+        },
+        {
+          "scene": 423,
+          "actor": "garde_machinerie",
+          "position": [
+            22.5875,
+            2.8125,
+            20.1625
+          ]
+        }
+      ],
+      "proof": "Toutes propositions ±0.45 au sol et hors empreintes/portes ; espacement grotte entre ces deux propositions1.19m, à inspecter en jeu."
+    },
+    {
+      "id": "INTERACTION_CORE",
+      "severity": "ok_source",
+      "issue": "Aucun PNJ initial n'est dans un box de porte élargi0.4m ; casier414 et arrivée échelle dans la poche nord séparée des deux habitants414."
+    },
+    {
+      "id": "CELL_NACRE",
+      "severity": "ok_source_runtime_attendu",
+      "scene": 416,
+      "issue": "Seule la grille mission de la cellule Nacre est ajoutée. Les autres portes natives ne sont pas modifiées. Barrière réelle en cell.columns ; rotation et suppression de la barrière lorsque prisonerFreed.",
+      "dimensions": {
+        "width": 1.88,
+        "height": 2.05
+      },
+      "interaction": [
+        16.25,
+        1.875,
+        18.35
+      ],
+      "prisoner": [
+        16.5,
+        1.875,
+        15.5
+      ],
+      "runtimeProofRequired": "Approche, collision fermée, clé, ouverture, traversée, autres cellules ouvertes."
+    },
+    {
+      "id": "RADIO_BALL",
+      "severity": "controle_runtime",
+      "scene": 424,
+      "actor": "radio_target",
+      "position": [
+        20,
+        2.625,
+        18.1
+      ],
+      "issue": "La machine native442 est rehaussée sur caisse native0.75m devant le pupitre. Son bas n'est donc pas directement sur la grille, intention documentée dans prisonWorld. Tester le vrai projectile et la collision de support.",
+      "runtimeProofRequired": "Depuis la porte sud, se placer devant machine, lancer la balle à hauteur normale, constater perte PV puis destruction et progression mission."
+    }
+  ],
+  "checks": [
+    {
+      "command": "node tools/lba3/native-cave/prison-mission.cjs --check",
+      "executed": true,
+      "result": "PRISON_MISSION_PLAN_OK",
+      "data": {
+        "floorPoints": 5,
+        "reciprocalTransitions": 7,
+        "nativeProps": 2,
+        "untouchedOriginalDoors": true
+      }
+    }
+  ],
+  "runtimeChecksRequested": [
+    "Captures et position réelle des acteurs après settleNativePosition, notamment400/415/423.",
+    "Échelle402→414 après Tralus, retour et casier414.",
+    "Grille416 avant/après clé et Eusèbe accessible pour échange du livre.",
+    "Détruire radio424 avec balle native depuis le sol puis vérifier état sauvegardé."
+  ]
+}

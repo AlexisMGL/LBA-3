@@ -1,0 +1,25 @@
+{
+  "character": "arthur",
+  "skin": "default",
+  "stage": "authored-static-review",
+  "triangles": 15553,
+  "objects": 61,
+  "materials": 1,
+  "height_m": 1.6080000400543213,
+  "original_parts": [
+    "Quetch face",
+    "hands",
+    "neck"
+  ],
+  "authored_parts": [
+    "hoodie",
+    "hood",
+    "pocket",
+    "drawcords",
+    "jeans",
+    "sneakers",
+    "short hair"
+  ],
+  "rigged": false,
+  "gameplay_integrated": false
+}

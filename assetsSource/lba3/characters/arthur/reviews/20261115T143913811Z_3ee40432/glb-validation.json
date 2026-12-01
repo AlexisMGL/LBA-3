@@ -1,0 +1,14 @@
+{
+  "loader": "Three.js GLTFLoader",
+  "meshes": 61,
+  "triangles": 14165,
+  "materials": 1,
+  "dimensions": [
+    0.5818780958652496,
+    1.569999996572733,
+    0.42166000604629517
+  ],
+  "finitePositions": true,
+  "vertexColors": true,
+  "rigged": false
+}

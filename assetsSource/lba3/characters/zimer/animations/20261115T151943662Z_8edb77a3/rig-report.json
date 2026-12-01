@@ -1,0 +1,26 @@
+{
+  "character": "zimer",
+  "profile": {
+    "morphology": "sup_adult",
+    "height": 1.79,
+    "hip": 0.79,
+    "knee": 0.43,
+    "leg_x": 0.093,
+    "shoulder": 1.229,
+    "elbow": 0.95,
+    "wrist": 0.642,
+    "arm_x": [
+      0.192,
+      0.255,
+      0.25
+    ],
+    "arm_z": -0.04
+  },
+  "bones": 16,
+  "clips": [
+    "idle",
+    "walk"
+  ],
+  "root_motion": false,
+  "stage": "animated prologue pedestrian; no combat or interaction controller"
+}

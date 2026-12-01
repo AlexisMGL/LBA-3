@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "provenance": "Existing local LBA2 Remake assets from www/models/lba2/layouts; no external download",
+  "runtimeRegistry": "src/game/lba3/hacienda/NativeScenery.ts",
+  "sea": {
+    "resource": "www/data/LBA2/RESS.HQR",
+    "entry": 13,
+    "paletteEntry": 0,
+    "shader": "src/game/scenery/island/environment/shaders/sea",
+    "environment": "TWINSUN_SUNNY"
+  },
+  "files": [
+    "DI_011_fountain.glb", "DI_025_plant.glb", "DI_015_pot.glb", "DI_026_027_lamp.glb",
+    "CI_109_classic_wall_lamp.glb", "CA_143_wooden_box.glb", "CI_102_barrel.glb",
+    "CI_047_048_chair.glb", "CI_051_table.glb", "CA_159_simple_bed.glb",
+    "CI_104_open_book.glb", "CI_065_books.glb", "GB_093_094_jars.glb",
+    "CA_045_mosaic_column.glb", "DI_010_pillar.glb", "CA_073_stone.glb",
+    "CA_073_stone_var1.glb", "DI_087_window.glb", "DI_034_035_open_wall.glb",
+    "CA_004_005_iron_fence_grid_var1.glb", "CA_015_iron_ladder.glb",
+    "CA_085_086_railing_straight_rope.glb", "CA_186_round_funny_chest.glb",
+    "DI_085_desk.glb", "DI_003_004_006_007_entrance.glb",
+    "DI_082_radio_broadcaster.glb", "DI_074_telescope.glb"
+  ]
+}

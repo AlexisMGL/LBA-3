@@ -1,0 +1,16 @@
+{
+  "id": "bernie",
+  "name": "Bernie",
+  "entity": 223,
+  "body": 121,
+  "base": 326,
+  "scale": [
+    1,
+    1.1,
+    1
+  ],
+  "idle": 0,
+  "walk": 1,
+  "speed": 0.68,
+  "notes": "Blafard adulte : blouse claire peinte sur la robe native, fourrure nue visible au centre du torse."
+}

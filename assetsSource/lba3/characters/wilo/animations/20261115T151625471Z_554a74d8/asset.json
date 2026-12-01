@@ -1,0 +1,14 @@
+{
+  "id": "wilo",
+  "name": "Wilo",
+  "revision": "20261115T151625471Z_554a74d8",
+  "sourceRevision": "20261115T150126034Z_536ab3f0",
+  "url": "/lba3/generated/characters/wilo/20261115T151625471Z_554a74d8/character.glb",
+  "sha256": "d3fc6928ab56ab84eb14992435d2488d4460c616f765374332ffabfc1cff5a9e",
+  "height": 1.45,
+  "clips": [
+    "idle",
+    "walk"
+  ],
+  "stride": 0.85
+}

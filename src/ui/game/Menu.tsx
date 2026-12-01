@@ -17,15 +17,16 @@ interface Item {
 
 const getMenuItems = (resume: boolean = false, continueMenu: boolean = false): Item[] => {
     const params = getParams();
+    const prisonMission = params.nativeCave && params.prisonMission;
     const continuing = !resume && continueMenu;
     const menu = [
         { item: 'ResumeGame', index: 70, isVisible: resume, isEnabled: true, textId: 'resumeGame' },
         { item: 'ContinueGame', index: 69, isVisible: continuing, isEnabled: true, textId: 'continueGame' },
         { item: 'LoadGame', index: 72, isVisible: false, isEnabled: false, textId: 'loadGame' },
         { item: 'SaveGame', index: 73, isVisible: resume, isEnabled: true, textId: 'saveGame' },
-        { item: 'NewGame', index: 71, isVisible: !resume, isEnabled: true, textId: 'newGame' },
-        { item: 'Teleport', index: -1, isVisible: true, isEnabled: true, textId: 'teleport' },
-        { item: 'Editor', index: -2, isVisible: !params.editor, isEnabled: true, textId: 'editor' },
+        { item: 'NewGame', index: 71, isVisible: !resume || prisonMission, isEnabled: true, textId: 'newGame' },
+        { item: 'Teleport', index: -1, isVisible: !prisonMission, isEnabled: true, textId: 'teleport' },
+        { item: 'Editor', index: -2, isVisible: !params.editor && !prisonMission, isEnabled: true, textId: 'editor' },
         {
             item: 'ExitEditor', index: -3, isVisible: params.editor, isEnabled: true, textId: 'exitEditor'
         },
@@ -41,6 +42,7 @@ const getMenuItems = (resume: boolean = false, continueMenu: boolean = false): I
 
 const getOptionItems = (): Item[] => {
     const params = getParams();
+    const prisonMission = params.nativeCave && params.prisonMission;
     const menu = [
         { item: 'Return', index: 741, isVisible: true, isEnabled: true, textId: 'return' },
         { item: 'Iso3D', index: -4, isVisible: !params.iso3d, isEnabled: true, textId: 'iso3d' },
@@ -49,8 +51,8 @@ const getOptionItems = (): Item[] => {
             item: 'Audio3D', index: -8, isVisible: !params.audio3d, isEnabled: true, textId: 'audio3d'
         },
         { item: 'Audio3DDisable', index: -9, isVisible: params.audio3d, isEnabled: true, textId: 'audio3dDisable' },
-        { item: 'SwitchLBA1', index: -6, isVisible: params.game === 'lba2', isEnabled: true, textId: 'switchLBA1' },
-        { item: 'SwitchLBA2', index: -7, isVisible: params.game === 'lba1', isEnabled: true, textId: 'switchLBA2' },
+        { item: 'SwitchLBA1', index: -6, isVisible: params.game === 'lba2' && !prisonMission, isEnabled: true, textId: 'switchLBA1' },
+        { item: 'SwitchLBA2', index: -7, isVisible: params.game === 'lba1' && !prisonMission, isEnabled: true, textId: 'switchLBA2' },
     ];
     const items = filter(menu, 'isVisible');
     each(items, (i: Item) => {

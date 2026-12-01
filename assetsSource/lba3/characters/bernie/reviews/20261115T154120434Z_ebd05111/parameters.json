@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "id": "bernie",
+  "base": 326,
+  "skin": "default",
+  "skinName": "Apparence principale",
+  "height": 1.1,
+  "width": 1,
+  "depth": 1,
+  "headScale": 1,
+  "headBone": -1,
+  "palette": {},
+  "notes": "Blafard adulte : blouse claire peinte sur la robe native, fourrure nue visible au centre du torse."
+}

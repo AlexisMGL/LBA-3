@@ -1,0 +1,459 @@
+{
+  "sceneId": 416,
+  "errors": [],
+  "requests": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/layout.css",
+      "status": 200
+    },
+    {
+      "path": "/bundle.js",
+      "status": 200
+    },
+    {
+      "path": "/resources/lba2.json",
+      "status": 200
+    },
+    {
+      "path": "/images/no-audio.svg",
+      "status": 200
+    },
+    {
+      "path": "/LubalinDemi.otf",
+      "status": 200
+    },
+    {
+      "path": "/images/menubg_lba2.png",
+      "status": 200
+    },
+    {
+      "path": "/images/remake_logo.png",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/ANIM.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/BODY.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/ANIM3DS.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/RESS.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/SAMPLES_AAC.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/SPRITES.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/SPRIRAW.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/SCENE.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/TEXT.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/OBJFIX.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/LBA_BKG.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/MUSIC/LOGADPCM.m4a",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/MUSIC/JADPCM15.m4a",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/MUSIC/TADPCM6.m4a",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/VOX/EN_GAM_AAC.VOX",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/VOX/EN_000_AAC.VOX",
+      "status": 200
+    },
+    {
+      "path": "/metadata/lba2/model_replacements.json",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-416.json",
+      "status": 200
+    },
+    {
+      "path": "/metadata/lba2/grids.json",
+      "status": 200
+    },
+    {
+      "path": "/images/brick_mask.png",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-416.bin",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/DI_085_desk.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CI_104_open_book.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CI_091_stool.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CI_109_classic_wall_lamp.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CA_157_white_bench_var1.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/GB_048_stool.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/DI_048_towels_on_shelf.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CA_159_simple_bed.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/EM_139_bunk_beds.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/DI_015_pot.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CA_143_wooden_box.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CI_102_barrel.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/GB_093_094_jars.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CA_073_stone.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CA_073_stone_var1.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/DI_050_chest.glb",
+      "status": 200
+    },
+    {
+      "path": "/lut.dat",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/MUSIC/JADPCM12.m4a",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-419.json",
+      "status": 200
+    },
+    {
+      "path": "/images/brick_mask.png",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-419.bin",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CI_051_table.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/DI_082_radio_broadcaster.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/DI_061_062_cabinet.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CI_029_tall_lamp.glb",
+      "status": 200
+    }
+  ],
+  "snapshot": {
+    "index": 416,
+    "physics": "IsoSceneryPhysics",
+    "camera": "OrthographicCamera",
+    "prologue": false,
+    "zones": [
+      {
+        "index": 0,
+        "param": 415,
+        "type": 0,
+        "box": {
+          "xMin": 31.25,
+          "yMin": 1.525,
+          "zMin": 18.75,
+          "xMax": 32.9,
+          "yMax": 3.875,
+          "zMax": 21.25
+        }
+      },
+      {
+        "index": 1,
+        "param": 418,
+        "type": 0,
+        "box": {
+          "xMin": 7.1,
+          "yMin": 1.525,
+          "zMin": 18.75,
+          "xMax": 8.75,
+          "yMax": 3.875,
+          "zMax": 21.25
+        }
+      },
+      {
+        "index": 2,
+        "param": 419,
+        "type": 0,
+        "box": {
+          "xMin": 18.75,
+          "yMin": 1.525,
+          "zMin": 12.1,
+          "xMax": 21.25,
+          "yMax": 3.875,
+          "zMax": 13.75
+        }
+      },
+      {
+        "index": 3,
+        "param": 0,
+        "type": 4,
+        "box": {
+          "xMin": 12.65,
+          "yMin": 1.2125,
+          "zMin": 29.28,
+          "xMax": 14.92,
+          "yMax": 2.2325,
+          "zMax": 30.56
+        }
+      },
+      {
+        "index": 4,
+        "param": 1000,
+        "type": 5,
+        "box": {
+          "xMin": 26.1,
+          "yMin": 1.625,
+          "zMin": 17.72,
+          "xMax": 29,
+          "yMax": 3.675,
+          "zMax": 20.72
+        }
+      }
+    ],
+    "points": [
+      {
+        "sceneIndex": 416,
+        "index": 0,
+        "pos": [
+          20,
+          1.875,
+          19.38
+        ]
+      },
+      {
+        "sceneIndex": 416,
+        "index": 1,
+        "pos": [
+          20,
+          1.875,
+          19.38
+        ]
+      },
+      {
+        "sceneIndex": 416,
+        "index": 2,
+        "pos": [
+          20,
+          1.875,
+          19.38
+        ]
+      },
+      {
+        "sceneIndex": 416,
+        "index": 3,
+        "pos": [
+          20,
+          1.875,
+          19.38
+        ]
+      },
+      {
+        "sceneIndex": 416,
+        "index": 4,
+        "pos": [
+          20,
+          1.875,
+          19.38
+        ]
+      },
+      {
+        "sceneIndex": 416,
+        "index": 5,
+        "pos": [
+          20,
+          1.875,
+          19.38
+        ]
+      },
+      {
+        "sceneIndex": 416,
+        "index": 6,
+        "pos": [
+          20,
+          1.875,
+          19.38
+        ]
+      },
+      {
+        "sceneIndex": 416,
+        "index": 7,
+        "pos": [
+          20,
+          1.875,
+          19.38
+        ]
+      },
+      {
+        "sceneIndex": 416,
+        "index": 8,
+        "pos": [
+          20,
+          1.875,
+          19.38
+        ]
+      },
+      {
+        "sceneIndex": 416,
+        "index": 9,
+        "pos": [
+          20,
+          1.875,
+          19.38
+        ]
+      },
+      {
+        "sceneIndex": 416,
+        "index": 10,
+        "pos": [
+          20,
+          1.875,
+          19.38
+        ]
+      },
+      {
+        "sceneIndex": 416,
+        "index": 11,
+        "pos": [
+          20,
+          1.875,
+          19.38
+        ]
+      },
+      {
+        "sceneIndex": 416,
+        "index": 12,
+        "pos": [
+          20,
+          1.875,
+          19.38
+        ]
+      },
+      {
+        "sceneIndex": 416,
+        "index": 13,
+        "pos": [
+          20,
+          1.875,
+          19.38
+        ]
+      }
+    ],
+    "actors": [
+      {
+        "index": 0,
+        "entity": 0,
+        "body": 0,
+        "position": [
+          20,
+          1.875,
+          19.38
+        ],
+        "visible": true,
+        "scripts": {
+          "life": [
+            {
+              "op": "END"
+            }
+          ],
+          "move": [
+            {
+              "op": "END"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "passed": true,
+  "cellblock": {
+    "note": "Ronde du soir. Encore du gravier dans la rigole. Le mur de la cellule au seau bleu bouge au niveau du sol. La conduite derrière doit être sèche.",
+    "lowerPose": [
+      14.370886372187838,
+      1.5625,
+      29.79002228382269
+    ],
+    "bonus": 5,
+    "workshop": 419
+  }
+}

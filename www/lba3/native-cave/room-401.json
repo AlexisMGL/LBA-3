@@ -1,0 +1,233 @@
+{
+  "name": "Annexe de l’Hacienda",
+  "spawn": [
+    12.5,
+    1.875,
+    15
+  ],
+  "cutaway": [
+    {
+      "cell": 1884,
+      "above": 7
+    },
+    {
+      "cell": 1885,
+      "above": 7
+    },
+    {
+      "cell": 1886,
+      "above": 7
+    },
+    {
+      "cell": 1887,
+      "above": 7
+    },
+    {
+      "cell": 1951,
+      "above": 7
+    },
+    {
+      "cell": 2015,
+      "above": 7
+    },
+    {
+      "cell": 2079,
+      "above": 7
+    },
+    {
+      "cell": 2143,
+      "above": 7
+    },
+    {
+      "cell": 2207,
+      "above": 7
+    },
+    {
+      "cell": 2271,
+      "above": 7
+    },
+    {
+      "cell": 2335,
+      "above": 7
+    },
+    {
+      "cell": 2399,
+      "above": 7
+    },
+    {
+      "cell": 2463,
+      "above": 7
+    },
+    {
+      "cell": 2527,
+      "above": 7
+    },
+    {
+      "cell": 2591,
+      "above": 7
+    },
+    {
+      "cell": 2655,
+      "above": 7
+    },
+    {
+      "cell": 2719,
+      "above": 7
+    },
+    {
+      "cell": 2783,
+      "above": 7
+    },
+    {
+      "cell": 2844,
+      "above": 7
+    },
+    {
+      "cell": 2845,
+      "above": 7
+    },
+    {
+      "cell": 2846,
+      "above": 7
+    },
+    {
+      "cell": 2847,
+      "above": 7
+    },
+    {
+      "cell": 2896,
+      "above": 7
+    },
+    {
+      "cell": 2907,
+      "above": 7
+    },
+    {
+      "cell": 2960,
+      "above": 7
+    },
+    {
+      "cell": 2971,
+      "above": 7
+    },
+    {
+      "cell": 3024,
+      "above": 7
+    },
+    {
+      "cell": 3035,
+      "above": 7
+    },
+    {
+      "cell": 3088,
+      "above": 7
+    },
+    {
+      "cell": 3089,
+      "above": 7
+    },
+    {
+      "cell": 3090,
+      "above": 7
+    },
+    {
+      "cell": 3091,
+      "above": 7
+    },
+    {
+      "cell": 3092,
+      "above": 7
+    },
+    {
+      "cell": 3099,
+      "above": 7
+    }
+  ],
+  "actors": {},
+  "points": {},
+  "doors": [
+    {
+      "box": [
+        10,
+        1.5,
+        13.75,
+        10.9375,
+        4,
+        16.25
+      ],
+      "to": 400,
+      "landing": [
+        26.875,
+        1.875,
+        15
+      ]
+    },
+    {
+      "code": "D09",
+      "box": [
+        21.25,
+        1.525,
+        14.375,
+        22.9,
+        3.875,
+        16.875
+      ],
+      "to": 419,
+      "landing": [
+        14.35,
+        1.875,
+        20
+      ],
+      "beta": 0
+    }
+  ],
+  "sceneric": [],
+  "decor": [
+    {
+      "asset": "shelf",
+      "x": 14.4,
+      "y": 1.875,
+      "z": 11,
+      "size": 1.15
+    },
+    {
+      "asset": "crate",
+      "x": 12.7,
+      "y": 1.875,
+      "z": 12,
+      "size": 0.72
+    },
+    {
+      "asset": "crate",
+      "x": 12.15,
+      "y": 1.875,
+      "z": 11.45,
+      "size": 0.63
+    },
+    {
+      "asset": "jars",
+      "x": 14,
+      "y": 1.875,
+      "z": 12.05,
+      "size": 0.45
+    },
+    {
+      "asset": "lamp",
+      "x": 19.75,
+      "y": 1.875,
+      "z": 18.1,
+      "size": 1.1
+    }
+  ],
+  "landmarks": [
+    {
+      "x": 21.95,
+      "y": 1.875,
+      "z": 15.625,
+      "axis": "x"
+    }
+  ],
+  "index": 401,
+  "sourceScene": 19,
+  "grid": "/lba3/native-cave/grid-401.bin"
+}

@@ -1,0 +1,22 @@
+{
+  "character": "arthur",
+  "source": "C:\\amgl-pr\\lba2remake\\assetsSource\\lba3\\characters\\arthur\\reviews\\20261115T143913811Z_3ee40432",
+  "sourceRevision": "20261115T143913811Z_3ee40432",
+  "output": "C:\\amgl-pr\\lba2remake\\assetsSource\\lba3\\characters\\arthur\\animations\\20261115T151618011Z_f95766ed",
+  "profile": {
+    "morphology": "quetch_adolescent",
+    "height": 1.58,
+    "hip": 0.65,
+    "knee": 0.38,
+    "leg_x": 0.105,
+    "shoulder": 1.13,
+    "elbow": 0.86,
+    "wrist": 0.66,
+    "arm_x": [
+      0.158,
+      0.235,
+      0.267
+    ],
+    "arm_z": 0.05
+  }
+}

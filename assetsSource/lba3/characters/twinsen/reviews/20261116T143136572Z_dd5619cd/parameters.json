@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "id": "twinsen",
+  "base": 1,
+  "skin": "default",
+  "skinName": "Apparence principale",
+  "height": 1,
+  "width": 1,
+  "depth": 1,
+  "headScale": 1,
+  "headBone": -1,
+  "palette": {},
+  "notes": "Référence utilisateur du 16 novembre 2026 : Quetch adulte ressemblant à Twinsen, légèrement grisonnant aux tempes et dans la queue de cheval, yeux blancs ovales, tunique longue bleu indigo avec motif bleu clair en chevrons au bas, médaillon doré sur cordon brun, ceinture de cuir à boucle dorée, pochette latérale brune et chaussures brunes. Vieillissement léger, visage chaleureux. Base native Twinsen en tunique, squelette et animations Quetch conservés. Marche devant Chez Luc dans la zone de départ du prologue."
+}

@@ -1,0 +1,26 @@
+00:04.734  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\grobo_gardien\reviews\20261129T114030989Z_15f07fde\front.png'
+00:07.984  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\grobo_gardien\reviews\20261129T114030989Z_15f07fde\profile.png'
+00:11.359  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\grobo_gardien\reviews\20261129T114030989Z_15f07fde\back.png'
+00:14.671  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\grobo_gardien\reviews\20261129T114030989Z_15f07fde\three_quarter.png'
+00:14.671  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\AlexisLallement\.thumbnails\large\blender_9064_8d7b4388ae2de42f0613a1d9962dde84.png.png"
+Info: Saved as "character.blend"
+LBA3_REVIEW_COMPLETE
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+C:\amgl-pr\lba2remake\assetsSource\lba3\characters\grobo_gardien\reviews\20261129T114030989Z_15f07fde\review_character.py:34: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  material.use_nodes = True
+C:\amgl-pr\lba2remake\assetsSource\lba3\characters\grobo_gardien\reviews\20261129T114030989Z_15f07fde\review_character.py:50: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  atlas.use_nodes = True
+00:01.516  blend            | Read blend: "C:\amgl-pr\lba2remake\assetsSource\lba3\characters\grobo_gardien\reviews\20261129T114030989Z_15f07fde\character.blend"
+12:40:53 | INFO: Data are loaded, start creating Blender stuff
+12:40:53 | INFO: Blender create Mesh node 0
+12:40:53 | INFO: glTF import finished in 0.02s
+00:05.297  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\grobo_gardien\reviews\20261129T114030989Z_15f07fde\animated-export.png'
+00:05.313  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\AlexisLallement\.thumbnails\large\blender_4460_8d7b4388ae2de42f0613a1d9962dde84.png.png"
+Info: No new files have been packed
+Info: Saved as "character.blend"
+NATIVE_ANIMATION_SOURCE_READY
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

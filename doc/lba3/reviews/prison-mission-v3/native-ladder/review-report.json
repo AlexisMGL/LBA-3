@@ -1,0 +1,606 @@
+{
+  "passed": true,
+  "started": "2026-12-01T09:29:01.213Z",
+  "errors": [],
+  "missing": [],
+  "steps": [],
+  "population": [],
+  "build": {
+    "mode": "native-lba2-scenes",
+    "entry": "src/main.ts",
+    "scenes": [
+      400,
+      401,
+      402,
+      403,
+      404,
+      411,
+      412,
+      413,
+      414,
+      415,
+      416,
+      418,
+      419,
+      421,
+      422,
+      423,
+      424
+    ],
+    "camera": "src/cameras/iso.ts",
+    "physics": "IsoSceneryPhysics",
+    "controller": "Actor",
+    "scripts": "original scene 19 Tralus",
+    "builtAt": "2026-12-01T09:28:53.697Z"
+  },
+  "arrangement": "Isolated ladder review: hero positions arranged and gate-open fixture applied for matched-camera comparison. Ascent and return use native input; this review does not acquire a key through combat.",
+  "fixture": {
+    "gateOpenedForVisualComparison": true,
+    "keysNotAcquiredInThisIsolatedReview": true,
+    "neutralMaterialRestored": true
+  },
+  "nativeAscent": {
+    "start": [
+      17.5,
+      4.375,
+      11.6
+    ],
+    "samples": [
+      {
+        "scene": 402,
+        "hero": [
+          17.5,
+          4.375,
+          11.6
+        ],
+        "state": {
+          "jumping": false,
+          "climbing": false,
+          "fighting": false,
+          "crouching": false,
+          "anim": 0,
+          "dir": 1
+        }
+      },
+      {
+        "scene": 402,
+        "hero": [
+          17.5,
+          4.375,
+          11.6
+        ],
+        "state": {
+          "jumping": false,
+          "climbing": false,
+          "fighting": false,
+          "crouching": false,
+          "anim": 1,
+          "dir": 1
+        }
+      },
+      {
+        "scene": 402,
+        "hero": [
+          17.5,
+          4.375,
+          11.6
+        ],
+        "state": {
+          "jumping": false,
+          "climbing": false,
+          "fighting": false,
+          "crouching": false,
+          "anim": 1,
+          "dir": 1
+        }
+      },
+      {
+        "scene": 402,
+        "hero": [
+          17.5,
+          4.375,
+          11.6
+        ],
+        "state": {
+          "jumping": false,
+          "climbing": false,
+          "fighting": false,
+          "crouching": false,
+          "anim": 1,
+          "dir": 1
+        }
+      },
+      {
+        "scene": 402,
+        "hero": [
+          17.5,
+          4.375,
+          11.574839290364665
+        ],
+        "state": {
+          "jumping": false,
+          "climbing": false,
+          "fighting": false,
+          "crouching": false,
+          "anim": 1,
+          "dir": 1
+        }
+      },
+      {
+        "scene": 402,
+        "hero": [
+          17.5,
+          4.375,
+          11.517611425781398
+        ],
+        "state": {
+          "jumping": false,
+          "climbing": false,
+          "fighting": false,
+          "crouching": false,
+          "anim": 1,
+          "dir": 1
+        }
+      },
+      {
+        "scene": 402,
+        "hero": [
+          17.5,
+          4.375,
+          11.412705664062786
+        ],
+        "state": {
+          "jumping": false,
+          "climbing": false,
+          "fighting": false,
+          "crouching": false,
+          "anim": 1,
+          "dir": 1
+        }
+      },
+      {
+        "scene": 402,
+        "hero": [
+          17.5,
+          4.375,
+          11.24102597656252
+        ],
+        "state": {
+          "jumping": false,
+          "climbing": false,
+          "fighting": false,
+          "crouching": false,
+          "anim": 1,
+          "dir": 1
+        }
+      },
+      {
+        "scene": 402,
+        "hero": [
+          17.5,
+          4.375,
+          11.094395117186707
+        ],
+        "state": {
+          "jumping": false,
+          "climbing": false,
+          "fighting": false,
+          "crouching": false,
+          "anim": 1,
+          "dir": 1
+        }
+      },
+      {
+        "scene": 402,
+        "hero": [
+          17.5,
+          4.375,
+          10.93017578125
+        ],
+        "state": {
+          "jumping": false,
+          "climbing": true,
+          "fighting": false,
+          "crouching": false,
+          "anim": 12,
+          "dir": 1
+        }
+      },
+      {
+        "scene": 402,
+        "hero": [
+          17.5,
+          4.375,
+          10.93017578125
+        ],
+        "state": {
+          "jumping": false,
+          "climbing": true,
+          "fighting": false,
+          "crouching": false,
+          "anim": 12,
+          "dir": 1
+        }
+      },
+      {
+        "scene": 402,
+        "hero": [
+          17.5,
+          4.375,
+          10.93017578125
+        ],
+        "state": {
+          "jumping": false,
+          "climbing": true,
+          "fighting": false,
+          "crouching": false,
+          "anim": 12,
+          "dir": 1
+        }
+      },
+      {
+        "scene": 402,
+        "hero": [
+          17.5,
+          4.375,
+          10.93017578125
+        ],
+        "state": {
+          "jumping": false,
+          "climbing": true,
+          "fighting": false,
+          "crouching": false,
+          "anim": 12,
+          "dir": 1
+        }
+      },
+      {
+        "scene": 402,
+        "hero": [
+          17.5,
+          4.375,
+          10.93017578125
+        ],
+        "state": {
+          "jumping": false,
+          "climbing": true,
+          "fighting": false,
+          "crouching": false,
+          "anim": 12,
+          "dir": 1
+        }
+      },
+      {
+        "scene": 402,
+        "hero": [
+          17.5,
+          4.375,
+          10.93017578125
+        ],
+        "state": {
+          "jumping": false,
+          "climbing": true,
+          "fighting": false,
+          "crouching": false,
+          "anim": 12,
+          "dir": 1
+        }
+      },
+      {
+        "scene": 402,
+        "hero": [
+          17.5,
+          4.388126181030176,
+          10.93017578125
+        ],
+        "state": {
+          "jumping": false,
+          "climbing": true,
+          "fighting": false,
+          "crouching": false,
+          "anim": 12,
+          "dir": 1
+        }
+      },
+      {
+        "scene": 402,
+        "hero": [
+          17.5,
+          4.494510783384367,
+          10.93017578125
+        ],
+        "state": {
+          "jumping": false,
+          "climbing": true,
+          "fighting": false,
+          "crouching": false,
+          "anim": 12,
+          "dir": 1
+        }
+      },
+      {
+        "scene": 402,
+        "hero": [
+          17.5,
+          4.668604969404803,
+          10.93017578125
+        ],
+        "state": {
+          "jumping": false,
+          "climbing": true,
+          "fighting": false,
+          "crouching": false,
+          "anim": 12,
+          "dir": 1
+        }
+      },
+      {
+        "scene": 402,
+        "hero": [
+          17.5,
+          4.713082108877892,
+          10.93017578125
+        ],
+        "state": {
+          "jumping": false,
+          "climbing": true,
+          "fighting": false,
+          "crouching": false,
+          "anim": 12,
+          "dir": 1
+        }
+      },
+      {
+        "scene": 402,
+        "hero": [
+          17.5,
+          5.1049885014507845,
+          10.93017578125
+        ],
+        "state": {
+          "jumping": false,
+          "climbing": true,
+          "fighting": false,
+          "crouching": false,
+          "anim": 12,
+          "dir": 1
+        }
+      },
+      {
+        "scene": 402,
+        "hero": [
+          17.5,
+          5.164753303907089,
+          10.93017578125
+        ],
+        "state": {
+          "jumping": false,
+          "climbing": true,
+          "fighting": false,
+          "crouching": false,
+          "anim": 12,
+          "dir": 1
+        }
+      },
+      {
+        "scene": 402,
+        "hero": [
+          17.5,
+          5.303462548635393,
+          10.93017578125
+        ],
+        "state": {
+          "jumping": false,
+          "climbing": true,
+          "fighting": false,
+          "crouching": false,
+          "anim": 12,
+          "dir": 1
+        }
+      },
+      {
+        "scene": 402,
+        "hero": [
+          17.5,
+          5.49887700160502,
+          10.93017578125
+        ],
+        "state": {
+          "jumping": false,
+          "climbing": true,
+          "fighting": false,
+          "crouching": false,
+          "anim": 13,
+          "dir": 1
+        }
+      },
+      {
+        "scene": 402,
+        "hero": [
+          17.5,
+          5.978229629579114,
+          10.93017578125
+        ],
+        "state": {
+          "jumping": false,
+          "climbing": true,
+          "fighting": false,
+          "crouching": false,
+          "anim": 13,
+          "dir": 1
+        }
+      },
+      {
+        "scene": 402,
+        "hero": [
+          17.5,
+          5.992229735102184,
+          10.93017578125
+        ],
+        "state": {
+          "jumping": false,
+          "climbing": true,
+          "fighting": false,
+          "crouching": false,
+          "anim": 13,
+          "dir": 1
+        }
+      },
+      {
+        "scene": 402,
+        "hero": [
+          17.5,
+          6.018948359505197,
+          10.93017578125
+        ],
+        "state": {
+          "jumping": false,
+          "climbing": true,
+          "fighting": false,
+          "crouching": false,
+          "anim": 13,
+          "dir": 1
+        }
+      },
+      {
+        "scene": 402,
+        "hero": [
+          17.5,
+          6.054152629253711,
+          10.93017578125
+        ],
+        "state": {
+          "jumping": false,
+          "climbing": true,
+          "fighting": false,
+          "crouching": false,
+          "anim": 13,
+          "dir": 1
+        }
+      },
+      {
+        "scene": 402,
+        "hero": [
+          17.5,
+          6.111806910259494,
+          10.93017578125
+        ],
+        "state": {
+          "jumping": false,
+          "climbing": true,
+          "fighting": false,
+          "crouching": false,
+          "anim": 13,
+          "dir": 1
+        }
+      },
+      {
+        "scene": 402,
+        "hero": [
+          17.5,
+          6.181456050884648,
+          10.93017578125
+        ],
+        "state": {
+          "jumping": false,
+          "climbing": true,
+          "fighting": false,
+          "crouching": false,
+          "anim": 13,
+          "dir": 1
+        }
+      },
+      {
+        "scene": 402,
+        "hero": [
+          17.5,
+          6.286371063091716,
+          10.93017578125
+        ],
+        "state": {
+          "jumping": false,
+          "climbing": true,
+          "fighting": false,
+          "crouching": false,
+          "anim": 13,
+          "dir": 1
+        }
+      },
+      {
+        "scene": 402,
+        "hero": [
+          17.5,
+          6.431888045513315,
+          10.93017578125
+        ],
+        "state": {
+          "jumping": false,
+          "climbing": true,
+          "fighting": false,
+          "crouching": false,
+          "anim": 13,
+          "dir": 1
+        }
+      },
+      {
+        "scene": 402,
+        "hero": [
+          17.5,
+          6.484774184295251,
+          10.93017578125
+        ],
+        "state": {
+          "jumping": false,
+          "climbing": false,
+          "fighting": false,
+          "crouching": false,
+          "anim": 13,
+          "dir": 1
+        }
+      },
+      {
+        "scene": 402,
+        "hero": [
+          17.5,
+          6.257474203827108,
+          10.93017578125
+        ],
+        "state": {
+          "jumping": false,
+          "climbing": false,
+          "fighting": false,
+          "crouching": false,
+          "anim": 13,
+          "dir": 1
+        }
+      },
+      {
+        "scene": 414,
+        "hero": [
+          20,
+          1.875,
+          16.20517578125
+        ],
+        "state": {
+          "jumping": false,
+          "climbing": false,
+          "fighting": false,
+          "crouching": false,
+          "anim": 7,
+          "dir": 1
+        }
+      }
+    ],
+    "arrival": [
+      20,
+      1.875,
+      16.20517578125
+    ]
+  },
+  "returnPosition": [
+    17.5,
+    4.375,
+    11.6
+  ],
+  "finished": "2026-12-01T09:29:12.930Z"
+}

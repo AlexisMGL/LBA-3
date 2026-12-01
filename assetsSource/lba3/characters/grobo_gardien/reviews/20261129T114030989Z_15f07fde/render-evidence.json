@@ -1,0 +1,31 @@
+{
+  "renderer": "Native LBA2 engine, native shaders and complete animation bindings",
+  "id": "grobo_gardien_distance",
+  "character": "grobo_gardien",
+  "skin": "distance",
+  "revision": "20261129T114030989Z_15f07fde",
+  "workflow": "paint-existing-lba2-model",
+  "bundleSHA256": "551c020460b11baf23982d262043fb43aae233a5b4a6c198153e2dd9ed3ce2dc",
+  "bounds": {
+    "min": [
+      -0.6082136958375957,
+      -2.7755575615628914e-17,
+      -0.3941072407547648
+    ],
+    "max": [
+      0.5715791075619093,
+      1.4864860783365257,
+      0.6671288319484958
+    ],
+    "height": 1.843242737137292
+  },
+  "images": [
+    "front",
+    "profile",
+    "back",
+    "three_quarter"
+  ],
+  "integration": "Native Actor preview in prison courtyard scene 404; no combat AI implemented",
+  "staticExport": "character.glb is a static review snapshot",
+  "animatedExport": "character-animated.glb includes the native race hierarchy and original idle/walk clips"
+}

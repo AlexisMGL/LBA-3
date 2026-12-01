@@ -1,0 +1,47 @@
+{
+  "status": "gameplay-pass-artistic-review-separate",
+  "testedBuild": "2026-12-01T09:25:30.738Z",
+  "scope": "Régressions demandées : aggro Tralus, Q/Espace, clés natives, porte avant échelle, vraie montée, cellule et fin de mission.",
+  "commands": [
+    "node tools/lba3/validation/prison-gameplay-v3.cjs --legacy-cell",
+    "node tools/lba3/validation/prison-gameplay-v3.cjs --azerty",
+    "node tools/lba3/validation/prison-gameplay-v3.cjs --legacy-cell --azerty"
+  ],
+  "reports": [
+    "gameplay-report.json",
+    "legacy-cell-report.json",
+    "legacy-cell-azerty-report.json"
+  ],
+  "verified": [
+    "Espace saute en mode sportif et frappe en mode agressif sans dépenser de magie ; action normale ouvre le coffre.",
+    "Q 50 ms lance une seule balle native après modes, inventaire et changement de scène ; les flèches visent. Q imprimé AZERTY testé.",
+    "Un Tralu poursuit puis blesse Arthur sans attaque initiale du joueur.",
+    "Les deux Tralus sont vaincus par collisions réelles de la balle. Une clé Extra sprite 6 apparaît seulement après le deuxième, se ramasse et persiste entre rooms.",
+    "La porte fermée bloque les pas et annonce qu’il faut une clé. Elle consomme exactement un point du compteur natif 1→0 et libère le passage.",
+    "Après la porte, ↑ joue les animations natives 12 puis 13, fait monter Arthur de y4.375 à plus de y6.38, puis atteint la room414. Retour402 et seconde montée testés.",
+    "Échange réel livre contre clé auprès d’Eusèbe ; premier Z ouvre la cellule avant la longue conversation avec Antoine, consomme 1→0 et libère la collision.",
+    "Ancienne sauvegarde v2 avec hasKey mais sans resources.keys migre vers une clé native. Premier appui Z80 ms standard et AZERTY imprimé z ouvre la cellule.",
+    "La balle détruit la radio ; mission et portes restent ouvertes après rechargement. Aucune erreur runtime ni ressource manquante."
+  ],
+  "gameplayBlockers": [],
+  "proofs": {
+    "lockedDoorMessage": "05-enclosure-locked.png",
+    "nativeKey": "07-native-cave-key.png",
+    "openDoor": "08-enclosure-open.png",
+    "nativeClimb": ["08b-ladder-ascent.png", "08b2-ladder-ascent-high.png"],
+    "arrival": "08c-showers-arrival.png",
+    "return": "08d-ladder-return.png",
+    "cell": "10-cell-first-action.png",
+    "completed": "11-completed.png"
+  },
+  "limits": [
+    "Les téléportations arrangent uniquement position et orientation initiales d’Arthur. Les dégâts, objets, clés, interactions et progrès du parcours frais proviennent des systèmes natifs ; aucune vie ennemie ou étape de quête n’est injectée.",
+    "La compatibilité de sauvegarde utilise une fixture v2 explicitement séparée du parcours frais.",
+    "Le build testé présentait une clôture SE024 blanche. Défaut transmis au coordinateur, qui corrige le matériau et organise les nouvelles captures. Le visa artistique relève du chef de cohérence."
+  ],
+  "diagnosticArchive": {
+    "lostShortZBeforeLatch": "legacy-short-action-before-latch.json",
+    "gameplayBeforeVisualChanges": "gameplay-before-gate-visuals.json",
+    "gameplayBeforeMaterialFix": "gameplay-before-material-fix.json"
+  }
+}

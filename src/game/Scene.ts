@@ -27,10 +27,13 @@ import { processPhysicsFrame } from './loop/physics';
 import { SpriteType } from './data/spriteType';
 import { LBA2PointOffsets } from './scripting/data/lba2/points';
 import { getBodyFromGameState } from './loop/hero';
+import { isNativeCave, nativeCaveScene, updateHaciendaRadio, updateNativeCaveSkin,
+    initializeNativeCaveMission, updateNativeCaveMission } from './lba3/nativeCave';
 
 export interface SceneProps {
     index: number;
     isIsland: boolean;
+    haciendaExterior?: boolean;
     palette: Uint8Array;
     ambience: {
         lightingAlpha: number;
@@ -88,7 +91,8 @@ export default class Scene {
         index: number,
         parent: Scene = null
     ): Promise<Scene> {
-        const data = await getScene(index);
+        const data = isNativeCave(index) ? await nativeCaveScene(game, index)
+            : game.prologue.prepare(await getScene(index));
         if (getParams().editor) {
             await loadSceneMetaData(index);
         }
@@ -102,14 +106,18 @@ export default class Scene {
             parent
         );
         await scene.loadObjects(game);
+        updateNativeCaveSkin(scene);
+        await initializeNativeCaveMission(scene);
 
         // Little keys are scene relative.
-        game.getState().hero.keys = 0;
+        // The connected prison mission carries ordinary keys between its rooms.
+        // Original LBA scenes keep their scene-local key reset.
+        if (!(isNativeCave(index) && getParams().prisonMission)) game.getState().hero.keys = 0;
 
         if (data.isIsland && !isLBA1) {
             if (!!parent) {
                 killActor(scene.actors[0]);
-            } else {
+            } else if (!data.haciendaExterior) {
                 await scene.loadSideScenes();
             }
         }
@@ -154,7 +162,9 @@ export default class Scene {
             this.threeScene.matrixAutoUpdate = false;
             this.threeScene.add(scenery.threeObject);
             this.threeScene.name = data.isIsland ? 'scene_island' : 'scene_iso';
-            this.camera = selectCamera(game, renderer, data.isIsland);
+            const room = data.nativeCaveDefinition;
+            const roomCenter = room?.room && data.index !== 416 ? room.spawn : undefined;
+            this.camera = selectCamera(game, renderer, data.isIsland, data.haciendaExterior, roomCenter);
             if (this.camera.controlNode) {
                 this.threeScene.add(this.camera.controlNode);
                 if (renderer.vr) {
@@ -170,6 +180,7 @@ export default class Scene {
 
     async loadObjects(game: Game) {
         function mapHeroProps(actor: ActorProps) {
+            if (game.prologue.enabled) { return actor; }
             if (actor.index !== 0) {
                 return actor;
             }
@@ -300,7 +311,7 @@ export default class Scene {
         if (this.props.isIsland) {
             const sceneMapping = islandSceneMapping[this.props.index];
             if (this.scenery instanceof Island) {
-                const sectionIdx = sceneMapping.section;
+                const sectionIdx = this.props.haciendaExterior ? 0 : sceneMapping.section;
                 const section = this.scenery.sections[sectionIdx];
                 this.sceneNode.name = `island_section_${sectionIdx}`;
                 this.sceneNode.position.x = section.x * WORLD_SIZE * 2;
@@ -326,6 +337,8 @@ export default class Scene {
     }
 
     update(time: Time) {
+        updateNativeCaveSkin(this);
+        updateHaciendaRadio(this.game, this);
         const params = getParams();
         this.playAmbience(time);
         if (this.firstFrame) {
@@ -335,6 +348,7 @@ export default class Scene {
             this.scenery.update(this.game, this, time);
         }
         this.processHits();
+        updateNativeCaveMission(this, time);
         for (const actor of this.actors) {
             actor.update(this.game, this, time);
         }
@@ -361,7 +375,11 @@ export default class Scene {
                 hero.threeObject.visible = false;
             }
         }
+        if (this.isActive) {
+            this.game.prologue.update(this, time);
+        }
         processPhysicsFrame(this.game, this, time);
+        updateNativeCaveMission(this, time, true);
         this.updateSideScenes(time);
     }
 

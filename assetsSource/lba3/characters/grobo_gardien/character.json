@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "id": "grobo_gardien",
+  "name": "Grobo gardien de prison",
+  "skins": [
+    {
+      "id": "cac",
+      "name": "Grobo gardien — corps à corps"
+    },
+    {
+      "id": "distance",
+      "name": "Grobo gardien — tir à distance"
+    }
+  ],
+  "race": "grobo",
+  "identity": {
+    "base": 244,
+    "height": 1,
+    "width": 1,
+    "depth": 1,
+    "headScale": 1,
+    "headBone": -1
+  },
+  "workflow": "native_skin"
+}

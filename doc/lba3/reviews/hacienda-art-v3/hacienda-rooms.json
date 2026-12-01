@@ -1,0 +1,2037 @@
+{
+  "sceneId": 404,
+  "errors": [],
+  "requests": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/layout.css",
+      "status": 200
+    },
+    {
+      "path": "/bundle.js",
+      "status": 200
+    },
+    {
+      "path": "/resources/lba2.json",
+      "status": 200
+    },
+    {
+      "path": "/images/no-audio.svg",
+      "status": 200
+    },
+    {
+      "path": "/LubalinDemi.otf",
+      "status": 200
+    },
+    {
+      "path": "/images/menubg_lba2.png",
+      "status": 200
+    },
+    {
+      "path": "/images/remake_logo.png",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/ANIM.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/BODY.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/ANIM3DS.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/RESS.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/SAMPLES_AAC.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/SPRITES.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/SPRIRAW.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/SCENE.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/TEXT.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/OBJFIX.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/LBA_BKG.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/MUSIC/LOGADPCM.m4a",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/MUSIC/JADPCM15.m4a",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/MUSIC/TADPCM6.m4a",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/VOX/EN_GAM_AAC.VOX",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/VOX/EN_000_AAC.VOX",
+      "status": 200
+    },
+    {
+      "path": "/metadata/lba2/model_replacements.json",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/exterior-doors.json",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/CITABAU.ILE",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/CITABAU.OBL",
+      "status": 200
+    },
+    {
+      "path": "/lut.dat",
+      "status": 200
+    },
+    {
+      "path": "/images/smoke.png",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/DI_025_plant.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CA_143_wooden_box.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CI_102_barrel.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/DI_015_pot.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CA_157_white_bench_var1.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/DI_074_telescope.glb",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/MUSIC/JADPCM12.m4a",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-411.json",
+      "status": 200
+    },
+    {
+      "path": "/metadata/lba2/grids.json",
+      "status": 200
+    },
+    {
+      "path": "/images/brick_mask.png",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-411.bin",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CA_085_086_railing_straight_rope.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CI_029_tall_lamp.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CA_186_round_funny_chest.glb",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-412.json",
+      "status": 200
+    },
+    {
+      "path": "/images/brick_mask.png",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-412.bin",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CI_051_table.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CI_104_open_book.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CI_047_048_chair.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/DI_057_three_shelfs_with_items.glb",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-413.json",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-413.bin",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/GB_093_094_jars.glb",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-412.json",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-412.bin",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-414.json",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-414.bin",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/DI_061_062_cabinet.glb",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-412.json",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-412.bin",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-415.json",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-415.bin",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CA_045_mosaic_column.glb",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-416.json",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-416.bin",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/DI_085_desk.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CA_159_simple_bed.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CI_109_classic_wall_lamp.glb",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-418.json",
+      "status": 200
+    },
+    {
+      "path": "/images/brick_mask.png",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-418.bin",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/DI_048_towels_on_shelf.glb",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-416.json",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-416.bin",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-419.json",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-419.bin",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/DI_082_radio_broadcaster.glb",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-401.json",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-401.bin",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-400.json",
+      "status": 200
+    },
+    {
+      "path": "/images/brick_mask.png",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-400.bin",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CA_073_stone.glb",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-402.json",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-402.bin",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-400.json",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-400.bin",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-401.json",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-401.bin",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-419.json",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-419.bin",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-421.json",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-421.bin",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/OT_160_bookshelf_top.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CI_065_books.glb",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-422.json",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-422.bin",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-423.json",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-423.bin",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CA_015_iron_ladder.glb",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/exterior-doors.json",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-424.json",
+      "status": 200
+    },
+    {
+      "path": "/images/brick_mask.png",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-424.bin",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/DI_087_window.glb",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/exterior-doors.json",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/room-423.json",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/grid-423.bin",
+      "status": 200
+    }
+  ],
+  "snapshot": {
+    "index": 404,
+    "physics": "IslandPhysics",
+    "camera": "PerspectiveCamera",
+    "prologue": false,
+    "zones": [
+      {
+        "index": 0,
+        "param": 403,
+        "type": 0,
+        "box": {
+          "xMin": 7.5,
+          "yMin": 1.7,
+          "zMin": 15.7,
+          "xMax": 10,
+          "yMax": 3.9,
+          "zMax": 16.5
+        }
+      },
+      {
+        "index": 1,
+        "param": 411,
+        "type": 0,
+        "box": {
+          "xMin": 21.18,
+          "yMin": 4.025,
+          "zMin": 30.400000000000002,
+          "xMax": 23.82,
+          "yMax": 6.375,
+          "zMax": 31.17
+        }
+      },
+      {
+        "index": 2,
+        "param": 423,
+        "type": 0,
+        "box": {
+          "xMin": 32.89,
+          "yMin": 8.9,
+          "zMin": 36.169999999999995,
+          "xMax": 34.709999999999994,
+          "yMax": 11.25,
+          "zMax": 36.94
+        }
+      },
+      {
+        "index": 3,
+        "param": 424,
+        "type": 0,
+        "box": {
+          "xMin": 35.59,
+          "yMin": 8.9,
+          "zMin": 36.169999999999995,
+          "xMax": 37.41,
+          "yMax": 11.25,
+          "zMax": 36.94
+        }
+      }
+    ],
+    "points": [
+      {
+        "sceneIndex": 404,
+        "index": 0,
+        "pos": [
+          22.5,
+          1,
+          6
+        ]
+      },
+      {
+        "sceneIndex": 404,
+        "index": 1,
+        "pos": [
+          22.5,
+          1,
+          6
+        ]
+      },
+      {
+        "sceneIndex": 404,
+        "index": 2,
+        "pos": [
+          22.5,
+          1,
+          6
+        ]
+      },
+      {
+        "sceneIndex": 404,
+        "index": 3,
+        "pos": [
+          22.5,
+          1,
+          6
+        ]
+      },
+      {
+        "sceneIndex": 404,
+        "index": 4,
+        "pos": [
+          22.5,
+          1,
+          6
+        ]
+      },
+      {
+        "sceneIndex": 404,
+        "index": 5,
+        "pos": [
+          22.5,
+          1,
+          6
+        ]
+      },
+      {
+        "sceneIndex": 404,
+        "index": 6,
+        "pos": [
+          22.5,
+          1,
+          6
+        ]
+      },
+      {
+        "sceneIndex": 404,
+        "index": 7,
+        "pos": [
+          22.5,
+          1,
+          6
+        ]
+      },
+      {
+        "sceneIndex": 404,
+        "index": 8,
+        "pos": [
+          22.5,
+          1,
+          6
+        ]
+      },
+      {
+        "sceneIndex": 404,
+        "index": 9,
+        "pos": [
+          22.5,
+          1,
+          6
+        ]
+      },
+      {
+        "sceneIndex": 404,
+        "index": 10,
+        "pos": [
+          22.5,
+          1,
+          6
+        ]
+      },
+      {
+        "sceneIndex": 404,
+        "index": 11,
+        "pos": [
+          22.5,
+          1,
+          6
+        ]
+      },
+      {
+        "sceneIndex": 404,
+        "index": 12,
+        "pos": [
+          22.5,
+          1,
+          6
+        ]
+      },
+      {
+        "sceneIndex": 404,
+        "index": 13,
+        "pos": [
+          22.5,
+          1,
+          6
+        ]
+      }
+    ],
+    "actors": [
+      {
+        "index": 0,
+        "entity": 0,
+        "body": 0,
+        "position": [
+          22.5,
+          0.999755859375,
+          6
+        ],
+        "visible": true,
+        "scripts": {
+          "life": [
+            {
+              "op": "END"
+            }
+          ],
+          "move": [
+            {
+              "op": "END"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "passed": true,
+  "rooms": [
+    {
+      "id": 411,
+      "loading": false,
+      "props": [
+        "models/lba2/layouts/CA_157_white_bench_var1.glb",
+        "models/lba2/layouts/CA_085_086_railing_straight_rope.glb",
+        "models/lba2/layouts/CI_029_tall_lamp.glb",
+        "models/lba2/layouts/CA_143_wooden_box.glb",
+        "models/lba2/layouts/CI_102_barrel.glb",
+        "models/lba2/layouts/CA_186_round_funny_chest.glb",
+        "models/lba2/layouts/CI_029_tall_lamp.glb"
+      ],
+      "scale": [
+        0.96,
+        0.97,
+        0.96
+      ],
+      "paint": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "doors": [
+        {
+          "to": 404,
+          "box": {
+            "xMin": 18.75,
+            "yMin": 1.525,
+            "zMin": 23.75,
+            "xMax": 21.25,
+            "yMax": 3.875,
+            "zMax": 25.4
+          }
+        },
+        {
+          "to": 412,
+          "box": {
+            "xMin": 18.75,
+            "yMin": 1.525,
+            "zMin": 14.6,
+            "xMax": 21.25,
+            "yMax": 3.875,
+            "zMax": 16.25
+          }
+        }
+      ]
+    },
+    {
+      "id": 412,
+      "loading": false,
+      "props": [
+        "models/lba2/layouts/CI_051_table.glb",
+        "models/lba2/layouts/CI_104_open_book.glb",
+        "models/lba2/layouts/CI_047_048_chair.glb",
+        "models/lba2/layouts/DI_057_three_shelfs_with_items.glb",
+        "models/lba2/layouts/CI_029_tall_lamp.glb",
+        "models/lba2/layouts/CA_157_white_bench_var1.glb",
+        "models/lba2/layouts/CI_029_tall_lamp.glb"
+      ],
+      "scale": [
+        0.96,
+        0.97,
+        0.96
+      ],
+      "paint": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "doors": [
+        {
+          "to": 411,
+          "box": {
+            "xMin": 18.75,
+            "yMin": 1.525,
+            "zMin": 25,
+            "xMax": 21.25,
+            "yMax": 3.875,
+            "zMax": 26.65
+          }
+        },
+        {
+          "to": 413,
+          "box": {
+            "xMin": 12.1,
+            "yMin": 1.525,
+            "zMin": 18.75,
+            "xMax": 13.75,
+            "yMax": 3.875,
+            "zMax": 21.25
+          }
+        },
+        {
+          "to": 414,
+          "box": {
+            "xMin": 26.25,
+            "yMin": 1.525,
+            "zMin": 18.75,
+            "xMax": 27.9,
+            "yMax": 3.875,
+            "zMax": 21.25
+          }
+        },
+        {
+          "to": 415,
+          "box": {
+            "xMin": 18.75,
+            "yMin": 1.525,
+            "zMin": 13.35,
+            "xMax": 21.25,
+            "yMax": 3.875,
+            "zMax": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": 413,
+      "loading": false,
+      "props": [
+        "models/lba2/layouts/CI_051_table.glb",
+        "models/lba2/layouts/CI_051_table.glb",
+        "models/lba2/layouts/CI_051_table.glb",
+        "models/lba2/layouts/CI_047_048_chair.glb",
+        "models/lba2/layouts/CI_047_048_chair.glb",
+        "models/lba2/layouts/GB_093_094_jars.glb",
+        "models/lba2/layouts/CI_104_open_book.glb",
+        "models/lba2/layouts/DI_057_three_shelfs_with_items.glb",
+        "models/lba2/layouts/GB_093_094_jars.glb",
+        "models/lba2/layouts/CA_143_wooden_box.glb",
+        "models/lba2/layouts/CI_102_barrel.glb",
+        "models/lba2/layouts/CI_029_tall_lamp.glb"
+      ],
+      "scale": [
+        0.96,
+        0.97,
+        0.96
+      ],
+      "paint": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "doors": [
+        {
+          "to": 412,
+          "box": {
+            "xMin": 27.5,
+            "yMin": 1.525,
+            "zMin": 18.75,
+            "xMax": 29.15,
+            "yMax": 3.875,
+            "zMax": 21.25
+          }
+        }
+      ]
+    },
+    {
+      "id": 412,
+      "loading": false,
+      "props": [
+        "models/lba2/layouts/CI_051_table.glb",
+        "models/lba2/layouts/CI_104_open_book.glb",
+        "models/lba2/layouts/CI_047_048_chair.glb",
+        "models/lba2/layouts/DI_057_three_shelfs_with_items.glb",
+        "models/lba2/layouts/CI_029_tall_lamp.glb",
+        "models/lba2/layouts/CA_157_white_bench_var1.glb",
+        "models/lba2/layouts/CI_029_tall_lamp.glb"
+      ],
+      "scale": [
+        0.96,
+        0.97,
+        0.96
+      ],
+      "paint": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "doors": [
+        {
+          "to": 411,
+          "box": {
+            "xMin": 18.75,
+            "yMin": 1.525,
+            "zMin": 25,
+            "xMax": 21.25,
+            "yMax": 3.875,
+            "zMax": 26.65
+          }
+        },
+        {
+          "to": 413,
+          "box": {
+            "xMin": 12.1,
+            "yMin": 1.525,
+            "zMin": 18.75,
+            "xMax": 13.75,
+            "yMax": 3.875,
+            "zMax": 21.25
+          }
+        },
+        {
+          "to": 414,
+          "box": {
+            "xMin": 26.25,
+            "yMin": 1.525,
+            "zMin": 18.75,
+            "xMax": 27.9,
+            "yMax": 3.875,
+            "zMax": 21.25
+          }
+        },
+        {
+          "to": 415,
+          "box": {
+            "xMin": 18.75,
+            "yMin": 1.525,
+            "zMin": 13.35,
+            "xMax": 21.25,
+            "yMax": 3.875,
+            "zMax": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": 414,
+      "loading": false,
+      "props": [
+        "models/lba2/layouts/DI_061_062_cabinet.glb",
+        "models/lba2/layouts/DI_061_062_cabinet.glb",
+        "models/lba2/layouts/DI_061_062_cabinet.glb",
+        "models/lba2/layouts/CA_157_white_bench_var1.glb",
+        "models/lba2/layouts/CA_157_white_bench_var1.glb",
+        "models/lba2/layouts/CA_186_round_funny_chest.glb",
+        "models/lba2/layouts/CI_029_tall_lamp.glb"
+      ],
+      "scale": [
+        0.96,
+        0.97,
+        0.96
+      ],
+      "paint": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "doors": [
+        {
+          "to": 412,
+          "box": {
+            "xMin": 13.35,
+            "yMin": 1.525,
+            "zMin": 18.75,
+            "xMax": 15,
+            "yMax": 3.875,
+            "zMax": 21.25
+          }
+        }
+      ]
+    },
+    {
+      "id": 412,
+      "loading": false,
+      "props": [
+        "models/lba2/layouts/CI_051_table.glb",
+        "models/lba2/layouts/CI_104_open_book.glb",
+        "models/lba2/layouts/CI_047_048_chair.glb",
+        "models/lba2/layouts/DI_057_three_shelfs_with_items.glb",
+        "models/lba2/layouts/CI_029_tall_lamp.glb",
+        "models/lba2/layouts/CA_157_white_bench_var1.glb",
+        "models/lba2/layouts/CI_029_tall_lamp.glb"
+      ],
+      "scale": [
+        0.96,
+        0.97,
+        0.96
+      ],
+      "paint": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "doors": [
+        {
+          "to": 411,
+          "box": {
+            "xMin": 18.75,
+            "yMin": 1.525,
+            "zMin": 25,
+            "xMax": 21.25,
+            "yMax": 3.875,
+            "zMax": 26.65
+          }
+        },
+        {
+          "to": 413,
+          "box": {
+            "xMin": 12.1,
+            "yMin": 1.525,
+            "zMin": 18.75,
+            "xMax": 13.75,
+            "yMax": 3.875,
+            "zMax": 21.25
+          }
+        },
+        {
+          "to": 414,
+          "box": {
+            "xMin": 26.25,
+            "yMin": 1.525,
+            "zMin": 18.75,
+            "xMax": 27.9,
+            "yMax": 3.875,
+            "zMax": 21.25
+          }
+        },
+        {
+          "to": 415,
+          "box": {
+            "xMin": 18.75,
+            "yMin": 1.525,
+            "zMin": 13.35,
+            "xMax": 21.25,
+            "yMax": 3.875,
+            "zMax": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": 415,
+      "loading": false,
+      "props": [
+        "models/lba2/layouts/CA_045_mosaic_column.glb",
+        "models/lba2/layouts/CA_045_mosaic_column.glb",
+        "models/lba2/layouts/CA_157_white_bench_var1.glb",
+        "models/lba2/layouts/CI_029_tall_lamp.glb",
+        "models/lba2/layouts/DI_015_pot.glb",
+        "models/lba2/layouts/DI_025_plant.glb",
+        "models/lba2/layouts/CA_085_086_railing_straight_rope.glb"
+      ],
+      "scale": [
+        0.96,
+        0.97,
+        0.96
+      ],
+      "paint": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "doors": [
+        {
+          "to": 412,
+          "box": {
+            "xMin": 18.75,
+            "yMin": 1.525,
+            "zMin": 26.25,
+            "xMax": 21.25,
+            "yMax": 3.875,
+            "zMax": 27.9
+          }
+        },
+        {
+          "to": 416,
+          "box": {
+            "xMin": 13.35,
+            "yMin": 2.4625,
+            "zMin": 18.75,
+            "xMax": 15,
+            "yMax": 4.8125,
+            "zMax": 21.25
+          }
+        }
+      ]
+    },
+    {
+      "id": 416,
+      "loading": false,
+      "props": [
+        "models/lba2/layouts/DI_085_desk.glb",
+        "models/lba2/layouts/CA_159_simple_bed.glb",
+        "models/lba2/layouts/GB_093_094_jars.glb",
+        "models/lba2/layouts/CA_159_simple_bed.glb",
+        "models/lba2/layouts/GB_093_094_jars.glb",
+        "models/lba2/layouts/CA_159_simple_bed.glb",
+        "models/lba2/layouts/CA_143_wooden_box.glb",
+        "models/lba2/layouts/CA_159_simple_bed.glb",
+        "models/lba2/layouts/CA_143_wooden_box.glb",
+        "models/lba2/layouts/CA_159_simple_bed.glb",
+        "models/lba2/layouts/GB_093_094_jars.glb",
+        "models/lba2/layouts/CA_159_simple_bed.glb",
+        "models/lba2/layouts/GB_093_094_jars.glb",
+        "models/lba2/layouts/CA_159_simple_bed.glb",
+        "models/lba2/layouts/CA_143_wooden_box.glb",
+        "models/lba2/layouts/CA_159_simple_bed.glb",
+        "models/lba2/layouts/CA_143_wooden_box.glb",
+        "models/lba2/layouts/CI_047_048_chair.glb",
+        "models/lba2/layouts/CI_109_classic_wall_lamp.glb",
+        "models/lba2/layouts/CA_157_white_bench_var1.glb",
+        "models/lba2/layouts/CI_109_classic_wall_lamp.glb",
+        "models/lba2/layouts/CI_102_barrel.glb",
+        "models/lba2/layouts/CA_143_wooden_box.glb",
+        "models/lba2/layouts/GB_093_094_jars.glb"
+      ],
+      "scale": [
+        0.96,
+        0.97,
+        0.96
+      ],
+      "paint": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "doors": [
+        {
+          "to": 415,
+          "box": {
+            "xMin": 31.25,
+            "yMin": 1.525,
+            "zMin": 18.75,
+            "xMax": 32.9,
+            "yMax": 3.875,
+            "zMax": 21.25
+          }
+        },
+        {
+          "to": 418,
+          "box": {
+            "xMin": 7.1,
+            "yMin": 1.525,
+            "zMin": 18.75,
+            "xMax": 8.75,
+            "yMax": 3.875,
+            "zMax": 21.25
+          }
+        },
+        {
+          "to": 419,
+          "box": {
+            "xMin": 18.75,
+            "yMin": 1.525,
+            "zMin": 12.1,
+            "xMax": 21.25,
+            "yMax": 3.875,
+            "zMax": 13.75
+          }
+        }
+      ]
+    },
+    {
+      "id": 418,
+      "loading": false,
+      "props": [
+        "models/lba2/layouts/DI_085_desk.glb",
+        "models/lba2/layouts/CA_159_simple_bed.glb",
+        "models/lba2/layouts/CA_159_simple_bed.glb",
+        "models/lba2/layouts/CA_159_simple_bed.glb",
+        "models/lba2/layouts/DI_048_towels_on_shelf.glb",
+        "models/lba2/layouts/DI_057_three_shelfs_with_items.glb",
+        "models/lba2/layouts/GB_093_094_jars.glb",
+        "models/lba2/layouts/CI_104_open_book.glb",
+        "models/lba2/layouts/CI_029_tall_lamp.glb"
+      ],
+      "scale": [
+        0.96,
+        0.97,
+        0.96
+      ],
+      "paint": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "doors": [
+        {
+          "to": 416,
+          "box": {
+            "xMin": 26.25,
+            "yMin": 1.525,
+            "zMin": 18.75,
+            "xMax": 27.9,
+            "yMax": 3.875,
+            "zMax": 21.25
+          }
+        }
+      ]
+    },
+    {
+      "id": 416,
+      "loading": false,
+      "props": [
+        "models/lba2/layouts/DI_085_desk.glb",
+        "models/lba2/layouts/CA_159_simple_bed.glb",
+        "models/lba2/layouts/GB_093_094_jars.glb",
+        "models/lba2/layouts/CA_159_simple_bed.glb",
+        "models/lba2/layouts/GB_093_094_jars.glb",
+        "models/lba2/layouts/CA_159_simple_bed.glb",
+        "models/lba2/layouts/CA_143_wooden_box.glb",
+        "models/lba2/layouts/CA_159_simple_bed.glb",
+        "models/lba2/layouts/CA_143_wooden_box.glb",
+        "models/lba2/layouts/CA_159_simple_bed.glb",
+        "models/lba2/layouts/GB_093_094_jars.glb",
+        "models/lba2/layouts/CA_159_simple_bed.glb",
+        "models/lba2/layouts/GB_093_094_jars.glb",
+        "models/lba2/layouts/CA_159_simple_bed.glb",
+        "models/lba2/layouts/CA_143_wooden_box.glb",
+        "models/lba2/layouts/CA_159_simple_bed.glb",
+        "models/lba2/layouts/CA_143_wooden_box.glb",
+        "models/lba2/layouts/CI_047_048_chair.glb",
+        "models/lba2/layouts/CI_109_classic_wall_lamp.glb",
+        "models/lba2/layouts/CA_157_white_bench_var1.glb",
+        "models/lba2/layouts/CI_109_classic_wall_lamp.glb",
+        "models/lba2/layouts/CI_102_barrel.glb",
+        "models/lba2/layouts/CA_143_wooden_box.glb",
+        "models/lba2/layouts/GB_093_094_jars.glb"
+      ],
+      "scale": [
+        0.96,
+        0.97,
+        0.96
+      ],
+      "paint": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "doors": [
+        {
+          "to": 415,
+          "box": {
+            "xMin": 31.25,
+            "yMin": 1.525,
+            "zMin": 18.75,
+            "xMax": 32.9,
+            "yMax": 3.875,
+            "zMax": 21.25
+          }
+        },
+        {
+          "to": 418,
+          "box": {
+            "xMin": 7.1,
+            "yMin": 1.525,
+            "zMin": 18.75,
+            "xMax": 8.75,
+            "yMax": 3.875,
+            "zMax": 21.25
+          }
+        },
+        {
+          "to": 419,
+          "box": {
+            "xMin": 18.75,
+            "yMin": 1.525,
+            "zMin": 12.1,
+            "xMax": 21.25,
+            "yMax": 3.875,
+            "zMax": 13.75
+          }
+        }
+      ]
+    },
+    {
+      "id": 419,
+      "loading": false,
+      "props": [
+        "models/lba2/layouts/CI_051_table.glb",
+        "models/lba2/layouts/DI_082_radio_broadcaster.glb",
+        "models/lba2/layouts/DI_061_062_cabinet.glb",
+        "models/lba2/layouts/CI_102_barrel.glb",
+        "models/lba2/layouts/CA_143_wooden_box.glb",
+        "models/lba2/layouts/CA_143_wooden_box.glb",
+        "models/lba2/layouts/CI_029_tall_lamp.glb",
+        "models/lba2/layouts/CA_157_white_bench_var1.glb"
+      ],
+      "scale": [
+        0.96,
+        0.97,
+        0.96
+      ],
+      "paint": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "doors": [
+        {
+          "to": 416,
+          "box": {
+            "xMin": 18.75,
+            "yMin": 1.525,
+            "zMin": 25,
+            "xMax": 21.25,
+            "yMax": 3.875,
+            "zMax": 26.65
+          }
+        },
+        {
+          "to": 401,
+          "box": {
+            "xMin": 12.1,
+            "yMin": 1.525,
+            "zMin": 18.75,
+            "xMax": 13.75,
+            "yMax": 3.875,
+            "zMax": 21.25
+          }
+        },
+        {
+          "to": 421,
+          "box": {
+            "xMin": 18.75,
+            "yMin": 1.525,
+            "zMin": 13.35,
+            "xMax": 21.25,
+            "yMax": 3.875,
+            "zMax": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": 401,
+      "loading": false,
+      "props": [
+        "models/lba2/layouts/DI_057_three_shelfs_with_items.glb",
+        "models/lba2/layouts/CA_143_wooden_box.glb",
+        "models/lba2/layouts/CA_143_wooden_box.glb",
+        "models/lba2/layouts/GB_093_094_jars.glb",
+        "models/lba2/layouts/CI_029_tall_lamp.glb"
+      ],
+      "scale": [
+        0.96,
+        0.97,
+        0.96
+      ],
+      "paint": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "doors": [
+        {
+          "to": 400,
+          "box": {
+            "xMin": 10,
+            "yMin": 1.5,
+            "zMin": 13.75,
+            "xMax": 10.9375,
+            "yMax": 4,
+            "zMax": 16.25
+          }
+        },
+        {
+          "to": 419,
+          "box": {
+            "xMin": 21.25,
+            "yMin": 1.525,
+            "zMin": 14.375,
+            "xMax": 22.9,
+            "yMax": 3.875,
+            "zMax": 16.875
+          }
+        }
+      ]
+    },
+    {
+      "id": 400,
+      "loading": false,
+      "props": [
+        "models/lba2/layouts/CA_143_wooden_box.glb",
+        "models/lba2/layouts/GB_093_094_jars.glb",
+        "models/lba2/layouts/CI_109_classic_wall_lamp.glb",
+        "models/lba2/layouts/CA_085_086_railing_straight_rope.glb",
+        "models/lba2/layouts/CA_073_stone.glb",
+        "models/lba2/layouts/DI_015_pot.glb"
+      ],
+      "scale": [
+        0.96,
+        0.97,
+        0.96
+      ],
+      "paint": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "doors": [
+        {
+          "to": 401,
+          "box": {
+            "xMin": 27.8125,
+            "yMin": 1.5,
+            "zMin": 13.75,
+            "xMax": 28.75,
+            "yMax": 4,
+            "zMax": 16.25
+          }
+        },
+        {
+          "to": 402,
+          "box": {
+            "xMin": 13.75,
+            "yMin": 4,
+            "zMin": 6.25,
+            "xMax": 16.25,
+            "yMax": 6,
+            "zMax": 7.1875
+          }
+        },
+        {
+          "to": 403,
+          "box": {
+            "xMin": 6.25,
+            "yMin": 1.5,
+            "zMin": 18.75,
+            "xMax": 7.1875,
+            "yMax": 4,
+            "zMax": 21.25
+          }
+        }
+      ]
+    },
+    {
+      "id": 402,
+      "loading": false,
+      "props": [
+        "models/lba2/layouts/CA_073_stone.glb",
+        "models/lba2/layouts/GB_093_094_jars.glb",
+        "models/lba2/layouts/CI_029_tall_lamp.glb",
+        "models/lba2/layouts/CA_085_086_railing_straight_rope.glb"
+      ],
+      "scale": [
+        0.96,
+        0.97,
+        0.96
+      ],
+      "paint": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "doors": [
+        {
+          "to": 400,
+          "box": {
+            "xMin": 13.75,
+            "yMin": 4,
+            "zMin": 20.3125,
+            "xMax": 16.25,
+            "yMax": 6.5,
+            "zMax": 21.25
+          }
+        }
+      ]
+    },
+    {
+      "id": 400,
+      "loading": false,
+      "props": [
+        "models/lba2/layouts/CA_143_wooden_box.glb",
+        "models/lba2/layouts/GB_093_094_jars.glb",
+        "models/lba2/layouts/CI_109_classic_wall_lamp.glb",
+        "models/lba2/layouts/CA_085_086_railing_straight_rope.glb",
+        "models/lba2/layouts/CA_073_stone.glb",
+        "models/lba2/layouts/DI_015_pot.glb"
+      ],
+      "scale": [
+        0.96,
+        0.97,
+        0.96
+      ],
+      "paint": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "doors": [
+        {
+          "to": 401,
+          "box": {
+            "xMin": 27.8125,
+            "yMin": 1.5,
+            "zMin": 13.75,
+            "xMax": 28.75,
+            "yMax": 4,
+            "zMax": 16.25
+          }
+        },
+        {
+          "to": 402,
+          "box": {
+            "xMin": 13.75,
+            "yMin": 4,
+            "zMin": 6.25,
+            "xMax": 16.25,
+            "yMax": 6,
+            "zMax": 7.1875
+          }
+        },
+        {
+          "to": 403,
+          "box": {
+            "xMin": 6.25,
+            "yMin": 1.5,
+            "zMin": 18.75,
+            "xMax": 7.1875,
+            "yMax": 4,
+            "zMax": 21.25
+          }
+        }
+      ]
+    },
+    {
+      "id": 401,
+      "loading": false,
+      "props": [
+        "models/lba2/layouts/DI_057_three_shelfs_with_items.glb",
+        "models/lba2/layouts/CA_143_wooden_box.glb",
+        "models/lba2/layouts/CA_143_wooden_box.glb",
+        "models/lba2/layouts/GB_093_094_jars.glb",
+        "models/lba2/layouts/CI_029_tall_lamp.glb"
+      ],
+      "scale": [
+        0.96,
+        0.97,
+        0.96
+      ],
+      "paint": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "doors": [
+        {
+          "to": 400,
+          "box": {
+            "xMin": 10,
+            "yMin": 1.5,
+            "zMin": 13.75,
+            "xMax": 10.9375,
+            "yMax": 4,
+            "zMax": 16.25
+          }
+        },
+        {
+          "to": 419,
+          "box": {
+            "xMin": 21.25,
+            "yMin": 1.525,
+            "zMin": 14.375,
+            "xMax": 22.9,
+            "yMax": 3.875,
+            "zMax": 16.875
+          }
+        }
+      ]
+    },
+    {
+      "id": 419,
+      "loading": false,
+      "props": [
+        "models/lba2/layouts/CI_051_table.glb",
+        "models/lba2/layouts/DI_082_radio_broadcaster.glb",
+        "models/lba2/layouts/DI_061_062_cabinet.glb",
+        "models/lba2/layouts/CI_102_barrel.glb",
+        "models/lba2/layouts/CA_143_wooden_box.glb",
+        "models/lba2/layouts/CA_143_wooden_box.glb",
+        "models/lba2/layouts/CI_029_tall_lamp.glb",
+        "models/lba2/layouts/CA_157_white_bench_var1.glb"
+      ],
+      "scale": [
+        0.96,
+        0.97,
+        0.96
+      ],
+      "paint": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "doors": [
+        {
+          "to": 416,
+          "box": {
+            "xMin": 18.75,
+            "yMin": 1.525,
+            "zMin": 25,
+            "xMax": 21.25,
+            "yMax": 3.875,
+            "zMax": 26.65
+          }
+        },
+        {
+          "to": 401,
+          "box": {
+            "xMin": 12.1,
+            "yMin": 1.525,
+            "zMin": 18.75,
+            "xMax": 13.75,
+            "yMax": 3.875,
+            "zMax": 21.25
+          }
+        },
+        {
+          "to": 421,
+          "box": {
+            "xMin": 18.75,
+            "yMin": 1.525,
+            "zMin": 13.35,
+            "xMax": 21.25,
+            "yMax": 3.875,
+            "zMax": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": 421,
+      "loading": false,
+      "props": [
+        "models/lba2/layouts/CI_051_table.glb",
+        "models/lba2/layouts/OT_160_bookshelf_top.glb",
+        "models/lba2/layouts/OT_160_bookshelf_top.glb",
+        "models/lba2/layouts/OT_160_bookshelf_top.glb",
+        "models/lba2/layouts/OT_160_bookshelf_top.glb",
+        "models/lba2/layouts/CI_065_books.glb",
+        "models/lba2/layouts/CI_029_tall_lamp.glb",
+        "models/lba2/layouts/CI_047_048_chair.glb"
+      ],
+      "scale": [
+        0.96,
+        0.97,
+        0.96
+      ],
+      "paint": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "doors": [
+        {
+          "to": 419,
+          "box": {
+            "xMin": 18.75,
+            "yMin": 1.525,
+            "zMin": 26.25,
+            "xMax": 21.25,
+            "yMax": 3.875,
+            "zMax": 27.9
+          }
+        },
+        {
+          "to": 422,
+          "box": {
+            "xMin": 27.5,
+            "yMin": 1.525,
+            "zMin": 18.75,
+            "xMax": 29.15,
+            "yMax": 3.875,
+            "zMax": 21.25
+          }
+        }
+      ]
+    },
+    {
+      "id": 422,
+      "loading": false,
+      "props": [
+        "models/lba2/layouts/DI_085_desk.glb",
+        "models/lba2/layouts/CI_104_open_book.glb",
+        "models/lba2/layouts/CI_047_048_chair.glb",
+        "models/lba2/layouts/CA_186_round_funny_chest.glb",
+        "models/lba2/layouts/OT_160_bookshelf_top.glb",
+        "models/lba2/layouts/CA_045_mosaic_column.glb",
+        "models/lba2/layouts/DI_025_plant.glb",
+        "models/lba2/layouts/CI_109_classic_wall_lamp.glb"
+      ],
+      "scale": [
+        0.96,
+        0.97,
+        0.96
+      ],
+      "paint": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "doors": [
+        {
+          "to": 421,
+          "box": {
+            "xMin": 12.1,
+            "yMin": 1.525,
+            "zMin": 18.75,
+            "xMax": 13.75,
+            "yMax": 3.875,
+            "zMax": 21.25
+          }
+        },
+        {
+          "to": 423,
+          "box": {
+            "xMin": 18.75,
+            "yMin": 1.525,
+            "zMin": 13.35,
+            "xMax": 21.25,
+            "yMax": 3.875,
+            "zMax": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": 423,
+      "loading": false,
+      "props": [
+        "models/lba2/layouts/DI_082_radio_broadcaster.glb",
+        "models/lba2/layouts/CA_015_iron_ladder.glb",
+        "models/lba2/layouts/CA_085_086_railing_straight_rope.glb",
+        "models/lba2/layouts/CA_143_wooden_box.glb",
+        "models/lba2/layouts/CI_102_barrel.glb",
+        "models/lba2/layouts/CI_029_tall_lamp.glb",
+        "models/lba2/layouts/CA_045_mosaic_column.glb"
+      ],
+      "scale": [
+        0.96,
+        0.97,
+        0.96
+      ],
+      "paint": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "doors": [
+        {
+          "to": 422,
+          "box": {
+            "xMin": 18.75,
+            "yMin": 1.525,
+            "zMin": 24.375,
+            "xMax": 21.25,
+            "yMax": 3.875,
+            "zMax": 26.025
+          }
+        },
+        {
+          "to": 404,
+          "box": {
+            "xMin": 18.75,
+            "yMin": 2.4625,
+            "zMin": 13.975,
+            "xMax": 21.25,
+            "yMax": 4.8125,
+            "zMax": 15.625
+          }
+        }
+      ]
+    },
+    {
+      "id": 404,
+      "loading": false,
+      "props": [
+        "models/lba2/layouts/DI_025_plant.glb",
+        "models/lba2/layouts/DI_025_plant.glb",
+        "models/lba2/layouts/DI_025_plant.glb",
+        "models/lba2/layouts/DI_025_plant.glb",
+        "models/lba2/layouts/CA_143_wooden_box.glb",
+        "models/lba2/layouts/CA_143_wooden_box.glb",
+        "models/lba2/layouts/CA_143_wooden_box.glb",
+        "models/lba2/layouts/CA_143_wooden_box.glb",
+        "models/lba2/layouts/CI_102_barrel.glb",
+        "models/lba2/layouts/CI_102_barrel.glb",
+        "models/lba2/layouts/DI_015_pot.glb",
+        "models/lba2/layouts/CA_157_white_bench_var1.glb",
+        "models/lba2/layouts/DI_074_telescope.glb"
+      ],
+      "scale": [
+        0.96,
+        0.97,
+        0.96
+      ],
+      "paint": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "doors": [
+        {
+          "to": 403,
+          "box": {
+            "xMin": 7.5,
+            "yMin": 1.7,
+            "zMin": 15.7,
+            "xMax": 10,
+            "yMax": 3.9,
+            "zMax": 16.5
+          }
+        },
+        {
+          "to": 411,
+          "box": {
+            "xMin": 21.18,
+            "yMin": 4.025,
+            "zMin": 30.400000000000002,
+            "xMax": 23.82,
+            "yMax": 6.375,
+            "zMax": 31.17
+          }
+        },
+        {
+          "to": 423,
+          "box": {
+            "xMin": 32.89,
+            "yMin": 8.9,
+            "zMin": 36.169999999999995,
+            "xMax": 34.709999999999994,
+            "yMax": 11.25,
+            "zMax": 36.94
+          }
+        },
+        {
+          "to": 424,
+          "box": {
+            "xMin": 35.59,
+            "yMin": 8.9,
+            "zMin": 36.169999999999995,
+            "xMax": 37.41,
+            "yMax": 11.25,
+            "zMax": 36.94
+          }
+        }
+      ]
+    },
+    {
+      "id": 424,
+      "loading": false,
+      "props": [
+        "models/lba2/layouts/DI_085_desk.glb",
+        "models/lba2/layouts/DI_082_radio_broadcaster.glb",
+        "models/lba2/layouts/CI_065_books.glb",
+        "models/lba2/layouts/DI_074_telescope.glb",
+        "models/lba2/layouts/CI_047_048_chair.glb",
+        "models/lba2/layouts/DI_087_window.glb",
+        "models/lba2/layouts/CI_029_tall_lamp.glb",
+        "models/lba2/layouts/DI_015_pot.glb",
+        "models/lba2/layouts/CA_143_wooden_box.glb"
+      ],
+      "scale": [
+        0.96,
+        0.97,
+        0.96
+      ],
+      "paint": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "doors": [
+        {
+          "to": 404,
+          "box": {
+            "xMin": 18.75,
+            "yMin": 1.525,
+            "zMin": 25,
+            "xMax": 21.25,
+            "yMax": 3.875,
+            "zMax": 26.65
+          }
+        }
+      ]
+    },
+    {
+      "id": 404,
+      "loading": false,
+      "props": [
+        "models/lba2/layouts/DI_025_plant.glb",
+        "models/lba2/layouts/DI_025_plant.glb",
+        "models/lba2/layouts/DI_025_plant.glb",
+        "models/lba2/layouts/DI_025_plant.glb",
+        "models/lba2/layouts/CA_143_wooden_box.glb",
+        "models/lba2/layouts/CA_143_wooden_box.glb",
+        "models/lba2/layouts/CA_143_wooden_box.glb",
+        "models/lba2/layouts/CA_143_wooden_box.glb",
+        "models/lba2/layouts/CI_102_barrel.glb",
+        "models/lba2/layouts/CI_102_barrel.glb",
+        "models/lba2/layouts/DI_015_pot.glb",
+        "models/lba2/layouts/CA_157_white_bench_var1.glb",
+        "models/lba2/layouts/DI_074_telescope.glb"
+      ],
+      "scale": [
+        0.96,
+        0.97,
+        0.96
+      ],
+      "paint": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "doors": [
+        {
+          "to": 403,
+          "box": {
+            "xMin": 7.5,
+            "yMin": 1.7,
+            "zMin": 15.7,
+            "xMax": 10,
+            "yMax": 3.9,
+            "zMax": 16.5
+          }
+        },
+        {
+          "to": 411,
+          "box": {
+            "xMin": 21.18,
+            "yMin": 4.025,
+            "zMin": 30.400000000000002,
+            "xMax": 23.82,
+            "yMax": 6.375,
+            "zMax": 31.17
+          }
+        },
+        {
+          "to": 423,
+          "box": {
+            "xMin": 32.89,
+            "yMin": 8.9,
+            "zMin": 36.169999999999995,
+            "xMax": 34.709999999999994,
+            "yMax": 11.25,
+            "zMax": 36.94
+          }
+        },
+        {
+          "to": 424,
+          "box": {
+            "xMin": 35.59,
+            "yMin": 8.9,
+            "zMin": 36.169999999999995,
+            "xMax": 37.41,
+            "yMax": 11.25,
+            "zMax": 36.94
+          }
+        }
+      ]
+    },
+    {
+      "id": 423,
+      "loading": false,
+      "props": [
+        "models/lba2/layouts/DI_082_radio_broadcaster.glb",
+        "models/lba2/layouts/CA_015_iron_ladder.glb",
+        "models/lba2/layouts/CA_085_086_railing_straight_rope.glb",
+        "models/lba2/layouts/CA_143_wooden_box.glb",
+        "models/lba2/layouts/CI_102_barrel.glb",
+        "models/lba2/layouts/CI_029_tall_lamp.glb",
+        "models/lba2/layouts/CA_045_mosaic_column.glb"
+      ],
+      "scale": [
+        0.96,
+        0.97,
+        0.96
+      ],
+      "paint": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "doors": [
+        {
+          "to": 422,
+          "box": {
+            "xMin": 18.75,
+            "yMin": 1.525,
+            "zMin": 24.375,
+            "xMax": 21.25,
+            "yMax": 3.875,
+            "zMax": 26.025
+          }
+        },
+        {
+          "to": 404,
+          "box": {
+            "xMin": 18.75,
+            "yMin": 2.4625,
+            "zMin": 13.975,
+            "xMax": 21.25,
+            "yMax": 4.8125,
+            "zMax": 15.625
+          }
+        }
+      ]
+    }
+  ],
+  "stairs": [
+    {
+      "id": 415,
+      "pos": [
+        20,
+        2.8125,
+        21.952698730471102
+      ]
+    },
+    {
+      "id": 423,
+      "pos": [
+        20,
+        2.8125,
+        19.458607942707694
+      ]
+    }
+  ],
+  "roundJournal": {
+    "text": "Journal de ronde. Le poste radio reste allumé. Pour monter : prendre l’escalier du bloc, puis passer par l’atelier et les archives."
+  },
+  "cell": [
+    16.875,
+    1.875,
+    26.188461035148727
+  ],
+  "rooftop": {
+    "id": 404,
+    "loading": false,
+    "props": [
+      "models/lba2/layouts/DI_025_plant.glb",
+      "models/lba2/layouts/DI_025_plant.glb",
+      "models/lba2/layouts/DI_025_plant.glb",
+      "models/lba2/layouts/DI_025_plant.glb",
+      "models/lba2/layouts/CA_143_wooden_box.glb",
+      "models/lba2/layouts/CA_143_wooden_box.glb",
+      "models/lba2/layouts/CA_143_wooden_box.glb",
+      "models/lba2/layouts/CA_143_wooden_box.glb",
+      "models/lba2/layouts/CI_102_barrel.glb",
+      "models/lba2/layouts/CI_102_barrel.glb",
+      "models/lba2/layouts/DI_015_pot.glb",
+      "models/lba2/layouts/CA_157_white_bench_var1.glb",
+      "models/lba2/layouts/DI_074_telescope.glb"
+    ],
+    "scale": [
+      0.96,
+      0.97,
+      0.96
+    ],
+    "paint": {
+      "before": 955230117,
+      "after": 955230117
+    },
+    "doors": [
+      {
+        "to": 403,
+        "box": {
+          "xMin": 7.5,
+          "yMin": 1.7,
+          "zMin": 15.7,
+          "xMax": 10,
+          "yMax": 3.9,
+          "zMax": 16.5
+        }
+      },
+      {
+        "to": 411,
+        "box": {
+          "xMin": 21.18,
+          "yMin": 4.025,
+          "zMin": 30.400000000000002,
+          "xMax": 23.82,
+          "yMax": 6.375,
+          "zMax": 31.17
+        }
+      },
+      {
+        "to": 423,
+        "box": {
+          "xMin": 32.89,
+          "yMin": 8.9,
+          "zMin": 36.169999999999995,
+          "xMax": 34.709999999999994,
+          "yMax": 11.25,
+          "zMax": 36.94
+        }
+      },
+      {
+        "to": 424,
+        "box": {
+          "xMin": 35.59,
+          "yMin": 8.9,
+          "zMin": 36.169999999999995,
+          "xMax": 37.41,
+          "yMax": 11.25,
+          "zMax": 36.94
+        }
+      }
+    ]
+  },
+  "radio": {
+    "text": "Le voyant s’éteint. Le poste radio de l’Hacienda n’émet plus.",
+    "lamp": 3813424
+  }
+}

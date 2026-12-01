@@ -1,0 +1,89 @@
+{
+  "revision": "prison-mission-v1",
+  "reviewedAt": "2026-11-29T22:04:00Z",
+  "reviewer": "chef_coherence /root/coherence_mission",
+  "independent": true,
+  "sourceEdits": false,
+  "decision": "visa",
+  "scope": "Intégration et cohérence de la mission jouable dans les cartes existantes. Ce visa ne constitue pas une nouvelle validation artistique de l'île entière.",
+  "instructionsRead": [
+    "AGENTS.md",
+    "doc/lba3/equipe-cartes.md",
+    "doc/lba3/guide-agent-nouvelles-cartes.md",
+    "assetsSource/lba3/environments/hacienda/brief.md",
+    "assetsSource/lba3/environments/hacienda/native-cave-v1/brief.md",
+    "assetsSource/lba3/environments/hacienda/production/cellules-v6.md"
+  ],
+  "originalComparisons": [
+    { "view": "doc/lba3/reviews/native-cave/scene-83.png", "purpose": "Sas et personnages gardiens : proportions natives, dominante de métal utilitaire, ouvertures distinctes." },
+    { "view": "doc/lba3/reviews/native-cave/scene-84.png", "purpose": "Cellules : façades continues, séparation des travées, hiérarchie des grilles." },
+    { "view": "doc/lba3/reviews/native-cave/scene-19.png", "purpose": "Grotte : Tralu natif, échelle des acteurs, texture et silhouettes du décor." },
+    { "view": "doc/lba3/reviews/native-cave/scene-24.png", "purpose": "PNJ : silhouettes et couleurs distinctes sur un fond construit, fantaisie du mobilier local." }
+  ],
+  "neutralBlockout": {
+    "decision": "visa",
+    "scope": "Maquette héritée de la galerie 416 R3, sans prétendre viser une nouvelle maquette globale de l'île.",
+    "views": ["doc/lba3/reviews/hacienda-cellules-v6/maquette-r3/02-galerie.png"],
+    "reason": "Front continu, cellules séparées et allée centrale dégagée se lisent à la caméra du jeu. La mission conserve cette organisation. Le QA final confirme les seuils et la grille de la cellule renforcée."
+  },
+  "finalBuild": {
+    "decision": "visa",
+    "blockingIssues": [],
+    "findings": [
+      {
+        "views": ["01-arrival.png", "02-greeting.png", "03-intrusion.png", "grobo-native-hit.png"],
+        "observation": "Accueil au portail, distinction civile/garde et réaction au passage interdit sont visibles. Les gardes Grobo et Quetch conservent leurs silhouettes et gestes natifs.",
+        "consequence": "La règle d'infiltration est compréhensible avant l'entrée et réellement sanctionnée."
+      },
+      {
+        "views": ["04-fisherman.png", "05-tralus-defeated.png", "optional-fishing.png"],
+        "observation": "Basile occupe l'entrée de la grotte, son texte évoque les Tralus et le détour. Le combat et la pêche disposent de preuves de jeu.",
+        "consequence": "Le détour narratif et la balle magique s'inscrivent dans la visite, avec une activité facultative accessible."
+      },
+      {
+        "views": ["06b-showers-plumbing.png", "showers-exit-walk.png", "locker-floor.png", "07-uniform.png"],
+        "observation": "Deux postes d'eau sont désormais posés sur le dallage devant les casiers ; eau, serviettes et lavabo identifient le vestiaire. Arthur est au sol et le passage central reste libre. Le skin de garde est net et apparenté aux autres uniformes.",
+        "consequence": "Le débouché de l'échelle et le changement de tenue se lisent sans inventer un autre système de personnage."
+      },
+      {
+        "views": ["08-book-key-exchange.png", "08b-prisoner-locked.png", "09-prisoner-freed.png"],
+        "observation": "Eusèbe Wannie et Nacre Esmer humanoïde ont des silhouettes distinctes. La grille renforcée est fermée avant usage de la clé, ouverte ensuite ; Nacre rejoint l'allée tandis que les autres cellules sont ouvertes.",
+        "consequence": "L'échange et l'exception d'isolement renforcé deviennent des états visibles de la scène."
+      },
+      {
+        "views": ["population-422.png", "population-423.png", "secretary-422-0.png", "secretary-422-1.png"],
+        "observation": "Le chef Octave est un Sphero natif avec casquette et registre. Les étages montrent gardiens et personnel ; Mèche dispose de ses propres textes et voix. Les couleurs différencient les rôles.",
+        "consequence": "La prison se lit comme un lieu habité, avec une autorité et du personnel, au-delà des seules sentinelles."
+      },
+      {
+        "views": ["10-radio-room.png", "11-radio-destroyed.png"],
+        "observation": "L'émetteur conserve le vocabulaire des machines LBA2. Sa console renversée, la balle visible et le message de réussite rendent sa destruction lisible.",
+        "consequence": "Le dernier objectif produit une modification concrète du décor et termine la progression."
+      }
+    ],
+    "captureDirectory": "doc/lba3/reviews/prison-mission-v1",
+    "technicalEvidenceComplementingVisualReview": [
+      "doc/lba3/reviews/prison-mission-v1/gameplay-report.json",
+      "doc/lba3/reviews/prison-mission-v1/navigation-report.json",
+      "doc/lba3/reviews/prison-mission-v1/secretary-report.json"
+    ],
+    "population": { "actors": 39, "scenes": 17, "guardAndCivilianInEveryVisitedRoom": true, "unresolvedSpawnReviewFlags": 0 },
+    "voices": {
+      "recordedLines": 56,
+      "speakerProfiles": 23,
+      "reviewed": "Cohérence des textes, correspondance personnage/locuteur, manifest local et activation/lecture en jeu. Mèche possède bien sa voix propre après correction.",
+      "limit": "Ce visa ne revendique pas une audition artistique comparative de chacun des 56 WAV."
+    }
+  },
+  "resolvedFindings": [
+    { "view": "optional-fishing.png", "gap": "Le docker interceptait toute la zone de pêche par priorité de dialogue.", "consequence": "Pêche facultative inaccessible par Z.", "expectedCorrection": "Séparer le point de pêche de la portée du docker.", "result": "Point déplacé et pêche réalisée en jeu." },
+    { "view": "08-book-key-exchange.png", "gap": "Eusèbe annonçait avoir donné la clé avant l'échange.", "consequence": "Contradiction entre dialogue et inventaire.", "expectedCorrection": "Réserver la réplique de remise de clé à l'échange effectué.", "result": "Branches séparées et vrai clic d'échange vérifié." },
+    { "view": "06b-showers-plumbing.png", "gap": "Première plomberie située dans le vide noir, puis masquée derrière les casiers.", "consequence": "Douches et implantation du mobilier incohérentes.", "expectedCorrection": "Placer les postes d'eau sur le dallage visible et conserver les approches libres.", "result": "Placement devant les casiers, pieds visibles sur le sol, marche native depuis la trappe confirmée." },
+    { "view": "secretary-422-0.png", "gap": "Mèche utilisait les répliques et la voix de Gaspard.", "consequence": "Identité de PNJ contradictoire.", "expectedCorrection": "Deux répliques et un profil vocal propres.", "result": "Textes, nom et deux enregistrements locaux propres vérifiés sur le dernier bundle figé." },
+    { "view": "secretary-422-1.png", "gap": "La textbox pouvait conserver la phrase précédente pendant que la voix avançait.", "consequence": "Indice vers la radio masqué et désynchronisation du dialogue.", "expectedCorrection": "Réinitialiser la textbox à chaque phrase en mission et vérifier son contenu visible.", "result": "Deux captures relues, deuxième instruction distincte lisible ; assertion QA stricte du texte visible entier réussie pour les deux phrases sur le dernier bundle." }
+  ],
+  "nonBlockingReservations": [
+    { "view": "02-greeting.png", "gap": "Cadrage extérieur hérité très large au portail.", "consequence": "Arthur et Pompon sont petits pendant l'accueil, malgré le texte lisible.", "expectedCorrection": "À une future passe de mise en scène, rapprocher le cadrage de conversation sans changer la visite native." },
+    { "view": "06b-showers-plumbing.png", "gap": "Douches composées d'une plomberie native simple et de plaques d'eau très stylisées.", "consequence": "Lecture suffisante pour la mission, finition artistique encore sobre.", "expectedCorrection": "Une future passe de décor pourra affiner pommeaux et sol humide en gardant le passage central." }
+  ]
+}

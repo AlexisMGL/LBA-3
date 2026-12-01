@@ -1,0 +1,1358 @@
+{
+  "checkedAt": "2026-11-16T19:42:35.368Z",
+  "assets": [
+    {
+      "id": "fountain",
+      "file": "DI_011_fountain.glb",
+      "dimensions": [
+        1.9534248113632202,
+        1.7021074295043945,
+        1.9534248113632202
+      ],
+      "triangles": 5750,
+      "materials": [
+        {
+          "name": "Water",
+          "color": "#395257",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "GoldTextured",
+          "color": "#fefefe",
+          "textured": true,
+          "textureSize": {
+            "width": 1024,
+            "height": 1024
+          },
+          "dominantColors": [
+            {
+              "hex": "#705030",
+              "pixels": 656
+            },
+            {
+              "hex": "#907030",
+              "pixels": 134
+            },
+            {
+              "hex": "#505030",
+              "pixels": 85
+            },
+            {
+              "hex": "#707030",
+              "pixels": 74
+            },
+            {
+              "hex": "#b09050",
+              "pixels": 45
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plant",
+      "file": "DI_025_plant.glb",
+      "dimensions": [
+        2.4707096550509897,
+        2.541686458821699,
+        2.437747960812141
+      ],
+      "triangles": 3388,
+      "materials": [
+        {
+          "name": "Green",
+          "color": "#111d18",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "GoldTextured",
+          "color": "#fefefe",
+          "textured": true,
+          "textureSize": {
+            "width": 1024,
+            "height": 1024
+          },
+          "dominantColors": [
+            {
+              "hex": "#705030",
+              "pixels": 656
+            },
+            {
+              "hex": "#907030",
+              "pixels": 134
+            },
+            {
+              "hex": "#505030",
+              "pixels": 85
+            },
+            {
+              "hex": "#707030",
+              "pixels": 74
+            },
+            {
+              "hex": "#b09050",
+              "pixels": 45
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pot",
+      "file": "DI_015_pot.glb",
+      "dimensions": [
+        0.6746154129505157,
+        0.810809850692749,
+        0.6746152937412262
+      ],
+      "triangles": 380,
+      "materials": [
+        {
+          "name": "GoldTextured",
+          "color": "#fefefe",
+          "textured": true,
+          "textureSize": {
+            "width": 1024,
+            "height": 1024
+          },
+          "dominantColors": [
+            {
+              "hex": "#705030",
+              "pixels": 656
+            },
+            {
+              "hex": "#907030",
+              "pixels": 134
+            },
+            {
+              "hex": "#505030",
+              "pixels": 85
+            },
+            {
+              "hex": "#707030",
+              "pixels": 74
+            },
+            {
+              "hex": "#b09050",
+              "pixels": 45
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lamp",
+      "file": "DI_026_027_lamp.glb",
+      "dimensions": [
+        0.7075619995594025,
+        1.565830186009407,
+        0.7284067571163177
+      ],
+      "triangles": 762,
+      "materials": [
+        {
+          "name": "keepMat_Blue",
+          "color": "#6aadbf",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "GoldTextured",
+          "color": "#fefefe",
+          "textured": true,
+          "textureSize": {
+            "width": 1024,
+            "height": 1024
+          },
+          "dominantColors": [
+            {
+              "hex": "#705030",
+              "pixels": 656
+            },
+            {
+              "hex": "#907030",
+              "pixels": 134
+            },
+            {
+              "hex": "#505030",
+              "pixels": 85
+            },
+            {
+              "hex": "#707030",
+              "pixels": 74
+            },
+            {
+              "hex": "#b09050",
+              "pixels": 45
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wallLamp",
+      "file": "CI_109_classic_wall_lamp.glb",
+      "dimensions": [
+        0.6885289309444094,
+        1.0367981936684032,
+        0.5723656672162818
+      ],
+      "triangles": 1150,
+      "materials": [
+        {
+          "name": "Metal",
+          "color": "#756974",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "center",
+          "color": "#38301d",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "keepMat_light",
+          "color": "#d5b25c",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "glass",
+          "color": "#94d5dc",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        }
+      ]
+    },
+    {
+      "id": "crate",
+      "file": "CA_143_wooden_box.glb",
+      "dimensions": [
+        2.25,
+        1.4999994039535522,
+        1.5
+      ],
+      "triangles": 1028,
+      "materials": [
+        {
+          "name": "9,14.001",
+          "color": "#83736f",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        }
+      ]
+    },
+    {
+      "id": "barrel",
+      "file": "CI_102_barrel.glb",
+      "dimensions": [
+        1.4861695766448975,
+        1.499999761581421,
+        1.4868485927581787
+      ],
+      "triangles": 1400,
+      "materials": [
+        {
+          "name": "Wood",
+          "color": "#965f33",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "center",
+          "color": "#38301d",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        }
+      ]
+    },
+    {
+      "id": "chair",
+      "file": "CI_047_048_chair.glb",
+      "dimensions": [
+        0.7058094143867493,
+        1.4999985098838806,
+        0.7276968657970428
+      ],
+      "triangles": 4474,
+      "materials": [
+        {
+          "name": "cloth",
+          "color": "#384b50",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "ChairTextured",
+          "color": "#fefefe",
+          "textured": true,
+          "textureSize": {
+            "width": 256,
+            "height": 256
+          },
+          "dominantColors": [
+            {
+              "hex": "#705030",
+              "pixels": 699
+            },
+            {
+              "hex": "#905030",
+              "pixels": 310
+            },
+            {
+              "hex": "#907030",
+              "pixels": 14
+            },
+            {
+              "hex": "#703030",
+              "pixels": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "table",
+      "file": "CI_051_table.glb",
+      "dimensions": [
+        2.249208582016365,
+        1.1250000021598046,
+        2.249576632970161
+      ],
+      "triangles": 1200,
+      "materials": [
+        {
+          "name": "TableTexture",
+          "color": "#fefefe",
+          "textured": true,
+          "textureSize": {
+            "width": 256,
+            "height": 256
+          },
+          "dominantColors": [
+            {
+              "hex": "#705030",
+              "pixels": 699
+            },
+            {
+              "hex": "#905030",
+              "pixels": 310
+            },
+            {
+              "hex": "#907030",
+              "pixels": 14
+            },
+            {
+              "hex": "#703030",
+              "pixels": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desk",
+      "file": "DI_085_desk.glb",
+      "dimensions": [
+        1.4823308680215814,
+        1.8697197437286377,
+        2.752182960510254
+      ],
+      "triangles": 2838,
+      "materials": [
+        {
+          "name": "WoodTexture",
+          "color": "#fefefe",
+          "textured": true,
+          "textureSize": {
+            "width": 256,
+            "height": 256
+          },
+          "dominantColors": [
+            {
+              "hex": "#705030",
+              "pixels": 699
+            },
+            {
+              "hex": "#905030",
+              "pixels": 310
+            },
+            {
+              "hex": "#907030",
+              "pixels": 14
+            },
+            {
+              "hex": "#703030",
+              "pixels": 1
+            }
+          ]
+        },
+        {
+          "name": "yellow",
+          "color": "#d5b25c",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "paper",
+          "color": "#ededed",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "Material.011",
+          "color": "#5ea19c",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "Metal",
+          "color": "#3d373c",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "Material.015",
+          "color": "#fefefe",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "Knob",
+          "color": "#0e0a06",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "cover.001",
+          "color": "#56241f",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "cover.003",
+          "color": "#2d2827",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        }
+      ]
+    },
+    {
+      "id": "bed",
+      "file": "CA_159_simple_bed.glb",
+      "dimensions": [
+        2.9437873363494873,
+        1.1178670525550842,
+        1.442371129989624
+      ],
+      "triangles": 622,
+      "materials": [
+        {
+          "name": "10,3",
+          "color": "#8f8f87",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "6,3",
+          "color": "#57574f",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        }
+      ]
+    },
+    {
+      "id": "openBook",
+      "file": "CI_104_open_book.glb",
+      "dimensions": [
+        0.9707859946142889,
+        0.17246562913834995,
+        0.5627343356609344
+      ],
+      "triangles": 2528,
+      "materials": [
+        {
+          "name": "Material.001",
+          "color": "#2a4556",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "Material.002",
+          "color": "#e7e7e7",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "ZoesDiaryTexture",
+          "color": "#fefefe",
+          "textured": true,
+          "textureSize": {
+            "width": 1024,
+            "height": 512
+          },
+          "dominantColors": [
+            {
+              "hex": "#d0d0d0",
+              "pixels": 332
+            },
+            {
+              "hex": "#b0b0b0",
+              "pixels": 274
+            },
+            {
+              "hex": "#909090",
+              "pixels": 160
+            },
+            {
+              "hex": "#d0d0b0",
+              "pixels": 77
+            },
+            {
+              "hex": "#707070",
+              "pixels": 48
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "books",
+      "file": "CI_065_books.glb",
+      "dimensions": [
+        0.7539185311515755,
+        0.7468289210697955,
+        0.5883991221509435
+      ],
+      "triangles": 590,
+      "materials": [
+        {
+          "name": "BooksTextured",
+          "color": "#fefefe",
+          "textured": true,
+          "textureSize": {
+            "width": 256,
+            "height": 1024
+          },
+          "dominantColors": [
+            {
+              "hex": "#303010",
+              "pixels": 223
+            },
+            {
+              "hex": "#303030",
+              "pixels": 184
+            },
+            {
+              "hex": "#301010",
+              "pixels": 135
+            },
+            {
+              "hex": "#101010",
+              "pixels": 88
+            },
+            {
+              "hex": "#503030",
+              "pixels": 68
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jars",
+      "file": "GB_093_094_jars.glb",
+      "dimensions": [
+        0.5274161994457245,
+        0.7538294792175293,
+        2.0923287868499756
+      ],
+      "triangles": 1726,
+      "materials": [
+        {
+          "name": "Jar",
+          "color": "#6ea4a0",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "Label",
+          "color": "#fefcef",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        }
+      ]
+    },
+    {
+      "id": "column",
+      "file": "CA_045_mosaic_column.glb",
+      "dimensions": [
+        0.9340049922466278,
+        2.625085473060608,
+        0.9340049624443054
+      ],
+      "triangles": 2570,
+      "materials": [
+        {
+          "name": "2,11",
+          "color": "#1b2b2f",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "CA_045_texture",
+          "color": "#fefefe",
+          "textured": true,
+          "textureSize": {
+            "width": 2048,
+            "height": 1024
+          },
+          "dominantColors": [
+            {
+              "hex": "#705050",
+              "pixels": 280
+            },
+            {
+              "hex": "#305050",
+              "pixels": 202
+            },
+            {
+              "hex": "#101010",
+              "pixels": 127
+            },
+            {
+              "hex": "#103030",
+              "pixels": 69
+            },
+            {
+              "hex": "#507070",
+              "pixels": 59
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pillar",
+      "file": "DI_010_pillar.glb",
+      "dimensions": [
+        0.7735271453857422,
+        1.8736971616744995,
+        0.773527204990387
+      ],
+      "triangles": 712,
+      "materials": [
+        {
+          "name": "GoldTextured",
+          "color": "#fefefe",
+          "textured": true,
+          "textureSize": {
+            "width": 1024,
+            "height": 1024
+          },
+          "dominantColors": [
+            {
+              "hex": "#705030",
+              "pixels": 656
+            },
+            {
+              "hex": "#907030",
+              "pixels": 134
+            },
+            {
+              "hex": "#505030",
+              "pixels": 85
+            },
+            {
+              "hex": "#707030",
+              "pixels": 74
+            },
+            {
+              "hex": "#b09050",
+              "pixels": 45
+            }
+          ]
+        },
+        {
+          "name": "BlueWallPattern",
+          "color": "#fefefe",
+          "textured": true,
+          "textureSize": {
+            "width": 512,
+            "height": 512
+          },
+          "dominantColors": [
+            {
+              "hex": "#90b0b0",
+              "pixels": 295
+            },
+            {
+              "hex": "#709090",
+              "pixels": 264
+            },
+            {
+              "hex": "#f0f0f0",
+              "pixels": 254
+            },
+            {
+              "hex": "#70b0b0",
+              "pixels": 59
+            },
+            {
+              "hex": "#b0d0d0",
+              "pixels": 42
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stone",
+      "file": "CA_073_stone.glb",
+      "dimensions": [
+        1.1996639777064182,
+        0.7417093770879479,
+        1.1417435966523328
+      ],
+      "triangles": 304,
+      "materials": [
+        {
+          "name": "stone_texture",
+          "color": "#fefefe",
+          "textured": true,
+          "textureSize": {
+            "width": 1024,
+            "height": 1024
+          },
+          "dominantColors": [
+            {
+              "hex": "#101010",
+              "pixels": 311
+            },
+            {
+              "hex": "#303030",
+              "pixels": 222
+            },
+            {
+              "hex": "#305050",
+              "pixels": 165
+            },
+            {
+              "hex": "#103030",
+              "pixels": 124
+            },
+            {
+              "hex": "#303050",
+              "pixels": 110
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stoneVariant",
+      "file": "CA_073_stone_var1.glb",
+      "dimensions": [
+        1.1996639777064182,
+        0.7417093770879479,
+        1.1417435966523328
+      ],
+      "triangles": 304,
+      "materials": [
+        {
+          "name": "stone_texture",
+          "color": "#fefefe",
+          "textured": true,
+          "textureSize": {
+            "width": 1024,
+            "height": 1024
+          },
+          "dominantColors": [
+            {
+              "hex": "#101010",
+              "pixels": 311
+            },
+            {
+              "hex": "#303030",
+              "pixels": 222
+            },
+            {
+              "hex": "#305050",
+              "pixels": 165
+            },
+            {
+              "hex": "#103030",
+              "pixels": 124
+            },
+            {
+              "hex": "#303050",
+              "pixels": 110
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "window",
+      "file": "DI_087_window.glb",
+      "dimensions": [
+        0.75,
+        1.875,
+        1.5
+      ],
+      "triangles": 76,
+      "materials": [
+        {
+          "name": "wall_stuco_darkbrown",
+          "color": "#fefefe",
+          "textured": true,
+          "textureSize": {
+            "width": 256,
+            "height": 256
+          },
+          "dominantColors": [
+            {
+              "hex": "#705030",
+              "pixels": 965
+            },
+            {
+              "hex": "#703030",
+              "pixels": 59
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grille",
+      "file": "DI_034_035_open_wall.glb",
+      "dimensions": [
+        1.5,
+        2.249999761581421,
+        0
+      ],
+      "triangles": 2,
+      "materials": [
+        {
+          "name": "keepMat_open_wall_mat",
+          "color": "#fefefe",
+          "textured": true,
+          "textureSize": {
+            "width": 512,
+            "height": 512
+          },
+          "dominantColors": [
+            {
+              "hex": "#101010",
+              "pixels": 481
+            },
+            {
+              "hex": "#303030",
+              "pixels": 86
+            },
+            {
+              "hex": "#505030",
+              "pixels": 17
+            },
+            {
+              "hex": "#505050",
+              "pixels": 13
+            },
+            {
+              "hex": "#303010",
+              "pixels": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "entrance",
+      "file": "DI_003_004_006_007_entrance.glb",
+      "dimensions": [
+        0.75,
+        1.875,
+        0.7500005960464478
+      ],
+      "triangles": 276,
+      "materials": [
+        {
+          "name": "WallColor",
+          "color": "#a9856f",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "WallBluePattern",
+          "color": "#fefefe",
+          "textured": true,
+          "textureSize": {
+            "width": 128,
+            "height": 128
+          },
+          "dominantColors": [
+            {
+              "hex": "#90b0b0",
+              "pixels": 392
+            },
+            {
+              "hex": "#709090",
+              "pixels": 320
+            },
+            {
+              "hex": "#f0f0f0",
+              "pixels": 312
+            }
+          ]
+        },
+        {
+          "name": "WallPattern",
+          "color": "#fefefe",
+          "textured": true,
+          "textureSize": {
+            "width": 512,
+            "height": 512
+          },
+          "dominantColors": [
+            {
+              "hex": "#b0b0b0",
+              "pixels": 176
+            },
+            {
+              "hex": "#505050",
+              "pixels": 85
+            },
+            {
+              "hex": "#909070",
+              "pixels": 81
+            },
+            {
+              "hex": "#707050",
+              "pixels": 71
+            },
+            {
+              "hex": "#705050",
+              "pixels": 70
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "broadcaster",
+      "file": "DI_082_radio_broadcaster.glb",
+      "dimensions": [
+        1.3463027675309966,
+        1.4999949116673577,
+        2.1171527355909348
+      ],
+      "triangles": 7050,
+      "materials": [
+        {
+          "name": "12,11",
+          "color": "#779fa3",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "0,11",
+          "color": "#131b1f",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "7,11",
+          "color": "#435b5f",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "15,14",
+          "color": "#ebdfd7",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "13,10",
+          "color": "#63cbcb",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "3,7",
+          "color": "#2b3b27",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "5,4",
+          "color": "#7f0000",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "15,11",
+          "color": "#bbdfe3",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "6,10",
+          "color": "#064753",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "6,11",
+          "color": "#374f53",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "9,3",
+          "color": "#7b7b73",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "7,12",
+          "color": "#236787",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "9,13",
+          "color": "#736b7b",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "1,10",
+          "color": "#001723",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        }
+      ]
+    },
+    {
+      "id": "telescope",
+      "file": "DI_074_telescope.glb",
+      "dimensions": [
+        2.315106987953186,
+        2.9989620703244984,
+        3.754603429835095
+      ],
+      "triangles": 1444,
+      "materials": [
+        {
+          "name": "DarkGrey",
+          "color": "#648488",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "Black",
+          "color": "#000000",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "Lens",
+          "color": "#4e536a",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        }
+      ]
+    },
+    {
+      "id": "fence",
+      "file": "CA_004_005_iron_fence_grid_var1.glb",
+      "dimensions": [
+        2.4251380700114873,
+        2.838331351042576,
+        0.21516341059074282
+      ],
+      "triangles": 2232,
+      "materials": [
+        {
+          "name": "3,13",
+          "color": "#372f37",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        }
+      ]
+    },
+    {
+      "id": "ladder",
+      "file": "CA_015_iron_ladder.glb",
+      "dimensions": [
+        0.18000000715255737,
+        2.624814748764038,
+        2.2496695518493652
+      ],
+      "triangles": 980,
+      "materials": [
+        {
+          "name": "texture",
+          "color": "#fefefe",
+          "textured": true,
+          "textureSize": {
+            "width": 1024,
+            "height": 1024
+          },
+          "dominantColors": [
+            {
+              "hex": "#303030",
+              "pixels": 541
+            },
+            {
+              "hex": "#101010",
+              "pixels": 303
+            },
+            {
+              "hex": "#301030",
+              "pixels": 89
+            },
+            {
+              "hex": "#101030",
+              "pixels": 49
+            },
+            {
+              "hex": "#503030",
+              "pixels": 34
+            }
+          ]
+        },
+        {
+          "name": "9,3",
+          "color": "#7b7b73",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        }
+      ]
+    },
+    {
+      "id": "ropeRail",
+      "file": "CA_085_086_railing_straight_rope.glb",
+      "dimensions": [
+        0.09000003337860107,
+        0.5884663760662079,
+        0.7500000298023224
+      ],
+      "triangles": 16,
+      "materials": [
+        {
+          "name": "Rope",
+          "color": "#a98161",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        }
+      ]
+    },
+    {
+      "id": "chest",
+      "file": "CA_186_round_funny_chest.glb",
+      "dimensions": [
+        1.6623860400538062,
+        1.1269764792028933,
+        1.6708561034926328
+      ],
+      "triangles": 5840,
+      "materials": [
+        {
+          "name": "9,5",
+          "color": "#eb7f57",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        },
+        {
+          "name": "9,3",
+          "color": "#7b7b73",
+          "textured": false,
+          "textureSize": null,
+          "dominantColors": null
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "requests": [
+    {
+      "path": "native-props.html",
+      "status": 200
+    },
+    {
+      "path": "node_modules/three/build/three.module.js",
+      "status": 200
+    },
+    {
+      "path": "node_modules/three/examples/jsm/loaders/GLTFLoader.js",
+      "status": 200
+    },
+    {
+      "path": "node_modules/three/examples/jsm/utils/BufferGeometryUtils.js",
+      "status": 200
+    },
+    {
+      "path": "models/lba2/layouts/DI_011_fountain.glb",
+      "status": 200
+    },
+    {
+      "path": "models/lba2/layouts/DI_025_plant.glb",
+      "status": 200
+    },
+    {
+      "path": "models/lba2/layouts/DI_015_pot.glb",
+      "status": 200
+    },
+    {
+      "path": "models/lba2/layouts/DI_026_027_lamp.glb",
+      "status": 200
+    },
+    {
+      "path": "models/lba2/layouts/CI_109_classic_wall_lamp.glb",
+      "status": 200
+    },
+    {
+      "path": "models/lba2/layouts/CA_143_wooden_box.glb",
+      "status": 200
+    },
+    {
+      "path": "models/lba2/layouts/CI_102_barrel.glb",
+      "status": 200
+    },
+    {
+      "path": "models/lba2/layouts/CI_047_048_chair.glb",
+      "status": 200
+    },
+    {
+      "path": "models/lba2/layouts/CI_051_table.glb",
+      "status": 200
+    },
+    {
+      "path": "models/lba2/layouts/DI_085_desk.glb",
+      "status": 200
+    },
+    {
+      "path": "models/lba2/layouts/CA_159_simple_bed.glb",
+      "status": 200
+    },
+    {
+      "path": "models/lba2/layouts/CI_104_open_book.glb",
+      "status": 200
+    },
+    {
+      "path": "models/lba2/layouts/CI_065_books.glb",
+      "status": 200
+    },
+    {
+      "path": "models/lba2/layouts/GB_093_094_jars.glb",
+      "status": 200
+    },
+    {
+      "path": "models/lba2/layouts/CA_045_mosaic_column.glb",
+      "status": 200
+    },
+    {
+      "path": "models/lba2/layouts/DI_010_pillar.glb",
+      "status": 200
+    },
+    {
+      "path": "models/lba2/layouts/CA_073_stone.glb",
+      "status": 200
+    },
+    {
+      "path": "models/lba2/layouts/CA_073_stone_var1.glb",
+      "status": 200
+    },
+    {
+      "path": "models/lba2/layouts/DI_087_window.glb",
+      "status": 200
+    },
+    {
+      "path": "models/lba2/layouts/DI_034_035_open_wall.glb",
+      "status": 200
+    },
+    {
+      "path": "models/lba2/layouts/DI_003_004_006_007_entrance.glb",
+      "status": 200
+    },
+    {
+      "path": "models/lba2/layouts/DI_082_radio_broadcaster.glb",
+      "status": 200
+    },
+    {
+      "path": "models/lba2/layouts/DI_074_telescope.glb",
+      "status": 200
+    },
+    {
+      "path": "models/lba2/layouts/CA_004_005_iron_fence_grid_var1.glb",
+      "status": 200
+    },
+    {
+      "path": "models/lba2/layouts/CA_015_iron_ladder.glb",
+      "status": 200
+    },
+    {
+      "path": "models/lba2/layouts/CA_085_086_railing_straight_rope.glb",
+      "status": 200
+    },
+    {
+      "path": "models/lba2/layouts/CA_186_round_funny_chest.glb",
+      "status": 200
+    }
+  ],
+  "ready": true,
+  "passed": true
+}

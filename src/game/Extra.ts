@@ -110,6 +110,8 @@ export default class Extra {
      * at in the inspector for debugging purposes.
      */
     dbg: any = {};
+    /** Mission/content adapters may persist a pickup after native collection. */
+    onCollected?: () => void;
 
     static async bonus(
         game: Game,
@@ -511,6 +513,7 @@ export default class Extra {
             if (this.info && shouldCollect) {
                 this.collect(game, scene);
             }
+            if (shouldCollect && hitActor?.index === 0) this.onCollected?.();
             scene.removeExtra(this);
         }
     }
@@ -539,6 +542,7 @@ export default class Extra {
         game.getState().hero.keys += 1;
         this.info = 1;
         this.collect(game, scene);
+        this.onCollected?.();
         scene.removeExtra(this);
     }
 

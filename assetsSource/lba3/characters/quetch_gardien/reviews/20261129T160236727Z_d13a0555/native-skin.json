@@ -1,0 +1,24 @@
+{
+  "id": "quetch_gardien",
+  "character": "quetch_gardien",
+  "skin": "default",
+  "name": "Quetch — gardien de prison",
+  "race": "quetch",
+  "entity": 159,
+  "body": 0,
+  "base": 229,
+  "scale": [
+    1,
+    1,
+    1
+  ],
+  "idle": 0,
+  "walk": 1,
+  "speed": 0.68,
+  "exportClips": [
+    0,
+    1
+  ],
+  "preserveNativeGeometry": true,
+  "notes": "Gardien de prison Quetch adulte sur moustache_quetch BODY 229, entité 159, body 0. Silhouette longiligne, vrai visage moustachu, queue de cheval, topologie, normales et squelette natif de 17 os conservés. Aucun modèle Arthur/Twinsen, aucun rig réduit et aucune casquette ajoutée. Uniforme peint bleu gris, col et brassards écrus, insigne ocre à trois barrettes, petits boutons laiton, ceinture cuir et pantalon marine ; yeux peints sur les deux triangles natifs pour une lecture nette. Mains et teint du visage restent natifs. Vigile à clés et matraque LBA2 attachées séparément. Présentation dans la même cour que les deux Grobos et le chef Sphéro."
+}

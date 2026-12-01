@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "id": "arthur",
+  "name": "Arthur",
+  "skins": [
+    {
+      "id": "default",
+      "name": "Apparence principale"
+    }
+  ],
+  "race": "quetch",
+  "identity": {
+    "base": 0,
+    "height": 0.97,
+    "width": 0.96,
+    "depth": 0.96,
+    "headScale": 1,
+    "headBone": -1
+  },
+  "workflow": "native_skin"
+}

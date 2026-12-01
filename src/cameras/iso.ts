@@ -7,10 +7,11 @@ CAMERA_OFFSET.multiplyScalar(WORLD_SIZE);
 const ANGLE_LEFT = new THREE.Euler(0, -Math.PI / 2, 0, 'YXZ');
 const ANGLE_RIGHT = new THREE.Euler(0, Math.PI / 2, 0, 'YXZ');
 
-export function getIsometricCamera() {
+export function getIsometricCamera(roomCenter?: THREE.Vector3) {
     const w = window.innerWidth;
     const h = window.innerHeight;
-    const scale = BASE_SIZE / (w < h ? w : h);
+    const size = roomCenter ? BASE_SIZE * 1.24 : BASE_SIZE;
+    const scale = size / (w < h ? w : h);
     const camera = new THREE.OrthographicCamera(
         -w * 0.5 * scale,
         w * 0.5 * scale,
@@ -29,7 +30,7 @@ export function getIsometricCamera() {
         actorIndex,
         resize(width, height) {
             if (width !== this.width || height || this.height) {
-                const newScale = BASE_SIZE / (width < height ? width : height);
+                const newScale = size / (width < height ? width : height);
                 camera.left = -width * 0.5 * newScale;
                 camera.right = width * 0.5 * newScale;
                 camera.top = height * 0.5 * newScale;
@@ -41,7 +42,7 @@ export function getIsometricCamera() {
             if (!scene.actors[actorIndex].threeObject)
                 return;
 
-            const { objectPos, cameraPos } = getTargetPos(scene.actors[actorIndex]);
+            const { objectPos, cameraPos } = getTargetPos(scene.actors[actorIndex], roomCenter);
             controlsState.cameraLerp.copy(cameraPos);
             controlsState.cameraLookAtLerp.copy(objectPos);
             camera.position.copy(controlsState.cameraLerp);
@@ -59,7 +60,7 @@ export function getIsometricCamera() {
                 }
 
                 const target = scene.actors ? scene.actors[actorIndex] : scene.target;
-                const { objectPos, cameraPos } = getTargetPos(target);
+                const { objectPos, cameraPos } = getTargetPos(target, roomCenter);
 
                 controlsState.cameraLerp.lerpVectors(camera.position, cameraPos, 0.2);
                 controlsState.cameraLookAtLerp.lerpVectors(
@@ -76,7 +77,7 @@ export function getIsometricCamera() {
             if (!object.threeObject)
                 return;
 
-            const { objectPos, cameraPos } = getTargetPos(object);
+            const { objectPos, cameraPos } = getTargetPos(object, roomCenter);
 
             camera.position.copy(cameraPos);
             camera.lookAt(objectPos);
@@ -90,9 +91,13 @@ export function getIsometricCamera() {
     };
 }
 
-function getTargetPos(object) {
+function getTargetPos(object, roomCenter?: THREE.Vector3) {
     const objectPos = new THREE.Vector3();
     objectPos.applyMatrix4(object.threeObject.matrixWorld);
+    if (roomCenter) {
+        objectPos.x += THREE.MathUtils.clamp((roomCenter.x-objectPos.x)*.22,-1.2,1.2);
+        objectPos.z += THREE.MathUtils.clamp((roomCenter.z-objectPos.z)*.22,-1.2,1.2);
+    }
     const cameraPos = objectPos.clone();
     cameraPos.add(CAMERA_OFFSET);
     return { objectPos, cameraPos };

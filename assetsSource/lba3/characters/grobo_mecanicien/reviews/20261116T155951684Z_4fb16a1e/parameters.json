@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "id": "grobo_mecanicien",
+  "base": 54,
+  "skin": "default",
+  "skinName": "Apparence principale",
+  "height": 1.08,
+  "width": 1.03,
+  "depth": 1.03,
+  "headScale": 1,
+  "headBone": -1,
+  "palette": {},
+  "notes": "Correction : partir du vrai modèle Grobo adulte sans coiffe baggage_grobo #54 (entité 33), conserver toute sa géométrie, ses normales et ses 21 os. Silhouette trapue, tête large, grandes oreilles, trompe native et jambes courtes. Peau gris bleuté des Grobos, tempes et sourcils blancs pour son âge ; chemise bordeaux à poignets clairs, tablier de toile beige à bretelles croisées, poche cousue et outils discrets, pantalon vert sombre et bottines brunes. Aucun bonnet, aucune tête ni proportions Quetch. Attente et marche natives, promenade lente près de Chez Luc."
+}

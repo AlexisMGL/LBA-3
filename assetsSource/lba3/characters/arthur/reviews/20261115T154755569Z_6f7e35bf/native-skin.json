@@ -1,0 +1,16 @@
+{
+  "id": "arthur",
+  "name": "Arthur",
+  "entity": 121,
+  "body": 0,
+  "base": 180,
+  "scale": [
+    0.96,
+    0.97,
+    0.96
+  ],
+  "idle": 0,
+  "walk": 1,
+  "speed": 0.85,
+  "notes": "Jeune Quetch : haut jaune et pantalon bleu sombre peints sur le modèle du grand frère Quetch."
+}

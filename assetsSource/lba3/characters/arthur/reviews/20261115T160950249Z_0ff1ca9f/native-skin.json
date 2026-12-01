@@ -1,0 +1,16 @@
+{
+  "id": "arthur",
+  "name": "Arthur",
+  "entity": 121,
+  "body": 0,
+  "base": 180,
+  "scale": [
+    0.96,
+    0.97,
+    0.96
+  ],
+  "idle": 0,
+  "walk": 1,
+  "speed": 0.85,
+  "notes": "Arthur au teint clair : haut jaune, ourlet net, poche peinte et pantalon bleu ; peau, cheveux et vêtements traités séparément."
+}

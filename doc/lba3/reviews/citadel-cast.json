@@ -1,0 +1,1075 @@
+{
+  "errors": [],
+  "requests": [],
+  "audio": [],
+  "before": {
+    "scene": 42,
+    "error": "",
+    "visible": true,
+    "walkers": [
+      {
+        "id": "arthur",
+        "position": [
+          -1.875,
+          0.5895996093750007,
+          21.917499999999997
+        ],
+        "moving": true,
+        "time": 0.05,
+        "base": 0,
+        "frame": {
+          "interpolating": true,
+          "hasEnded": false,
+          "reachedLastFrame": false,
+          "step": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "animIndex": 1,
+          "currentFrame": 0,
+          "loopFrame": 1,
+          "currentTime": 50,
+          "keyframeChanged": false
+        },
+        "bones": 19,
+        "route": [
+          [
+            -1.875,
+            0.6103515625,
+            21.875
+          ],
+          [
+            -1.875,
+            0.30517578125,
+            22.5
+          ],
+          [
+            -1.875,
+            0.30517578125,
+            23.75
+          ],
+          [
+            -1.25,
+            0.30517578125,
+            24.375
+          ],
+          [
+            -0.625,
+            0.457763671875,
+            25
+          ],
+          [
+            -1.25,
+            0.457763671875,
+            25.625
+          ],
+          [
+            -1.25,
+            0.457763671875,
+            26.25
+          ],
+          [
+            -1.875,
+            0.457763671875,
+            26.875
+          ],
+          [
+            -1.875,
+            0.457763671875,
+            27.5
+          ],
+          [
+            -2.5,
+            0.30517578125,
+            27.5
+          ],
+          [
+            -4.375,
+            0.30517578125,
+            27.5
+          ],
+          [
+            -5,
+            0.457763671875,
+            28.125
+          ]
+        ],
+        "skeletons": 3
+      },
+      {
+        "id": "bernie",
+        "position": [
+          -5.625,
+          0.30517578125,
+          25
+        ],
+        "moving": false,
+        "time": 0.05,
+        "base": 326,
+        "frame": {
+          "hasEnded": false,
+          "reachedLastFrame": false,
+          "step": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "animIndex": 1489,
+          "currentFrame": 0,
+          "loopFrame": 1,
+          "currentTime": 50,
+          "keyframeChanged": false
+        },
+        "bones": 27,
+        "route": [
+          [
+            -5.625,
+            0.30517578125,
+            25
+          ],
+          [
+            -9.375,
+            0.30517578125,
+            28.75
+          ]
+        ],
+        "skeletons": 2
+      },
+      {
+        "id": "wilo",
+        "position": [
+          -6.875,
+          0.30517578125,
+          26.875
+        ],
+        "moving": false,
+        "time": 0.05,
+        "base": 136,
+        "frame": {
+          "hasEnded": false,
+          "reachedLastFrame": false,
+          "step": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "animIndex": 702,
+          "currentFrame": 0,
+          "loopFrame": 0,
+          "currentTime": 50,
+          "keyframeChanged": false
+        },
+        "bones": 22,
+        "route": [
+          [
+            -6.875,
+            0.30517578125,
+            26.875
+          ],
+          [
+            -11.875,
+            0.30517578125,
+            26.875
+          ],
+          [
+            -12.5,
+            0.30517578125,
+            26.25
+          ],
+          [
+            -13.75,
+            0.30517578125,
+            26.25
+          ]
+        ],
+        "skeletons": 1
+      },
+      {
+        "id": "zimer",
+        "position": [
+          -10.625,
+          0.30517578125,
+          26.25
+        ],
+        "moving": false,
+        "time": 0.05,
+        "base": 84,
+        "frame": {
+          "hasEnded": false,
+          "reachedLastFrame": false,
+          "step": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "animIndex": 457,
+          "currentFrame": 0,
+          "loopFrame": 0,
+          "currentTime": 50,
+          "keyframeChanged": false
+        },
+        "bones": 21,
+        "route": [
+          [
+            -10.625,
+            0.30517578125,
+            26.25
+          ],
+          [
+            -11.875,
+            0.30517578125,
+            25
+          ],
+          [
+            -14.375,
+            0.30517578125,
+            25
+          ],
+          [
+            -14.375,
+            0.30517578125,
+            23.125
+          ],
+          [
+            -14.375,
+            0.457763671875,
+            22.5
+          ],
+          [
+            -15,
+            0.6103515625,
+            21.875
+          ]
+        ],
+        "skeletons": 1
+      },
+      {
+        "id": "twinsen",
+        "position": [
+          -11.25,
+          0.30517578125,
+          23.75
+        ],
+        "moving": false,
+        "time": 0.05,
+        "base": 1,
+        "frame": {
+          "hasEnded": false,
+          "reachedLastFrame": false,
+          "step": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "animIndex": 0,
+          "currentFrame": 0,
+          "loopFrame": 1,
+          "currentTime": 50,
+          "keyframeChanged": false
+        },
+        "bones": 19,
+        "route": [
+          [
+            -11.25,
+            0.30517578125,
+            23.75
+          ],
+          [
+            -11.25,
+            0.30517578125,
+            17.5
+          ],
+          [
+            -11.875,
+            0.30517578125,
+            16.875
+          ]
+        ],
+        "skeletons": 3
+      },
+      {
+        "id": "grobo_mecanicien",
+        "position": [
+          -11.875,
+          0.30517578125,
+          20
+        ],
+        "moving": false,
+        "time": 0.05,
+        "base": 54,
+        "frame": {
+          "hasEnded": false,
+          "reachedLastFrame": true,
+          "step": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "animIndex": 356,
+          "currentFrame": 0,
+          "loopFrame": 0,
+          "currentTime": 50,
+          "keyframeChanged": false
+        },
+        "bones": 21,
+        "route": [
+          [
+            -11.875,
+            0.30517578125,
+            20
+          ],
+          [
+            -11.875,
+            0.30517578125,
+            19.375
+          ],
+          [
+            -11.25,
+            0.30517578125,
+            18.75
+          ],
+          [
+            -11.25,
+            0.30517578125,
+            18.125
+          ],
+          [
+            -10.625,
+            0.30517578125,
+            17.5
+          ],
+          [
+            -10.625,
+            0.30517578125,
+            14.375
+          ],
+          [
+            -9.375,
+            0.30517578125,
+            14.375
+          ]
+        ],
+        "skeletons": 1
+      }
+    ]
+  },
+  "nativeIntegrity": [
+    {
+      "id": "arthur",
+      "hash": {
+        "before": 955230117,
+        "after": 955230117
+      }
+    },
+    {
+      "id": "bernie",
+      "hash": {
+        "before": 3740000465,
+        "after": 3740000465
+      }
+    },
+    {
+      "id": "wilo",
+      "hash": {
+        "before": 498929545,
+        "after": 498929545
+      }
+    },
+    {
+      "id": "zimer",
+      "hash": {
+        "before": 156466102,
+        "after": 156466102
+      }
+    },
+    {
+      "id": "twinsen",
+      "hash": {
+        "before": 4058301050,
+        "after": 4058301050
+      }
+    },
+    {
+      "id": "grobo_mecanicien",
+      "hash": {
+        "before": 293624119,
+        "after": 293624119
+      }
+    }
+  ],
+  "morphology": [
+    {
+      "id": "grobo_mecanicien",
+      "base": 54,
+      "originalVisible": true,
+      "replacementPresent": false,
+      "head": {
+        "min": [
+          -0.244140625,
+          0.8908824324607849,
+          -0.3294059634208679
+        ],
+        "max": [
+          0.244140625,
+          1.2931852340698242,
+          0.37896451354026794
+        ],
+        "size": [
+          0.48828125,
+          0.4023028016090393,
+          0.7083704769611359
+        ]
+      },
+      "ears": {
+        "min": [
+          -0.614950954914093,
+          0.9850398898124695,
+          -0.2528553307056427
+        ],
+        "max": [
+          0.6604954600334167,
+          1.3780288696289062,
+          -0.012191100977361202
+        ],
+        "size": [
+          1.2754464149475098,
+          0.39298897981643677,
+          0.2406642297282815
+        ]
+      },
+      "hips": {
+        "min": [
+          -0.390625,
+          0.2497420608997345,
+          -0.3186374604701996
+        ],
+        "max": [
+          0.390625,
+          0.46708860993385315,
+          0.3897330164909363
+        ],
+        "size": [
+          0.78125,
+          0.21734654903411865,
+          0.7083704769611359
+        ]
+      },
+      "headAspect": 0.8239161376953125,
+      "earSpan": 2.6121142578125,
+      "hipWidth": 1.6
+    }
+  ],
+  "authored": [],
+  "after": {
+    "scene": 42,
+    "error": "",
+    "visible": true,
+    "walkers": [
+      {
+        "id": "arthur",
+        "position": [
+          -1.657864904727516,
+          0.30517578125,
+          23.919163656635146
+        ],
+        "moving": true,
+        "time": 2.534599999997766,
+        "base": 0,
+        "frame": {
+          "interpolating": false,
+          "hasEnded": false,
+          "reachedLastFrame": false,
+          "step": [
+            0,
+            0,
+            0.21191406250485065
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "animIndex": 1,
+          "currentFrame": 0,
+          "loopFrame": 1,
+          "currentTime": 65.10000000149012,
+          "keyframeChanged": false
+        },
+        "bones": 19,
+        "route": [
+          [
+            -1.875,
+            0.6103515625,
+            21.875
+          ],
+          [
+            -1.875,
+            0.30517578125,
+            22.5
+          ],
+          [
+            -1.875,
+            0.30517578125,
+            23.75
+          ],
+          [
+            -1.25,
+            0.30517578125,
+            24.375
+          ],
+          [
+            -0.625,
+            0.457763671875,
+            25
+          ],
+          [
+            -1.25,
+            0.457763671875,
+            25.625
+          ],
+          [
+            -1.25,
+            0.457763671875,
+            26.25
+          ],
+          [
+            -1.875,
+            0.457763671875,
+            26.875
+          ],
+          [
+            -1.875,
+            0.457763671875,
+            27.5
+          ],
+          [
+            -2.5,
+            0.30517578125,
+            27.5
+          ],
+          [
+            -4.375,
+            0.30517578125,
+            27.5
+          ],
+          [
+            -5,
+            0.457763671875,
+            28.125
+          ]
+        ],
+        "skeletons": 3
+      },
+      {
+        "id": "bernie",
+        "position": [
+          -6.739185326688168,
+          0.30517578125,
+          26.114185326688176
+        ],
+        "moving": true,
+        "time": 2.534599999997766,
+        "base": 326,
+        "frame": {
+          "interpolating": false,
+          "hasEnded": false,
+          "reachedLastFrame": true,
+          "step": [
+            0,
+            0,
+            1.9185871548063775
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "animIndex": 1491,
+          "currentFrame": 5,
+          "loopFrame": 3,
+          "currentTime": 33.100000001490116,
+          "keyframeChanged": false
+        },
+        "bones": 27,
+        "route": [
+          [
+            -5.625,
+            0.30517578125,
+            25
+          ],
+          [
+            -9.375,
+            0.30517578125,
+            28.75
+          ]
+        ],
+        "skeletons": 2
+      },
+      {
+        "id": "wilo",
+        "position": [
+          -8.429369999999972,
+          0.30517578125,
+          26.875
+        ],
+        "moving": true,
+        "time": 2.534599999997766,
+        "base": 136,
+        "frame": {
+          "interpolating": false,
+          "hasEnded": false,
+          "reachedLastFrame": true,
+          "step": [
+            -0.27743252840909094,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "animIndex": 703,
+          "currentFrame": 3,
+          "loopFrame": 1,
+          "currentTime": 99.50000000372529,
+          "keyframeChanged": false
+        },
+        "bones": 22,
+        "route": [
+          [
+            -6.875,
+            0.30517578125,
+            26.875
+          ],
+          [
+            -11.875,
+            0.30517578125,
+            26.875
+          ],
+          [
+            -12.5,
+            0.30517578125,
+            26.25
+          ],
+          [
+            -13.75,
+            0.30517578125,
+            26.25
+          ]
+        ],
+        "skeletons": 1
+      },
+      {
+        "id": "zimer",
+        "position": [
+          -11.66355601379994,
+          0.30517578125,
+          25.211443986200045
+        ],
+        "moving": true,
+        "time": 2.534599999997766,
+        "base": 84,
+        "frame": {
+          "interpolating": false,
+          "hasEnded": false,
+          "reachedLastFrame": false,
+          "step": [
+            0,
+            0,
+            1.341601562499515
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "animIndex": 458,
+          "currentFrame": 5,
+          "loopFrame": 4,
+          "currentTime": 116.10000000149012,
+          "keyframeChanged": false
+        },
+        "bones": 21,
+        "route": [
+          [
+            -10.625,
+            0.30517578125,
+            26.25
+          ],
+          [
+            -11.875,
+            0.30517578125,
+            25
+          ],
+          [
+            -14.375,
+            0.30517578125,
+            25
+          ],
+          [
+            -14.375,
+            0.30517578125,
+            23.125
+          ],
+          [
+            -14.375,
+            0.457763671875,
+            22.5
+          ],
+          [
+            -15,
+            0.6103515625,
+            21.875
+          ]
+        ],
+        "skeletons": 1
+      },
+      {
+        "id": "twinsen",
+        "position": [
+          -11.25,
+          0.30517578125,
+          22.416479999998188
+        ],
+        "moving": true,
+        "time": 2.534599999997766,
+        "base": 1,
+        "frame": {
+          "interpolating": false,
+          "hasEnded": false,
+          "reachedLastFrame": true,
+          "step": [
+            0,
+            0,
+            1.46484375
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "animIndex": 1,
+          "currentFrame": 1,
+          "loopFrame": 1,
+          "currentTime": 199.30000000447035,
+          "keyframeChanged": false
+        },
+        "bones": 19,
+        "route": [
+          [
+            -11.25,
+            0.30517578125,
+            23.75
+          ],
+          [
+            -11.25,
+            0.30517578125,
+            17.5
+          ],
+          [
+            -11.875,
+            0.30517578125,
+            16.875
+          ]
+        ],
+        "skeletons": 3
+      },
+      {
+        "id": "grobo_mecanicien",
+        "position": [
+          -11.648546825430225,
+          0.30517578125,
+          19.197240957722975
+        ],
+        "moving": true,
+        "time": 2.534599999997766,
+        "base": 54,
+        "frame": {
+          "interpolating": false,
+          "hasEnded": false,
+          "reachedLastFrame": false,
+          "step": [
+            0,
+            0,
+            0.8138020833333334
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "animIndex": 357,
+          "currentFrame": 1,
+          "loopFrame": 1,
+          "currentTime": 16.600000001490116,
+          "keyframeChanged": false
+        },
+        "bones": 21,
+        "route": [
+          [
+            -11.875,
+            0.30517578125,
+            20
+          ],
+          [
+            -11.875,
+            0.30517578125,
+            19.375
+          ],
+          [
+            -11.25,
+            0.30517578125,
+            18.75
+          ],
+          [
+            -11.25,
+            0.30517578125,
+            18.125
+          ],
+          [
+            -10.625,
+            0.30517578125,
+            17.5
+          ],
+          [
+            -10.625,
+            0.30517578125,
+            14.375
+          ],
+          [
+            -9.375,
+            0.30517578125,
+            14.375
+          ]
+        ],
+        "skeletons": 1
+      }
+    ]
+  },
+  "trunk": {
+    "bones": 22,
+    "before": [
+      -0.2265462191296037,
+      0.23241836002168706,
+      -0.018956339437065334,
+      0.9456739256837199,
+      -0.2265462191296037,
+      0.23241836002168706,
+      -0.018956339437065334,
+      0.9456739256837199,
+      -0.20260797985726095,
+      0.2535576659761026,
+      0.07407406300077571,
+      0.9429589332062496
+    ],
+    "after": [
+      -0.1301007403117264,
+      0.18043061384344478,
+      -0.07894322989095866,
+      0.9717440802046606,
+      -0.1301007403117264,
+      0.18043061384344478,
+      -0.07894322989095866,
+      0.9717440802046606,
+      -0.13365345052049576,
+      0.1778149718261849,
+      -0.09819931956046259,
+      0.9699873631116444
+    ],
+    "changed": true
+  },
+  "secondary": {
+    "grobo_mecanicien": {
+      "bones": 21,
+      "changedBones": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    }
+  },
+  "exports": [
+    {
+      "id": "arthur",
+      "meshes": 1,
+      "textures": 1,
+      "finite": true,
+      "animations": 0,
+      "revision": "20261116T135124625Z_a78bf7cc",
+      "sha256": "19e9f3d43086999f703b7f563a7dca1594bbc09dc288fec33b279679c7d0963e"
+    },
+    {
+      "id": "bernie",
+      "meshes": 1,
+      "textures": 1,
+      "finite": true,
+      "animations": 0,
+      "revision": "20261115T162030343Z_28eaec7a",
+      "sha256": "013e28cfdd718549329f20e7c15fd1ebd2fb5c7de66bf65133b5c8f999b0992f"
+    },
+    {
+      "id": "wilo",
+      "meshes": 1,
+      "textures": 1,
+      "finite": true,
+      "animations": 0,
+      "revision": "20261115T161025122Z_eaaa354f",
+      "sha256": "b5a7ac4b34caeaa33f93a7537830e9d531027785ef5d9706d82615ad16ace486"
+    },
+    {
+      "id": "zimer",
+      "meshes": 1,
+      "textures": 1,
+      "finite": true,
+      "animations": 0,
+      "revision": "20261115T161828749Z_c6fe892a",
+      "sha256": "09fcdcdb9f0366051d862719b3b63cdcae79daa52586f0cb79001f1a05b7e821"
+    },
+    {
+      "id": "twinsen",
+      "meshes": 1,
+      "textures": 1,
+      "finite": true,
+      "animations": 0,
+      "revision": "20261116T143500899Z_ee18ca71",
+      "sha256": "c8814841324c8ae37eab95643165c71b085eaaab28a970db419f7cb357da2b42"
+    },
+    {
+      "id": "grobo_mecanicien",
+      "meshes": 1,
+      "textures": 1,
+      "finite": true,
+      "animations": 0,
+      "revision": "20261116T160217978Z_78d94275",
+      "sha256": "6e218650e83a66c39144bff4f912988e596ee93ce5ae8257d3b65021f661571c"
+    }
+  ],
+  "animations": {
+    "arthur": {
+      "bones": 19,
+      "clips": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "moved": true,
+      "independent": true,
+      "finite": true,
+      "duration": 0.800000011920929,
+      "revision": "20261116T135124625Z_a78bf7cc",
+      "sha256": "0cec23ea539b5928c3288c065f837a61774fd441088b059bc7ccccee81fda28a"
+    },
+    "twinsen": {
+      "bones": 19,
+      "clips": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "moved": true,
+      "independent": true,
+      "finite": true,
+      "duration": 0.800000011920929,
+      "revision": "20261116T143500899Z_ee18ca71",
+      "sha256": "15a08d63c5612f697d0544c9605c6644fdbbb585a7c47706930baff37dc3625c"
+    },
+    "grobo_mecanicien": {
+      "bones": 21,
+      "clips": [
+        "idle",
+        "walk"
+      ],
+      "moved": true,
+      "independent": true,
+      "finite": true,
+      "duration": 1.2000000476837158,
+      "revision": "20261116T160217978Z_78d94275",
+      "sha256": "573a25df0024a916a89fe67850307658a1a6243adfbe9213c0b554ef059e0455"
+    }
+  },
+  "arthurAnimation": {
+    "bones": 19,
+    "clips": [
+      "idle",
+      "walk",
+      "run"
+    ],
+    "moved": true,
+    "independent": true,
+    "finite": true,
+    "duration": 0.800000011920929,
+    "revision": "20261116T135124625Z_a78bf7cc",
+    "sha256": "0cec23ea539b5928c3288c065f837a61774fd441088b059bc7ccccee81fda28a"
+  },
+  "patrol": {
+    "turns": {
+      "bernie": 14,
+      "twinsen": 11,
+      "wilo": 11,
+      "zimer": 11,
+      "arthur": 9,
+      "grobo_mecanicien": 9
+    },
+    "unsafe": 0
+  },
+  "lifecycle": {
+    "hidden": true,
+    "count": 6,
+    "after": 6,
+    "attached": true
+  },
+  "startingScene": {
+    "scene": 3,
+    "phase": "conversation",
+    "skin": "arthur",
+    "scale": [
+      0.96,
+      0.97,
+      0.96
+    ],
+    "body": 0,
+    "elderSkin": "twinsen",
+    "elderBody": 1,
+    "integrity": {
+      "before": 955230117,
+      "after": 955230117
+    },
+    "independent": true
+  }
+}

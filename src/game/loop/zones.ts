@@ -62,6 +62,13 @@ export function processZones(game: Game, scene: Scene, time: Time) {
     const pos = hero.physics.position.clone();
     game.controlsState.camZone = null;
     for (const zone of scene.zones) {
+        if (game.prologue.enabled && zone.props.type === ZoneType.TELEPORT) {
+            if (game.prologue.checkDoor(scene, zone)) { break; }
+            continue;
+        }
+        if (game.prologue.enabled && zone.props.type !== ZoneType.CAMERA) {
+            continue;
+        }
         if (zone instanceof ScenericZone)
             continue;
 
@@ -153,7 +160,7 @@ function LADDER(game: Game, scene: Scene, zone: Zone, hero: Actor, _time: Time) 
 // in the new scene. This function attempts to work out the closest
 // corresponding "exit" zone in the newScene and snap the location to that. If
 // no such zone exists we fall back to the default location on the zone props.
-function calculateTargetPosition(hero: Actor, zone: TeleportZone, newScene: Scene) {
+export function calculateTargetPosition(hero: Actor, zone: TeleportZone, newScene: Scene) {
     // MAX_ZONE_DIST is the farthest away we would consider a TELEPORT
     // zone "the" matching zone we're looking for.
     const MAX_ZONE_DIST = 5 * BRICK_SIZE * WORLD_SCALE;
@@ -216,7 +223,8 @@ function calculateTargetPosition(hero: Actor, zone: TeleportZone, newScene: Scen
         delta = (hero.physics.position.z - zone.props.box.zMin) / lenZ;
     }
     const lenY = zone.props.box.yMax - zone.props.box.yMin;
-    const deltaY = (hero.physics.position.y - zone.props.box.yMin) / lenY;
+    delta = THREE.MathUtils.clamp(delta, 0, 1);
+    const deltaY = THREE.MathUtils.clamp((hero.physics.position.y - zone.props.box.yMin) / lenY, 0, 1);
 
     if (closestZone) {
         // console.log("Current scene ID: " + closestZone.targetScene +
@@ -396,7 +404,7 @@ function TEXT(game: Game, scene: Scene, zone: Zone, hero: Actor, _time: Time) {
             game.setUiState({
                 text: {
                     type: text.type === 3 ? 'big' : 'small',
-                    value: text.value,
+                    value: text.onRead ? text.onRead() : text.value,
                     color: getHtmlColor(scene.props.palette, (zone.textColor * 16) + 12)
                 }
             });
@@ -422,7 +430,12 @@ function TEXT(game: Game, scene: Scene, zone: Zone, hero: Actor, _time: Time) {
                 };
             }
 
-            hero.playVoice(text.index, scene.props.textBankId, onVoiceEndedCallback);
+            if (!text.silent) {
+                hero.playVoice(text.index, scene.props.textBankId, onVoiceEndedCallback);
+            } else if (vrFirstPerson) {
+                // Keep the silent text on screen briefly in VR, where there is no skip listener.
+                setTimeout(onVoiceEndedCallback, 3500);
+            }
         }
     }
     if (scene.zoneState.ended) {

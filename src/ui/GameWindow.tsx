@@ -145,7 +145,10 @@ export default class GameWindow extends FrameListener<GameWindowProps, UIState> 
     }
 
     async onSceneManagerReady(sceneManager) {
-        if (getParams().scene >= 0) {
+        if (this.game.prologue.enabled) {
+            await this.preloadPromise;
+            sceneManager.hideMenuAndGoto(getParams().scene >= 0 ? getParams().scene : 3);
+        } else if (getParams().scene >= 0) {
             await this.preloadPromise;
             sceneManager.hideMenuAndGoto(getParams().scene);
         }
@@ -162,7 +165,7 @@ export default class GameWindow extends FrameListener<GameWindowProps, UIState> 
     onGameReady() {
         this.game.loaded('game');
         this.game.clock.start();
-        if (getParams().scene === -1) {
+        if (getParams().scene === -1 && !this.game.prologue.enabled) {
             this.showMenu();
         }
         if (this.props.vrSession) {

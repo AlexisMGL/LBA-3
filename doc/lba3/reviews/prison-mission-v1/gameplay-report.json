@@ -1,0 +1,2011 @@
+{
+  "passed": true,
+  "started": "2026-11-29T21:54:01.154Z",
+  "errors": [],
+  "missing": [],
+  "steps": [
+    {
+      "name": "arrival-and-inventory",
+      "passed": true,
+      "result": {
+        "scene": 404,
+        "loading": false,
+        "paused": false,
+        "quest": {
+          "version": 1,
+          "welcomed": false,
+          "fishermanMet": false,
+          "tralusDead": [],
+          "caveCleared": false,
+          "showersReached": false,
+          "uniformOwned": false,
+          "wearingUniform": false,
+          "hasBook": true,
+          "hasKey": false,
+          "supFreed": false,
+          "radioDestroyed": false,
+          "completed": false,
+          "alert": false,
+          "fishingDone": false,
+          "visitedRooms": [
+            404
+          ]
+        },
+        "life": 255,
+        "hero": [
+          22.5,
+          0.999755859375,
+          6
+        ],
+        "skin": "arthur",
+        "dialogue": "",
+        "actors": [
+          {
+            "i": 0,
+            "base": 0,
+            "bones": 19,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              22.5,
+              0.999755859375,
+              6
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 1,
+            "base": 25,
+            "bones": 4,
+            "life": 0,
+            "dead": false,
+            "visible": false,
+            "pos": [
+              22.5,
+              1,
+              6
+            ],
+            "anim": 0
+          },
+          {
+            "i": 2,
+            "npc": "gate_guard",
+            "kind": "guard",
+            "base": 244,
+            "bones": 21,
+            "life": 24,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              21.15,
+              4.375,
+              29.1
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 3,
+            "npc": "courtyard_guard",
+            "kind": "guard",
+            "base": 244,
+            "bones": 21,
+            "life": 24,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              24.5,
+              4.375,
+              29.1
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 4,
+            "npc": "fisherman",
+            "kind": "civilian",
+            "base": 119,
+            "bones": 17,
+            "life": 255,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              11.3,
+              1.875,
+              13.1
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 5,
+            "npc": "dockworker",
+            "kind": "civilian",
+            "base": 54,
+            "bones": 21,
+            "life": 255,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              24.2,
+              0.999755859375,
+              7.9
+            ],
+            "anim": 0,
+            "frame": 0
+          }
+        ],
+        "world": {},
+        "independent": true
+      }
+    },
+    {
+      "name": "greeting",
+      "passed": true,
+      "result": {
+        "text": "Pompon : Bienvenue à l’Hacienda ! La vue est publique, la prison ne l’est pas. Sans uniforme, personne ne passe ces portes.",
+        "audio": {
+          "state": "playing",
+          "context": "running",
+          "duration": 7.52,
+          "activated": true
+        }
+      }
+    },
+    {
+      "name": "intrusion-causes-real-damage",
+      "passed": true,
+      "result": {
+        "before": 255,
+        "after": 241,
+        "guard": {
+          "i": 2,
+          "npc": "sas_guard",
+          "kind": "guard",
+          "base": 229,
+          "bones": 17,
+          "life": 24,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            23.5,
+            1.875,
+            20.2
+          ],
+          "anim": 0,
+          "frame": 3
+        }
+      }
+    },
+    {
+      "name": "fisherman",
+      "passed": true,
+      "result": "Basile l’Hameçon : Je promenais mon bouchon jusque dans la grotte. Depuis les Tralus, même mon ombre refuse d’y descendre."
+    },
+    {
+      "name": "ladder-blocked-before-tralus",
+      "passed": true,
+      "result": {
+        "scene": 402,
+        "loading": false,
+        "paused": false,
+        "quest": {
+          "version": 1,
+          "welcomed": true,
+          "fishermanMet": true,
+          "tralusDead": [],
+          "caveCleared": false,
+          "showersReached": false,
+          "uniformOwned": false,
+          "wearingUniform": false,
+          "hasBook": true,
+          "hasKey": false,
+          "supFreed": false,
+          "radioDestroyed": false,
+          "completed": false,
+          "alert": true,
+          "fishingDone": false,
+          "visitedRooms": [
+            402,
+            404,
+            411
+          ]
+        },
+        "life": 241,
+        "hero": [
+          16.25,
+          4.375,
+          11.6
+        ],
+        "skin": "arthur",
+        "dialogue": "",
+        "actors": [
+          {
+            "i": 0,
+            "base": 0,
+            "bones": 19,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              16.25,
+              4.375,
+              11.6
+            ],
+            "anim": 0,
+            "frame": 2
+          },
+          {
+            "i": 1,
+            "base": 25,
+            "bones": 4,
+            "life": 255,
+            "dead": false,
+            "visible": false,
+            "pos": [
+              40.625,
+              0,
+              0
+            ],
+            "anim": 0
+          },
+          {
+            "i": 2,
+            "base": 108,
+            "bones": 18,
+            "life": 2,
+            "dead": false,
+            "visible": false,
+            "pos": [
+              6.6015625,
+              6.904296875,
+              35.6640625
+            ],
+            "anim": 0
+          },
+          {
+            "i": 3,
+            "base": 109,
+            "bones": 24,
+            "life": 45,
+            "dead": false,
+            "visible": false,
+            "pos": [
+              31.25,
+              2.8125,
+              31.25
+            ],
+            "anim": 0
+          },
+          {
+            "i": 4,
+            "life": 255,
+            "dead": false,
+            "visible": false,
+            "pos": [
+              12.8125,
+              4.0625,
+              35
+            ],
+            "anim": 0
+          },
+          {
+            "i": 5,
+            "life": 255,
+            "dead": false,
+            "visible": false,
+            "pos": [
+              6.6015625,
+              4.0625,
+              35
+            ],
+            "anim": 0
+          },
+          {
+            "i": 6,
+            "base": 109,
+            "bones": 24,
+            "life": 45,
+            "dead": false,
+            "visible": false,
+            "pos": [
+              11.7578125,
+              2.8125,
+              26.73828125
+            ],
+            "anim": 0
+          },
+          {
+            "i": 7,
+            "npc": "garde_palier_grotte",
+            "kind": "guard",
+            "base": 244,
+            "bones": 21,
+            "life": 24,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              16.796811702978903,
+              4.375,
+              18.386498557032635
+            ],
+            "anim": 1,
+            "frame": 2
+          },
+          {
+            "i": 8,
+            "npc": "explorer_402",
+            "kind": "civilian",
+            "base": 222,
+            "bones": 16,
+            "life": 255,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              13.5,
+              4.375,
+              17.5
+            ],
+            "anim": 0,
+            "frame": 1
+          }
+        ],
+        "world": {}
+      }
+    },
+    {
+      "name": "tralus-native-magic-ball",
+      "passed": true,
+      "result": {
+        "first": [
+          {
+            "attempt": 0,
+            "before": 45,
+            "after": 45,
+            "dead": false,
+            "during": {
+              "ball": 0,
+              "weapon": 1,
+              "anim": 15,
+              "frame": 2,
+              "life": "241",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 0,
+              "position": [
+                23.186525565960366,
+                2.7081087475354395,
+                15.221902102909716
+              ]
+            }
+          },
+          {
+            "attempt": 1,
+            "before": 45,
+            "after": 26,
+            "dead": false,
+            "during": {
+              "ball": 0,
+              "weapon": 1,
+              "anim": 15,
+              "frame": 2,
+              "life": "241",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 0,
+              "position": [
+                22.08090914247705,
+                3.1066569888792195,
+                14.880158559720922
+              ]
+            }
+          },
+          {
+            "attempt": 2,
+            "before": 26,
+            "after": 7,
+            "dead": false,
+            "during": {
+              "ball": 0,
+              "weapon": 1,
+              "anim": 15,
+              "frame": 2,
+              "life": "241",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 0,
+              "position": [
+                23.93029978290127,
+                3.106358447390066,
+                14.21429154541765
+              ]
+            }
+          },
+          {
+            "attempt": 3,
+            "before": 7,
+            "after": 0,
+            "dead": true,
+            "during": {
+              "ball": 0,
+              "weapon": 1,
+              "anim": 15,
+              "frame": 2,
+              "life": "241",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 0,
+              "position": [
+                25.626714781028284,
+                3.110232765027701,
+                14.16596769733857
+              ]
+            }
+          }
+        ],
+        "second": [
+          {
+            "attempt": 0,
+            "before": 45,
+            "after": 45,
+            "dead": false,
+            "during": {
+              "ball": 0,
+              "weapon": 1,
+              "anim": 15,
+              "frame": 2,
+              "life": "241",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 0,
+              "position": [
+                20.207616642494738,
+                3.809460162339031,
+                18.020369802217875
+              ]
+            }
+          },
+          {
+            "attempt": 1,
+            "before": 45,
+            "after": 45,
+            "dead": false,
+            "during": {
+              "ball": 0,
+              "weapon": 1,
+              "anim": 15,
+              "frame": 2,
+              "life": "241",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 0,
+              "position": [
+                19.46622502832685,
+                3.7902354626727757,
+                17.548620898585163
+              ]
+            }
+          },
+          {
+            "attempt": 2,
+            "before": 45,
+            "after": 26,
+            "dead": false,
+            "during": {
+              "ball": 0,
+              "weapon": 1,
+              "anim": 15,
+              "frame": 2,
+              "life": "241",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 0,
+              "position": [
+                19.138242334959553,
+                4.191462087530006,
+                17.045836613160663
+              ]
+            }
+          },
+          {
+            "attempt": 3,
+            "before": 26,
+            "after": 26,
+            "dead": false,
+            "during": {
+              "ball": 0,
+              "weapon": 1,
+              "anim": 15,
+              "frame": 2,
+              "life": "241",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 3,
+              "position": [
+                18.093672157213653,
+                2.3982854518090906,
+                14.869045127521744
+              ]
+            }
+          },
+          {
+            "attempt": 4,
+            "before": 26,
+            "after": 7,
+            "dead": false,
+            "during": {
+              "ball": 0,
+              "weapon": 1,
+              "anim": 15,
+              "frame": 2,
+              "life": "241",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 0,
+              "position": [
+                18.111506372529302,
+                2.7579715401619485,
+                22.832727997752254
+              ]
+            }
+          },
+          {
+            "attempt": 5,
+            "before": 7,
+            "after": 0,
+            "dead": true,
+            "during": {
+              "ball": 0,
+              "weapon": 1,
+              "anim": 15,
+              "frame": 2,
+              "life": "241",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 0,
+              "position": [
+                19.405554303280812,
+                2.404907919135702,
+                22.719950810377554
+              ]
+            }
+          }
+        ],
+        "quest": {
+          "version": 1,
+          "welcomed": true,
+          "fishermanMet": true,
+          "tralusDead": [
+            3,
+            6
+          ],
+          "caveCleared": true,
+          "showersReached": false,
+          "uniformOwned": false,
+          "wearingUniform": false,
+          "hasBook": true,
+          "hasKey": false,
+          "supFreed": false,
+          "radioDestroyed": false,
+          "completed": false,
+          "alert": true,
+          "fishingDone": false,
+          "visitedRooms": [
+            400,
+            402,
+            404,
+            411
+          ]
+        }
+      }
+    },
+    {
+      "name": "ladder-to-showers",
+      "passed": true,
+      "result": {
+        "scene": 414,
+        "loading": false,
+        "paused": false,
+        "quest": {
+          "version": 1,
+          "welcomed": true,
+          "fishermanMet": true,
+          "tralusDead": [
+            3,
+            6
+          ],
+          "caveCleared": true,
+          "showersReached": true,
+          "uniformOwned": false,
+          "wearingUniform": false,
+          "hasBook": true,
+          "hasKey": false,
+          "supFreed": false,
+          "radioDestroyed": false,
+          "completed": false,
+          "alert": true,
+          "fishingDone": false,
+          "visitedRooms": [
+            400,
+            402,
+            404,
+            411,
+            414
+          ]
+        },
+        "life": 226,
+        "hero": [
+          20,
+          1.875,
+          16.200000000000003
+        ],
+        "skin": "arthur",
+        "dialogue": "",
+        "actors": [
+          {
+            "i": 0,
+            "base": 0,
+            "bones": 19,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              20,
+              1.875,
+              16.200000000000003
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 1,
+            "base": 25,
+            "bones": 4,
+            "life": 0,
+            "dead": false,
+            "visible": false,
+            "pos": [
+              20,
+              1.875,
+              20
+            ],
+            "anim": 0
+          },
+          {
+            "i": 2,
+            "npc": "garde_vestiaire",
+            "kind": "guard",
+            "base": 244,
+            "bones": 21,
+            "life": 24,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              15.9,
+              1.875,
+              22.100000000000005
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 3,
+            "npc": "laundry",
+            "kind": "civilian",
+            "base": 54,
+            "bones": 21,
+            "life": 255,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              24.1,
+              1.875,
+              22.5
+            ],
+            "anim": 0,
+            "frame": 0
+          }
+        ],
+        "world": {}
+      }
+    },
+    {
+      "name": "locker-and-disguise",
+      "passed": true,
+      "result": {
+        "scene": 414,
+        "loading": false,
+        "paused": false,
+        "quest": {
+          "version": 1,
+          "welcomed": true,
+          "fishermanMet": true,
+          "tralusDead": [
+            3,
+            6
+          ],
+          "caveCleared": true,
+          "showersReached": true,
+          "uniformOwned": true,
+          "wearingUniform": true,
+          "hasBook": true,
+          "hasKey": false,
+          "supFreed": false,
+          "radioDestroyed": false,
+          "completed": false,
+          "alert": false,
+          "fishingDone": false,
+          "visitedRooms": [
+            400,
+            402,
+            404,
+            411,
+            414
+          ]
+        },
+        "life": 226,
+        "hero": [
+          18.8375,
+          1.875,
+          18.45
+        ],
+        "skin": "arthur_prison_guard",
+        "dialogue": "",
+        "actors": [
+          {
+            "i": 0,
+            "base": 0,
+            "bones": 19,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              18.8375,
+              1.875,
+              18.45
+            ],
+            "anim": 0,
+            "frame": 2
+          },
+          {
+            "i": 1,
+            "base": 25,
+            "bones": 4,
+            "life": 0,
+            "dead": false,
+            "visible": false,
+            "pos": [
+              20,
+              1.875,
+              20
+            ],
+            "anim": 0
+          },
+          {
+            "i": 2,
+            "npc": "garde_vestiaire",
+            "kind": "guard",
+            "base": 244,
+            "bones": 21,
+            "life": 24,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              15.9,
+              1.875,
+              22.100000000000005
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 3,
+            "npc": "laundry",
+            "kind": "civilian",
+            "base": 54,
+            "bones": 21,
+            "life": 255,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              24.1,
+              1.875,
+              22.5
+            ],
+            "anim": 0,
+            "frame": 1
+          }
+        ],
+        "world": {}
+      }
+    },
+    {
+      "name": "uniform-prevents-aggression",
+      "passed": true,
+      "result": {
+        "before": 226,
+        "after": 226
+      }
+    },
+    {
+      "name": "native-doorway-walking-and-returns",
+      "passed": true,
+      "result": [
+        {
+          "from": 403,
+          "to": 400,
+          "start": [
+            19.6,
+            1.875,
+            15
+          ],
+          "finish": [
+            7.570898437497819,
+            1.875,
+            20
+          ]
+        },
+        {
+          "from": 415,
+          "to": 416,
+          "start": [
+            15.700000000000003,
+            2.8125,
+            20
+          ],
+          "finish": [
+            30.83481445312282,
+            1.875,
+            20
+          ]
+        },
+        {
+          "from": 423,
+          "to": 404,
+          "start": [
+            20,
+            2.8125,
+            16.4
+          ],
+          "finish": [
+            33.8,
+            9.25048828125,
+            35.82805664062281
+          ]
+        },
+        {
+          "from": 404,
+          "to": 424,
+          "start": [
+            36.5,
+            9.250488281249998,
+            35.7
+          ],
+          "finish": [
+            20,
+            1.875,
+            24.605761718754376
+          ]
+        },
+        {
+          "from": 424,
+          "to": 404,
+          "start": [
+            20,
+            1.875,
+            24.3
+          ],
+          "finish": [
+            36.5,
+            9.25048828125,
+            35.799931640618446
+          ]
+        },
+        {
+          "from": 404,
+          "to": 423,
+          "start": [
+            33.8,
+            9.250488281249998,
+            35.7
+          ],
+          "finish": [
+            20,
+            2.8125,
+            15.969287109368453
+          ]
+        }
+      ]
+    },
+    {
+      "name": "showers-review",
+      "passed": true,
+      "result": {
+        "start": [
+          20,
+          1.875,
+          16.200000000000003
+        ],
+        "finish": [
+          20,
+          1.875,
+          20.613802539053797
+        ]
+      }
+    },
+    {
+      "name": "book-for-key",
+      "passed": true,
+      "result": {
+        "version": 1,
+        "welcomed": true,
+        "fishermanMet": true,
+        "tralusDead": [
+          3,
+          6
+        ],
+        "caveCleared": true,
+        "showersReached": true,
+        "uniformOwned": true,
+        "wearingUniform": true,
+        "hasBook": false,
+        "hasKey": true,
+        "supFreed": false,
+        "radioDestroyed": false,
+        "completed": false,
+        "alert": false,
+        "fishingDone": false,
+        "visitedRooms": [
+          400,
+          402,
+          403,
+          404,
+          411,
+          414,
+          415,
+          416,
+          423,
+          424
+        ]
+      }
+    },
+    {
+      "name": "protected-cell",
+      "passed": true,
+      "result": {
+        "quest": {
+          "version": 1,
+          "welcomed": true,
+          "fishermanMet": true,
+          "tralusDead": [
+            3,
+            6
+          ],
+          "caveCleared": true,
+          "showersReached": true,
+          "uniformOwned": true,
+          "wearingUniform": true,
+          "hasBook": false,
+          "hasKey": false,
+          "supFreed": true,
+          "radioDestroyed": false,
+          "completed": false,
+          "alert": false,
+          "fishingDone": false,
+          "visitedRooms": [
+            400,
+            402,
+            403,
+            404,
+            411,
+            414,
+            415,
+            416,
+            423,
+            424
+          ]
+        },
+        "blocked": [
+          16.25,
+          1.875,
+          17.80517578125
+        ],
+        "open": [
+          16.25,
+          1.875,
+          16.428287597648996
+        ]
+      }
+    },
+    {
+      "name": "rooms-populated-and-storeys",
+      "passed": true,
+      "result": [
+        {
+          "scene": 400,
+          "count": 2
+        },
+        {
+          "scene": 401,
+          "count": 2
+        },
+        {
+          "scene": 402,
+          "count": 2
+        },
+        {
+          "scene": 403,
+          "count": 2
+        },
+        {
+          "scene": 404,
+          "count": 4
+        },
+        {
+          "scene": 411,
+          "count": 2
+        },
+        {
+          "scene": 412,
+          "count": 2
+        },
+        {
+          "scene": 413,
+          "count": 2
+        },
+        {
+          "scene": 414,
+          "count": 2
+        },
+        {
+          "scene": 415,
+          "count": 2
+        },
+        {
+          "scene": 416,
+          "count": 4
+        },
+        {
+          "scene": 418,
+          "count": 2
+        },
+        {
+          "scene": 419,
+          "count": 2
+        },
+        {
+          "scene": 421,
+          "count": 2
+        },
+        {
+          "scene": 422,
+          "count": 2
+        },
+        {
+          "scene": 423,
+          "count": 2
+        },
+        {
+          "scene": 424,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "radio-native-magic-ball",
+      "passed": true,
+      "result": {
+        "shots": [
+          {
+            "attempt": 0,
+            "before": 36,
+            "after": 16,
+            "dead": false,
+            "during": {
+              "ball": 0,
+              "weapon": 1,
+              "anim": 15,
+              "frame": 2,
+              "life": "226",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 0,
+              "position": [
+                20.041110645017497,
+                3.0032483699625776,
+                20.228237261420176
+              ]
+            }
+          },
+          {
+            "attempt": 1,
+            "before": 16,
+            "after": 0,
+            "dead": true,
+            "during": {
+              "ball": 0,
+              "weapon": 1,
+              "anim": 15,
+              "frame": 2,
+              "life": "226",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 3,
+              "position": [
+                20.125,
+                3.2648603404041197,
+                18.448019999970498
+              ]
+            }
+          }
+        ],
+        "quest": {
+          "version": 1,
+          "welcomed": true,
+          "fishermanMet": true,
+          "tralusDead": [
+            3,
+            6
+          ],
+          "caveCleared": true,
+          "showersReached": true,
+          "uniformOwned": true,
+          "wearingUniform": true,
+          "hasBook": false,
+          "hasKey": false,
+          "supFreed": true,
+          "radioDestroyed": true,
+          "completed": true,
+          "alert": false,
+          "fishingDone": false,
+          "visitedRooms": [
+            400,
+            401,
+            402,
+            403,
+            404,
+            411,
+            412,
+            413,
+            414,
+            415,
+            416,
+            418,
+            419,
+            421,
+            422,
+            423,
+            424
+          ]
+        }
+      }
+    },
+    {
+      "name": "persisted-progression",
+      "passed": true,
+      "result": {
+        "version": 1,
+        "welcomed": true,
+        "fishermanMet": true,
+        "tralusDead": [
+          3,
+          6
+        ],
+        "caveCleared": true,
+        "showersReached": true,
+        "uniformOwned": true,
+        "wearingUniform": true,
+        "hasBook": false,
+        "hasKey": false,
+        "supFreed": true,
+        "radioDestroyed": true,
+        "completed": true,
+        "alert": false,
+        "fishingDone": false,
+        "visitedRooms": [
+          400,
+          401,
+          402,
+          403,
+          404,
+          411,
+          412,
+          413,
+          414,
+          415,
+          416,
+          418,
+          419,
+          421,
+          422,
+          423,
+          424
+        ]
+      }
+    }
+  ],
+  "population": [
+    {
+      "scene": 400,
+      "npcs": [
+        {
+          "i": 7,
+          "npc": "garde_grotte",
+          "kind": "guard",
+          "base": 244,
+          "bones": 21,
+          "life": 24,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            26.400000000000006,
+            1.875,
+            18.499707031249997
+          ],
+          "anim": 0,
+          "frame": 0
+        },
+        {
+          "i": 8,
+          "npc": "explorer_400",
+          "kind": "civilian",
+          "base": 133,
+          "bones": 24,
+          "life": 255,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            27.325,
+            1.875,
+            16.7
+          ],
+          "anim": 0,
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "scene": 401,
+      "npcs": [
+        {
+          "i": 7,
+          "npc": "garde_reserve",
+          "kind": "guard",
+          "base": 244,
+          "bones": 21,
+          "life": 24,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            18.700000000000003,
+            1.875,
+            16.8
+          ],
+          "anim": 0,
+          "frame": 0
+        },
+        {
+          "i": 8,
+          "npc": "explorer_401",
+          "kind": "civilian",
+          "base": 323,
+          "bones": 25,
+          "life": 255,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            15.8,
+            1.875,
+            16.7
+          ],
+          "anim": 0,
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "scene": 402,
+      "npcs": [
+        {
+          "i": 7,
+          "npc": "garde_palier_grotte",
+          "kind": "guard",
+          "base": 244,
+          "bones": 21,
+          "life": 24,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            16.4,
+            4.375,
+            18.4
+          ],
+          "anim": 0,
+          "frame": 0
+        },
+        {
+          "i": 8,
+          "npc": "explorer_402",
+          "kind": "civilian",
+          "base": 222,
+          "bones": 16,
+          "life": 255,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            13.5,
+            4.375,
+            17.5
+          ],
+          "anim": 0,
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "scene": 403,
+      "npcs": [
+        {
+          "i": 7,
+          "npc": "garde_galerie",
+          "kind": "guard",
+          "base": 244,
+          "bones": 21,
+          "life": 24,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            18.4,
+            1.875,
+            15.700000000000003
+          ],
+          "anim": 0,
+          "frame": 0
+        },
+        {
+          "i": 8,
+          "npc": "explorer_403",
+          "kind": "civilian",
+          "base": 133,
+          "bones": 24,
+          "life": 255,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            13.4,
+            1.875,
+            15.4
+          ],
+          "anim": 0,
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "scene": 404,
+      "npcs": [
+        {
+          "i": 2,
+          "npc": "gate_guard",
+          "kind": "guard",
+          "base": 244,
+          "bones": 21,
+          "life": 24,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            21.15,
+            4.375,
+            29.1
+          ],
+          "anim": 0,
+          "frame": 0
+        },
+        {
+          "i": 3,
+          "npc": "courtyard_guard",
+          "kind": "guard",
+          "base": 244,
+          "bones": 21,
+          "life": 24,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            24.5,
+            4.375,
+            29.1
+          ],
+          "anim": 0,
+          "frame": 0
+        },
+        {
+          "i": 4,
+          "npc": "fisherman",
+          "kind": "civilian",
+          "base": 119,
+          "bones": 17,
+          "life": 255,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            11.3,
+            1.875,
+            13.1
+          ],
+          "anim": 0,
+          "frame": 0
+        },
+        {
+          "i": 5,
+          "npc": "dockworker",
+          "kind": "civilian",
+          "base": 54,
+          "bones": 21,
+          "life": 255,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            24.2,
+            0.999755859375,
+            7.9
+          ],
+          "anim": 0,
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "scene": 411,
+      "npcs": [
+        {
+          "i": 2,
+          "npc": "sas_guard",
+          "kind": "guard",
+          "base": 229,
+          "bones": 17,
+          "life": 24,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            23.5,
+            1.875,
+            20.2
+          ],
+          "anim": 0,
+          "frame": 0
+        },
+        {
+          "i": 3,
+          "npc": "visitor",
+          "kind": "civilian",
+          "base": 84,
+          "bones": 21,
+          "life": 255,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            16.7,
+            1.875,
+            20.6
+          ],
+          "anim": 0,
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "scene": 412,
+      "npcs": [
+        {
+          "i": 2,
+          "npc": "garde_poste",
+          "kind": "guard",
+          "base": 244,
+          "bones": 21,
+          "life": 24,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            24.4,
+            1.875,
+            23.3
+          ],
+          "anim": 0,
+          "frame": 0
+        },
+        {
+          "i": 3,
+          "npc": "clerk",
+          "kind": "civilian",
+          "base": 133,
+          "bones": 24,
+          "life": 255,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            25.8375,
+            1.875,
+            16.25
+          ],
+          "anim": 0,
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "scene": 413,
+      "npcs": [
+        {
+          "i": 2,
+          "npc": "garde_cantine",
+          "kind": "guard",
+          "base": 244,
+          "bones": 21,
+          "life": 24,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            25.1,
+            1.875,
+            22.9
+          ],
+          "anim": 0,
+          "frame": 0
+        },
+        {
+          "i": 3,
+          "npc": "cook",
+          "kind": "civilian",
+          "base": 133,
+          "bones": 24,
+          "life": 255,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            19.6125,
+            1.875,
+            15.675
+          ],
+          "anim": 0,
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "scene": 414,
+      "npcs": [
+        {
+          "i": 2,
+          "npc": "garde_vestiaire",
+          "kind": "guard",
+          "base": 244,
+          "bones": 21,
+          "life": 24,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            15.9,
+            1.875,
+            22.100000000000005
+          ],
+          "anim": 0,
+          "frame": 0
+        },
+        {
+          "i": 3,
+          "npc": "laundry",
+          "kind": "civilian",
+          "base": 54,
+          "bones": 21,
+          "life": 255,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            24.1,
+            1.875,
+            22.5
+          ],
+          "anim": 0,
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "scene": 415,
+      "npcs": [
+        {
+          "i": 2,
+          "npc": "garde_palier",
+          "kind": "guard",
+          "base": 229,
+          "bones": 17,
+          "life": 24,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            22.100000000000005,
+            2.8125,
+            19.7
+          ],
+          "anim": 0,
+          "frame": 0
+        },
+        {
+          "i": 3,
+          "npc": "prisoner_415",
+          "kind": "prisoner",
+          "base": 133,
+          "bones": 24,
+          "life": 255,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            21.9,
+            1.875,
+            26.3375
+          ],
+          "anim": 0,
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "scene": 416,
+      "npcs": [
+        {
+          "i": 2,
+          "npc": "garde_cellules",
+          "kind": "guard",
+          "base": 244,
+          "bones": 21,
+          "life": 24,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            28.70000000000001,
+            1.875,
+            20.8
+          ],
+          "anim": 0,
+          "frame": 0
+        },
+        {
+          "i": 3,
+          "npc": "book_prisoner",
+          "kind": "prisoner",
+          "base": 323,
+          "bones": 25,
+          "life": 255,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            23.8,
+            1.875,
+            19.3
+          ],
+          "anim": 0,
+          "frame": 0
+        },
+        {
+          "i": 4,
+          "npc": "protected_sup",
+          "kind": "protected",
+          "base": 84,
+          "bones": 21,
+          "life": 255,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            17.4,
+            1.875,
+            19
+          ],
+          "anim": 0,
+          "frame": 0
+        },
+        {
+          "i": 5,
+          "npc": "prisoner_416",
+          "kind": "prisoner",
+          "base": 222,
+          "bones": 16,
+          "life": 255,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            11.6,
+            1.875,
+            20.3
+          ],
+          "anim": 0,
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "scene": 418,
+      "npcs": [
+        {
+          "i": 2,
+          "npc": "garde_infirmerie",
+          "kind": "guard",
+          "base": 244,
+          "bones": 21,
+          "life": 24,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            24.4,
+            1.875,
+            21.8
+          ],
+          "anim": 0,
+          "frame": 0
+        },
+        {
+          "i": 3,
+          "npc": "medic",
+          "kind": "civilian",
+          "base": 447,
+          "bones": 30,
+          "life": 255,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            17.3,
+            1.875,
+            21.5
+          ],
+          "anim": 0,
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "scene": 419,
+      "npcs": [
+        {
+          "i": 2,
+          "npc": "garde_maintenance",
+          "kind": "guard",
+          "base": 244,
+          "bones": 21,
+          "life": 24,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            24.1,
+            1.875,
+            21.6
+          ],
+          "anim": 0,
+          "frame": 0
+        },
+        {
+          "i": 3,
+          "npc": "technician_419",
+          "kind": "civilian",
+          "base": 323,
+          "bones": 25,
+          "life": 255,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            23.6,
+            1.875,
+            16.2
+          ],
+          "anim": 0,
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "scene": 421,
+      "npcs": [
+        {
+          "i": 2,
+          "npc": "garde_archives",
+          "kind": "guard",
+          "base": 244,
+          "bones": 21,
+          "life": 24,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            22.6,
+            1.875,
+            21
+          ],
+          "anim": 0,
+          "frame": 0
+        },
+        {
+          "i": 3,
+          "npc": "archivist",
+          "kind": "civilian",
+          "base": 222,
+          "bones": 16,
+          "life": 255,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            14.1,
+            1.875,
+            22.7
+          ],
+          "anim": 0,
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "scene": 422,
+      "npcs": [
+        {
+          "i": 2,
+          "npc": "chief",
+          "kind": "guard",
+          "base": 228,
+          "bones": 16,
+          "life": 24,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            21.8,
+            1.875,
+            19.2
+          ],
+          "anim": 0,
+          "frame": 0
+        },
+        {
+          "i": 3,
+          "npc": "secretary",
+          "kind": "civilian",
+          "base": 84,
+          "bones": 21,
+          "life": 255,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            23.1,
+            1.875,
+            22.8
+          ],
+          "anim": 0,
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "scene": 423,
+      "npcs": [
+        {
+          "i": 2,
+          "npc": "garde_machinerie",
+          "kind": "guard",
+          "base": 229,
+          "bones": 17,
+          "life": 24,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            22.525,
+            2.762499999999999,
+            20.1
+          ],
+          "anim": 0,
+          "frame": 0
+        },
+        {
+          "i": 3,
+          "npc": "technician_423",
+          "kind": "civilian",
+          "base": 97,
+          "bones": 29,
+          "life": 255,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            18.4,
+            1.875,
+            23.6
+          ],
+          "anim": 0,
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "scene": 424,
+      "npcs": [
+        {
+          "i": 2,
+          "npc": "radio_guard",
+          "kind": "guard",
+          "base": 244,
+          "bones": 21,
+          "life": 24,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            24.60000000000001,
+            1.875,
+            21.400000000000002
+          ],
+          "anim": 0,
+          "frame": 0
+        },
+        {
+          "i": 3,
+          "npc": "technician_424",
+          "kind": "civilian",
+          "base": 97,
+          "bones": 29,
+          "life": 255,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            17.5,
+            1.875,
+            22.4
+          ],
+          "anim": 0,
+          "frame": 0
+        },
+        {
+          "i": 4,
+          "npc": "radio_target",
+          "kind": "target",
+          "base": 442,
+          "bones": 13,
+          "life": 36,
+          "dead": false,
+          "visible": true,
+          "pos": [
+            20,
+            2.625,
+            18.1
+          ],
+          "anim": 0,
+          "frame": 0
+        }
+      ]
+    }
+  ],
+  "clicks": [
+    {
+      "text": "Activer les voix",
+      "pointerLocked": false
+    },
+    {
+      "text": "Donner le livre",
+      "pointerLocked": false
+    }
+  ],
+  "finished": "2026-11-29T21:55:58.740Z"
+}

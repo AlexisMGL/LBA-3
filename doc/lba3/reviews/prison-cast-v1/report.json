@@ -1,0 +1,847 @@
+{
+  "passed": true,
+  "errors": [],
+  "requests": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/layout.css",
+      "status": 200
+    },
+    {
+      "path": "/bundle.js",
+      "status": 200
+    },
+    {
+      "path": "/resources/lba2.json",
+      "status": 200
+    },
+    {
+      "path": "/images/no-audio.svg",
+      "status": 200
+    },
+    {
+      "path": "/LubalinDemi.otf",
+      "status": 200
+    },
+    {
+      "path": "/images/menubg_lba2.png",
+      "status": 200
+    },
+    {
+      "path": "/images/remake_logo.png",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/ANIM.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/BODY.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/ANIM3DS.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/RESS.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/SAMPLES_AAC.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/SPRITES.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/SPRIRAW.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/SCENE.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/TEXT.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/OBJFIX.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/LBA_BKG.HQR",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/MUSIC/LOGADPCM.m4a",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/MUSIC/JADPCM15.m4a",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/MUSIC/TADPCM6.m4a",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/VOX/EN_GAM_AAC.VOX",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/VOX/EN_000_AAC.VOX",
+      "status": 200
+    },
+    {
+      "path": "/metadata/lba2/model_replacements.json",
+      "status": 200
+    },
+    {
+      "path": "/lba3/native-cave/exterior-doors.json",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/CITABAU.ILE",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/CITABAU.OBL",
+      "status": 200
+    },
+    {
+      "path": "/lut.dat",
+      "status": 200
+    },
+    {
+      "path": "/images/smoke.png",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/DI_025_plant.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CA_143_wooden_box.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CI_124_arrow_sign.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CI_102_barrel.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/DI_015_pot.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/CA_157_white_bench_var1.glb",
+      "status": 200
+    },
+    {
+      "path": "/models/lba2/layouts/DI_074_telescope.glb",
+      "status": 200
+    },
+    {
+      "path": "/data/LBA2/MUSIC/JADPCM12.m4a",
+      "status": 200
+    },
+    {
+      "path": "/node_modules/three/build/three.module.js",
+      "status": 200
+    },
+    {
+      "path": "/node_modules/three/examples/jsm/loaders/GLTFLoader.js",
+      "status": 200
+    },
+    {
+      "path": "/node_modules/three/examples/jsm/utils/BufferGeometryUtils.js",
+      "status": 200
+    },
+    {
+      "path": "/prison-review/grobo_gardien_cac/character.glb",
+      "status": 200
+    },
+    {
+      "path": "/prison-review/grobo_gardien_cac/character-animated.glb",
+      "status": 200
+    },
+    {
+      "path": "/prison-review/grobo_gardien_distance/character.glb",
+      "status": 200
+    },
+    {
+      "path": "/prison-review/grobo_gardien_distance/character-animated.glb",
+      "status": 200
+    },
+    {
+      "path": "/prison-review/sphero_chef_prison/character.glb",
+      "status": 200
+    },
+    {
+      "path": "/prison-review/sphero_chef_prison/character-animated.glb",
+      "status": 200
+    },
+    {
+      "path": "/prison-review/quetch_gardien/character.glb",
+      "status": 200
+    },
+    {
+      "path": "/prison-review/quetch_gardien/character-animated.glb",
+      "status": 200
+    }
+  ],
+  "bundleSHA256": "49ad83d523a999ea3a73f32cadf209ab1a736c9710db1cbb38fa4ffae995a6bb",
+  "capturedAt": "2026-11-29T16:04:29.032Z",
+  "scene": 404,
+  "url": "#game=lba2&story=false&nativeCave=true&scene=404&prisonReview=true",
+  "revisions": [
+    {
+      "id": "grobo_gardien_cac",
+      "character": "grobo_gardien",
+      "skin": "cac",
+      "revision": "20261129T114417455Z_992db4c8"
+    },
+    {
+      "id": "grobo_gardien_distance",
+      "character": "grobo_gardien",
+      "skin": "distance",
+      "revision": "20261129T114444782Z_0cf32add"
+    },
+    {
+      "id": "sphero_chef_prison",
+      "character": "sphero_chef_prison",
+      "skin": "default",
+      "revision": "20261129T114856178Z_dec1cf8a"
+    },
+    {
+      "id": "quetch_gardien",
+      "character": "quetch_gardien",
+      "skin": "default",
+      "revision": "20261129T160236727Z_d13a0555"
+    }
+  ],
+  "actors": [
+    {
+      "index": 0,
+      "role": null,
+      "visible": true,
+      "position": [
+        22.5,
+        4.375,
+        24.8
+      ],
+      "base": 0,
+      "bones": 19,
+      "animation": 0,
+      "paint": {
+        "before": 955230117,
+        "after": 955230117
+      },
+      "scale": [
+        0.96,
+        0.97,
+        0.96
+      ],
+      "ground": {
+        "valid": true,
+        "collision": false,
+        "liquid": 0,
+        "height": 4.375
+      },
+      "hasCollisions": true,
+      "canFall": true
+    },
+    {
+      "index": 1,
+      "role": null,
+      "visible": false,
+      "position": [
+        22.5,
+        4.375,
+        24.8
+      ],
+      "base": 25,
+      "bones": 4,
+      "animation": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "ground": {
+        "valid": true,
+        "collision": false,
+        "liquid": 0,
+        "height": 4.375
+      },
+      "hasCollisions": false,
+      "canFall": false
+    },
+    {
+      "index": 2,
+      "role": "grobo_gardien_cac",
+      "visible": true,
+      "position": [
+        21.15,
+        4.375,
+        27.3
+      ],
+      "base": 244,
+      "bones": 21,
+      "animation": 0,
+      "paint": {
+        "before": 2314530764,
+        "after": 2314530764
+      },
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "ground": {
+        "valid": true,
+        "collision": false,
+        "liquid": 0,
+        "height": 4.375
+      },
+      "hasCollisions": false,
+      "canFall": true
+    },
+    {
+      "index": 3,
+      "role": "grobo_gardien_distance",
+      "visible": true,
+      "position": [
+        23.85,
+        4.375,
+        27.3
+      ],
+      "base": 244,
+      "bones": 21,
+      "animation": 0,
+      "paint": {
+        "before": 2314530764,
+        "after": 2314530764
+      },
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "ground": {
+        "valid": true,
+        "collision": false,
+        "liquid": 0,
+        "height": 4.375
+      },
+      "hasCollisions": false,
+      "canFall": true
+    },
+    {
+      "index": 4,
+      "role": "sphero_chef_prison",
+      "visible": true,
+      "position": [
+        22.5,
+        4.375,
+        28
+      ],
+      "base": 228,
+      "bones": 16,
+      "animation": 0,
+      "paint": {
+        "before": 1696387503,
+        "after": 1696387503
+      },
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "ground": {
+        "valid": true,
+        "collision": false,
+        "liquid": 0,
+        "height": 4.375
+      },
+      "hasCollisions": false,
+      "canFall": true
+    },
+    {
+      "index": 5,
+      "role": "quetch_gardien",
+      "visible": true,
+      "position": [
+        25.1,
+        4.375,
+        28.6
+      ],
+      "base": 229,
+      "bones": 17,
+      "animation": 0,
+      "paint": {
+        "before": 3019349154,
+        "after": 3019349154
+      },
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "ground": {
+        "valid": true,
+        "collision": false,
+        "liquid": 0,
+        "height": 4.375
+      },
+      "hasCollisions": false,
+      "canFall": true
+    }
+  ],
+  "nativeShadows": {
+    "system": "IslandShadows",
+    "positions": [
+      [
+        22.5,
+        24.8,
+        4.58752,
+        1
+      ],
+      [
+        21.15,
+        27.3,
+        3.444084084084084,
+        1
+      ],
+      [
+        23.85,
+        27.3,
+        3.444084084084084,
+        1
+      ],
+      [
+        22.5,
+        28,
+        4.024140350877193,
+        1
+      ],
+      [
+        25.1,
+        28.6,
+        4.295430711610487,
+        1
+      ]
+    ]
+  },
+  "motion": {
+    "actors": [
+      {
+        "id": "grobo_gardien_cac",
+        "changedBones": [
+          3,
+          4,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "finite": true
+      },
+      {
+        "id": "grobo_gardien_distance",
+        "changedBones": [
+          3,
+          4,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "finite": true
+      },
+      {
+        "id": "sphero_chef_prison",
+        "changedBones": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "finite": true
+      },
+      {
+        "id": "quetch_gardien",
+        "changedBones": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          14,
+          15,
+          16
+        ],
+        "finite": true
+      }
+    ],
+    "independent": true
+  },
+  "accessories": [
+    {
+      "id": "grobo_gardien_cac",
+      "meshes": [
+        {
+          "name": "prison_baton",
+          "vertices": 192,
+          "finite": true,
+          "posedFinite": true,
+          "bound": true,
+          "sharedNativeUniforms": true
+        },
+        {
+          "name": "prison_shield",
+          "vertices": 156,
+          "finite": true,
+          "posedFinite": true,
+          "bound": true,
+          "sharedNativeUniforms": true
+        }
+      ],
+      "receipt": [
+        {
+          "name": "prison_baton",
+          "role": "grobo_gardien_cac",
+          "nativeSource": 444,
+          "nativeSourceName": "pick_ax",
+          "targetBone": 12,
+          "sourceTopologyRetained": true,
+          "nativeBindingsShared": true,
+          "triangles": 64
+        },
+        {
+          "name": "prison_shield",
+          "role": "grobo_gardien_cac",
+          "nativeSource": 130,
+          "nativeSourceName": "target",
+          "targetBone": 10,
+          "sourceTopologyRetained": true,
+          "nativeBindingsShared": true,
+          "triangles": 52
+        }
+      ]
+    },
+    {
+      "id": "grobo_gardien_distance",
+      "meshes": [
+        {
+          "name": "prison_carbine",
+          "vertices": 66,
+          "finite": true,
+          "posedFinite": true,
+          "bound": true,
+          "sharedNativeUniforms": true
+        },
+        {
+          "name": "prison_carbine_barrel",
+          "vertices": 174,
+          "finite": true,
+          "posedFinite": true,
+          "bound": true,
+          "sharedNativeUniforms": true
+        }
+      ],
+      "receipt": [
+        {
+          "name": "prison_carbine",
+          "role": "grobo_gardien_distance",
+          "nativeSource": 86,
+          "nativeSourceName": "pistol_franco",
+          "targetBone": 10,
+          "sourceTopologyRetained": true,
+          "nativeBindingsShared": true,
+          "triangles": 22
+        },
+        {
+          "name": "prison_carbine_barrel",
+          "role": "grobo_gardien_distance",
+          "nativeSource": 377,
+          "nativeSourceName": "cx_cannon",
+          "targetBone": 10,
+          "sourceTopologyRetained": true,
+          "nativeBindingsShared": true,
+          "triangles": 58
+        }
+      ]
+    },
+    {
+      "id": "sphero_chef_prison",
+      "meshes": [
+        {
+          "name": "prison_register",
+          "vertices": 189,
+          "finite": true,
+          "posedFinite": true,
+          "bound": true,
+          "sharedNativeUniforms": true
+        }
+      ],
+      "receipt": [
+        {
+          "name": "prison_register",
+          "role": "sphero_chef_prison",
+          "nativeSource": 310,
+          "nativeSourceName": "franco_with_book",
+          "targetBone": 8,
+          "sourceTopologyRetained": true,
+          "nativeBindingsShared": true,
+          "triangles": 63
+        }
+      ]
+    },
+    {
+      "id": "quetch_gardien",
+      "meshes": [
+        {
+          "name": "prison_quetch_baton",
+          "vertices": 192,
+          "finite": true,
+          "posedFinite": true,
+          "bound": true,
+          "sharedNativeUniforms": true
+        }
+      ],
+      "receipt": [
+        {
+          "name": "prison_quetch_baton",
+          "role": "quetch_gardien",
+          "nativeSource": 444,
+          "nativeSourceName": "pick_ax",
+          "targetBone": 5,
+          "sourceTopologyRetained": true,
+          "nativeBindingsShared": true,
+          "triangles": 64
+        }
+      ]
+    }
+  ],
+  "exports": [
+    {
+      "id": "grobo_gardien_cac",
+      "revision": "20261129T114417455Z_992db4c8",
+      "bytes": {
+        "character.glb": {
+          "bytes": 152708,
+          "sha256": "dc30e2767aeebe047d1ec324b89b704fbf3c0c2d235fbb1ef295722834c94b86"
+        },
+        "character-animated.glb": {
+          "bytes": 243604,
+          "sha256": "956b7e74b12bb301050a1bfb72723b5bc6f84be85c253523e4e4f39529072dc9"
+        }
+      },
+      "imported": [
+        {
+          "file": "character.glb",
+          "meshes": 1,
+          "textures": 1,
+          "finite": true,
+          "clips": [],
+          "bones": 0
+        },
+        {
+          "file": "character-animated.glb",
+          "meshes": 1,
+          "textures": 1,
+          "finite": true,
+          "clips": [
+            "idle",
+            "walk"
+          ],
+          "bones": 21,
+          "moved": true
+        }
+      ]
+    },
+    {
+      "id": "grobo_gardien_distance",
+      "revision": "20261129T114444782Z_0cf32add",
+      "bytes": {
+        "character.glb": {
+          "bytes": 143896,
+          "sha256": "89a3fac4210d880ecc8b13a0b59c1b7cdba28700c03775f46db7ac339d378a72"
+        },
+        "character-animated.glb": {
+          "bytes": 232196,
+          "sha256": "5ad43da59121a4dfab3ce8b77407d8a47184fa71e234b64c1292ee02df5dea32"
+        }
+      },
+      "imported": [
+        {
+          "file": "character.glb",
+          "meshes": 1,
+          "textures": 1,
+          "finite": true,
+          "clips": [],
+          "bones": 0
+        },
+        {
+          "file": "character-animated.glb",
+          "meshes": 1,
+          "textures": 1,
+          "finite": true,
+          "clips": [
+            "idle",
+            "walk"
+          ],
+          "bones": 21,
+          "moved": true
+        }
+      ]
+    },
+    {
+      "id": "sphero_chef_prison",
+      "revision": "20261129T114856178Z_dec1cf8a",
+      "bytes": {
+        "character.glb": {
+          "bytes": 170300,
+          "sha256": "9fd9f64e9d25e9ee2b37687e81802c9a765bd9fcbd19181ba2241a7b7e6ea8e4"
+        },
+        "character-animated.glb": {
+          "bytes": 261876,
+          "sha256": "edacf2be9572065940cb4b1d152ecb8802424ca967d338e24c97c9458c8e57de"
+        }
+      },
+      "imported": [
+        {
+          "file": "character.glb",
+          "meshes": 1,
+          "textures": 1,
+          "finite": true,
+          "clips": [],
+          "bones": 0
+        },
+        {
+          "file": "character-animated.glb",
+          "meshes": 1,
+          "textures": 1,
+          "finite": true,
+          "clips": [
+            "idle",
+            "walk"
+          ],
+          "bones": 16,
+          "moved": true
+        }
+      ]
+    },
+    {
+      "id": "quetch_gardien",
+      "revision": "20261129T160236727Z_d13a0555",
+      "bytes": {
+        "character.glb": {
+          "bytes": 170360,
+          "sha256": "7ae1218fc26a5a113acf5dc38f0bfb65fd57121a07c1a8f41e8103e4f06b4fca"
+        },
+        "character-animated.glb": {
+          "bytes": 267980,
+          "sha256": "29f922d8f9574685e97d3a51894b4514671554b402f559e1ecaf794372154b79"
+        }
+      },
+      "imported": [
+        {
+          "file": "character.glb",
+          "meshes": 1,
+          "textures": 1,
+          "finite": true,
+          "clips": [],
+          "bones": 0
+        },
+        {
+          "file": "character-animated.glb",
+          "meshes": 1,
+          "textures": 1,
+          "finite": true,
+          "clips": [
+            "idle",
+            "walk"
+          ],
+          "bones": 17,
+          "moved": true
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "id": "grobo_gardien_cac",
+      "revision": "20261129T114417455Z_992db4c8",
+      "directory": "C:\\amgl-pr\\lba2remake\\assetsSource\\lba3\\characters\\grobo_gardien\\reviews\\20261129T114417455Z_992db4c8",
+      "reusedDeliveredImages": true
+    },
+    {
+      "id": "grobo_gardien_distance",
+      "revision": "20261129T114444782Z_0cf32add",
+      "directory": "C:\\amgl-pr\\lba2remake\\assetsSource\\lba3\\characters\\grobo_gardien\\reviews\\20261129T114444782Z_0cf32add",
+      "reusedDeliveredImages": true
+    },
+    {
+      "id": "sphero_chef_prison",
+      "revision": "20261129T114856178Z_dec1cf8a",
+      "directory": "C:\\amgl-pr\\lba2remake\\assetsSource\\lba3\\characters\\sphero_chef_prison\\reviews\\20261129T114856178Z_dec1cf8a",
+      "reusedDeliveredImages": true
+    },
+    {
+      "id": "quetch_gardien",
+      "revision": "20261129T160236727Z_d13a0555",
+      "directory": "C:\\amgl-pr\\lba2remake\\assetsSource\\lba3\\characters\\quetch_gardien\\reviews\\20261129T160236727Z_d13a0555",
+      "bounds": {
+        "min": [
+          -0.30029296875,
+          -0.002218506221735625,
+          -0.220947265625
+        ],
+        "max": [
+          0.32750000059604645,
+          1.544189453125,
+          0.252685546875
+        ],
+        "height": 1.9175458695899523
+      }
+    }
+  ]
+}

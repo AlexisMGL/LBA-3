@@ -1,0 +1,46 @@
+{
+  "workflow": "paint-existing-lba2-model",
+  "native": {
+    "id": "quetch_gardien",
+    "character": "quetch_gardien",
+    "skin": "default",
+    "name": "Quetch — gardien de prison",
+    "race": "quetch",
+    "entity": 159,
+    "body": 0,
+    "base": 229,
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "idle": 0,
+    "walk": 1,
+    "speed": 0.68,
+    "exportClips": [
+      0,
+      1
+    ],
+    "preserveNativeGeometry": true,
+    "notes": "Gardien de prison Quetch adulte sur moustache_quetch BODY 229, entité 159, body 0. Silhouette longiligne, vrai visage moustachu, queue de cheval, topologie, normales et squelette natif de 17 os conservés. Aucun modèle Arthur/Twinsen, aucun rig réduit et aucune casquette ajoutée. Uniforme peint bleu gris, col et brassards écrus, insigne ocre à trois barrettes, petits boutons laiton, ceinture cuir et pantalon marine ; yeux peints sur les deux triangles natifs pour une lecture nette. Mains et teint du visage restent natifs. Vigile à clés et matraque LBA2 attachées séparément. Présentation dans la même cour que les deux Grobos et le chef Sphéro."
+  },
+  "source": {
+    "game": "LBA2",
+    "archive": "BODY.HQR",
+    "body": 229,
+    "entity": 159,
+    "animation": 1084,
+    "rights": "Derived from locally installed LBA2 resources; original rights retained."
+  },
+  "sourceArchiveSHA256": "73efe61b51506e2b64ab88cf9c4846549056bb6435e40e5876587907afad2b77",
+  "paintSHA256": "61292b26773849e9a0bd0211149d470d989317eed0603d40ac6cf9184c9351af",
+  "originalCount": {
+    "vertices": 635,
+    "triangles": 916
+  },
+  "geometry": "Original native body unchanged; rigidly attached equipment derived from local LBA2 assets",
+  "animation": "Complete native hierarchy; original idle and walk; no retargeting",
+  "export": "Static and animated textured GLB; Blender review source. Gameplay uses native LBA2 resources.",
+  "rights": "Local LBA2 derivatives; original rights retained. No new external license.",
+  "validation": "Pending visual review and runtime validation"
+}

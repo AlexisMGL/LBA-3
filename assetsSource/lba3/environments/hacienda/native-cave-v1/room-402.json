@@ -1,0 +1,180 @@
+{
+  "name": "Annexe de l’Hacienda",
+  "spawn": [
+    15,
+    4.375,
+    20
+  ],
+  "cutaway": [
+    {
+      "cell": 1947,
+      "above": 15
+    },
+    {
+      "cell": 2012,
+      "above": 15
+    },
+    {
+      "cell": 2077,
+      "above": 15
+    },
+    {
+      "cell": 2142,
+      "above": 15
+    },
+    {
+      "cell": 2207,
+      "above": 15
+    },
+    {
+      "cell": 2272,
+      "above": 15
+    },
+    {
+      "cell": 2337,
+      "above": 15
+    },
+    {
+      "cell": 2401,
+      "above": 15
+    },
+    {
+      "cell": 2849,
+      "above": 15
+    },
+    {
+      "cell": 2896,
+      "above": 15
+    },
+    {
+      "cell": 2912,
+      "above": 15
+    },
+    {
+      "cell": 2960,
+      "above": 15
+    },
+    {
+      "cell": 2974,
+      "above": 15
+    },
+    {
+      "cell": 2975,
+      "above": 15
+    },
+    {
+      "cell": 3024,
+      "above": 15
+    },
+    {
+      "cell": 3037,
+      "above": 15
+    },
+    {
+      "cell": 3088,
+      "above": 15
+    },
+    {
+      "cell": 3089,
+      "above": 15
+    },
+    {
+      "cell": 3090,
+      "above": 15
+    },
+    {
+      "cell": 3091,
+      "above": 15
+    },
+    {
+      "cell": 3092,
+      "above": 15
+    },
+    {
+      "cell": 3093,
+      "above": 15
+    },
+    {
+      "cell": 3094,
+      "above": 15
+    },
+    {
+      "cell": 3095,
+      "above": 15
+    },
+    {
+      "cell": 3096,
+      "above": 15
+    },
+    {
+      "cell": 3097,
+      "above": 15
+    },
+    {
+      "cell": 3098,
+      "above": 15
+    },
+    {
+      "cell": 3099,
+      "above": 15
+    },
+    {
+      "cell": 3100,
+      "above": 15
+    }
+  ],
+  "actors": {},
+  "points": {},
+  "doors": [
+    {
+      "box": [
+        13.75,
+        4,
+        20.3125,
+        16.25,
+        6.5,
+        21.25
+      ],
+      "to": 400,
+      "landing": [
+        15,
+        4.375,
+        7.5
+      ]
+    }
+  ],
+  "sceneric": [],
+  "decor": [
+    {
+      "asset": "stone",
+      "x": 12.4,
+      "y": 4.375,
+      "z": 14,
+      "size": 0.75
+    },
+    {
+      "asset": "jars",
+      "x": 17.4,
+      "y": 4.375,
+      "z": 12.8,
+      "size": 0.53
+    },
+    {
+      "asset": "lamp",
+      "x": 17.2,
+      "y": 4.375,
+      "z": 15.8,
+      "size": 1.16
+    },
+    {
+      "asset": "ropeRail",
+      "x": 19.25,
+      "y": 4.375,
+      "z": 17.25,
+      "size": 0.9
+    }
+  ],
+  "index": 402,
+  "sourceScene": 19,
+  "grid": "/lba3/native-cave/grid-402.bin"
+}

@@ -1,0 +1,303 @@
+{
+  "revision": "R10-game-design-v3",
+  "status": "design proposal; no gameplay or Tripo generation",
+  "units": "project metres; Blender XY floor / Z up; plan north is y=0",
+  "grid": {
+    "horizontal": 0.625,
+    "vertical": 0.3125
+  },
+  "outline": [
+    [
+      5,
+      0
+    ],
+    [
+      17.5,
+      0
+    ],
+    [
+      17.5,
+      2.5
+    ],
+    [
+      25,
+      2.5
+    ],
+    [
+      25,
+      5
+    ],
+    [
+      30,
+      5
+    ],
+    [
+      30,
+      18.75
+    ],
+    [
+      25,
+      18.75
+    ],
+    [
+      25,
+      22.5
+    ],
+    [
+      16.25,
+      22.5
+    ],
+    [
+      16.25,
+      25
+    ],
+    [
+      3.75,
+      25
+    ],
+    [
+      3.75,
+      21.25
+    ],
+    [
+      0,
+      21.25
+    ],
+    [
+      0,
+      8.75
+    ],
+    [
+      3.75,
+      8.75
+    ],
+    [
+      3.75,
+      3.75
+    ],
+    [
+      5,
+      3.75
+    ]
+  ],
+  "surfaces": [
+    {
+      "id": "north_terrace",
+      "rect": [
+        5,
+        0,
+        17.5,
+        6.25
+      ],
+      "height": 2.5
+    },
+    {
+      "id": "ramp_north",
+      "rect": [
+        11.25,
+        6.25,
+        15,
+        12.5
+      ],
+      "height_north": 2.5,
+      "height_south": 1.25
+    },
+    {
+      "id": "middle_terrace",
+      "rect": [
+        7.5,
+        12.5,
+        20,
+        16.25
+      ],
+      "height": 1.25
+    },
+    {
+      "id": "ramp_east",
+      "rect": [
+        20,
+        12.5,
+        26.25,
+        16.25
+      ],
+      "height_west": 1.25,
+      "height_east": 0
+    }
+  ],
+  "obstacles": [
+    {
+      "id": "rock_spur",
+      "rect": [
+        8.75,
+        8.125,
+        11.25,
+        11.25
+      ],
+      "height": 3.75
+    }
+  ],
+  "water": {
+    "rect": [
+      1.875,
+      9.375,
+      6.25,
+      15.625
+    ],
+    "bottom": -0.625,
+    "separate_mesh": true
+  },
+  "optional_platforms": [
+    {
+      "id": "J1",
+      "rect": [
+        2.8125,
+        12.5,
+        5.3125,
+        15
+      ],
+      "height": 0.625
+    },
+    {
+      "id": "J2",
+      "rect": [
+        2.8125,
+        8.75,
+        5.3125,
+        11.25
+      ],
+      "height": 1.25
+    }
+  ],
+  "ports": [
+    {
+      "id": "D09",
+      "to": "R09 maintenance",
+      "pos": [
+        30,
+        12.5,
+        0
+      ],
+      "landing": [
+        28.125,
+        12.5,
+        0
+      ],
+      "width": 2.5
+    },
+    {
+      "id": "E02",
+      "to": "exterior coastal quay",
+      "pos": [
+        0,
+        17.5,
+        0
+      ],
+      "landing": [
+        1.25,
+        17.5,
+        0
+      ],
+      "width": 2.5,
+      "gate": "opens from inside using lever S1"
+    },
+    {
+      "id": "D13",
+      "to": "R08 infirmary basement landing, then separate stair transition",
+      "pos": [
+        11.25,
+        0,
+        2.5
+      ],
+      "landing": [
+        11.25,
+        1.25,
+        2.5
+      ],
+      "width": 2.5,
+      "gate": "opens using lever S1"
+    }
+  ],
+  "combat": {
+    "rect": [
+      17.5,
+      5,
+      26.25,
+      12.5
+    ],
+    "enemy": "E1 native prison guard, one active on lower floor",
+    "spawn": [
+      21.875,
+      8.75,
+      0
+    ],
+    "patrol": [
+      [
+        19.375,
+        6.875
+      ],
+      [
+        24.375,
+        6.875
+      ],
+      [
+        24.375,
+        10.625
+      ],
+      [
+        19.375,
+        10.625
+      ]
+    ],
+    "no_props": true,
+    "entry_buffer": "D09 landing is outside patrol envelope"
+  },
+  "upper_enemy": {
+    "id": "E2",
+    "spawn": [
+      17.5,
+      14.375,
+      1.25
+    ],
+    "active": "optional later encounter, one guard on terrace; do not activate with E1 in first prototype"
+  },
+  "lever": {
+    "id": "S1",
+    "pos": [
+      7.5,
+      3.125,
+      2.5
+    ],
+    "opens": [
+      "E02",
+      "D13"
+    ]
+  },
+  "return_ladder": {
+    "id": "L1",
+    "pos": [
+      6.25,
+      13.125
+    ],
+    "from": -0.625,
+    "to": 0,
+    "note": "water recovery required before optional jumps enabled; not audited by walk test"
+  },
+  "camera": {
+    "direction": "from south toward north; hide foreground shell",
+    "zones": [
+      "entry / lower chamber",
+      "north terrace reveal"
+    ],
+    "requirement": "door landings and combat area unobstructed; actual game camera still to test"
+  },
+  "exploration_mode": {
+    "enemies": false,
+    "all_gates_open": true
+  },
+  "limits": [
+    "optional jump distances require native athletic-controller playtest",
+    "actor animation and camera occlusion untested",
+    "R08 and exterior reciprocal landing geometry still to author",
+    "Tripo cannot supply collisions or exact navigation"
+  ]
+}

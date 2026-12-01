@@ -1,0 +1,32 @@
+{
+  "workflow": "paint-existing-lba2-model",
+  "native": {
+    "id": "arthur",
+    "name": "Arthur",
+    "entity": 0,
+    "body": 0,
+    "base": 0,
+    "scale": [
+      0.96,
+      0.97,
+      0.96
+    ],
+    "idle": 0,
+    "walk": 1,
+    "speed": 0.85,
+    "notes": "Référence utilisateur du 16 novembre 2026 : jeune Quetch sur la base native Twinsen, teint clair, queue de cheval brune, hoodie jaune avec col, cordons et poche, bretelles et sac bruns peints, pantalon cargo bleu violet, chaussures brunes à semelles crème. Topologie, normales, squelette et animations Quetch conservés."
+  },
+  "source": {
+    "game": "LBA2",
+    "archive": "BODY.HQR",
+    "body": 0,
+    "entity": 0,
+    "animation": 0,
+    "rights": "Derived from locally installed LBA2 resources; original rights retained."
+  },
+  "sourceArchiveSHA256": "73efe61b51506e2b64ab88cf9c4846549056bb6435e40e5876587907afad2b77",
+  "paintSHA256": "460e121d2322ab06668e83b5711c7c2adffa1216f43a4ded87f3ce180315d1a6",
+  "geometry": "original body, scale only",
+  "animation": "native entity idle/walk, all race bones retained",
+  "export": "static review only; game uses native format"
+}

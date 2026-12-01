@@ -1,0 +1,91 @@
+{
+  "engine": "OmniVoice",
+  "language": "fr",
+  "lines": {
+    "grobo-01": {
+      "file": "grobo-01-f7e85e3d7e.wav",
+      "text": "Vingt ans déjà… Et Luc raconte toujours les mêmes histoires. Tu ne t’en lasses pas, Arthur ?",
+      "speaker": "Le Grobo",
+      "reference": "LBA2 FR, grobo_with_hat, scene 7 actor 2"
+    },
+    "arthur-01": {
+      "file": "arthur-01-5d84f24572.wav",
+      "text": "Pas quand il parle de Twinsen. Avec lui, il y a toujours un détail nouveau.",
+      "speaker": "Arthur",
+      "reference": "LBA2 FR, quetch_in_love, scene 45 actor 5"
+    },
+    "grobo-02": {
+      "file": "grobo-02-9e87e9bf6e.wav",
+      "text": "Ah ! En parlant de lui… Je crois que quelqu’un vient te chercher.",
+      "speaker": "Le Grobo",
+      "reference": "LBA2 FR, grobo_with_hat, scene 7 actor 2"
+    },
+    "twinsen-01": {
+      "file": "twinsen-01-663ead6e5f.wav",
+      "text": "Ah, Arthur ! Te voilà. Je te cherchais.",
+      "speaker": "Twinsen",
+      "reference": "LBA2 FR, Twinsen, text ids 24 and 117"
+    },
+    "arthur-02": {
+      "file": "arthur-02-449c6b8a80.wav",
+      "text": "Je discutais, c’est tout. Tu as l’air bien sérieux…",
+      "speaker": "Arthur",
+      "reference": "LBA2 FR, quetch_in_love, scene 45 actor 5"
+    },
+    "twinsen-02": {
+      "file": "twinsen-02-62dea882ba.wav",
+      "text": "Rentrons à la maison. J’ai quelque chose à te montrer.",
+      "speaker": "Twinsen",
+      "reference": "LBA2 FR, Twinsen, text ids 24 and 117"
+    },
+    "arthur-03": {
+      "file": "arthur-03-01955f9772.wav",
+      "text": "Qu’est-ce que c’est ?",
+      "speaker": "Arthur",
+      "reference": "LBA2 FR, quetch_in_love, scene 45 actor 5"
+    },
+    "twinsen-03": {
+      "file": "twinsen-03-634120e94e.wav",
+      "text": "Tu verras. Viens avec moi.",
+      "speaker": "Twinsen",
+      "reference": "LBA2 FR, Twinsen, text ids 24 and 117"
+    },
+    "twinsen-04": {
+      "file": "twinsen-04-ef3334adfa.wav",
+      "text": "Nous voilà. Attends-moi ici, Arthur, je vais te montrer ça.",
+      "speaker": "Twinsen",
+      "reference": "LBA2 FR, Twinsen, text ids 24 and 117"
+    },
+    "resident-harbour": {
+      "file": "resident-harbour.wav",
+      "text": "Salut Arthur ! La mer est belle aujourd’hui. Si tu restes sur le quai, prends garde aux amarres.",
+      "speaker": "Un matelot"
+    },
+    "resident-pharmacy": {
+      "file": "resident-pharmacy.wav",
+      "text": "Bonjour Arthur. Tout va bien ? N’oublie pas de saluer Twinsen de ma part.",
+      "speaker": "Le pharmacien"
+    },
+    "resident-bazoo": {
+      "file": "resident-bazoo.wav",
+      "text": "Entre donc, Arthur ! Tu peux regarder, mais attention à ne rien casser.",
+      "speaker": "Bazoo"
+    },
+    "resident-school": {
+      "file": "resident-school.wav",
+      "text": "Tu as bien grandi, Arthur. Tu me rappelles Twinsen quand il avait ton âge.",
+      "speaker": "Une habitante"
+    },
+    "resident-tavern": {
+      "file": "resident-tavern-d40acd9005.wav",
+      "text": "Installe-toi, Arthur. Chez Luc, il y a toujours une place pour les amis.",
+      "speaker": "Luc",
+      "reference": "LBA2 FR, Luc, scene 3 actor 5"
+    },
+    "resident-citadel": {
+      "file": "resident-citadel.wav",
+      "text": "Bonjour Arthur ! Une belle journée pour se promener sur la Citadelle.",
+      "speaker": "Un habitant"
+    }
+  }
+}

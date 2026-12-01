@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "id": "zimer",
+  "base": 84,
+  "skin": "default",
+  "skinName": "Apparence principale",
+  "height": 1.03,
+  "width": 0.98,
+  "depth": 0.98,
+  "headScale": 1,
+  "headBone": -1,
+  "palette": {},
+  "notes": "Sup élégant et discret : blazer bleu grisé à revers et poches, chemise écrue, cravate pétrole, pantalon pierre et regard brun ; traits du visage adoucis par la peinture."
+}

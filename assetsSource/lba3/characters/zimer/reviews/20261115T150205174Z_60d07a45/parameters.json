@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "id": "zimer",
+  "base": 84,
+  "skin": "default",
+  "skinName": "Apparence principale",
+  "height": 1.07,
+  "width": 0.98,
+  "depth": 1,
+  "headScale": 1,
+  "headBone": -1,
+  "palette": {},
+  "notes": "Le grand mechant du jeu\nTenue tres classe mais sabore"
+}

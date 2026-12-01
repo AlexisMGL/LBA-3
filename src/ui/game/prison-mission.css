@@ -1,0 +1,37 @@
+/* Layout only: the icons, counters, gauges, colours and borders are the native
+   BehaviourMenu components and behaviour.scss styles, shared without a redraw. */
+.prison-native-hud.behaviourContainer.points {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    margin: 0;
+    width: 700px;
+    height: 130px;
+    transform: scale(.58);
+    transform-origin: top left;
+    pointer-events: none;
+}
+.prison-native-hud .pointsProgressContainer.life { margin-top: 15px; }
+.prison-native-hud .pointsProgressContainer.magic { margin-top: 10px; }
+.prison-native-hud .pointsProgressContainer > img {
+    width: 20px;
+    height: 20px;
+    flex: 0 0 20px;
+    margin: 5px 0 0 15px;
+}
+.prison-native-hud .pointsProgress { height: 20px; margin-left: 10px; }
+.prison-native-hud .progress { height: 20px; }
+.prison-native-hud .count.money { left: 545px; top: 0; }
+.prison-native-hud .count.keys { left: 545px; bottom: 0; }
+.prison-native-hud .count > img {
+    width: 20px;
+    height: 20px;
+    margin: 25px 26px 0 0;
+}
+.prison-native-hud .count.keys > img { width: 37px; margin-right: 10px; }
+@media (max-width: 1024px) {
+    .prison-native-hud.behaviourContainer.points { transform: scale(.5); }
+}
+@media (max-width: 600px) {
+    .prison-native-hud.behaviourContainer.points { transform: scale(.44); }
+}

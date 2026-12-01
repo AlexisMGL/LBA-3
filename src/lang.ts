@@ -8,7 +8,8 @@ let languageVoice = null;
 
 function initLanguageConfig() {
     const params = getParams();
-    const lang = params.lang || navigator.language.substring(0, 2);
+    const lang = params.story && params.game === 'lba2'
+        ? 'fr' : params.lang || navigator.language.substring(0, 2);
     const ln = findIndex(languages, l => l.culture.substring(0, 2) === lang);
     const lnV = findIndex(
         languages,

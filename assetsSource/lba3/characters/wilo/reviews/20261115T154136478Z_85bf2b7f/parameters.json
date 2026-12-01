@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "id": "wilo",
+  "base": 136,
+  "skin": "default",
+  "skinName": "Apparence principale",
+  "height": 1.12,
+  "width": 1.04,
+  "depth": 1.04,
+  "headScale": 1,
+  "headBone": -1,
+  "palette": {},
+  "notes": "Jeune Grobo légèrement grandi, haut vert et bas bleu, trompe et oreilles animées d'origine."
+}

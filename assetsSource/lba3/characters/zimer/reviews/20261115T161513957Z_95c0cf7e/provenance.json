@@ -1,0 +1,32 @@
+{
+  "workflow": "paint-existing-lba2-model",
+  "native": {
+    "id": "zimer",
+    "name": "Zimer",
+    "entity": 50,
+    "body": 0,
+    "base": 84,
+    "scale": [
+      0.98,
+      1.03,
+      0.98
+    ],
+    "idle": 0,
+    "walk": 1,
+    "speed": 0.78,
+    "notes": "Sup élégant et discret : blazer bleu grisé à revers et poches, chemise écrue, cravate pétrole, pantalon pierre et regard brun ; traits du visage adoucis par la peinture."
+  },
+  "source": {
+    "game": "LBA2",
+    "archive": "BODY.HQR",
+    "body": 84,
+    "entity": 50,
+    "animation": 457,
+    "rights": "Derived from locally installed LBA2 resources; original rights retained."
+  },
+  "sourceArchiveSHA256": "73efe61b51506e2b64ab88cf9c4846549056bb6435e40e5876587907afad2b77",
+  "paintSHA256": "783594bfab4882134538589b93c6c676ecf4b45c4bb43d4417cf21dd7b933a2e",
+  "geometry": "original body, scale only",
+  "animation": "native entity idle/walk, all race bones retained",
+  "export": "static review only; game uses native format"
+}

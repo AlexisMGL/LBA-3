@@ -1,0 +1,26 @@
+{
+  "character": "wilo",
+  "profile": {
+    "morphology": "grobo_adolescent",
+    "height": 1.45,
+    "hip": 0.595,
+    "knee": 0.33,
+    "leg_x": 0.15,
+    "shoulder": 1.029,
+    "elbow": 0.86,
+    "wrist": 0.68,
+    "arm_x": [
+      0.24,
+      0.316,
+      0.352
+    ],
+    "arm_z": 0.045
+  },
+  "bones": 16,
+  "clips": [
+    "idle",
+    "walk"
+  ],
+  "root_motion": false,
+  "stage": "animated prologue pedestrian; no combat or interaction controller"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "bernie",
+  "name": "Bernie",
+  "revision": "20261115T152209531Z_3cffd27e",
+  "sourceRevision": "20261115T151253202Z_67d6b7de",
+  "url": "/lba3/generated/characters/bernie/20261115T152209531Z_3cffd27e/character.glb",
+  "sha256": "a8c9140be74edf4de42529609910a6d7686935f3c9427769a74035a0c4ec11ba",
+  "height": 1.8,
+  "clips": [
+    "idle",
+    "walk"
+  ],
+  "stride": 0.85
+}

@@ -1,0 +1,49 @@
+{
+  "recipe": {
+    "version": 1,
+    "id": "arthur",
+    "base": 0,
+    "skin": "default",
+    "skinName": "Apparence principale",
+    "height": 0.97,
+    "width": 0.96,
+    "depth": 0.96,
+    "headScale": 1,
+    "headBone": -1,
+    "palette": {},
+    "notes": "Référence utilisateur du 16 novembre 2026, retouche validée : jeune Quetch sur la base native Twinsen, teint clair, queue de cheval brune, hoodie jaune avec col, cordons et poche, sans sac à dos ni bretelles, pantalon cargo bleu violet, chaussures brunes à semelles crème. Topologie, normales, squelette et animations Quetch conservés."
+  },
+  "name": "Arthur",
+  "race": "quetch",
+  "reason": "Reference utilisateur du 16 novembre 2026 : Quetch natif Twinsen, BODY.HQR #0, entite 0, body 0.",
+  "prompt": "C est top mais enleve son sac a dos",
+  "status": "generated",
+  "stage": "native-skin-in-prologue",
+  "next": "Sac et bretelles retires ; rendu et marche controles dans le prologue.",
+  "revision": "20261116T135124625Z_a78bf7cc",
+  "animation": {
+    "format": "LBA2-native",
+    "entity": 0,
+    "body": 0,
+    "idle": 0,
+    "walk": 1,
+    "export": "character-animated.glb",
+    "clips": [
+      "idle",
+      "walk",
+      "run"
+    ]
+  },
+  "workflow": "paint-existing-lba2-model",
+  "previousPrompt": "Arthur, Un ado quetch de la taille de twinsen, qui ressemble a twinsen\nFait le en hoodie jaune et coupe courte",
+  "reference": {
+    "source": "User attachment in conversation, 2026-11-16",
+    "notes": "references/reference-20261116.md"
+  },
+  "revisionHistory": [
+    {
+      "prompt": "Es tu capable ici de creer un modele anime qui correspond a ce personnage\nSi oui fait le et ajoute le au prologue fait le marcher dans la zone de depart et fait en sorte qu il ressemble autres quetch",
+      "revision": "20261116T093825804Z_a9a92f3c"
+    }
+  ]
+}

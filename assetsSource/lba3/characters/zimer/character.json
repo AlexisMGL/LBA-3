@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "id": "zimer",
+  "name": "Zimer",
+  "skins": [
+    {
+      "id": "default",
+      "name": "Apparence principale"
+    }
+  ],
+  "race": "sup",
+  "identity": {
+    "base": 84,
+    "height": 1.03,
+    "width": 0.98,
+    "depth": 0.98,
+    "headScale": 1,
+    "headBone": -1
+  },
+  "workflow": "native_skin"
+}

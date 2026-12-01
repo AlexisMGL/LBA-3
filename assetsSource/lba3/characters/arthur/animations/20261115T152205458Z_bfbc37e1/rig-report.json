@@ -1,0 +1,26 @@
+{
+  "character": "arthur",
+  "profile": {
+    "morphology": "quetch_adolescent",
+    "height": 1.58,
+    "hip": 0.65,
+    "knee": 0.38,
+    "leg_x": 0.105,
+    "shoulder": 1.13,
+    "elbow": 0.86,
+    "wrist": 0.66,
+    "arm_x": [
+      0.158,
+      0.235,
+      0.267
+    ],
+    "arm_z": 0.05
+  },
+  "bones": 16,
+  "clips": [
+    "idle",
+    "walk"
+  ],
+  "root_motion": false,
+  "stage": "animated prologue pedestrian; no combat or interaction controller"
+}

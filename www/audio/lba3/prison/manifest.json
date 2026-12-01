@@ -1,0 +1,1972 @@
+{
+  "engine": "OmniVoice local, native LBA2 acting references",
+  "language": "fr",
+  "lines": {
+    "prison_pompon_welcome": {
+      "file": "prison_pompon_welcome-bce1a0a0b3.wav",
+      "text": "Bienvenue à l’Hacienda ! La vue est publique, la prison ne l’est pas. Sans uniforme, personne ne passe ces portes.",
+      "speaker": "pompon",
+      "seconds": 7.99,
+      "sha256": "bce1a0a0b35fb4bc0534545af06c5f910b0b426dc5186974c6d4d96cec548f43",
+      "rms": 0.09621677992571624,
+      "voice": "Pompon",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/pompon.wav",
+        "text": "Quoi ?? Ah très drôle !! Maintenant cet incapable abandonne le phare en pleine tempête ! C'est une honte !!",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 75,
+        "voiceEntry": 220
+      },
+      "referenceHash": "342cfd142c03a4ec78c12bcd02a940ae9b8fda27878d7f9d74b6b081f71a1bd7",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 2503938479,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_book_chest",
+        "prison_pompon_welcome"
+      ],
+      "batchGenerationSeconds": 72.29700000000003
+    },
+    "prison_pompon_fishing": {
+      "file": "prison_pompon_fishing-b6e0bd8e39.wav",
+      "text": "Vous pouvez pêcher, en revanche. Les poissons n’ont pas encore rempli leur demande de mise en liberté.",
+      "speaker": "pompon",
+      "seconds": 7.46,
+      "sha256": "b6e0bd8e39d1831f5ab1c223ecbf7712900f5283c1231fcd2fefdca42806e8af",
+      "rms": 0.09995183939159938,
+      "voice": "Pompon",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/pompon.wav",
+        "text": "Quoi ?? Ah très drôle !! Maintenant cet incapable abandonne le phare en pleine tempête ! C'est une honte !!",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 75,
+        "voiceEntry": 220
+      },
+      "referenceHash": "342cfd142c03a4ec78c12bcd02a940ae9b8fda27878d7f9d74b6b081f71a1bd7",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 2246196062,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_pompon_fishing",
+        "prison_pompon_uniform"
+      ],
+      "batchGenerationSeconds": 69.57799999999997
+    },
+    "prison_pompon_uniform": {
+      "file": "prison_pompon_uniform-8ed267a625.wav",
+      "text": "Ah, un collègue ! Circulez. Et si le directeur demande : je surveillais les deux portes à la fois.",
+      "speaker": "pompon",
+      "seconds": 7.2,
+      "sha256": "8ed267a6259f89a4cef81e172b35ec7eee6e5e66ed1fada449e1751f89eeb3eb",
+      "rms": 0.10176310114825246,
+      "voice": "Pompon",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/pompon.wav",
+        "text": "Quoi ?? Ah très drôle !! Maintenant cet incapable abandonne le phare en pleine tempête ! C'est une honte !!",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 75,
+        "voiceEntry": 220
+      },
+      "referenceHash": "342cfd142c03a4ec78c12bcd02a940ae9b8fda27878d7f9d74b6b081f71a1bd7",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 2246196062,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_pompon_fishing",
+        "prison_pompon_uniform"
+      ],
+      "batchGenerationSeconds": 69.60899999999992
+    },
+    "prison_pompon_alert": {
+      "file": "prison_pompon_alert-6e16b9c477.wav",
+      "text": "Halte ! Cet uniforme ne vous autorise pas à lancer des balles sur le personnel !",
+      "speaker": "pompon",
+      "seconds": 5.99,
+      "sha256": "6e16b9c4777556cbc491482f1f6cf514290069961d8cb6918d2158a08c6d3162",
+      "rms": 0.11704564253770545,
+      "voice": "Pompon",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/pompon.wav",
+        "text": "Quoi ?? Ah très drôle !! Maintenant cet incapable abandonne le phare en pleine tempête ! C'est une honte !!",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 75,
+        "voiceEntry": 220
+      },
+      "referenceHash": "342cfd142c03a4ec78c12bcd02a940ae9b8fda27878d7f9d74b6b081f71a1bd7",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 3180722889,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_pompon_alert",
+        "prison_gladys_soup"
+      ],
+      "batchGenerationSeconds": 61.25
+    },
+    "prison_basile_grotte": {
+      "file": "prison_basile_grotte-dc2fd582e4.wav",
+      "text": "Je promenais mon bouchon jusque dans la grotte. Depuis les Tralus, même mon ombre refuse d’y descendre.",
+      "speaker": "basile",
+      "seconds": 5.68,
+      "sha256": "dc2fd582e44b37e827d44a8c6eb9f74b8f7acc28b981da7bc76c9787293af4d2",
+      "rms": 0.057484145460261586,
+      "voice": "Basile l’Hameçon",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/basile.wav",
+        "text": "Alors, pour 8 kashes, où est-ce que je vous dépose ?",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 334,
+        "voiceEntry": 273
+      },
+      "referenceHash": "b0dee53ef47c9dd680e06a0d6fdc7e766312b87591bb1daaaf301564a2090fd4",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 4151632282,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_octave_radio",
+        "prison_basile_grotte"
+      ],
+      "batchGenerationSeconds": 35.7349999999999
+    },
+    "prison_basile_echelle": {
+      "file": "prison_basile_echelle-60eebb2d87.wav",
+      "text": "Votre balle magique ferait reculer ces grandes dents ! L’échelle du fond débouche dans les douches du vestiaire.",
+      "speaker": "basile",
+      "seconds": 5.9,
+      "sha256": "60eebb2d87a0cef639d2c651a106b52db50c13ec82e1ddc6d03963ea7b08be19",
+      "rms": 0.09632642389810123,
+      "voice": "Basile l’Hameçon",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/basile.wav",
+        "text": "Alors, pour 8 kashes, où est-ce que je vous dépose ?",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 334,
+        "voiceEntry": 273
+      },
+      "referenceHash": "b0dee53ef47c9dd680e06a0d6fdc7e766312b87591bb1daaaf301564a2090fd4",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 3034518878,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_basile_echelle",
+        "prison_basile_clear"
+      ],
+      "batchGenerationSeconds": 29.40599999999995
+    },
+    "prison_basile_clear": {
+      "file": "prison_basile_clear-2f1c6ad61b.wav",
+      "text": "Plus un grognement ? Vous avez sauvé ma promenade ! L’échelle est au fond. Attention : la sortie est un peu humide.",
+      "speaker": "basile",
+      "seconds": 6.12,
+      "sha256": "2f1c6ad61b63ef8ad01984f92815a2df4474b6fd42b1bb32604585052af97190",
+      "rms": 0.08844914844531976,
+      "voice": "Basile l’Hameçon",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/basile.wav",
+        "text": "Alors, pour 8 kashes, où est-ce que je vous dépose ?",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 334,
+        "voiceEntry": 273
+      },
+      "referenceHash": "b0dee53ef47c9dd680e06a0d6fdc7e766312b87591bb1daaaf301564a2090fd4",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 3034518878,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_basile_echelle",
+        "prison_basile_clear"
+      ],
+      "batchGenerationSeconds": 29.422000000000025
+    },
+    "prison_basile_fish": {
+      "file": "prison_basile_fish-d5ea2fcc3a.wav",
+      "text": "Un poisson ! Gardez-le, ça vous remettra d’aplomb. Moi, je pêche surtout pour raconter que j’ai pêché.",
+      "speaker": "basile",
+      "seconds": 5.46,
+      "sha256": "d5ea2fcc3a6597fdd95277902a0e07e1f1c8d0a852084085579b199464f0e88b",
+      "rms": 0.09586359469769454,
+      "voice": "Basile l’Hameçon",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/basile.wav",
+        "text": "Alors, pour 8 kashes, où est-ce que je vous dépose ?",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 334,
+        "voiceEntry": 273
+      },
+      "referenceHash": "b0dee53ef47c9dd680e06a0d6fdc7e766312b87591bb1daaaf301564a2090fd4",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 3663170511,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_basile_fish",
+        "prison_antoine_locked"
+      ],
+      "batchGenerationSeconds": 91.40699999999993
+    },
+    "prison_eusebe_book": {
+      "file": "prison_eusebe_book-2082f03ac8.wav",
+      "text": "Mon livre ! Les Courants contraires ! Il a survécu aux Tralus… et à mon plan d’évasion. Rendez-le-moi, je vous en prie : ma boîte de savon n’a plus aucun suspense.",
+      "speaker": "eusebe",
+      "seconds": 7.62,
+      "sha256": "2082f03ac8543f4789813924705b2e1d0f29c1a02f5da89c76a16e82323c5e2f",
+      "rms": 0.10392301716414812,
+      "voice": "Eusèbe",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/eusebe.wav",
+        "text": "Mais c'est mon para... Oh !!! Excusez-moi... je, j'ai cru que c'était le mien. Roohooo, je suis confus... Je me trompe sans arrêt...",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 269,
+        "voiceEntry": 293
+      },
+      "referenceHash": "1ba74aff106629bb0279df6765d8f429311bcb5aa9d13605af04903e47ac472f",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 2163997239,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_eusebe_offer",
+        "prison_eusebe_book"
+      ],
+      "batchGenerationSeconds": 65.45400000000018
+    },
+    "prison_eusebe_key": {
+      "file": "prison_eusebe_key-56e1aa18d0.wav",
+      "text": "Marché conclu ! Voici la clé de la cellule renforcée d’Antoine. Moi, j’ouvre mon livre. Vous, ouvrez sa porte !",
+      "speaker": "eusebe",
+      "seconds": 5.32,
+      "sha256": "56e1aa18d01e45c0246ffb56cde6ca834323dba6e76c8e01b89f6e3d403c88a5",
+      "rms": 0.09847904924359357,
+      "voice": "Eusèbe",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/eusebe.wav",
+        "text": "Mais c'est mon para... Oh !!! Excusez-moi... je, j'ai cru que c'était le mien. Roohooo, je suis confus... Je me trompe sans arrêt...",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 269,
+        "voiceEntry": 293
+      },
+      "referenceHash": "1ba74aff106629bb0279df6765d8f429311bcb5aa9d13605af04903e47ac472f",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 677523096,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_eusebe_key",
+        "prison_eusebe_after"
+      ],
+      "batchGenerationSeconds": 54.0619999999999
+    },
+    "prison_eusebe_after": {
+      "file": "prison_eusebe_after-123878f3a1.wav",
+      "text": "La clé est à vous, le livre est à moi. Pour une fois, cet établissement encourage la circulation des idées.",
+      "speaker": "eusebe",
+      "seconds": 5.14,
+      "sha256": "123878f3a111653cd6cb271ade6994c0a7779b92fee0d8b5ac99fe7dbf7b94dc",
+      "rms": 0.09209901573291182,
+      "voice": "Eusèbe",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/eusebe.wav",
+        "text": "Mais c'est mon para... Oh !!! Excusez-moi... je, j'ai cru que c'était le mien. Roohooo, je suis confus... Je me trompe sans arrêt...",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 269,
+        "voiceEntry": 293
+      },
+      "referenceHash": "1ba74aff106629bb0279df6765d8f429311bcb5aa9d13605af04903e47ac472f",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 677523096,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_eusebe_key",
+        "prison_eusebe_after"
+      ],
+      "batchGenerationSeconds": 54.09299999999985
+    },
+    "prison_eusebe_free": {
+      "file": "prison_eusebe_free-7621673f62.wav",
+      "text": "Antoine est libre ? Excellent ! Terminez le chapitre : faites taire la radio avant qu’ils n’alertent le port.",
+      "speaker": "eusebe",
+      "seconds": 5.32,
+      "sha256": "7621673f62685622ef55d697b5f4ed60da893686ec59b94233984a6a2d53cfa5",
+      "rms": 0.10962409966705128,
+      "voice": "Eusèbe",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/eusebe.wav",
+        "text": "Mais c'est mon para... Oh !!! Excusez-moi... je, j'ai cru que c'était le mien. Roohooo, je suis confus... Je me trompe sans arrêt...",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 269,
+        "voiceEntry": 293
+      },
+      "referenceHash": "1ba74aff106629bb0279df6765d8f429311bcb5aa9d13605af04903e47ac472f",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 2179456688,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_eusebe_free",
+        "prison_eusebe_reminder"
+      ],
+      "batchGenerationSeconds": 63.422000000000025
+    },
+    "prison_octave_order": {
+      "file": "prison_octave_order-55d05023e3.wav",
+      "text": "L’ordre règne ! Même les chaussettes sont numérotées. Que personne ne confonde quartier libre et liberté, surtout Antoine, l’Esmer du bloc renforcé.",
+      "speaker": "octave",
+      "seconds": 7.01,
+      "sha256": "55d05023e356a85c219a1fa4c6b8b19d0482e6c7832e469a601eb9b60f7196c8",
+      "rms": 0.09214784923003573,
+      "voice": "Directeur Octave",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/octave.wav",
+        "text": "Sachez, monsieur, que je suis le seul à avoir le droit d'appuyer sur ce bouton !! Vous devez payer pour entrer !",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 34,
+        "voiceEntry": 135
+      },
+      "referenceHash": "8ea3daf551487e6a5f5ee969bdd1fe6d78b59465cf51082c664003587f5dce11",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 651865447,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_octave_departure",
+        "prison_octave_order"
+      ],
+      "batchGenerationSeconds": 39.8280000000002
+    },
+    "prison_octave_radio": {
+      "file": "prison_octave_radio-d04c40e407.wav",
+      "text": "Notre radio prévient le port en une seconde. Trois étages de paperasse pour moi, une seule touche pour le télégraphiste !",
+      "speaker": "octave",
+      "seconds": 5.51,
+      "sha256": "d04c40e40702129ffa5864c42149e134814b47ff366f5bb6ea0c9f5b5e598895",
+      "rms": 0.1037312802888999,
+      "voice": "Directeur Octave",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/octave.wav",
+        "text": "Sachez, monsieur, que je suis le seul à avoir le droit d'appuyer sur ce bouton !! Vous devez payer pour entrer !",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 34,
+        "voiceEntry": 135
+      },
+      "referenceHash": "8ea3daf551487e6a5f5ee969bdd1fe6d78b59465cf51082c664003587f5dce11",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 4151632282,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_octave_radio",
+        "prison_basile_grotte"
+      ],
+      "batchGenerationSeconds": 35.71900000000005
+    },
+    "prison_gladys_soup": {
+      "file": "prison_gladys_soup-49880636b0.wav",
+      "text": "Asseyez-vous si vous êtes blessé. Si c’est la soupe qui vous a fait du mal, prenez plutôt rendez-vous avec la cuisinière.",
+      "speaker": "gladys",
+      "seconds": 7.24,
+      "sha256": "49880636b06dc9f90b4572ddc78c550bc082be72f2c525e63499d5105572d270",
+      "rms": 0.0927641760892153,
+      "voice": "Gladys",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/gladys.wav",
+        "text": "Je suis navrée mais je n'ai rien qui convienne à un Dino-Fly.",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 246,
+        "voiceEntry": 211
+      },
+      "referenceHash": "2d81b76aa900ec0257fc12653520ae5a377073ee459287ac2a2fdbae8eb9d716",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 3180722889,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_pompon_alert",
+        "prison_gladys_soup"
+      ],
+      "batchGenerationSeconds": 61.28200000000015
+    },
+    "prison_gladys_hint": {
+      "file": "prison_gladys_hint-e1698417ed.wav",
+      "text": "Le chef inspecte les uniformes, pas les visages. Un col propre ouvre parfois davantage de portes qu’une grande explication.",
+      "speaker": "gladys",
+      "seconds": 7.29,
+      "sha256": "e1698417ed858e064dc8a55c3be8cade7b9296cf92e8b8c468294a93fc77868e",
+      "rms": 0.09625917253635324,
+      "voice": "Gladys",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/gladys.wav",
+        "text": "Je suis navrée mais je n'ai rien qui convienne à un Dino-Fly.",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 246,
+        "voiceEntry": 211
+      },
+      "referenceHash": "2d81b76aa900ec0257fc12653520ae5a377073ee459287ac2a2fdbae8eb9d716",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 2702875286,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_gladys_hint",
+        "prison_mirette_menu"
+      ],
+      "batchGenerationSeconds": 54.391000000000076
+    },
+    "prison_mirette_menu": {
+      "file": "prison_mirette_menu-9fe6618eb0.wav",
+      "text": "Au menu : potage du jour précédent ! Rien ne se perd ici, surtout pas les plaintes de mes clients.",
+      "speaker": "mirette",
+      "seconds": 3.95,
+      "sha256": "9fe6618eb0857388e2d443192957f74d83a670a2e97e36decc7d2c2d72bddcb9",
+      "rms": 0.09549790130550018,
+      "voice": "Mirette",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/mirette.wav",
+        "text": "Salut Twinsen. Avec cet orage les clients sont nombreux et je n'ai pas le temps de souffler une minute.",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 42,
+        "voiceEntry": 185
+      },
+      "referenceHash": "ca352a790cc80087a2a4431d05919a52f721398cf54eab56b61b399dc693664d",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 2702875286,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_gladys_hint",
+        "prison_mirette_menu"
+      ],
+      "batchGenerationSeconds": 54.422000000000025
+    },
+    "prison_mirette_eusebe": {
+      "file": "prison_mirette_eusebe-188f633bf8.wav",
+      "text": "Eusèbe réclame un livre à chaque repas. Si je le laissais faire, il mangerait les menus pour apprendre quelque chose.",
+      "speaker": "mirette",
+      "seconds": 4.88,
+      "sha256": "188f633bf861c98ccaa446ee907879a9c3d17f047b8bc03bbb484b1c672dbf04",
+      "rms": 0.09144794636344851,
+      "voice": "Mirette",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/mirette.wav",
+        "text": "Salut Twinsen. Avec cet orage les clients sont nombreux et je n'ai pas le temps de souffler une minute.",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 42,
+        "voiceEntry": 185
+      },
+      "referenceHash": "ca352a790cc80087a2a4431d05919a52f721398cf54eab56b61b399dc693664d",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 3092576994,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_mirette_eusebe",
+        "prison_suzette_locker"
+      ],
+      "batchGenerationSeconds": 57.15599999999995
+    },
+    "prison_suzette_locker": {
+      "file": "prison_suzette_locker-7f129ad560.wav",
+      "text": "Ne me remettez pas ces bottes pleines de grotte ! La tenue de réserve est dans le casier, près des douches.",
+      "speaker": "suzette",
+      "seconds": 3.84,
+      "sha256": "7f129ad5601f8936d820bae472e452d0b4c3ecb94adc2727b3545aa3b7076ec1",
+      "rms": 0.14284909788874967,
+      "voice": "Suzette",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/suzette.wav",
+        "text": "Vous avez vu cette pluie ? Entre mes enfants qui devaient faire une balade avec l'école et mon grand fils qui oublie toujours son parapluie... J'espère qu'ils ne sont pas dehors avec ce temps !",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 97,
+        "voiceEntry": 246
+      },
+      "referenceHash": "926acbdc3df4a3935c585b6ca2da9f5b2561774ed5e445b2ed87d5727bcd8edd",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 3092576994,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_mirette_eusebe",
+        "prison_suzette_locker"
+      ],
+      "batchGenerationSeconds": 57.1869999999999
+    },
+    "prison_suzette_uniform": {
+      "file": "prison_suzette_uniform-f952d1990d.wav",
+      "text": "Enfilez la veste entière. La dernière recrue avait seulement pris le pantalon : le directeur s’en souvient encore.",
+      "speaker": "suzette",
+      "seconds": 4.2,
+      "sha256": "f952d1990d739d601aa675d0dfeda813d8a018ad75f612399e3f4f8c25c95730",
+      "rms": 0.1444040635874013,
+      "voice": "Suzette",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/suzette.wav",
+        "text": "Vous avez vu cette pluie ? Entre mes enfants qui devaient faire une balade avec l'école et mon grand fils qui oublie toujours son parapluie... J'espère qu'ils ne sont pas dehors avec ce temps !",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 97,
+        "voiceEntry": 246
+      },
+      "referenceHash": "926acbdc3df4a3935c585b6ca2da9f5b2561774ed5e445b2ed87d5727bcd8edd",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 1058540303,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_suzette_uniform",
+        "prison_boulon_cable"
+      ],
+      "batchGenerationSeconds": 91.3119999999999
+    },
+    "prison_boulon_cable": {
+      "file": "prison_boulon_cable-a91fb8291d.wav",
+      "text": "Ce câble nourrit la radio. Il remonte vers les archives, puis le bureau et la machinerie. Oui, on aurait pu faire plus court.",
+      "speaker": "boulon",
+      "seconds": 10.14,
+      "sha256": "a91fb8291d09948d3db55552b9fb3dbd7f9c8a54a3c60336032f3ce3c26e46ad",
+      "rms": 0.056196133823526596,
+      "voice": "Boulon",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/boulon.wav",
+        "text": "Quelle plaie ces égouts ! Ça ne sent pas bon et il me reste tout un tas de plaques à mettre à jour. Pfou !! J'en ai ras le pinceau !!",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 236,
+        "voiceEntry": 278
+      },
+      "referenceHash": "64aa1ed6af2ec0575951fc7bba5dced2535c8e336ea802e87afac6345b8d02ee",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 1058540303,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_suzette_uniform",
+        "prison_boulon_cable"
+      ],
+      "batchGenerationSeconds": 91.34400000000005
+    },
+    "prison_boulon_ball": {
+      "file": "prison_boulon_ball-be118f8b19.wav",
+      "text": "L’émetteur est solide, sauf quand une boule magique lui traverse les bobines. Un détail que j’ai oublié dans le rapport.",
+      "speaker": "boulon",
+      "seconds": 9.86,
+      "sha256": "be118f8b198f52c9a863ea886c689c4e85eab95383119255fc8bd254d98e15af",
+      "rms": 0.1019345962405261,
+      "voice": "Boulon",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/boulon.wav",
+        "text": "Quelle plaie ces égouts ! Ça ne sent pas bon et il me reste tout un tas de plaques à mettre à jour. Pfou !! J'en ai ras le pinceau !!",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 236,
+        "voiceEntry": 278
+      },
+      "referenceHash": "64aa1ed6af2ec0575951fc7bba5dced2535c8e336ea802e87afac6345b8d02ee",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 1257059196,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_boulon_ball",
+        "prison_rivet_stairs"
+      ],
+      "batchGenerationSeconds": 87.73500000000013
+    },
+    "prison_rivet_stairs": {
+      "file": "prison_rivet_stairs-8a63a751f5.wav",
+      "text": "La machinerie, c’est moi ! L’escalier monte jusqu’au toit. Marchez sur les marches, pas sur mes câbles, ils sont plus vieux que vous.",
+      "speaker": "rivet",
+      "seconds": 6.12,
+      "sha256": "8a63a751f5e7f1cd4761d94d00aefdb9623e24c48f6b29d9a1a257deea954b7b",
+      "rms": 0.144887913947518,
+      "voice": "Rivet",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/rivet.wav",
+        "text": "Twinsen enfin, mais qu'est-ce que tu fais ? Je compte sur toi pour soigner le Dino-Fly et au lieu de cela monsieur part à l'aventure dans les souterrains. C'est plus fort que toi, il faut que tu joues les héros !",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 319,
+        "voiceEntry": 156
+      },
+      "referenceHash": "1620fd9a362167b2b04545d473ddf102413b8fce63c99984640a3ff643016cfc",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 1257059196,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_boulon_ball",
+        "prison_rivet_stairs"
+      ],
+      "batchGenerationSeconds": 87.78200000000015
+    },
+    "prison_rivet_roof": {
+      "file": "prison_rivet_roof-1849b0e639.wav",
+      "text": "Une fois dehors, longez le garde-corps vers l’autre porte. La salle radio est juste après. Pas besoin d’apprendre à voler.",
+      "speaker": "rivet",
+      "seconds": 5.62,
+      "sha256": "1849b0e6399cf6bad2aa8404bf168cc86497a7d93ea21b7fde5efcbec48dcd57",
+      "rms": 0.122607206519908,
+      "voice": "Rivet",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/rivet.wav",
+        "text": "Twinsen enfin, mais qu'est-ce que tu fais ? Je compte sur toi pour soigner le Dino-Fly et au lieu de cela monsieur part à l'aventure dans les souterrains. C'est plus fort que toi, il faut que tu joues les héros !",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 319,
+        "voiceEntry": 156
+      },
+      "referenceHash": "1620fd9a362167b2b04545d473ddf102413b8fce63c99984640a3ff643016cfc",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 1861234406,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_rivet_roof",
+        "prison_tictac_calls"
+      ],
+      "batchGenerationSeconds": 74.39100000000008
+    },
+    "prison_tictac_calls": {
+      "file": "prison_tictac_calls-9bc4675f78.wav",
+      "text": "Hacienda au port, Hacienda au port… Ils répondent toujours pendant ma pause ! Ne touchez pas à l’émetteur, je viens de le régler.",
+      "speaker": "tictac",
+      "seconds": 6,
+      "sha256": "9bc4675f784f4fd1b1a24cf44a352235095428df487fc6efd3aabd09d4a0c204",
+      "rms": 0.17797515999825614,
+      "voice": "Tictac",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/tictac.wav",
+        "text": "Monsieur Twinsen ! Libérez-moi, vite !! Je suis Raph ! Vous savez, le gardien du phare !! Je me suis fait attraper par le Tralü, y veut me transformer en lapichon-melba.",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 13,
+        "voiceEntry": 139
+      },
+      "referenceHash": "0ac967a7cf4131495dd803084f56b2ae22a9568245eeba5b7c6400ed610c6c80",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 1861234406,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_rivet_roof",
+        "prison_tictac_calls"
+      ],
+      "batchGenerationSeconds": 74.40599999999995
+    },
+    "prison_tictac_coils": {
+      "file": "prison_tictac_coils-94a19ea267.wav",
+      "text": "Les bobines chauffent, les contacts tremblent… Trois bons chocs et tout se tait. Enfin, c’est ce que dit la notice.",
+      "speaker": "tictac",
+      "seconds": 5.32,
+      "sha256": "94a19ea267f9efc6aef21f48e84cbf40fe9e623275c16ef5b9d7f26cabb09ab8",
+      "rms": 0.1394339375787207,
+      "voice": "Tictac",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/tictac.wav",
+        "text": "Monsieur Twinsen ! Libérez-moi, vite !! Je suis Raph ! Vous savez, le gardien du phare !! Je me suis fait attraper par le Tralü, y veut me transformer en lapichon-melba.",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 13,
+        "voiceEntry": 139
+      },
+      "referenceHash": "0ac967a7cf4131495dd803084f56b2ae22a9568245eeba5b7c6400ed610c6c80",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 2953102588,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_tictac_coils",
+        "prison_calliope_archive"
+      ],
+      "batchGenerationSeconds": 120.51499999999987
+    },
+    "prison_calliope_archive": {
+      "file": "prison_calliope_archive-5950af1dd4.wav",
+      "text": "Les archives sont rangées par ordre de catastrophe. Les évasions sont sous la lettre Z : nous espérions ne jamais y arriver.",
+      "speaker": "calliope",
+      "seconds": 10.8,
+      "sha256": "5950af1dd4d667e38fb02ad5c74094e30f509799e41948625a8e2e7c35fbdc9a",
+      "rms": 0.10228029966254196,
+      "voice": "Calliope",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/calliope.wav",
+        "text": "Il y a là un plan des égouts très instructif. Pour le consulter, tu devras attendre que je l'ai restauré. Pour cela, j'ai besoin d'un flacon d'acide gallique. Malheureusement, il n'y en a plus sur notre île.",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 86,
+        "voiceEntry": 239
+      },
+      "referenceHash": "7c3e8ba13230968323d5f9cf6c31df1e161ed21cfed0e49233ab429705f6dc07",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 2953102588,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_tictac_coils",
+        "prison_calliope_archive"
+      ],
+      "batchGenerationSeconds": 120.54599999999982
+    },
+    "prison_calliope_up": {
+      "file": "prison_calliope_up-80dd693e52.wav",
+      "text": "Pour monter : traversez le bureau du directeur, puis la machinerie. Les plans sont exacts ; les excuses du directeur, beaucoup moins.",
+      "speaker": "calliope",
+      "seconds": 11.52,
+      "sha256": "80dd693e529265c905037e0318f6263ef8175f785ed363755ed51267ceb66172",
+      "rms": 0.0770745469894292,
+      "voice": "Calliope",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/calliope.wav",
+        "text": "Il y a là un plan des égouts très instructif. Pour le consulter, tu devras attendre que je l'ai restauré. Pour cela, j'ai besoin d'un flacon d'acide gallique. Malheureusement, il n'y en a plus sur notre île.",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 86,
+        "voiceEntry": 239
+      },
+      "referenceHash": "7c3e8ba13230968323d5f9cf6c31df1e161ed21cfed0e49233ab429705f6dc07",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 1039796804,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_calliope_up",
+        "prison_mandrin_quay"
+      ],
+      "batchGenerationSeconds": 123.73399999999992
+    },
+    "prison_mandrin_quay": {
+      "file": "prison_mandrin_quay-7369ab24a8.wav",
+      "text": "J’apporte des caisses, je repars avec des caisses. Tant qu’on ne me demande pas d’y compter les prisonniers, ça me convient.",
+      "speaker": "mandrin",
+      "seconds": 7.22,
+      "sha256": "7369ab24a8168feb2d4d6990f75e1d6dcd8223e2c15d2af9efcf2cd371e9a01a",
+      "rms": 0.10236122872010858,
+      "voice": "Mandrin",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/mandrin.wav",
+        "text": "Hé msieur ! Si vous voulez j'peux charrier votre caisse jusqu'à la sortie ! Et pour seulement 102 Kashes !",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 38,
+        "voiceEntry": 183
+      },
+      "referenceHash": "b7839eda2b692426324c6a7000ebe7d2fd00adb323e17d18cfc117966fa19137",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 1039796804,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_calliope_up",
+        "prison_mandrin_quay"
+      ],
+      "batchGenerationSeconds": 123.76600000000008
+    },
+    "prison_mandrin_port": {
+      "file": "prison_mandrin_port-e138310c8c.wav",
+      "text": "Le port écoute la radio de la tour. Une alerte, et plus une barque ne sort. Même mes caisses restent à quai.",
+      "speaker": "mandrin",
+      "seconds": 6.56,
+      "sha256": "e138310c8c9da3a793a80f3fe8374c64001654fd1ea4436eb47e19433bf0ef3e",
+      "rms": 0.088805422110328,
+      "voice": "Mandrin",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/mandrin.wav",
+        "text": "Hé msieur ! Si vous voulez j'peux charrier votre caisse jusqu'à la sortie ! Et pour seulement 102 Kashes !",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 38,
+        "voiceEntry": 183
+      },
+      "referenceHash": "b7839eda2b692426324c6a7000ebe7d2fd00adb323e17d18cfc117966fa19137",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 3565277250,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_mandrin_port",
+        "prison_filoche_route"
+      ],
+      "batchGenerationSeconds": 65.04700000000003
+    },
+    "prison_filoche_route": {
+      "file": "prison_filoche_route-1be1ab4fb0.wav",
+      "text": "Le pêcheur m’avait promis une jolie promenade. Il avait oublié de préciser que je pourrais servir de déjeuner.",
+      "speaker": "filoche",
+      "seconds": 4.38,
+      "sha256": "1be1ab4fb0121e5781677a09100528b88aff06357c54b82ebc3ff768e7d21c40",
+      "rms": 0.11087650202459143,
+      "voice": "Filoche",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/filoche.wav",
+        "text": "Raph ? Avec lui et Fab, on a formé un super groupe pour faire des morceaux rock'n rave funky ! Mais vu qu'il s'est même pas montré à la dernière répétition, j'risque pas d'te dire où il est maintenant !",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 51,
+        "voiceEntry": 201
+      },
+      "referenceHash": "464712b82b72881653b5fc38d2e80201e690c5a9f15bb85ac771ce70d48cb0e3",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 3565277250,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_mandrin_port",
+        "prison_filoche_route"
+      ],
+      "batchGenerationSeconds": 65.07799999999997
+    },
+    "prison_filoche_uniform": {
+      "file": "prison_filoche_uniform-136ae977b5.wav",
+      "text": "Un tuyau de la prison débouche dans la grotte. À votre place, je chercherais un uniforme plutôt qu’une invitation.",
+      "speaker": "filoche",
+      "seconds": 4.56,
+      "sha256": "136ae977b5d2d1a155945a13ab0ec2f85df2a49393c93c5a68136f61fcb52259",
+      "rms": 0.11800418481266702,
+      "voice": "Filoche",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/filoche.wav",
+        "text": "Raph ? Avec lui et Fab, on a formé un super groupe pour faire des morceaux rock'n rave funky ! Mais vu qu'il s'est même pas montré à la dernière répétition, j'risque pas d'te dire où il est maintenant !",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 51,
+        "voiceEntry": 201
+      },
+      "referenceHash": "464712b82b72881653b5fc38d2e80201e690c5a9f15bb85ac771ce70d48cb0e3",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 1347796672,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_filoche_uniform",
+        "prison_aglae_visit"
+      ],
+      "batchGenerationSeconds": 92.67200000000048
+    },
+    "prison_aglae_visit": {
+      "file": "prison_aglae_visit-9f550280b0.wav",
+      "text": "On m’avait annoncé une visite guidée. Jusqu’ici, j’ai visité deux guichets et une porte fermée. L’architecture administrative est remarquable.",
+      "speaker": "aglae",
+      "seconds": 9.08,
+      "sha256": "9f550280b026f3f62a0f31d394df5a2039d304377cb3c49e72a35d5ca9ca08b3",
+      "rms": 0.1307804074476812,
+      "voice": "Aglaé",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/aglae.wav",
+        "text": "Ecoutez monsieur, je vous dirai comment soigner votre Dino-Fly, si vous me rapportez mon parapluie. Débrouillez-vous, mais rappelez-vous que dans la vie, rien ne sert de courir...",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 254,
+        "voiceEntry": 283
+      },
+      "referenceHash": "14a8c9c06316109cfd2068ac09e10a4529f9beb92b5ec755fdeeaa1edc8e5b6d",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 1347796672,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_filoche_uniform",
+        "prison_aglae_visit"
+      ],
+      "batchGenerationSeconds": 92.70300000000043
+    },
+    "prison_aglae_guard": {
+      "file": "prison_aglae_guard-9445c21540.wav",
+      "text": "Les gardiens ignorent quiconque porte leur veste. Moi qui avais préparé une tenue neuve pour être remarquée !",
+      "speaker": "aglae",
+      "seconds": 6.96,
+      "sha256": "9445c215409f153252464f19993bd8698125a9599cca907925cedbc3df874eeb",
+      "rms": 0.14096975059270497,
+      "voice": "Aglaé",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/aglae.wav",
+        "text": "Ecoutez monsieur, je vous dirai comment soigner votre Dino-Fly, si vous me rapportez mon parapluie. Débrouillez-vous, mais rappelez-vous que dans la vie, rien ne sert de courir...",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 254,
+        "voiceEntry": 283
+      },
+      "referenceHash": "14a8c9c06316109cfd2068ac09e10a4529f9beb92b5ec755fdeeaa1edc8e5b6d",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 4277950529,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_aglae_guard",
+        "prison_gaspard_forms"
+      ],
+      "batchGenerationSeconds": 117.53099999999995
+    },
+    "prison_gaspard_forms": {
+      "file": "prison_gaspard_forms-aae65a20b9.wav",
+      "text": "Pour une réclamation, formulaire bleu. Pour réclamer un formulaire bleu, formulaire rose. Vous n’imaginez pas le nombre de roses nécessaires.",
+      "speaker": "gaspard",
+      "seconds": 7.17,
+      "sha256": "aae65a20b917bd07dceee62ddb9a274fd6bc17b1f3ff9b6f8dec8594f658e568",
+      "rms": 0.11417084722307212,
+      "voice": "Gaspard",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/gaspard.wav",
+        "text": "Ah m'sieur Twinsen. Votre ami Baldino m'a laissé une caisse pour vous. Elle se trouve au sous-sol. C'est une caisse marron avec une grosse étiquette sur le dessus. Rapportez-la ici et je vous l'ouvrirai. Si vous avez b'soin d'aide, demandez à mes collègues d'en bas. Mais bon, en général, il suffit de suivre les flèches.",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 2,
+        "voiceEntry": 120
+      },
+      "referenceHash": "b8854b68a5967fc02afd847170561f1c08750e77364f640d450d06ffd6fb07fb",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 4277950529,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_aglae_guard",
+        "prison_gaspard_forms"
+      ],
+      "batchGenerationSeconds": 117.5619999999999
+    },
+    "prison_gaspard_cells": {
+      "file": "prison_gaspard_cells-c2e81773b6.wav",
+      "text": "Quartier libre pour tout le monde, sauf Antoine. Son dossier est scellé, sa cellule aussi. Eusèbe trouve cela particulièrement injuste.",
+      "speaker": "gaspard",
+      "seconds": 7.08,
+      "sha256": "c2e81773b68b0432957a283557ec3bbb2ded0770a4a141b86ad11b1004ebe709",
+      "rms": 0.11388397564741627,
+      "voice": "Gaspard",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/gaspard.wav",
+        "text": "Ah m'sieur Twinsen. Votre ami Baldino m'a laissé une caisse pour vous. Elle se trouve au sous-sol. C'est une caisse marron avec une grosse étiquette sur le dessus. Rapportez-la ici et je vous l'ouvrirai. Si vous avez b'soin d'aide, demandez à mes collègues d'en bas. Mais bon, en général, il suffit de suivre les flèches.",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 2,
+        "voiceEntry": 120
+      },
+      "referenceHash": "b8854b68a5967fc02afd847170561f1c08750e77364f640d450d06ffd6fb07fb",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 2576029488,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_gaspard_cells",
+        "prison_meche_decrees"
+      ],
+      "batchGenerationSeconds": 119.5
+    },
+    "prison_tison_song": {
+      "file": "prison_tison_song-abb0077ba1.wav",
+      "text": "Je chante pour passer le temps. Le directeur dit que c’est du tapage. C’est surtout que je connais les paroles de son hymne.",
+      "speaker": "tison",
+      "seconds": 6.94,
+      "sha256": "abb0077ba10a642da6af234fabd1893b152479dcfc5fc5086ebb9842c1a53b50",
+      "rms": 0.08406730000578067,
+      "voice": "Tison",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/tison.wav",
+        "text": "Salut p'tite couette ! Ça roule ?",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 48,
+        "voiceEntry": 195
+      },
+      "referenceHash": "b1286555e2a00f6cdd1902d3305758c3cb05b709bbdc6405145ad73211f400ec",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 3148534682,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_meche_roof",
+        "prison_tison_song"
+      ],
+      "batchGenerationSeconds": 87.1869999999999
+    },
+    "prison_tison_free": {
+      "file": "prison_tison_free-d938f6d07e.wav",
+      "text": "Nous pouvons marcher dans les couloirs pendant le quartier libre. Antoine, lui, n’a même pas droit à un refrain dehors.",
+      "speaker": "tison",
+      "seconds": 6.63,
+      "sha256": "d938f6d07e6e22921fd04925d7bb0ead26dd9726295b4d5740096d2319252a60",
+      "rms": 0.08971704525589351,
+      "voice": "Tison",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/tison.wav",
+        "text": "Salut p'tite couette ! Ça roule ?",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 48,
+        "voiceEntry": 195
+      },
+      "referenceHash": "b1286555e2a00f6cdd1902d3305758c3cb05b709bbdc6405145ad73211f400ec",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 2839629137,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_tison_free",
+        "prison_loustic_walk"
+      ],
+      "batchGenerationSeconds": 68.96799999999985
+    },
+    "prison_loustic_walk": {
+      "file": "prison_loustic_walk-dfd9337377.wav",
+      "text": "Quartier libre ! Je compte les dalles pour voyager. J’en suis à trois pays et demi, sans quitter cette galerie.",
+      "speaker": "loustic",
+      "seconds": 5,
+      "sha256": "dfd93373779d21a69c329e42fefffc3ed431fae07c0fad33cb79dc8148b08c20",
+      "rms": 0.12732885133096714,
+      "voice": "Loustic",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/loustic.wav",
+        "text": "Moi aujourd'hui j'vais pas à l'école. J'aimerais trouver le Tralü et le zigouiller. Passe que si je le fais disparaître le Tralü, je deviendrai un héros et on me fera un musée !!",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 291,
+        "voiceEntry": 303
+      },
+      "referenceHash": "295862d7b22bedc4a445c2b66f435dbfd7de44eed01ce6ae796779820e90e04e",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 2839629137,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_tison_free",
+        "prison_loustic_walk"
+      ],
+      "batchGenerationSeconds": 69
+    },
+    "prison_loustic_key": {
+      "file": "prison_loustic_key-e4ddbb3e3e.wav",
+      "text": "Eusèbe a trouvé quelque chose pendant sa corvée. Il garde tout dans sa poche, sauf les histoires, qu’il distribue gratuitement.",
+      "speaker": "loustic",
+      "seconds": 5.84,
+      "sha256": "e4ddbb3e3e0d457adffc4bb6faef4c30c65cb908243673a7428a69c2dbe55d3d",
+      "rms": 0.1152847490425611,
+      "voice": "Loustic",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/loustic.wav",
+        "text": "Moi aujourd'hui j'vais pas à l'école. J'aimerais trouver le Tralü et le zigouiller. Passe que si je le fais disparaître le Tralü, je deviendrai un héros et on me fera un musée !!",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 291,
+        "voiceEntry": 303
+      },
+      "referenceHash": "295862d7b22bedc4a445c2b66f435dbfd7de44eed01ce6ae796779820e90e04e",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 1290917003,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_loustic_key",
+        "prison_cadence_uniform"
+      ],
+      "batchGenerationSeconds": 71.70299999999952
+    },
+    "prison_cadence_uniform": {
+      "file": "prison_cadence_uniform-569130e4c7.wav",
+      "text": "Bonne ronde, collègue ! Si vous voyez une irrégularité, commencez par lui demander son matricule.",
+      "speaker": "cadence",
+      "seconds": 6.44,
+      "sha256": "569130e4c7ac189042c91898521a34f2a84eb2bfd8c52eb4c75649d99b787ca8",
+      "rms": 0.06228207014040306,
+      "voice": "Brigadier Cadence",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/cadence.wav",
+        "text": "Y'a assez de bazar ici, alors touchez à rien et dégagez !",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 36,
+        "voiceEntry": 180
+      },
+      "referenceHash": "3aade20db08ca9ecee8a476b114e0cc9f5a9a268da705832017ab5fc416dec3c",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 1290917003,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_loustic_key",
+        "prison_cadence_uniform"
+      ],
+      "batchGenerationSeconds": 71.73399999999947
+    },
+    "prison_cadence_intruder": {
+      "file": "prison_cadence_intruder-b4042c1d5d.wav",
+      "text": "Pas d’uniforme ! Accès interdit ! Reculez immédiatement ou nous vous raccompagnons à coups de règlement !",
+      "speaker": "cadence",
+      "seconds": 6.57,
+      "sha256": "b4042c1d5d61574b598bb56443a930504a93e94f0dc833acffeeeb913638cdf2",
+      "rms": 0.08929277594118504,
+      "voice": "Brigadier Cadence",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/cadence.wav",
+        "text": "Y'a assez de bazar ici, alors touchez à rien et dégagez !",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 36,
+        "voiceEntry": 180
+      },
+      "referenceHash": "3aade20db08ca9ecee8a476b114e0cc9f5a9a268da705832017ab5fc416dec3c",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 999427843,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_cadence_intruder",
+        "prison_cadence_alert"
+      ],
+      "batchGenerationSeconds": 51.6869999999999
+    },
+    "prison_cadence_alert": {
+      "file": "prison_cadence_alert-f21c708da2.wav",
+      "text": "Intrus armé ! L’uniforme ne trompe plus personne. Rattrapez-le avant qu’il n’atteigne la radio !",
+      "speaker": "cadence",
+      "seconds": 6.24,
+      "sha256": "f21c708da2cefc6d5a6928f681139884e3618f30fc3a3422c4c8e44b95afa7b9",
+      "rms": 0.054930321981163745,
+      "voice": "Brigadier Cadence",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/cadence.wav",
+        "text": "Y'a assez de bazar ici, alors touchez à rien et dégagez !",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 36,
+        "voiceEntry": 180
+      },
+      "referenceHash": "3aade20db08ca9ecee8a476b114e0cc9f5a9a268da705832017ab5fc416dec3c",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 999427843,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_cadence_intruder",
+        "prison_cadence_alert"
+      ],
+      "batchGenerationSeconds": 51.71900000000005
+    },
+    "prison_meche_decrees": {
+      "file": "prison_meche_decrees-41e7af1199.wav",
+      "text": "Le directeur dicte plus vite que ma machine n’écrit. J’ai donc classé la moitié de ses décrets dans les brouillons définitifs.",
+      "speaker": "meche",
+      "seconds": 7.83,
+      "sha256": "41e7af119903dacd49e06e7b511b80f631f8cdda3658ed90604d504c29c776c2",
+      "rms": 0.09894281690753436,
+      "voice": "Mèche",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/meche.wav",
+        "text": "Mais, j'ai une cliente qui travaille pour un mage guérisseur. Il s'appelle Ker'aooc et il habite sur l'île du désert. D'après elle, il soigne tout et tout le monde.",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 18,
+        "voiceEntry": 217
+      },
+      "referenceHash": "5913615fa4dbdf7ba961f31cdbc57cf24b6e2fb2abb7153e39bdbd51bcc36e74",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 2576029488,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_gaspard_cells",
+        "prison_meche_decrees"
+      ],
+      "batchGenerationSeconds": 119.53099999999995
+    },
+    "prison_meche_roof": {
+      "file": "prison_meche_roof-375d02f990.wav",
+      "text": "Pour la radio, traversez la machinerie, prenez l’escalier jusqu’au toit et suivez le garde-corps. Vous reviendrez signer le registre !",
+      "speaker": "meche",
+      "seconds": 8.11,
+      "sha256": "375d02f9906c179ca06e8d2b283dd0cb3e04f6815f18e731a7b315c3a6c91684",
+      "rms": 0.11253545091114711,
+      "voice": "Mèche",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/meche.wav",
+        "text": "Mais, j'ai une cliente qui travaille pour un mage guérisseur. Il s'appelle Ker'aooc et il habite sur l'île du désert. D'après elle, il soigne tout et tout le monde.",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 18,
+        "voiceEntry": 217
+      },
+      "referenceHash": "5913615fa4dbdf7ba961f31cdbc57cf24b6e2fb2abb7153e39bdbd51bcc36e74",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 3148534682,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_meche_roof",
+        "prison_tison_song"
+      ],
+      "batchGenerationSeconds": 87.14000000000033
+    },
+    "prison_octave_welcome": {
+      "file": "prison_octave_welcome-ea1e8102c7.wav",
+      "text": "Bienvenue à l’Hacienda ! Directeur Octave, gardien de cette prison et garant de sa tranquillité. La vue est publique, la prison ne l’est pas. Sans uniforme, personne ne passe ces portes !",
+      "speaker": "octave",
+      "seconds": 8.76,
+      "sha256": "ea1e8102c72b4d5ee1b43980b2e7b37a1b7e1b9d81d5ba8400e2754ef5f26e22",
+      "rms": 0.09349084266587765,
+      "voice": "Directeur Octave",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/octave.wav",
+        "text": "Sachez, monsieur, que je suis le seul à avoir le droit d'appuyer sur ce bouton !! Vous devez payer pour entrer !",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 34,
+        "voiceEntry": 135
+      },
+      "referenceHash": "8ea3daf551487e6a5f5ee969bdd1fe6d78b59465cf51082c664003587f5dce11",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 1406870556,
+      "steps": 8,
+      "threads": 8,
+      "selection": {
+        "source": "reviews/v2-benchmark/octave-8steps-8threads.wav",
+        "wordErrorRate": 0.15625,
+        "method": "Lowest tiny-ASR word error among unclipped native-reference samples; not a human listening verdict."
+      }
+    },
+    "prison_octave_fishing": {
+      "file": "prison_octave_fishing-7f09f457fa.wav",
+      "text": "Vous pouvez pêcher, en revanche. Les poissons n’ont pas encore rempli leur demande de mise en liberté. Ha ! Celle-là est de moi. Notez-la… enfin, admirez la vue.",
+      "speaker": "octave",
+      "seconds": 7.48,
+      "sha256": "7f09f457fa91fa1f48888fb881cc402e60eda26c0dd5bae618dad8e29bde4836",
+      "rms": 0.10094485412146653,
+      "voice": "Directeur Octave",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/octave.wav",
+        "text": "Sachez, monsieur, que je suis le seul à avoir le droit d'appuyer sur ce bouton !! Vous devez payer pour entrer !",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 34,
+        "voiceEntry": 135
+      },
+      "referenceHash": "8ea3daf551487e6a5f5ee969bdd1fe6d78b59465cf51082c664003587f5dce11",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 1859770020
+    },
+    "prison_octave_departure": {
+      "file": "prison_octave_departure-defbdd65c6.wav",
+      "text": "Sur ce, je remonte dans mon bureau. Une pile de documents attend ma signature… et je n’aime pas laisser les documents sans surveillance. Bonne promenade !",
+      "speaker": "octave",
+      "seconds": 7.2,
+      "sha256": "defbdd65c60fe6bb0960f4a56881b93031bcf491811d2468666ff8d1dd17bb7f",
+      "rms": 0.10259097950683589,
+      "voice": "Directeur Octave",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/octave.wav",
+        "text": "Sachez, monsieur, que je suis le seul à avoir le droit d'appuyer sur ce bouton !! Vous devez payer pour entrer !",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 34,
+        "voiceEntry": 135
+      },
+      "referenceHash": "8ea3daf551487e6a5f5ee969bdd1fe6d78b59465cf51082c664003587f5dce11",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 651865447,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_octave_departure",
+        "prison_octave_order"
+      ],
+      "batchGenerationSeconds": 39.8130000000001
+    },
+    "prison_antoine_locked": {
+      "file": "prison_antoine_locked-ef4959e327.wav",
+      "text": "Antoine, magicien esmer… et pensionnaire contre mon gré. Vous cherchez quelqu’un, ou c’est encore une inspection de barreaux ?",
+      "speaker": "antoine",
+      "seconds": 7.48,
+      "sha256": "ef4959e3271333af5c3ed568b6444c63f50585181d40521e7ef1861e7bd73813",
+      "rms": 0.10352506612070296,
+      "voice": "Antoine",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/antoine.wav",
+        "text": "Cette tempête... Je n'y peux rien. J'aurais bien aimé nous en débarrasser, mais le phare est fermé et je n'ai pas trouvé le gardien. Lui seul peut me faire accéder au sommet du bâtiment. De là-haut, je pourrai lancer une conjuration. C'est l'unique moyen de neutraliser cette tempête qui isole l'île. Pas de gardien, pas de conjuration. C'est comme ça.",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 26,
+        "voiceEntry": 143
+      },
+      "referenceHash": "8d2e447071d9f79f45e4c6b350662d1efe4595c4a6e9ae32c8d4f2b890e06fcc",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 3663170511,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_basile_fish",
+        "prison_antoine_locked"
+      ],
+      "batchGenerationSeconds": 91.43799999999987
+    },
+    "prison_antoine_eric": {
+      "file": "prison_antoine_eric-f9040ccb77.wav",
+      "text": "Éric vous envoie ? Ah ! Enfin une visite qui ne commence pas par « reculez du grillage » ! Il m’avait prévenu qu’un certain Arthur pourrait venir me trouver.",
+      "speaker": "antoine",
+      "seconds": 8.92,
+      "sha256": "f9040ccb774823cb4eec40938b7ccbf123c4dc3466952448c53c0761b952b65a",
+      "rms": 0.1041583947815062,
+      "voice": "Antoine",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/antoine.wav",
+        "text": "Cette tempête... Je n'y peux rien. J'aurais bien aimé nous en débarrasser, mais le phare est fermé et je n'ai pas trouvé le gardien. Lui seul peut me faire accéder au sommet du bâtiment. De là-haut, je pourrai lancer une conjuration. C'est l'unique moyen de neutraliser cette tempête qui isole l'île. Pas de gardien, pas de conjuration. C'est comme ça.",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 26,
+        "voiceEntry": 143
+      },
+      "referenceHash": "8d2e447071d9f79f45e4c6b350662d1efe4595c4a6e9ae32c8d4f2b890e06fcc",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 3335525330,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_antoine_eric",
+        "prison_antoine_artifact"
+      ],
+      "batchGenerationSeconds": 112.26600000000008
+    },
+    "prison_antoine_artifact": {
+      "file": "prison_antoine_artifact-16f3af5104.wav",
+      "text": "L’artefact de l’îlot rebelle… Oui, je dois l’étudier. Une magie esmer ne se reconnaît pas à sa couleur : il faut comprendre ce qu’elle transforme, et surtout ce qu’elle prélève.",
+      "speaker": "antoine",
+      "seconds": 10.16,
+      "sha256": "16f3af5104dba0f4c4db756b0024922d5ddddde7f8a88a3d220781bfbf35bce8",
+      "rms": 0.05296566485126644,
+      "voice": "Antoine",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/antoine.wav",
+        "text": "Cette tempête... Je n'y peux rien. J'aurais bien aimé nous en débarrasser, mais le phare est fermé et je n'ai pas trouvé le gardien. Lui seul peut me faire accéder au sommet du bâtiment. De là-haut, je pourrai lancer une conjuration. C'est l'unique moyen de neutraliser cette tempête qui isole l'île. Pas de gardien, pas de conjuration. C'est comme ça.",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 26,
+        "voiceEntry": 143
+      },
+      "referenceHash": "8d2e447071d9f79f45e4c6b350662d1efe4595c4a6e9ae32c8d4f2b890e06fcc",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 3335525330,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_antoine_eric",
+        "prison_antoine_artifact"
+      ],
+      "batchGenerationSeconds": 112.29700000000003
+    },
+    "prison_antoine_hymalayii": {
+      "file": "prison_antoine_hymalayii-f441849b0d.wav",
+      "text": "C’est précisément ce qui m’a conduit ici. Dans l’Hymalayii, j’étudiais des traces de magie dont les effets ne correspondaient pas aux explications officielles. De petits écarts… répétés avec une régularité suspecte.",
+      "speaker": "antoine",
+      "seconds": 12.76,
+      "sha256": "f441849b0daa9f680a9c5bc29987f768d6ef0915e700729cd5e61833e0a704ce",
+      "rms": 0.08736513636640975,
+      "voice": "Antoine",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/antoine.wav",
+        "text": "Cette tempête... Je n'y peux rien. J'aurais bien aimé nous en débarrasser, mais le phare est fermé et je n'ai pas trouvé le gardien. Lui seul peut me faire accéder au sommet du bâtiment. De là-haut, je pourrai lancer une conjuration. C'est l'unique moyen de neutraliser cette tempête qui isole l'île. Pas de gardien, pas de conjuration. C'est comme ça.",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 26,
+        "voiceEntry": 143
+      },
+      "referenceHash": "8d2e447071d9f79f45e4c6b350662d1efe4595c4a6e9ae32c8d4f2b890e06fcc",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 2114764888,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_antoine_hymalayii",
+        "prison_antoine_secret"
+      ],
+      "batchGenerationSeconds": 143.82900000000018
+    },
+    "prison_antoine_secret": {
+      "file": "prison_antoine_secret-27fcaac058.wav",
+      "text": "J’ai comparé des inscriptions, des résidus, des relevés anciens. Quelque chose reliait ces phénomènes. Je touchais un secret : non pas un nouveau sort, mais une vérité sur la magie qu’on utilise là-bas.",
+      "speaker": "antoine",
+      "seconds": 11.72,
+      "sha256": "27fcaac05854207d92f294222b74dad340d35ff7e19640bf17f1b94d1a7c372d",
+      "rms": 0.06796562785420641,
+      "voice": "Antoine",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/antoine.wav",
+        "text": "Cette tempête... Je n'y peux rien. J'aurais bien aimé nous en débarrasser, mais le phare est fermé et je n'ai pas trouvé le gardien. Lui seul peut me faire accéder au sommet du bâtiment. De là-haut, je pourrai lancer une conjuration. C'est l'unique moyen de neutraliser cette tempête qui isole l'île. Pas de gardien, pas de conjuration. C'est comme ça.",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 26,
+        "voiceEntry": 143
+      },
+      "referenceHash": "8d2e447071d9f79f45e4c6b350662d1efe4595c4a6e9ae32c8d4f2b890e06fcc",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 2114764888,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_antoine_hymalayii",
+        "prison_antoine_secret"
+      ],
+      "batchGenerationSeconds": 143.86000000000013
+    },
+    "prison_antoine_geo": {
+      "file": "prison_antoine_geo-365178d7ec.wav",
+      "text": "Géo a appris que j’étais sur le point de le découvrir. Il m’a convoqué pour une « discussion scientifique ». J’ai apporté mes notes. Lui avait apporté des gardes. Nous n’avions manifestement pas le même programme.",
+      "speaker": "antoine",
+      "seconds": 12.28,
+      "sha256": "365178d7ec4c09bf3a30a73615a5d34016cdcac1389a7d60d150b1e93cde704c",
+      "rms": 0.09894210528122217,
+      "voice": "Antoine",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/antoine.wav",
+        "text": "Cette tempête... Je n'y peux rien. J'aurais bien aimé nous en débarrasser, mais le phare est fermé et je n'ai pas trouvé le gardien. Lui seul peut me faire accéder au sommet du bâtiment. De là-haut, je pourrai lancer une conjuration. C'est l'unique moyen de neutraliser cette tempête qui isole l'île. Pas de gardien, pas de conjuration. C'est comme ça.",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 26,
+        "voiceEntry": 143
+      },
+      "referenceHash": "8d2e447071d9f79f45e4c6b350662d1efe4595c4a6e9ae32c8d4f2b890e06fcc",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 3594225184,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_antoine_geo",
+        "prison_antoine_capture"
+      ],
+      "batchGenerationSeconds": 145.125
+    },
+    "prison_antoine_capture": {
+      "file": "prison_antoine_capture-e511aa63dc.wav",
+      "text": "Ils ont saisi mes travaux, fouillé mon atelier et m’ont embarqué avant que je puisse prévenir Éric. Géo voulait savoir ce que j’avais compris, qui j’avais informé… et si j’avais gardé une copie.",
+      "speaker": "antoine",
+      "seconds": 11.24,
+      "sha256": "e511aa63dc3f0826dcc9a36bfb89603c6a36e38b9afa31bd45684df9901e73c8",
+      "rms": 0.10534412382441247,
+      "voice": "Antoine",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/antoine.wav",
+        "text": "Cette tempête... Je n'y peux rien. J'aurais bien aimé nous en débarrasser, mais le phare est fermé et je n'ai pas trouvé le gardien. Lui seul peut me faire accéder au sommet du bâtiment. De là-haut, je pourrai lancer une conjuration. C'est l'unique moyen de neutraliser cette tempête qui isole l'île. Pas de gardien, pas de conjuration. C'est comme ça.",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 26,
+        "voiceEntry": 143
+      },
+      "referenceHash": "8d2e447071d9f79f45e4c6b350662d1efe4595c4a6e9ae32c8d4f2b890e06fcc",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 3594225184,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_antoine_geo",
+        "prison_antoine_capture"
+      ],
+      "batchGenerationSeconds": 145.15700000000015
+    },
+    "prison_antoine_reason": {
+      "file": "prison_antoine_reason-fdf5546bc9.wav",
+      "text": "J’ai refusé de répondre. Alors il m’a fait emprisonner ici, sous protection renforcée. Protection de qui ? De ses secrets, surtout ! Même le quartier libre est trop libre pour un magicien qui sait poser des questions.",
+      "speaker": "antoine",
+      "seconds": 12.56,
+      "sha256": "fdf5546bc9f7d338e255f5336f1da7ff0695ec1b7e5dee04196701b825daa615",
+      "rms": 0.0821149498531617,
+      "voice": "Antoine",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/antoine.wav",
+        "text": "Cette tempête... Je n'y peux rien. J'aurais bien aimé nous en débarrasser, mais le phare est fermé et je n'ai pas trouvé le gardien. Lui seul peut me faire accéder au sommet du bâtiment. De là-haut, je pourrai lancer une conjuration. C'est l'unique moyen de neutraliser cette tempête qui isole l'île. Pas de gardien, pas de conjuration. C'est comme ça.",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 26,
+        "voiceEntry": 143
+      },
+      "referenceHash": "8d2e447071d9f79f45e4c6b350662d1efe4595c4a6e9ae32c8d4f2b890e06fcc",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 2340294570,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_antoine_reason",
+        "prison_antoine_uncertain"
+      ],
+      "batchGenerationSeconds": 149.70299999999997
+    },
+    "prison_antoine_uncertain": {
+      "file": "prison_antoine_uncertain-5d00c16b66.wav",
+      "text": "Je n’ai pas encore la preuve complète. Et je me garderai bien de vous servir une certitude avec trois morceaux de parchemin ! Mais l’artefact de l’îlot rebelle pourrait permettre la comparaison qui me manque.",
+      "speaker": "antoine",
+      "seconds": 12.16,
+      "sha256": "5d00c16b66092a2be951bbedffd16a5f2182afd89410817226d0adfaa59c0768",
+      "rms": 0.09432036881178177,
+      "voice": "Antoine",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/antoine.wav",
+        "text": "Cette tempête... Je n'y peux rien. J'aurais bien aimé nous en débarrasser, mais le phare est fermé et je n'ai pas trouvé le gardien. Lui seul peut me faire accéder au sommet du bâtiment. De là-haut, je pourrai lancer une conjuration. C'est l'unique moyen de neutraliser cette tempête qui isole l'île. Pas de gardien, pas de conjuration. C'est comme ça.",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 26,
+        "voiceEntry": 143
+      },
+      "referenceHash": "8d2e447071d9f79f45e4c6b350662d1efe4595c4a6e9ae32c8d4f2b890e06fcc",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 2340294570,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_antoine_reason",
+        "prison_antoine_uncertain"
+      ],
+      "batchGenerationSeconds": 149.73500000000013
+    },
+    "prison_antoine_key": {
+      "file": "prison_antoine_key-9af11eeff4.wav",
+      "text": "Il faut d’abord sortir d’ici. Eusèbe, dans la galerie, a dérobé une clé. Son livre s’est perdu lors d’une évasion particulièrement… courte. Aidez-le, il vous aidera.",
+      "speaker": "antoine",
+      "seconds": 9.52,
+      "sha256": "9af11eeff4c6a6f70761f71cbb9ad73071d9660569389a2a5e61d6f12c3344e9",
+      "rms": 0.09665024116020685,
+      "voice": "Antoine",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/antoine.wav",
+        "text": "Cette tempête... Je n'y peux rien. J'aurais bien aimé nous en débarrasser, mais le phare est fermé et je n'ai pas trouvé le gardien. Lui seul peut me faire accéder au sommet du bâtiment. De là-haut, je pourrai lancer une conjuration. C'est l'unique moyen de neutraliser cette tempête qui isole l'île. Pas de gardien, pas de conjuration. C'est comme ça.",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 26,
+        "voiceEntry": 143
+      },
+      "referenceHash": "8d2e447071d9f79f45e4c6b350662d1efe4595c4a6e9ae32c8d4f2b890e06fcc",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 3422594233,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_antoine_key",
+        "prison_antoine_free"
+      ],
+      "batchGenerationSeconds": 137.125
+    },
+    "prison_antoine_free": {
+      "file": "prison_antoine_free-ad4fdd221b.wav",
+      "text": "Ah ! De l’air sans barreaux ! Merci, Arthur. Dites à Éric que je n’ai pas oublié l’artefact. Dès que nous aurons quitté cette île, je pourrai enfin reprendre mes recherches.",
+      "speaker": "antoine",
+      "seconds": 9.88,
+      "sha256": "ad4fdd221bba1c361c859ae9f375aeb7eb5404220059b24b3b3a5e0880b0eaa2",
+      "rms": 0.07083387270415199,
+      "voice": "Antoine",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/antoine.wav",
+        "text": "Cette tempête... Je n'y peux rien. J'aurais bien aimé nous en débarrasser, mais le phare est fermé et je n'ai pas trouvé le gardien. Lui seul peut me faire accéder au sommet du bâtiment. De là-haut, je pourrai lancer une conjuration. C'est l'unique moyen de neutraliser cette tempête qui isole l'île. Pas de gardien, pas de conjuration. C'est comme ça.",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 26,
+        "voiceEntry": 143
+      },
+      "referenceHash": "8d2e447071d9f79f45e4c6b350662d1efe4595c4a6e9ae32c8d4f2b890e06fcc",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 3422594233,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_antoine_key",
+        "prison_antoine_free"
+      ],
+      "batchGenerationSeconds": 137.15599999999995
+    },
+    "prison_antoine_radio": {
+      "file": "prison_antoine_radio-3fd216e6c5.wav",
+      "text": "Mais mon absence sera vite remarquée. Montez jusqu’à la tour et brisez l’émetteur avec votre balle magique. Sinon, les gardes préviendront le port avant que nous ayons fait trois pas.",
+      "speaker": "antoine",
+      "seconds": 10.76,
+      "sha256": "3fd216e6c545bf046c1fcdc6728fe0662696ec551653fbecef2ab933b99edaa2",
+      "rms": 0.10319544520792101,
+      "voice": "Antoine",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/antoine.wav",
+        "text": "Cette tempête... Je n'y peux rien. J'aurais bien aimé nous en débarrasser, mais le phare est fermé et je n'ai pas trouvé le gardien. Lui seul peut me faire accéder au sommet du bâtiment. De là-haut, je pourrai lancer une conjuration. C'est l'unique moyen de neutraliser cette tempête qui isole l'île. Pas de gardien, pas de conjuration. C'est comme ça.",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 26,
+        "voiceEntry": 143
+      },
+      "referenceHash": "8d2e447071d9f79f45e4c6b350662d1efe4595c4a6e9ae32c8d4f2b890e06fcc",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 2415654352,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_antoine_radio",
+        "prison_antoine_done"
+      ],
+      "batchGenerationSeconds": 144.46799999999985
+    },
+    "prison_antoine_done": {
+      "file": "prison_antoine_done-d50b9bde40.wav",
+      "text": "La radio est muette ! Pour avertir le port, ils devront courir. La dernière fois que j’ai vu le directeur courir, c’était après un pudding. Nous avons de l’avance, Arthur !",
+      "speaker": "antoine",
+      "seconds": 9.8,
+      "sha256": "d50b9bde40d75ecca513912e7cc5c8485c558a4ecac69b66811b349e5ead21dd",
+      "rms": 0.093395368637072,
+      "voice": "Antoine",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/antoine.wav",
+        "text": "Cette tempête... Je n'y peux rien. J'aurais bien aimé nous en débarrasser, mais le phare est fermé et je n'ai pas trouvé le gardien. Lui seul peut me faire accéder au sommet du bâtiment. De là-haut, je pourrai lancer une conjuration. C'est l'unique moyen de neutraliser cette tempête qui isole l'île. Pas de gardien, pas de conjuration. C'est comme ça.",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 26,
+        "voiceEntry": 143
+      },
+      "referenceHash": "8d2e447071d9f79f45e4c6b350662d1efe4595c4a6e9ae32c8d4f2b890e06fcc",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 2415654352,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_antoine_radio",
+        "prison_antoine_done"
+      ],
+      "batchGenerationSeconds": 144.48399999999992
+    },
+    "prison_eusebe_lost": {
+      "file": "prison_eusebe_lost-3efb90e5a5.wav",
+      "text": "J’ai perdu mon livre dans la grotte, en tentant de m’évader ! Les Courants contraires… Avec un titre pareil, j’aurais dû me méfier.",
+      "speaker": "eusebe",
+      "seconds": 6.32,
+      "sha256": "3efb90e5a5110b1da323e83ef1c5dfaccaaca8d1864cde8f62da71443a0cba7f",
+      "rms": 0.09327563626020262,
+      "voice": "Eusèbe",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/eusebe.wav",
+        "text": "Mais c'est mon para... Oh !!! Excusez-moi... je, j'ai cru que c'était le mien. Roohooo, je suis confus... Je me trompe sans arrêt...",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 269,
+        "voiceEntry": 293
+      },
+      "referenceHash": "1ba74aff106629bb0279df6765d8f429311bcb5aa9d13605af04903e47ac472f",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 2375962,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_eusebe_lost",
+        "prison_eusebe_chest"
+      ],
+      "batchGenerationSeconds": 72.1869999999999
+    },
+    "prison_eusebe_chest": {
+      "file": "prison_eusebe_chest-e782ea7d58.wav",
+      "text": "Je l’avais caché dans un coffre de la petite réserve. Puis un Tralu m’a demandé mon billet… avec toutes ses dents ! Je suis rentré par le chemin des douches. Sans le livre.",
+      "speaker": "eusebe",
+      "seconds": 8.2,
+      "sha256": "e782ea7d582c0e726d7f98f8e2dcc0905be07e497e1d6706a9e82e158e3cfcbe",
+      "rms": 0.10888959615703253,
+      "voice": "Eusèbe",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/eusebe.wav",
+        "text": "Mais c'est mon para... Oh !!! Excusez-moi... je, j'ai cru que c'était le mien. Roohooo, je suis confus... Je me trompe sans arrêt...",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 269,
+        "voiceEntry": 293
+      },
+      "referenceHash": "1ba74aff106629bb0279df6765d8f429311bcb5aa9d13605af04903e47ac472f",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 2375962,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_eusebe_lost",
+        "prison_eusebe_chest"
+      ],
+      "batchGenerationSeconds": 72.21799999999985
+    },
+    "prison_eusebe_offer": {
+      "file": "prison_eusebe_offer-dc21035ada.wav",
+      "text": "Retrouvez-le et je vous donne la clé du bloc renforcé. Antoine n’a même pas droit au quartier libre. Moi, au moins, on m’autorise à tourner les pages… quand j’en ai !",
+      "speaker": "eusebe",
+      "seconds": 7.6,
+      "sha256": "dc21035ada190043913d5dc3dd15671516a231eaa8b1c05429876c256f9064c7",
+      "rms": 0.11222776056884347,
+      "voice": "Eusèbe",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/eusebe.wav",
+        "text": "Mais c'est mon para... Oh !!! Excusez-moi... je, j'ai cru que c'était le mien. Roohooo, je suis confus... Je me trompe sans arrêt...",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 269,
+        "voiceEntry": 293
+      },
+      "referenceHash": "1ba74aff106629bb0279df6765d8f429311bcb5aa9d13605af04903e47ac472f",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 2163997239,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_eusebe_offer",
+        "prison_eusebe_book"
+      ],
+      "batchGenerationSeconds": 65.42200000000003
+    },
+    "prison_eusebe_reminder": {
+      "file": "prison_eusebe_reminder-1d9fd9f04f.wav",
+      "text": "Le coffre est dans la réserve de la grotte. Le livre est dedans. Le Tralu, normalement, est dehors. Tâchez de ne pas mélanger les trois !",
+      "speaker": "eusebe",
+      "seconds": 6.6,
+      "sha256": "1d9fd9f04f84d824db9db640b38562231ed35d679b6ffdfb9704ff088da9702b",
+      "rms": 0.12591656685137478,
+      "voice": "Eusèbe",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/eusebe.wav",
+        "text": "Mais c'est mon para... Oh !!! Excusez-moi... je, j'ai cru que c'était le mien. Roohooo, je suis confus... Je me trompe sans arrêt...",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 269,
+        "voiceEntry": 293
+      },
+      "referenceHash": "1ba74aff106629bb0279df6765d8f429311bcb5aa9d13605af04903e47ac472f",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 2179456688,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_eusebe_free",
+        "prison_eusebe_reminder"
+      ],
+      "batchGenerationSeconds": 63.452999999999975
+    },
+    "prison_arthur_antoine": {
+      "file": "prison_arthur_antoine-4c523b3c39.wav",
+      "text": "Antoine ? Éric m’a dit de vous trouver ici. Il a besoin d’un magicien qui connaît la magie esmer.",
+      "speaker": "arthur",
+      "seconds": 4.6,
+      "sha256": "4c523b3c39115326174d56e24d83d5acb04c84077be64e386b9839a532ae8727",
+      "rms": 0.10739300037926774,
+      "voice": "Arthur",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/arthur.wav",
+        "text": "Je voudrais récupérer ma tunique et mon médaillon de Sendell.",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 24,
+        "voiceEntry": 104
+      },
+      "referenceHash": "5a030ccf3044e50083eee2b1dcaa14c1cab376b8eb2385cfd2b29c4eda187e30",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 1655316608,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_arthur_antoine",
+        "prison_arthur_artifact"
+      ],
+      "batchGenerationSeconds": 40.23500000000013
+    },
+    "prison_arthur_artifact": {
+      "file": "prison_arthur_artifact-23445c254a.wav",
+      "text": "Un artefact a été trouvé sur l’îlot rebelle. Je dois vous libérer pour que vous puissiez l’étudier.",
+      "speaker": "arthur",
+      "seconds": 4.82,
+      "sha256": "23445c254a505468b7df61f17517b4c3970c391d5a9c283ae4bf3ae6903e28eb",
+      "rms": 0.10841452499224072,
+      "voice": "Arthur",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/arthur.wav",
+        "text": "Je voudrais récupérer ma tunique et mon médaillon de Sendell.",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 24,
+        "voiceEntry": 104
+      },
+      "referenceHash": "5a030ccf3044e50083eee2b1dcaa14c1cab376b8eb2385cfd2b29c4eda187e30",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 1655316608,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_arthur_antoine",
+        "prison_arthur_artifact"
+      ],
+      "batchGenerationSeconds": 40.266000000000076
+    },
+    "prison_book_chest": {
+      "file": "prison_book_chest-c82473e9d6.wav",
+      "text": "Les Courants contraires… Le nom d’Eusèbe est écrit sur la première page. Le livre perdu est bien dans ce coffre !",
+      "speaker": "arthur",
+      "seconds": 5.29,
+      "sha256": "c82473e9d61620626459d35e2bd13371ead6972bec0653a67da5d0b1417e78e2",
+      "rms": 0.10265995051619212,
+      "voice": "Arthur",
+      "revision": "prison-20261130-theatrical-native-v2",
+      "reference": {
+        "file": "references/arthur.wav",
+        "text": "Je voudrais récupérer ma tunique et mon médaillon de Sendell.",
+        "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+        "textArchive": "TEXT.HQR",
+        "textBank": 0,
+        "textId": 24,
+        "voiceEntry": 104
+      },
+      "referenceHash": "5a030ccf3044e50083eee2b1dcaa14c1cab376b8eb2385cfd2b29c4eda187e30",
+      "actingMethod": "native LBA2 reference-conditioned synthesis",
+      "seed": 2503938479,
+      "steps": 8,
+      "threads": 8,
+      "samplingBatch": [
+        "prison_book_chest",
+        "prison_pompon_welcome"
+      ],
+      "batchGenerationSeconds": 72.26600000000008
+    }
+  },
+  "revision": "prison-20261130-theatrical-native-v2"
+}

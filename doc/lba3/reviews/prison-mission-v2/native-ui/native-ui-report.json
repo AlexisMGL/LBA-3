@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "started": "2026-11-30T08:22:33.090Z",
+  "errors": [],
+  "missing": [],
+  "steps": [
+    {
+      "name": "native-hud-components",
+      "passed": true,
+      "result": {
+        "life": "200",
+        "magic": "40",
+        "money": "0",
+        "images": [
+          "images/kashes.svg",
+          "images/keys.svg",
+          "images/life.svg",
+          "images/magic.svg"
+        ],
+        "gauges": 2
+      }
+    },
+    {
+      "name": "native-inventory-key-i",
+      "passed": true,
+      "result": {
+        "slots": 42,
+        "hasBook": false
+      }
+    },
+    {
+      "name": "native-pause-menu",
+      "passed": true,
+      "result": [
+        "Reprendre Partie",
+        "Sauver la Partie",
+        "Nouvelle Partie",
+        "Menu des Options"
+      ]
+    },
+    {
+      "name": "native-save-keeps-inventory-accessible",
+      "passed": true
+    }
+  ],
+  "population": [],
+  "finished": "2026-11-30T08:22:41.867Z"
+}

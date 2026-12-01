@@ -1,0 +1,16 @@
+{
+  "character": "zimer",
+  "triangles": 9126,
+  "materials": 1,
+  "height_m": 1.7879765033721924,
+  "rigged": false,
+  "gameplay_integrated": false,
+  "authored_parts": [
+    "new restrained charcoal formal coat",
+    "notched lapels",
+    "slim wine tie",
+    "silver insignia",
+    "tailored trousers",
+    "formal shoes"
+  ]
+}

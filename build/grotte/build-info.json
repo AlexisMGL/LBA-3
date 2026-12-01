@@ -1,0 +1,34 @@
+{
+  "revision": "hacienda-cave-v5",
+  "builtAt": "2026-11-21T19:05:42.858Z",
+  "nativeActors": [
+    {
+      "id": "arthur",
+      "entity": 0,
+      "body": 0
+    },
+    {
+      "id": "tralu",
+      "entity": 20,
+      "body": 33
+    },
+    {
+      "id": "small_tralu",
+      "entity": 65,
+      "body": 109
+    }
+  ],
+  "nativeHeroJump": {
+    "entity": 1,
+    "standing": 71,
+    "running": 73,
+    "rootMotion": true
+  },
+  "nativeTraluAttack": 142,
+  "authoredIn": "Blender via official MCP",
+  "textures": "original cave brick pixels, see cave-v5/textures/provenance.json",
+  "prototypeAI": true,
+  "originalTraluScripts": false,
+  "environmentSha256": "9e34dbf5f26c64d6ee908a683672ab66949816eaa891a8e151336432fae41278",
+  "bundleSha256": "e4f2d98378707161b771d9f7bf4aaa04923df669544eb315ccca609594553d2a"
+}

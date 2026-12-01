@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LBA3 · Personnages</title><link rel="stylesheet" href="/studio.css">
+<script type="importmap">{"imports":{"three":"/vendor/three.module.js","three/addons/":"/vendor/addons/"}}</script>
+</head><body>
+<header><a class="brand" href="/">LBA<span>3</span><small>ATELIER PERSONNAGES</small></a><div class="header-actions"><span id="blender-status">Vérification de Blender…</span><button id="refresh">Actualiser</button></div></header>
+<main>
+<section class="page-title"><div><div class="eyebrow">PRODUCTION / PERSONNAGES</div><h1>Tous tes personnages, au même endroit.</h1><p>Crée une fiche, puis retrouve ici son état et toutes ses apparences.</p></div><button id="new-character" class="primary">+ Nouveau personnage</button></section>
+<div id="message" role="status" aria-live="polite">Chargement des créations enregistrées…</div>
+<nav id="filters" aria-label="État de production"></nav>
+<div class="searchbar"><input id="search" type="search" aria-label="Rechercher un personnage" placeholder="Rechercher un personnage ou un skin…"><select id="race-filter" aria-label="Filtrer par race"><option value="all">Toutes les races</option></select><span id="totals"></span></div>
+<div class="production-layout"><section id="character-list" aria-label="Mes personnages" aria-live="polite"></section>
+<aside id="detail" class="detail"><div class="empty"><span class="empty-mark">◇</span><h2>Choisis une apparence</h2><p>Son brief, son état, ses fichiers et ses versions s’afficheront ici.</p></div></aside></div>
+<p class="footnote">Cette liste suit le travail de création dans Codex. Un personnage généré affiche les images de sa version fabriquée, jamais celles de sa base LBA2.</p>
+</main>
+<dialog id="creation-dialog"><form id="creation-form">
+<div class="dialog-heading"><div><div class="eyebrow">NOUVELLE CRÉATION</div><h2 id="dialog-title">Créer un personnage</h2></div><button type="button" id="close-dialog" aria-label="Fermer">✕</button></div>
+<label for="creation-mode">Je veux créer</label><select id="creation-mode"><option value="character">Un nouveau personnage</option><option value="skin">Un skin d’un personnage existant</option></select>
+<div id="parent-field" hidden><label for="creation-parent">Personnage</label><select id="creation-parent"></select></div>
+<label for="creation-name" id="name-label">Nom du personnage *</label><input id="creation-name" required maxlength="100" placeholder="Arthur">
+<label for="creation-race">Race *</label><select id="creation-race" required><option value="">Choisir une race…</option></select>
+<label for="creation-prompt">Description *</label><textarea id="creation-prompt" required maxlength="8000" rows="5" placeholder="Son âge, sa silhouette, ses vêtements, son caractère… Je choisirai une base LBA2 adaptée."></textarea>
+<p class="hint">La fiche apparaît immédiatement dans « À créer dans Codex ». Pour un skin, la race et la silhouette du personnage sont conservées.</p>
+<p id="form-error" class="error-text" role="alert" hidden></p>
+<div class="dialog-footer"><button id="cancel-dialog" type="button">Annuler</button><button id="create-prompt" class="primary" type="submit">Ajouter à la file</button></div>
+</form></dialog>
+<script type="module" src="/studio.mjs"></script></body></html>
+

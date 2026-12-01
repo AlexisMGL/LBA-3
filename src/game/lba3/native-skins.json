@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "workflow": "paint-existing-lba2-model",
+  "characters": [
+    {
+      "id": "arthur",
+      "name": "Arthur",
+      "entity": 0,
+      "body": 0,
+      "base": 0,
+      "scale": [
+        0.96,
+        0.97,
+        0.96
+      ],
+      "idle": 0,
+      "walk": 1,
+      "speed": 0.85,
+      "exportClips": [
+        0,
+        1,
+        2
+      ],
+      "notes": "Référence utilisateur du 16 novembre 2026, retouche validée : jeune Quetch sur la base native Twinsen, teint clair, queue de cheval brune, hoodie jaune avec col, cordons et poche, sans sac à dos ni bretelles, pantalon cargo bleu violet, chaussures brunes à semelles crème. Topologie, normales, squelette et animations Quetch conservés."
+    },
+    {
+      "id": "bernie",
+      "name": "Bernie",
+      "entity": 223,
+      "body": 121,
+      "base": 326,
+      "scale": [
+        1,
+        1.1,
+        1
+      ],
+      "idle": 0,
+      "walk": 1,
+      "speed": 0.68,
+      "notes": "Blafard adulte : blouse claire peinte sur la robe native, fourrure nue visible au centre du torse."
+    },
+    {
+      "id": "wilo",
+      "name": "Wilo",
+      "entity": 90,
+      "body": 0,
+      "base": 136,
+      "scale": [
+        1.04,
+        1.12,
+        1.04
+      ],
+      "idle": 0,
+      "walk": 1,
+      "speed": 0.74,
+      "notes": "Jeune Grobo légèrement grandi, haut vert et bas bleu, trompe et oreilles animées d'origine."
+    },
+    {
+      "id": "zimer",
+      "name": "Zimer",
+      "entity": 50,
+      "body": 0,
+      "base": 84,
+      "scale": [
+        0.98,
+        1.03,
+        0.98
+      ],
+      "idle": 0,
+      "walk": 1,
+      "speed": 0.78,
+      "notes": "Sup élégant et discret : blazer bleu grisé à revers et poches, chemise écrue, cravate pétrole, pantalon pierre et regard brun ; traits du visage adoucis par la peinture."
+    },
+    {
+      "id": "twinsen",
+      "name": "Twinsen",
+      "entity": 0,
+      "body": 1,
+      "base": 1,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "idle": 0,
+      "walk": 1,
+      "speed": 0.8,
+      "exportClips": [
+        0,
+        1,
+        2
+      ],
+      "notes": "Référence utilisateur du 16 novembre 2026 : Quetch adulte ressemblant à Twinsen, légèrement grisonnant aux tempes et dans la queue de cheval, yeux blancs ovales, tunique longue bleu indigo avec motif bleu clair en chevrons au bas, médaillon doré sur cordon brun, ceinture de cuir à boucle dorée, pochette latérale brune et chaussures brunes. Vieillissement léger, visage chaleureux. Base native Twinsen en tunique, squelette et animations Quetch conservés. Marche devant Chez Luc dans la zone de départ du prologue."
+    },
+    {
+      "id": "grobo_mecanicien",
+      "name": "Grobo mécanicien",
+      "entity": 33,
+      "body": 0,
+      "base": 54,
+      "scale": [
+        1.03,
+        1.08,
+        1.03
+      ],
+      "idle": 0,
+      "walk": 1,
+      "speed": 0.62,
+      "exportClips": [
+        0,
+        1
+      ],
+      "secondaryBones": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "notes": "Correction : partir du vrai modèle Grobo adulte sans coiffe baggage_grobo #54 (entité 33), conserver toute sa géométrie, ses normales et ses 21 os. Silhouette trapue, tête large, grandes oreilles, trompe native et jambes courtes. Peau gris bleuté des Grobos, tempes et sourcils blancs pour son âge ; chemise bordeaux à poignets clairs, tablier de toile beige à bretelles croisées, poche cousue et outils discrets, pantalon vert sombre et bottines brunes. Aucun bonnet, aucune tête ni proportions Quetch. Attente et marche natives, promenade lente près de Chez Luc.",
+      "preserveNativeGeometry": true
+    }
+  ]
+}

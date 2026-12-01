@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "id": "sphero_chef_prison",
+  "name": "Sphéro chef de prison",
+  "skins": [
+    {
+      "id": "default",
+      "name": "Sphéro — chef de prison"
+    }
+  ],
+  "race": "sphero",
+  "identity": {
+    "base": 228,
+    "height": 1,
+    "width": 1,
+    "depth": 1,
+    "headScale": 1,
+    "headBone": -1
+  },
+  "workflow": "native_skin"
+}

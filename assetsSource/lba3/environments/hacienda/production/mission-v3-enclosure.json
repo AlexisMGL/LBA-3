@@ -1,0 +1,164 @@
+{
+  "revision": "mission-v3-enclosure",
+  "reviewedAt": "2026-11-30T20:16:48.501Z",
+  "role": "level_designer",
+  "status": "source-and-plan-ready-runtime-review-pending",
+  "scope": "Localized maintenance enclosure around existing ladder in room402; no historical room or grid is overwritten",
+  "route": {
+    "exteriorToCave": [
+      404,
+      403,
+      400,
+      402
+    ],
+    "floor402": 4.375,
+    "thresholdsUnchanged": true,
+    "existingDoorTo400": [
+      13.75,
+      4,
+      20.3125,
+      16.25,
+      6.5,
+      21.25
+    ],
+    "objective": "Recover a native key after the second Tralu, unlock the visible pen, then use an ordinary ladder to reach showers414"
+  },
+  "enclosure": {
+    "scene": 402,
+    "floor": 4.375,
+    "height": 2.05,
+    "northWall": 10.625,
+    "west": 15.3125,
+    "east": 18.4375,
+    "south": 14.0625,
+    "position": [
+      16.25,
+      4.375,
+      14.0625
+    ],
+    "hinge": [
+      15.625,
+      4.375,
+      14.0625
+    ],
+    "width": 1.25,
+    "interaction": [
+      16.25,
+      4.375,
+      15
+    ],
+    "insideInteraction": [
+      16.25,
+      4.375,
+      13.4
+    ],
+    "radius": 1.35,
+    "inside": [
+      16.25,
+      4.375,
+      12.5
+    ],
+    "outside": [
+      16.25,
+      4.375,
+      15.2
+    ],
+    "collision": [
+      15.625,
+      4.375,
+      13.75,
+      16.875,
+      6.425,
+      14.375
+    ],
+    "fixedCollisions": [
+      [
+        15,
+        4.375,
+        10.625,
+        15.625,
+        6.425,
+        14.375
+      ],
+      [
+        18.125,
+        4.375,
+        10.625,
+        18.75,
+        6.425,
+        14.375
+      ],
+      [
+        16.875,
+        4.375,
+        13.75,
+        18.75,
+        6.425,
+        14.375
+      ]
+    ],
+    "requires": "nativeKey",
+    "nativeAsset": "CA_004_005_iron_fence_grid_var1.glb"
+  },
+  "ladder": {
+    "source": {
+      "scene": 402,
+      "position": [
+        16.25,
+        4.375,
+        10.85
+      ],
+      "interaction": [
+        16.25,
+        4.375,
+        11.6
+      ],
+      "radius": 1.4
+    },
+    "target": {
+      "scene": 414,
+      "position": [
+        20,
+        1.875,
+        16.2
+      ],
+      "interaction": [
+        20,
+        1.875,
+        16.2
+      ],
+      "radius": 1.15
+    },
+    "noGameplayLockOnLadder": true
+  },
+  "materialsAndKit": {
+    "fence": "www/models/lba2/layouts/CA_004_005_iron_fence_grid_var1.glb",
+    "ladder": "www/models/lba2/layouts/CA_015_iron_ladder.glb",
+    "method": "Native GLB clone and fit, original geometry/materials; no paid or downloaded assets"
+  },
+  "collisions": {
+    "system": "Native isometric grid cell.columns, shape1 barriers",
+    "cellSize": 0.625,
+    "doorRows": 1,
+    "openRemovesOnlyDoorColumns": true,
+    "fixedSidesRemain": true,
+    "northernBoundary": "Original native rock wall at z10.625"
+  },
+  "checks": {
+    "typecheck": "passed",
+    "missionPlan": "passed:10floorpoints,7reciprocalconnections,3nativepropreferences",
+    "runtime": "pending root/QA integration",
+    "visualVisa": "requested through coordinator"
+  },
+  "sourceFiles": [
+    "src/game/lba3/nativeCave/prisonWorld.ts",
+    "tools/lba3/native-cave/prison-mission.cjs",
+    "src/game/lba3/nativeCave/prison-world.json"
+  ],
+  "integration": {
+    "state": "PrisonWorldState.caveGateOpen",
+    "worldUserData": "caveGateOpen",
+    "doorUserData": "locked",
+    "nativeKeyCounter": "Owned by coordinator runtime, not this world module"
+  }
+}

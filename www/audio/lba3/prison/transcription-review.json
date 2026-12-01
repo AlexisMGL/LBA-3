@@ -1,0 +1,38 @@
+{
+  "engine": "Whisper tiny local offline",
+  "humanListeningReview": false,
+  "samples": [
+    {
+      "id": "prison_octave_welcome",
+      "speaker": "octave",
+      "expected": "Bienvenue à l’Hacienda ! Directeur Octave, gardien de cette prison et garant de sa tranquillité. La vue est publique, la prison ne l’est pas. Sans uniforme, personne ne passe ces portes !",
+      "transcribed": " L'invenu à la sienne directeur octaves gardien de cette prison et garantie sa tranquillité la vie publique la prison ne l'est pas sans uniforme personne ne passait pas.",
+      "wordErrorRate": 0.375,
+      "note": "Tiny ASR is an imperfect intelligibility check, not human voice validation."
+    },
+    {
+      "id": "prison_basile_grotte",
+      "speaker": "basile",
+      "expected": "Je promenais mon bouchon jusque dans la grotte. Depuis les Tralus, même mon ombre refuse d’y descendre.",
+      "transcribed": " Je promenais mon bouchon jusqu'à dans la grotte, depuis des traduits, même mon nombre fut dit descendant.",
+      "wordErrorRate": 0.5,
+      "note": "Tiny ASR is an imperfect intelligibility check, not human voice validation."
+    },
+    {
+      "id": "prison_eusebe_lost",
+      "speaker": "eusebe",
+      "expected": "J’ai perdu mon livre dans la grotte, en tentant de m’évader ! Les Courants contraires… Avec un titre pareil, j’aurais dû me méfier.",
+      "transcribed": " J'ai perdu mon livre dans la grotte, en tantant de mes vâtés, les courants contraires, avec un titre pareil, j'aurais dû me méfier.",
+      "wordErrorRate": 0.12,
+      "note": "Tiny ASR is an imperfect intelligibility check, not human voice validation."
+    },
+    {
+      "id": "prison_antoine_geo",
+      "speaker": "antoine",
+      "expected": "Géo a appris que j’étais sur le point de le découvrir. Il m’a convoqué pour une « discussion scientifique ». J’ai apporté mes notes. Lui avait apporté des gardes. Nous n’avions manifestement pas le même programme.",
+      "transcribed": " J'ai ou à appris que j'étais sur le point de le découvrir. Il m'a convocé pour une discussion scientifique. J'ai apporté mes notes qui avaient apporté des gardes. Nous n'avions manifestement pas le même programme.",
+      "wordErrorRate": 0.15789473684210525,
+      "note": "Tiny ASR is an imperfect intelligibility check, not human voice validation."
+    }
+  ]
+}

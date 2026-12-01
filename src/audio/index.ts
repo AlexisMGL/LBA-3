@@ -95,6 +95,9 @@ export function createAudioManager(state) {
         stopMusicTheme: () => {
             menuMusicSource.stop();
         },
+        setDialogueDuck: (active: boolean) => {
+            musicSource.setVolume(state.config.musicVolume * (active ? .28 : 1));
+        },
         preloadMusicTheme: async () => {
             await menuMusicSource.preload(THEME_MENU);
         },

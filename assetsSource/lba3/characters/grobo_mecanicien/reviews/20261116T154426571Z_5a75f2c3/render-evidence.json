@@ -1,0 +1,12 @@
+{
+  "renderer": "Native LBA2 engine and animation bindings",
+  "workflow": "authored-native-rig",
+  "staticExport": "character.glb is a static review snapshot",
+  "animatedExport": "character-animated.glb and character.blend include all native bones; clips: idle, walk",
+  "images": [
+    "front",
+    "profile",
+    "back",
+    "three_quarter"
+  ]
+}

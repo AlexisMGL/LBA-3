@@ -1,0 +1,194 @@
+{
+  "revision": "prison-20261130-theatrical-native-v2",
+  "references": {
+    "arthur": {
+      "file": "references/arthur.wav",
+      "text": "Je voudrais récupérer ma tunique et mon médaillon de Sendell.",
+      "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+      "textArchive": "TEXT.HQR",
+      "textBank": 0,
+      "textId": 24,
+      "voiceEntry": 104
+    },
+    "pompon": {
+      "file": "references/pompon.wav",
+      "text": "Quoi ?? Ah très drôle !! Maintenant cet incapable abandonne le phare en pleine tempête ! C'est une honte !!",
+      "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+      "textArchive": "TEXT.HQR",
+      "textBank": 0,
+      "textId": 75,
+      "voiceEntry": 220
+    },
+    "basile": {
+      "file": "references/basile.wav",
+      "text": "Alors, pour 8 kashes, où est-ce que je vous dépose ?",
+      "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+      "textArchive": "TEXT.HQR",
+      "textBank": 0,
+      "textId": 334,
+      "voiceEntry": 273
+    },
+    "eusebe": {
+      "file": "references/eusebe.wav",
+      "text": "Mais c'est mon para... Oh !!! Excusez-moi... je, j'ai cru que c'était le mien. Roohooo, je suis confus... Je me trompe sans arrêt...",
+      "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+      "textArchive": "TEXT.HQR",
+      "textBank": 0,
+      "textId": 269,
+      "voiceEntry": 293
+    },
+    "antoine": {
+      "file": "references/antoine.wav",
+      "text": "Cette tempête... Je n'y peux rien. J'aurais bien aimé nous en débarrasser, mais le phare est fermé et je n'ai pas trouvé le gardien. Lui seul peut me faire accéder au sommet du bâtiment. De là-haut, je pourrai lancer une conjuration. C'est l'unique moyen de neutraliser cette tempête qui isole l'île. Pas de gardien, pas de conjuration. C'est comme ça.",
+      "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+      "textArchive": "TEXT.HQR",
+      "textBank": 0,
+      "textId": 26,
+      "voiceEntry": 143
+    },
+    "octave": {
+      "file": "references/octave.wav",
+      "text": "Sachez, monsieur, que je suis le seul à avoir le droit d'appuyer sur ce bouton !! Vous devez payer pour entrer !",
+      "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+      "textArchive": "TEXT.HQR",
+      "textBank": 0,
+      "textId": 34,
+      "voiceEntry": 135
+    },
+    "gladys": {
+      "file": "references/gladys.wav",
+      "text": "Je suis navrée mais je n'ai rien qui convienne à un Dino-Fly.",
+      "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+      "textArchive": "TEXT.HQR",
+      "textBank": 0,
+      "textId": 246,
+      "voiceEntry": 211
+    },
+    "mirette": {
+      "file": "references/mirette.wav",
+      "text": "Salut Twinsen. Avec cet orage les clients sont nombreux et je n'ai pas le temps de souffler une minute.",
+      "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+      "textArchive": "TEXT.HQR",
+      "textBank": 0,
+      "textId": 42,
+      "voiceEntry": 185
+    },
+    "suzette": {
+      "file": "references/suzette.wav",
+      "text": "Vous avez vu cette pluie ? Entre mes enfants qui devaient faire une balade avec l'école et mon grand fils qui oublie toujours son parapluie... J'espère qu'ils ne sont pas dehors avec ce temps !",
+      "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+      "textArchive": "TEXT.HQR",
+      "textBank": 0,
+      "textId": 97,
+      "voiceEntry": 246
+    },
+    "boulon": {
+      "file": "references/boulon.wav",
+      "text": "Quelle plaie ces égouts ! Ça ne sent pas bon et il me reste tout un tas de plaques à mettre à jour. Pfou !! J'en ai ras le pinceau !!",
+      "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+      "textArchive": "TEXT.HQR",
+      "textBank": 0,
+      "textId": 236,
+      "voiceEntry": 278
+    },
+    "rivet": {
+      "file": "references/rivet.wav",
+      "text": "Twinsen enfin, mais qu'est-ce que tu fais ? Je compte sur toi pour soigner le Dino-Fly et au lieu de cela monsieur part à l'aventure dans les souterrains. C'est plus fort que toi, il faut que tu joues les héros !",
+      "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+      "textArchive": "TEXT.HQR",
+      "textBank": 0,
+      "textId": 319,
+      "voiceEntry": 156
+    },
+    "tictac": {
+      "file": "references/tictac.wav",
+      "text": "Monsieur Twinsen ! Libérez-moi, vite !! Je suis Raph ! Vous savez, le gardien du phare !! Je me suis fait attraper par le Tralü, y veut me transformer en lapichon-melba.",
+      "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+      "textArchive": "TEXT.HQR",
+      "textBank": 0,
+      "textId": 13,
+      "voiceEntry": 139
+    },
+    "calliope": {
+      "file": "references/calliope.wav",
+      "text": "Il y a là un plan des égouts très instructif. Pour le consulter, tu devras attendre que je l'ai restauré. Pour cela, j'ai besoin d'un flacon d'acide gallique. Malheureusement, il n'y en a plus sur notre île.",
+      "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+      "textArchive": "TEXT.HQR",
+      "textBank": 0,
+      "textId": 86,
+      "voiceEntry": 239
+    },
+    "mandrin": {
+      "file": "references/mandrin.wav",
+      "text": "Hé msieur ! Si vous voulez j'peux charrier votre caisse jusqu'à la sortie ! Et pour seulement 102 Kashes !",
+      "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+      "textArchive": "TEXT.HQR",
+      "textBank": 0,
+      "textId": 38,
+      "voiceEntry": 183
+    },
+    "filoche": {
+      "file": "references/filoche.wav",
+      "text": "Raph ? Avec lui et Fab, on a formé un super groupe pour faire des morceaux rock'n rave funky ! Mais vu qu'il s'est même pas montré à la dernière répétition, j'risque pas d'te dire où il est maintenant !",
+      "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+      "textArchive": "TEXT.HQR",
+      "textBank": 0,
+      "textId": 51,
+      "voiceEntry": 201
+    },
+    "aglae": {
+      "file": "references/aglae.wav",
+      "text": "Ecoutez monsieur, je vous dirai comment soigner votre Dino-Fly, si vous me rapportez mon parapluie. Débrouillez-vous, mais rappelez-vous que dans la vie, rien ne sert de courir...",
+      "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+      "textArchive": "TEXT.HQR",
+      "textBank": 0,
+      "textId": 254,
+      "voiceEntry": 283
+    },
+    "gaspard": {
+      "file": "references/gaspard.wav",
+      "text": "Ah m'sieur Twinsen. Votre ami Baldino m'a laissé une caisse pour vous. Elle se trouve au sous-sol. C'est une caisse marron avec une grosse étiquette sur le dessus. Rapportez-la ici et je vous l'ouvrirai. Si vous avez b'soin d'aide, demandez à mes collègues d'en bas. Mais bon, en général, il suffit de suivre les flèches.",
+      "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+      "textArchive": "TEXT.HQR",
+      "textBank": 0,
+      "textId": 2,
+      "voiceEntry": 120
+    },
+    "meche": {
+      "file": "references/meche.wav",
+      "text": "Mais, j'ai une cliente qui travaille pour un mage guérisseur. Il s'appelle Ker'aooc et il habite sur l'île du désert. D'après elle, il soigne tout et tout le monde.",
+      "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+      "textArchive": "TEXT.HQR",
+      "textBank": 0,
+      "textId": 18,
+      "voiceEntry": 217
+    },
+    "tison": {
+      "file": "references/tison.wav",
+      "text": "Salut p'tite couette ! Ça roule ?",
+      "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+      "textArchive": "TEXT.HQR",
+      "textBank": 0,
+      "textId": 48,
+      "voiceEntry": 195
+    },
+    "loustic": {
+      "file": "references/loustic.wav",
+      "text": "Moi aujourd'hui j'vais pas à l'école. J'aimerais trouver le Tralü et le zigouiller. Passe que si je le fais disparaître le Tralü, je deviendrai un héros et on me fera un musée !!",
+      "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+      "textArchive": "TEXT.HQR",
+      "textBank": 0,
+      "textId": 291,
+      "voiceEntry": 303
+    },
+    "cadence": {
+      "file": "references/cadence.wav",
+      "text": "Y'a assez de bazar ici, alors touchez à rien et dégagez !",
+      "provenance": "Locally imported LBA2 French game resources, VOX/FR_000_AAC.VOX; no new download",
+      "textArchive": "TEXT.HQR",
+      "textBank": 0,
+      "textId": 36,
+      "voiceEntry": 180
+    }
+  }
+}

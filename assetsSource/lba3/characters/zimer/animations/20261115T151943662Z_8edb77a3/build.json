@@ -1,0 +1,22 @@
+{
+  "character": "zimer",
+  "source": "C:\\amgl-pr\\lba2remake\\assetsSource\\lba3\\characters\\zimer\\reviews\\20261115T150205174Z_60d07a45",
+  "sourceRevision": "20261115T150205174Z_60d07a45",
+  "output": "C:\\amgl-pr\\lba2remake\\assetsSource\\lba3\\characters\\zimer\\animations\\20261115T151943662Z_8edb77a3",
+  "profile": {
+    "morphology": "sup_adult",
+    "height": 1.79,
+    "hip": 0.79,
+    "knee": 0.43,
+    "leg_x": 0.093,
+    "shoulder": 1.229,
+    "elbow": 0.95,
+    "wrist": 0.642,
+    "arm_x": [
+      0.192,
+      0.255,
+      0.25
+    ],
+    "arm_z": -0.04
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "id": "arthur",
+  "base": 180,
+  "skin": "default",
+  "skinName": "Apparence principale",
+  "height": 0.97,
+  "width": 0.96,
+  "depth": 0.96,
+  "headScale": 1,
+  "headBone": -1,
+  "palette": {},
+  "notes": "Arthur au teint clair : haut jaune, ourlet net, poche peinte et pantalon bleu ; peau, cheveux et vêtements traités séparément."
+}

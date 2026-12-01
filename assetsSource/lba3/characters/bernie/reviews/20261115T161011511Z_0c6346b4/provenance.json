@@ -1,0 +1,32 @@
+{
+  "workflow": "paint-existing-lba2-model",
+  "native": {
+    "id": "bernie",
+    "name": "Bernie",
+    "entity": 223,
+    "body": 121,
+    "base": 326,
+    "scale": [
+      1,
+      1.1,
+      1
+    ],
+    "idle": 0,
+    "walk": 1,
+    "speed": 0.68,
+    "notes": "Blafard adulte : blouse claire peinte sur la robe native, fourrure nue visible au centre du torse."
+  },
+  "source": {
+    "game": "LBA2",
+    "archive": "BODY.HQR",
+    "body": 326,
+    "entity": 223,
+    "animation": 1489,
+    "rights": "Derived from locally installed LBA2 resources; original rights retained."
+  },
+  "sourceArchiveSHA256": "73efe61b51506e2b64ab88cf9c4846549056bb6435e40e5876587907afad2b77",
+  "paintSHA256": "234f1f2d73bc3109c06f0e97583b7e21fdcb483808c1b02d8082a34429ab5596",
+  "geometry": "original body, scale only",
+  "animation": "native entity idle/walk, all race bones retained",
+  "export": "static review only; game uses native format"
+}

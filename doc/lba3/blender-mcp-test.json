@@ -1,0 +1,34 @@
+{
+  "server": {
+    "name": "blender-mcp",
+    "title": null,
+    "version": "1.30.0",
+    "websiteUrl": null,
+    "icons": null
+  },
+  "tool_count": 26,
+  "read_only_response": {
+    "meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"status\": \"ok\",\n  \"result\": {\n    \"version\": \"5.3.0\",\n    \"file\": \"\",\n    \"objects\": [\n      \"Cube\",\n      \"Light\",\n      \"Camera\"\n    ]\n  }\n}",
+        "annotations": null,
+        "meta": null
+      }
+    ],
+    "structuredContent": {
+      "status": "ok",
+      "result": {
+        "version": "5.3.0",
+        "file": "",
+        "objects": [
+          "Cube",
+          "Light",
+          "Camera"
+        ]
+      }
+    },
+    "isError": false
+  }
+}

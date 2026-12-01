@@ -1,0 +1,14 @@
+00:09.797  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\bernie\reviews\20261115T162030343Z_28eaec7a\front.png'
+00:12.359  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\bernie\reviews\20261115T162030343Z_28eaec7a\profile.png'
+00:14.922  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\bernie\reviews\20261115T162030343Z_28eaec7a\back.png'
+00:17.594  render           | Saved: 'C:\amgl-pr\lba2remake\assetsSource\lba3\characters\bernie\reviews\20261115T162030343Z_28eaec7a\three_quarter.png'
+00:17.609  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\AlexisLallement\.thumbnails\large\blender_24048_4fcba6191d84ab92f3750eb7ee9c2193.png.png"
+Info: Saved as "character.blend"
+LBA3_REVIEW_COMPLETE
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+C:\amgl-pr\lba2remake\tools\lba3\blender\review_character.py:34: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  material.use_nodes = True
+C:\amgl-pr\lba2remake\tools\lba3\blender\review_character.py:50: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  atlas.use_nodes = True

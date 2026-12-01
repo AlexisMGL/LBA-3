@@ -1,0 +1,26 @@
+{
+  "character": "bernie",
+  "profile": {
+    "morphology": "wannie_adult_tall",
+    "height": 1.8,
+    "hip": 0.87,
+    "knee": 0.47,
+    "leg_x": 0.127,
+    "shoulder": 1.368,
+    "elbow": 1.11,
+    "wrist": 0.975,
+    "arm_x": [
+      0.23,
+      0.305,
+      0.304
+    ],
+    "arm_z": 0
+  },
+  "bones": 16,
+  "clips": [
+    "idle",
+    "walk"
+  ],
+  "root_motion": false,
+  "stage": "animated prologue pedestrian; no combat or interaction controller"
+}

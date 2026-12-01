@@ -1,0 +1,13 @@
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+16:22:12 | INFO: Starting glTF 2.0 export
+16:22:12 | INFO: Extracting primitive: Adult_Blafard_head
+16:22:12 | INFO: Primitives created: 1
+16:22:12 | INFO: Finished glTF 2.0 export in 0.2656276226043701 s
+00:03.375  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\AlexisLallement\.thumbnails\large\blender_17100_abeb2c43de06d04e52bdbf4517313b07.png.png"
+
+Info: Saved as "character.blend"
+ANIMATED_CHARACTER_EXPORTED bernie
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

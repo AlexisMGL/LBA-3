@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "id": "grobo_mecanicien",
+  "name": "Grobo mécanicien",
+  "skins": [
+    {
+      "id": "default",
+      "name": "Apparence principale"
+    }
+  ],
+  "race": "grobo",
+  "identity": {
+    "base": 54,
+    "height": 1.08,
+    "width": 1.03,
+    "depth": 1.03,
+    "headScale": 1,
+    "headBone": -1
+  },
+  "workflow": "native_skin"
+}

@@ -1,0 +1,4334 @@
+{
+  "passed": true,
+  "started": "2026-12-01T09:26:19.553Z",
+  "errors": [],
+  "missing": [],
+  "steps": [
+    {
+      "name": "fresh-v3-native-ui",
+      "passed": true,
+      "result": {
+        "scene": 404,
+        "loading": false,
+        "paused": false,
+        "quest": {
+          "version": 2,
+          "welcomed": false,
+          "fishermanMet": false,
+          "tralusDead": [],
+          "chiefDeparted": false,
+          "bookRequested": false,
+          "bookCollected": false,
+          "chestOpened": false,
+          "antoineMet": false,
+          "collectedBonuses": [],
+          "resources": {
+            "life": 200,
+            "magic": 40,
+            "money": 0,
+            "keys": 0
+          },
+          "caveCleared": false,
+          "showersReached": false,
+          "uniformOwned": false,
+          "wearingUniform": false,
+          "caveGateOpen": false,
+          "caveKeyDropped": false,
+          "caveKeyCollected": false,
+          "caveKeyPosition": null,
+          "hasBook": false,
+          "hasKey": false,
+          "supFreed": false,
+          "radioDestroyed": false,
+          "completed": false,
+          "alert": false,
+          "fishingDone": false,
+          "visitedRooms": [
+            404
+          ]
+        },
+        "life": 200,
+        "magic": 40,
+        "money": 0,
+        "keys": 0,
+        "angle": 0,
+        "heroState": {
+          "jumping": false,
+          "climbing": false,
+          "fighting": false,
+          "crouching": false,
+          "anim": 0,
+          "dir": 1
+        },
+        "ball": {
+          "status": 0
+        },
+        "inventory": false,
+        "showMenu": false,
+        "ask": {
+          "choices": []
+        },
+        "choice": null,
+        "extras": [
+          {
+            "id": "quay_heart",
+            "pos": [
+              22.5,
+              1.249755859375,
+              8.8
+            ],
+            "sprite": 4
+          },
+          {
+            "id": "quay_cash",
+            "pos": [
+              22.5,
+              1.359130859375,
+              10.5
+            ],
+            "sprite": 18
+          }
+        ],
+        "hero": [
+          22.5,
+          0.999755859375,
+          6
+        ],
+        "skin": "arthur",
+        "dialogue": "",
+        "actors": [
+          {
+            "i": 0,
+            "base": 0,
+            "bones": 19,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              22.5,
+              0.999755859375,
+              6
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 1,
+            "base": 25,
+            "bones": 4,
+            "life": 0,
+            "dead": false,
+            "visible": false,
+            "pos": [
+              22.5,
+              1,
+              6
+            ],
+            "anim": 0
+          },
+          {
+            "i": 2,
+            "npc": "chief",
+            "kind": "civilian",
+            "base": 228,
+            "bones": 16,
+            "life": 255,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              22,
+              4.375,
+              26
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 3,
+            "npc": "gate_guard",
+            "kind": "guard",
+            "base": 244,
+            "bones": 21,
+            "life": 24,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              21.15,
+              4.375,
+              29.1
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 4,
+            "npc": "courtyard_guard",
+            "kind": "guard",
+            "base": 244,
+            "bones": 21,
+            "life": 24,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              24.5,
+              4.375,
+              29.1
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 5,
+            "npc": "fisherman",
+            "kind": "civilian",
+            "base": 161,
+            "bones": 21,
+            "life": 255,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              11.3,
+              1.875,
+              13.1
+            ],
+            "anim": 0,
+            "frame": 0
+          },
+          {
+            "i": 6,
+            "npc": "dockworker",
+            "kind": "civilian",
+            "base": 54,
+            "bones": 21,
+            "life": 255,
+            "dead": false,
+            "visible": true,
+            "pos": [
+              24.2,
+              0.999755859375,
+              7.9
+            ],
+            "anim": 0,
+            "frame": 0
+          }
+        ],
+        "world": {}
+      }
+    },
+    {
+      "name": "space-is-native-mode-action",
+      "passed": true,
+      "result": {
+        "initial": {
+          "scene": 404,
+          "loading": false,
+          "paused": false,
+          "quest": {
+            "version": 2,
+            "welcomed": false,
+            "fishermanMet": false,
+            "tralusDead": [],
+            "chiefDeparted": false,
+            "bookRequested": false,
+            "bookCollected": false,
+            "chestOpened": false,
+            "antoineMet": false,
+            "collectedBonuses": [],
+            "resources": {
+              "life": 200,
+              "magic": 40,
+              "money": 0,
+              "keys": 0
+            },
+            "caveCleared": false,
+            "showersReached": false,
+            "uniformOwned": false,
+            "wearingUniform": false,
+            "caveGateOpen": false,
+            "caveKeyDropped": false,
+            "caveKeyCollected": false,
+            "caveKeyPosition": null,
+            "hasBook": false,
+            "hasKey": false,
+            "supFreed": false,
+            "radioDestroyed": false,
+            "completed": false,
+            "alert": false,
+            "fishingDone": false,
+            "visitedRooms": [
+              404
+            ]
+          },
+          "life": 200,
+          "magic": 40,
+          "money": 0,
+          "keys": 0,
+          "angle": 0,
+          "heroState": {
+            "jumping": false,
+            "climbing": false,
+            "fighting": false,
+            "crouching": false,
+            "anim": 0,
+            "dir": 1
+          },
+          "ball": {
+            "status": 0
+          },
+          "inventory": false,
+          "showMenu": false,
+          "ask": {
+            "choices": []
+          },
+          "choice": null,
+          "extras": [
+            {
+              "id": "quay_heart",
+              "pos": [
+                22.5,
+                1.249755859375,
+                8.8
+              ],
+              "sprite": 4
+            },
+            {
+              "id": "quay_cash",
+              "pos": [
+                22.5,
+                1.359130859375,
+                10.5
+              ],
+              "sprite": 18
+            }
+          ],
+          "hero": [
+            22.5,
+            0.999755859375,
+            7
+          ],
+          "skin": "arthur",
+          "dialogue": "",
+          "actors": [
+            {
+              "i": 0,
+              "base": 0,
+              "bones": 19,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                22.5,
+                0.999755859375,
+                7
+              ],
+              "anim": 0,
+              "frame": 1
+            },
+            {
+              "i": 1,
+              "base": 25,
+              "bones": 4,
+              "life": 0,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                22.5,
+                1,
+                6
+              ],
+              "anim": 0
+            },
+            {
+              "i": 2,
+              "npc": "chief",
+              "kind": "civilian",
+              "base": 228,
+              "bones": 16,
+              "life": 255,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                22,
+                4.375,
+                26
+              ],
+              "anim": 0,
+              "frame": 1
+            },
+            {
+              "i": 3,
+              "npc": "gate_guard",
+              "kind": "guard",
+              "base": 244,
+              "bones": 21,
+              "life": 24,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                21.15,
+                4.375,
+                29.1
+              ],
+              "anim": 0,
+              "frame": 1
+            },
+            {
+              "i": 4,
+              "npc": "courtyard_guard",
+              "kind": "guard",
+              "base": 244,
+              "bones": 21,
+              "life": 24,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                24.5,
+                4.375,
+                29.1
+              ],
+              "anim": 0,
+              "frame": 1
+            },
+            {
+              "i": 5,
+              "npc": "fisherman",
+              "kind": "civilian",
+              "base": 161,
+              "bones": 21,
+              "life": 255,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                11.3,
+                1.875,
+                13.1
+              ],
+              "anim": 0,
+              "frame": 1
+            },
+            {
+              "i": 6,
+              "npc": "dockworker",
+              "kind": "civilian",
+              "base": 54,
+              "bones": 21,
+              "life": 255,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                24.2,
+                0.999755859375,
+                7.9
+              ],
+              "anim": 0,
+              "frame": 1
+            }
+          ],
+          "world": {}
+        },
+        "jump": {
+          "scene": 404,
+          "loading": false,
+          "paused": false,
+          "quest": {
+            "version": 2,
+            "welcomed": false,
+            "fishermanMet": false,
+            "tralusDead": [],
+            "chiefDeparted": false,
+            "bookRequested": false,
+            "bookCollected": false,
+            "chestOpened": false,
+            "antoineMet": false,
+            "collectedBonuses": [],
+            "resources": {
+              "life": 200,
+              "magic": 40,
+              "money": 0,
+              "keys": 0
+            },
+            "caveCleared": false,
+            "showersReached": false,
+            "uniformOwned": false,
+            "wearingUniform": false,
+            "caveGateOpen": false,
+            "caveKeyDropped": false,
+            "caveKeyCollected": false,
+            "caveKeyPosition": null,
+            "hasBook": false,
+            "hasKey": false,
+            "supFreed": false,
+            "radioDestroyed": false,
+            "completed": false,
+            "alert": false,
+            "fishingDone": false,
+            "visitedRooms": [
+              404
+            ]
+          },
+          "life": 200,
+          "magic": 40,
+          "money": 0,
+          "keys": 0,
+          "angle": 0,
+          "heroState": {
+            "jumping": true,
+            "climbing": false,
+            "fighting": false,
+            "crouching": false,
+            "anim": 14,
+            "dir": 1
+          },
+          "ball": {
+            "status": 0
+          },
+          "inventory": false,
+          "showMenu": false,
+          "ask": {
+            "choices": []
+          },
+          "choice": null,
+          "extras": [
+            {
+              "id": "quay_heart",
+              "pos": [
+                22.5,
+                1.249755859375,
+                8.8
+              ],
+              "sprite": 4
+            },
+            {
+              "id": "quay_cash",
+              "pos": [
+                22.5,
+                1.359130859375,
+                10.5
+              ],
+              "sprite": 18
+            }
+          ],
+          "hero": [
+            22.5,
+            0.999755859375,
+            7
+          ],
+          "skin": "arthur",
+          "dialogue": "",
+          "actors": [
+            {
+              "i": 0,
+              "base": 0,
+              "bones": 19,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                22.5,
+                0.999755859375,
+                7
+              ],
+              "anim": 14,
+              "frame": 0
+            },
+            {
+              "i": 1,
+              "base": 25,
+              "bones": 4,
+              "life": 0,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                22.5,
+                1,
+                6
+              ],
+              "anim": 0
+            },
+            {
+              "i": 2,
+              "npc": "chief",
+              "kind": "civilian",
+              "base": 228,
+              "bones": 16,
+              "life": 255,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                22,
+                4.375,
+                26
+              ],
+              "anim": 0,
+              "frame": 1
+            },
+            {
+              "i": 3,
+              "npc": "gate_guard",
+              "kind": "guard",
+              "base": 244,
+              "bones": 21,
+              "life": 24,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                21.15,
+                4.375,
+                29.1
+              ],
+              "anim": 0,
+              "frame": 1
+            },
+            {
+              "i": 4,
+              "npc": "courtyard_guard",
+              "kind": "guard",
+              "base": 244,
+              "bones": 21,
+              "life": 24,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                24.5,
+                4.375,
+                29.1
+              ],
+              "anim": 0,
+              "frame": 1
+            },
+            {
+              "i": 5,
+              "npc": "fisherman",
+              "kind": "civilian",
+              "base": 161,
+              "bones": 21,
+              "life": 255,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                11.3,
+                1.875,
+                13.1
+              ],
+              "anim": 0,
+              "frame": 2
+            },
+            {
+              "i": 6,
+              "npc": "dockworker",
+              "kind": "civilian",
+              "base": 54,
+              "bones": 21,
+              "life": 255,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                24.2,
+                0.999755859375,
+                7.9
+              ],
+              "anim": 0,
+              "frame": 0
+            }
+          ],
+          "world": {}
+        },
+        "punch": {
+          "scene": 404,
+          "loading": false,
+          "paused": false,
+          "quest": {
+            "version": 2,
+            "welcomed": false,
+            "fishermanMet": false,
+            "tralusDead": [],
+            "chiefDeparted": false,
+            "bookRequested": false,
+            "bookCollected": false,
+            "chestOpened": false,
+            "antoineMet": false,
+            "collectedBonuses": [],
+            "resources": {
+              "life": 200,
+              "magic": 40,
+              "money": 0,
+              "keys": 0
+            },
+            "caveCleared": false,
+            "showersReached": false,
+            "uniformOwned": false,
+            "wearingUniform": false,
+            "caveGateOpen": false,
+            "caveKeyDropped": false,
+            "caveKeyCollected": false,
+            "caveKeyPosition": null,
+            "hasBook": false,
+            "hasKey": false,
+            "supFreed": false,
+            "radioDestroyed": false,
+            "completed": false,
+            "alert": false,
+            "fishingDone": false,
+            "visitedRooms": [
+              404
+            ]
+          },
+          "life": 200,
+          "magic": 40,
+          "money": 0,
+          "keys": 0,
+          "angle": 0,
+          "heroState": {
+            "jumping": false,
+            "climbing": false,
+            "fighting": true,
+            "crouching": false,
+            "anim": 17,
+            "dir": 1
+          },
+          "ball": {
+            "status": 0
+          },
+          "inventory": false,
+          "showMenu": false,
+          "ask": {
+            "choices": []
+          },
+          "choice": null,
+          "extras": [
+            {
+              "id": "quay_heart",
+              "pos": [
+                22.5,
+                1.249755859375,
+                8.8
+              ],
+              "sprite": 4
+            },
+            {
+              "id": "quay_cash",
+              "pos": [
+                22.5,
+                1.359130859375,
+                10.5
+              ],
+              "sprite": 18
+            }
+          ],
+          "hero": [
+            22.5,
+            0.999755859375,
+            9.345205393591181
+          ],
+          "skin": "arthur",
+          "dialogue": "",
+          "actors": [
+            {
+              "i": 0,
+              "base": 0,
+              "bones": 19,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                22.5,
+                0.999755859375,
+                9.345205393591181
+              ],
+              "anim": 17,
+              "frame": 1
+            },
+            {
+              "i": 1,
+              "base": 25,
+              "bones": 4,
+              "life": 0,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                22.5,
+                1,
+                6
+              ],
+              "anim": 0
+            },
+            {
+              "i": 2,
+              "npc": "chief",
+              "kind": "civilian",
+              "base": 228,
+              "bones": 16,
+              "life": 255,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                22,
+                4.375,
+                26
+              ],
+              "anim": 0,
+              "frame": 0
+            },
+            {
+              "i": 3,
+              "npc": "gate_guard",
+              "kind": "guard",
+              "base": 244,
+              "bones": 21,
+              "life": 24,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                21.15,
+                4.375,
+                29.1
+              ],
+              "anim": 0,
+              "frame": 0
+            },
+            {
+              "i": 4,
+              "npc": "courtyard_guard",
+              "kind": "guard",
+              "base": 244,
+              "bones": 21,
+              "life": 24,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                24.5,
+                4.375,
+                29.1
+              ],
+              "anim": 0,
+              "frame": 0
+            },
+            {
+              "i": 5,
+              "npc": "fisherman",
+              "kind": "civilian",
+              "base": 161,
+              "bones": 21,
+              "life": 255,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                11.3,
+                1.875,
+                13.1
+              ],
+              "anim": 0,
+              "frame": 1
+            },
+            {
+              "i": 6,
+              "npc": "dockworker",
+              "kind": "civilian",
+              "base": 54,
+              "bones": 21,
+              "life": 255,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                24.2,
+                0.999755859375,
+                7.9
+              ],
+              "anim": 0,
+              "frame": 1
+            }
+          ],
+          "world": {}
+        }
+      }
+    },
+    {
+      "name": "q-after-modes-inventory-scene-and-aiming",
+      "passed": true,
+      "result": [
+        {
+          "label": "normal",
+          "tapMilliseconds": 50,
+          "beforeMagic": 40,
+          "afterMagic": 39,
+          "beforeAngle": 0,
+          "launchAngle": 0,
+          "ball": {
+            "status": 2,
+            "direction": [
+              0,
+              0.6000000000000001,
+              6.6000000000000005
+            ]
+          },
+          "anim": 15
+        },
+        {
+          "label": "athletic",
+          "tapMilliseconds": 50,
+          "beforeMagic": 39,
+          "afterMagic": 38,
+          "beforeAngle": 0,
+          "launchAngle": 0,
+          "ball": {
+            "status": 2,
+            "direction": [
+              0,
+              0.48095238095106113,
+              6.6000000000000005
+            ]
+          },
+          "anim": 0
+        },
+        {
+          "label": "aggressive",
+          "tapMilliseconds": 50,
+          "beforeMagic": 38,
+          "afterMagic": 37,
+          "beforeAngle": 0,
+          "launchAngle": 0,
+          "ball": {
+            "status": 2,
+            "direction": [
+              0,
+              0.3611748770227894,
+              7.199999999999999
+            ]
+          },
+          "anim": 0
+        },
+        {
+          "label": "after native inventory",
+          "tapMilliseconds": 50,
+          "beforeMagic": 37,
+          "afterMagic": 36,
+          "beforeAngle": 0,
+          "launchAngle": 0,
+          "ball": {
+            "status": 2,
+            "direction": [
+              0,
+              0.24139706447535425,
+              6.6000000000000005
+            ]
+          },
+          "anim": 0
+        },
+        {
+          "label": "arrow aiming",
+          "tapMilliseconds": 50,
+          "beforeMagic": 36,
+          "afterMagic": 35,
+          "beforeAngle": 0,
+          "launchAngle": 5.756052866742516,
+          "ball": {
+            "status": 2,
+            "direction": [
+              -3.3201769620130426,
+              0.24141439798220898,
+              5.704070909527497
+            ]
+          },
+          "anim": 0
+        },
+        {
+          "label": "AZERTY printed q",
+          "tapMilliseconds": 50,
+          "beforeMagic": 35,
+          "afterMagic": 34,
+          "beforeAngle": 5.756052866742516,
+          "launchAngle": 5.756052866742516,
+          "ball": {
+            "status": 2,
+            "direction": [
+              -3.3201769620130426,
+              0.47804878048364974,
+              5.704070909527497
+            ]
+          },
+          "anim": 0
+        },
+        {
+          "label": "after scene transition",
+          "tapMilliseconds": 50,
+          "beforeMagic": 34,
+          "afterMagic": 33,
+          "beforeAngle": 4.71238898038469,
+          "launchAngle": 4.71238898038469,
+          "ball": {
+            "status": 2,
+            "direction": [
+              -6.6000000000000005,
+              0.12161986188318862,
+              -1.3322676295501878e-15
+            ]
+          },
+          "anim": 0
+        }
+      ]
+    },
+    {
+      "name": "native-book-pickup-space-normal-action",
+      "passed": true,
+      "result": {
+        "version": 2,
+        "welcomed": false,
+        "fishermanMet": false,
+        "tralusDead": [],
+        "chiefDeparted": false,
+        "bookRequested": false,
+        "bookCollected": true,
+        "chestOpened": true,
+        "antoineMet": false,
+        "collectedBonuses": [],
+        "resources": {
+          "life": 200,
+          "magic": 33,
+          "money": 0,
+          "keys": 0
+        },
+        "caveCleared": false,
+        "showersReached": false,
+        "uniformOwned": false,
+        "wearingUniform": false,
+        "caveGateOpen": false,
+        "caveKeyDropped": false,
+        "caveKeyCollected": false,
+        "caveKeyPosition": null,
+        "hasBook": true,
+        "hasKey": false,
+        "supFreed": false,
+        "radioDestroyed": false,
+        "completed": false,
+        "alert": false,
+        "fishingDone": false,
+        "visitedRooms": [
+          401,
+          404
+        ]
+      }
+    },
+    {
+      "name": "closed-enclosure-blocks-real-walk-before-key",
+      "passed": true,
+      "result": {
+        "before": {
+          "scene": 402,
+          "loading": false,
+          "paused": false,
+          "quest": {
+            "version": 2,
+            "welcomed": false,
+            "fishermanMet": false,
+            "tralusDead": [],
+            "chiefDeparted": false,
+            "bookRequested": false,
+            "bookCollected": true,
+            "chestOpened": true,
+            "antoineMet": false,
+            "collectedBonuses": [],
+            "resources": {
+              "life": 200,
+              "magic": 33,
+              "money": 0,
+              "keys": 0
+            },
+            "caveCleared": false,
+            "showersReached": false,
+            "uniformOwned": false,
+            "wearingUniform": false,
+            "caveGateOpen": false,
+            "caveKeyDropped": false,
+            "caveKeyCollected": false,
+            "caveKeyPosition": null,
+            "hasBook": true,
+            "hasKey": false,
+            "supFreed": false,
+            "radioDestroyed": false,
+            "completed": false,
+            "alert": false,
+            "fishingDone": false,
+            "visitedRooms": [
+              401,
+              402,
+              404
+            ]
+          },
+          "life": 200,
+          "magic": 33,
+          "money": 0,
+          "keys": 0,
+          "angle": 3.141592653589793,
+          "heroState": {
+            "jumping": false,
+            "climbing": false,
+            "fighting": false,
+            "crouching": false,
+            "anim": 0,
+            "dir": 1
+          },
+          "ball": {
+            "status": 0,
+            "direction": [
+              0.28234993302185596,
+              0.10305187187268457,
+              0.004380300001701749
+            ]
+          },
+          "inventory": false,
+          "showMenu": false,
+          "ask": {
+            "choices": []
+          },
+          "choice": null,
+          "extras": [],
+          "hero": [
+            16.25,
+            4.375,
+            15.2
+          ],
+          "skin": "arthur",
+          "dialogue": "",
+          "actors": [
+            {
+              "i": 0,
+              "base": 0,
+              "bones": 19,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                16.25,
+                4.375,
+                15.2
+              ],
+              "anim": 0,
+              "frame": 1
+            },
+            {
+              "i": 1,
+              "base": 25,
+              "bones": 4,
+              "life": 255,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                40.625,
+                0,
+                0
+              ],
+              "anim": 0
+            },
+            {
+              "i": 2,
+              "base": 108,
+              "bones": 18,
+              "life": 2,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                6.6015625,
+                6.904296875,
+                35.6640625
+              ],
+              "anim": 0
+            },
+            {
+              "i": 3,
+              "base": 109,
+              "bones": 24,
+              "life": 45,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                31.25,
+                2.8125,
+                31.25
+              ],
+              "anim": 0
+            },
+            {
+              "i": 4,
+              "life": 255,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                12.8125,
+                4.0625,
+                35
+              ],
+              "anim": 0
+            },
+            {
+              "i": 5,
+              "life": 255,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                6.6015625,
+                4.0625,
+                35
+              ],
+              "anim": 0
+            },
+            {
+              "i": 6,
+              "base": 109,
+              "bones": 24,
+              "life": 45,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                11.7578125,
+                2.8125,
+                26.73828125
+              ],
+              "anim": 0
+            }
+          ],
+          "world": {
+            "caveGateOpen": false
+          }
+        },
+        "after": {
+          "scene": 402,
+          "loading": false,
+          "paused": false,
+          "quest": {
+            "version": 2,
+            "welcomed": false,
+            "fishermanMet": false,
+            "tralusDead": [],
+            "chiefDeparted": false,
+            "bookRequested": false,
+            "bookCollected": true,
+            "chestOpened": true,
+            "antoineMet": false,
+            "collectedBonuses": [],
+            "resources": {
+              "life": 200,
+              "magic": 33,
+              "money": 0,
+              "keys": 0
+            },
+            "caveCleared": false,
+            "showersReached": false,
+            "uniformOwned": false,
+            "wearingUniform": false,
+            "caveGateOpen": false,
+            "caveKeyDropped": false,
+            "caveKeyCollected": false,
+            "caveKeyPosition": null,
+            "hasBook": true,
+            "hasKey": false,
+            "supFreed": false,
+            "radioDestroyed": false,
+            "completed": false,
+            "alert": false,
+            "fishingDone": false,
+            "visitedRooms": [
+              401,
+              402,
+              404
+            ]
+          },
+          "life": 200,
+          "magic": 33,
+          "money": 0,
+          "keys": 0,
+          "angle": 3.141592653589793,
+          "heroState": {
+            "jumping": false,
+            "climbing": false,
+            "fighting": false,
+            "crouching": false,
+            "anim": 0,
+            "dir": 1
+          },
+          "ball": {
+            "status": 0,
+            "direction": [
+              0.28234993302185596,
+              0.10305187187268457,
+              0.004380300001701749
+            ]
+          },
+          "inventory": false,
+          "showMenu": false,
+          "ask": {
+            "choices": []
+          },
+          "choice": null,
+          "extras": [],
+          "hero": [
+            16.25,
+            4.375,
+            14.68017578125
+          ],
+          "skin": "arthur",
+          "dialogue": "",
+          "actors": [
+            {
+              "i": 0,
+              "base": 0,
+              "bones": 19,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                16.25,
+                4.375,
+                14.68017578125
+              ],
+              "anim": 0,
+              "frame": 0
+            },
+            {
+              "i": 1,
+              "base": 25,
+              "bones": 4,
+              "life": 255,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                40.625,
+                0,
+                0
+              ],
+              "anim": 0
+            },
+            {
+              "i": 2,
+              "base": 108,
+              "bones": 18,
+              "life": 2,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                6.6015625,
+                6.904296875,
+                35.6640625
+              ],
+              "anim": 0
+            },
+            {
+              "i": 3,
+              "base": 109,
+              "bones": 24,
+              "life": 45,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                31.25,
+                2.8125,
+                31.25
+              ],
+              "anim": 0
+            },
+            {
+              "i": 4,
+              "life": 255,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                12.8125,
+                4.0625,
+                35
+              ],
+              "anim": 0
+            },
+            {
+              "i": 5,
+              "life": 255,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                6.6015625,
+                4.0625,
+                35
+              ],
+              "anim": 0
+            },
+            {
+              "i": 6,
+              "base": 109,
+              "bones": 24,
+              "life": 45,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                11.7578125,
+                2.8125,
+                26.73828125
+              ],
+              "anim": 0
+            }
+          ],
+          "world": {
+            "caveGateOpen": false
+          }
+        },
+        "refused": {
+          "scene": 402,
+          "loading": false,
+          "paused": true,
+          "quest": {
+            "version": 2,
+            "welcomed": false,
+            "fishermanMet": false,
+            "tralusDead": [],
+            "chiefDeparted": false,
+            "bookRequested": false,
+            "bookCollected": true,
+            "chestOpened": true,
+            "antoineMet": false,
+            "collectedBonuses": [],
+            "resources": {
+              "life": 200,
+              "magic": 33,
+              "money": 0,
+              "keys": 0
+            },
+            "caveCleared": false,
+            "showersReached": false,
+            "uniformOwned": false,
+            "wearingUniform": false,
+            "caveGateOpen": false,
+            "caveKeyDropped": false,
+            "caveKeyCollected": false,
+            "caveKeyPosition": null,
+            "hasBook": true,
+            "hasKey": false,
+            "supFreed": false,
+            "radioDestroyed": false,
+            "completed": false,
+            "alert": false,
+            "fishingDone": false,
+            "visitedRooms": [
+              401,
+              402,
+              404
+            ]
+          },
+          "life": 200,
+          "magic": 33,
+          "money": 0,
+          "keys": 0,
+          "angle": 3.141592653589793,
+          "heroState": {
+            "jumping": false,
+            "climbing": false,
+            "fighting": false,
+            "crouching": false,
+            "anim": 0,
+            "dir": 0
+          },
+          "ball": {
+            "status": 0,
+            "direction": [
+              0.28234993302185596,
+              0.10305187187268457,
+              0.004380300001701749
+            ]
+          },
+          "inventory": false,
+          "showMenu": false,
+          "ask": {
+            "choices": []
+          },
+          "choice": null,
+          "extras": [],
+          "hero": [
+            16.25,
+            4.375,
+            14.68017578125
+          ],
+          "skin": "arthur",
+          "text": "Arthur : La grille est fermée. Il vous faut une clé.",
+          "dialogue": "system",
+          "actors": [
+            {
+              "i": 0,
+              "base": 0,
+              "bones": 19,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                16.25,
+                4.375,
+                14.68017578125
+              ],
+              "anim": 0,
+              "frame": 0
+            },
+            {
+              "i": 1,
+              "base": 25,
+              "bones": 4,
+              "life": 255,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                40.625,
+                0,
+                0
+              ],
+              "anim": 0
+            },
+            {
+              "i": 2,
+              "base": 108,
+              "bones": 18,
+              "life": 2,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                6.6015625,
+                6.904296875,
+                35.6640625
+              ],
+              "anim": 0
+            },
+            {
+              "i": 3,
+              "base": 109,
+              "bones": 24,
+              "life": 45,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                31.25,
+                2.8125,
+                31.25
+              ],
+              "anim": 0
+            },
+            {
+              "i": 4,
+              "life": 255,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                12.8125,
+                4.0625,
+                35
+              ],
+              "anim": 0
+            },
+            {
+              "i": 5,
+              "life": 255,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                6.6015625,
+                4.0625,
+                35
+              ],
+              "anim": 0
+            },
+            {
+              "i": 6,
+              "base": 109,
+              "bones": 24,
+              "life": 45,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                11.7578125,
+                2.8125,
+                26.73828125
+              ],
+              "anim": 0
+            }
+          ],
+          "world": {
+            "caveGateOpen": false
+          }
+        }
+      }
+    },
+    {
+      "name": "tralus-acquire-and-hit-without-player-attack",
+      "passed": true,
+      "result": {
+        "before": {
+          "scene": 400,
+          "loading": false,
+          "paused": false,
+          "quest": {
+            "version": 2,
+            "welcomed": false,
+            "fishermanMet": false,
+            "tralusDead": [],
+            "chiefDeparted": false,
+            "bookRequested": false,
+            "bookCollected": true,
+            "chestOpened": true,
+            "antoineMet": false,
+            "collectedBonuses": [],
+            "resources": {
+              "life": 200,
+              "magic": 33,
+              "money": 0,
+              "keys": 0
+            },
+            "caveCleared": false,
+            "showersReached": false,
+            "uniformOwned": false,
+            "wearingUniform": false,
+            "caveGateOpen": false,
+            "caveKeyDropped": false,
+            "caveKeyCollected": false,
+            "caveKeyPosition": null,
+            "hasBook": true,
+            "hasKey": false,
+            "supFreed": false,
+            "radioDestroyed": false,
+            "completed": false,
+            "alert": false,
+            "fishingDone": false,
+            "visitedRooms": [
+              400,
+              401,
+              402,
+              404
+            ]
+          },
+          "life": 200,
+          "magic": 33,
+          "money": 0,
+          "keys": 0,
+          "angle": -2.31144825873773,
+          "heroState": {
+            "jumping": false,
+            "climbing": false,
+            "fighting": false,
+            "crouching": false,
+            "anim": 0,
+            "dir": 1
+          },
+          "ball": {
+            "status": 0,
+            "direction": [
+              0.28234993302185596,
+              0.10305187187268457,
+              0.004380300001701749
+            ]
+          },
+          "inventory": false,
+          "showMenu": false,
+          "ask": {
+            "choices": []
+          },
+          "choice": null,
+          "extras": [],
+          "hero": [
+            24.000000000000004,
+            1.875,
+            13.3
+          ],
+          "skin": "arthur",
+          "dialogue": "",
+          "actors": [
+            {
+              "i": 0,
+              "base": 0,
+              "bones": 19,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                24.000000000000004,
+                1.875,
+                13.3
+              ],
+              "anim": 0,
+              "frame": 1
+            },
+            {
+              "i": 1,
+              "base": 25,
+              "bones": 4,
+              "life": 255,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                40.625,
+                0,
+                0
+              ],
+              "anim": 0
+            },
+            {
+              "i": 2,
+              "base": 108,
+              "bones": 18,
+              "life": 2,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                6.6015625,
+                6.904296875,
+                35.6640625
+              ],
+              "anim": 0
+            },
+            {
+              "i": 3,
+              "base": 33,
+              "bones": 24,
+              "life": 45,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                23.125,
+                1.875,
+                12.5
+              ],
+              "anim": 142,
+              "frame": 0
+            },
+            {
+              "i": 4,
+              "life": 255,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                12.8125,
+                4.0625,
+                35
+              ],
+              "anim": 0
+            },
+            {
+              "i": 5,
+              "life": 255,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                6.6015625,
+                4.0625,
+                35
+              ],
+              "anim": 0
+            },
+            {
+              "i": 6,
+              "base": 109,
+              "bones": 24,
+              "life": 45,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                18.10842640494982,
+                3.125,
+                17.48311873775466
+              ],
+              "anim": 1,
+              "frame": 0
+            }
+          ],
+          "world": {}
+        },
+        "samples": [
+          {
+            "hero": [
+              24.000000000000004,
+              1.875,
+              13.3
+            ],
+            "life": 200,
+            "tralu": {
+              "i": 3,
+              "base": 33,
+              "bones": 24,
+              "life": 45,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                23.125,
+                1.875,
+                12.5
+              ],
+              "anim": 142,
+              "frame": 0
+            }
+          },
+          {
+            "hero": [
+              24.000000000000004,
+              1.875,
+              13.3
+            ],
+            "life": 200,
+            "tralu": {
+              "i": 3,
+              "base": 33,
+              "bones": 24,
+              "life": 45,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                23.14113079704031,
+                1.875,
+                12.524087314295702
+              ],
+              "anim": 142,
+              "frame": 0
+            }
+          },
+          {
+            "hero": [
+              24.000000000000004,
+              1.875,
+              13.3
+            ],
+            "life": 200,
+            "tralu": {
+              "i": 3,
+              "base": 33,
+              "bones": 24,
+              "life": 45,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                23.206542968750004,
+                1.875,
+                12.616792022452586
+              ],
+              "anim": 142,
+              "frame": 0
+            }
+          },
+          {
+            "hero": [
+              24.000000000000004,
+              1.875,
+              13.3
+            ],
+            "life": 200,
+            "tralu": {
+              "i": 3,
+              "base": 33,
+              "bones": 24,
+              "life": 45,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                23.206542968750004,
+                1.875,
+                12.755920917848709
+              ],
+              "anim": 142,
+              "frame": 1
+            }
+          },
+          {
+            "hero": [
+              24.000000000000004,
+              1.875,
+              13.3
+            ],
+            "life": 200,
+            "tralu": {
+              "i": 3,
+              "base": 33,
+              "bones": 24,
+              "life": 45,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                23.206542968750004,
+                1.875,
+                12.957546133504621
+              ],
+              "anim": 142,
+              "frame": 1
+            }
+          },
+          {
+            "hero": [
+              24.000000000000004,
+              1.875,
+              13.3
+            ],
+            "life": 185,
+            "tralu": {
+              "i": 3,
+              "base": 33,
+              "bones": 24,
+              "life": 45,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                23.206542968750004,
+                1.875,
+                13.145888065519067
+              ],
+              "anim": 142,
+              "frame": 2
+            }
+          }
+        ],
+        "after": {
+          "scene": 400,
+          "loading": false,
+          "paused": false,
+          "quest": {
+            "version": 2,
+            "welcomed": false,
+            "fishermanMet": false,
+            "tralusDead": [],
+            "chiefDeparted": false,
+            "bookRequested": false,
+            "bookCollected": true,
+            "chestOpened": true,
+            "antoineMet": false,
+            "collectedBonuses": [],
+            "resources": {
+              "life": 185,
+              "magic": 33,
+              "money": 0,
+              "keys": 0
+            },
+            "caveCleared": false,
+            "showersReached": false,
+            "uniformOwned": false,
+            "wearingUniform": false,
+            "caveGateOpen": false,
+            "caveKeyDropped": false,
+            "caveKeyCollected": false,
+            "caveKeyPosition": null,
+            "hasBook": true,
+            "hasKey": false,
+            "supFreed": false,
+            "radioDestroyed": false,
+            "completed": false,
+            "alert": false,
+            "fishingDone": false,
+            "visitedRooms": [
+              400,
+              401,
+              402,
+              404
+            ]
+          },
+          "life": 185,
+          "magic": 33,
+          "money": 0,
+          "keys": 0,
+          "angle": -2.31144825873773,
+          "heroState": {
+            "jumping": false,
+            "climbing": false,
+            "fighting": false,
+            "crouching": false,
+            "anim": 6,
+            "dir": 1
+          },
+          "ball": {
+            "status": 0,
+            "direction": [
+              0.28234993302185596,
+              0.10305187187268457,
+              0.004380300001701749
+            ]
+          },
+          "inventory": false,
+          "showMenu": false,
+          "ask": {
+            "choices": []
+          },
+          "choice": null,
+          "extras": [],
+          "hero": [
+            24.000000000000004,
+            1.875,
+            13.3
+          ],
+          "skin": "arthur",
+          "dialogue": "",
+          "actors": [
+            {
+              "i": 0,
+              "base": 0,
+              "bones": 19,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                24.000000000000004,
+                1.875,
+                13.3
+              ],
+              "anim": 6,
+              "frame": 0
+            },
+            {
+              "i": 1,
+              "base": 25,
+              "bones": 4,
+              "life": 255,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                40.625,
+                0,
+                0
+              ],
+              "anim": 0
+            },
+            {
+              "i": 2,
+              "base": 108,
+              "bones": 18,
+              "life": 2,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                6.6015625,
+                6.904296875,
+                35.6640625
+              ],
+              "anim": 0
+            },
+            {
+              "i": 3,
+              "base": 33,
+              "bones": 24,
+              "life": 45,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                23.206542968750004,
+                1.875,
+                13.145888065519067
+              ],
+              "anim": 142,
+              "frame": 2
+            },
+            {
+              "i": 4,
+              "life": 255,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                12.8125,
+                4.0625,
+                35
+              ],
+              "anim": 0
+            },
+            {
+              "i": 5,
+              "life": 255,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                6.6015625,
+                4.0625,
+                35
+              ],
+              "anim": 0
+            },
+            {
+              "i": 6,
+              "base": 109,
+              "bones": 24,
+              "life": 45,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                17.347132865840265,
+                3.125,
+                16.95596312120934
+              ],
+              "anim": 1,
+              "frame": 2
+            }
+          ],
+          "world": {}
+        }
+      }
+    },
+    {
+      "name": "native-second-tralu-key-drop-and-pickup",
+      "passed": true,
+      "result": {
+        "first": [
+          {
+            "attempt": 0,
+            "origin": [
+              27.190179616950765,
+              1.875,
+              14.877094601575955
+            ],
+            "before": 45,
+            "after": 45,
+            "dead": false,
+            "during": {
+              "ball": 0,
+              "weapon": 1,
+              "anim": 15,
+              "frame": 3,
+              "life": "185",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 3,
+              "position": [
+                20.500977597259176,
+                2.404037431242662,
+                12.983788688760512
+              ]
+            }
+          },
+          {
+            "attempt": 1,
+            "origin": [
+              25.962668352467478,
+              1.875,
+              14.01564361111477
+            ],
+            "before": 45,
+            "after": 26,
+            "dead": false,
+            "during": {
+              "ball": 0,
+              "weapon": 1,
+              "anim": 15,
+              "frame": 3,
+              "life": "185",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 0,
+              "position": [
+                24.970840261787973,
+                3.00579553653535,
+                13.884760999263033
+              ]
+            }
+          },
+          {
+            "attempt": 2,
+            "origin": [
+              27.22352738995859,
+              1.875,
+              15.34787627077629
+            ],
+            "before": 26,
+            "after": 26,
+            "dead": false,
+            "during": {
+              "ball": 0,
+              "weapon": 1,
+              "anim": 15,
+              "frame": 3,
+              "life": "185",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 3,
+              "position": [
+                23.33067499751095,
+                2.8680293467180955,
+                13.722717041141223
+              ]
+            }
+          },
+          {
+            "attempt": 3,
+            "origin": [
+              25.25185716321808,
+              1.875,
+              15.110832408601585
+            ],
+            "before": 26,
+            "after": 7,
+            "dead": false,
+            "during": {
+              "ball": 0,
+              "weapon": 1,
+              "anim": 15,
+              "frame": 3,
+              "life": "185",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 0,
+              "position": [
+                24.55904222798118,
+                2.970378300840183,
+                14.737351155341475
+              ]
+            }
+          },
+          {
+            "attempt": 4,
+            "origin": [
+              27.12809126213191,
+              1.875,
+              15.502377431057328
+            ],
+            "before": 7,
+            "after": 7,
+            "dead": false,
+            "during": {
+              "ball": 0,
+              "weapon": 1,
+              "anim": 15,
+              "frame": 3,
+              "life": "185",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 3,
+              "position": [
+                20.389052058022923,
+                2.9023907173714316,
+                12.689693871754356
+              ]
+            }
+          },
+          {
+            "attempt": 5,
+            "origin": [
+              25.251965181860694,
+              1.875,
+              15.314157517737534
+            ],
+            "before": 7,
+            "after": 0,
+            "dead": true,
+            "during": {
+              "ball": 0,
+              "weapon": 1,
+              "anim": 15,
+              "frame": 3,
+              "life": "185",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 0,
+              "position": [
+                24.48811510427364,
+                2.9723252199114722,
+                14.847917320522958
+              ]
+            }
+          }
+        ],
+        "second": [
+          {
+            "attempt": 0,
+            "origin": [
+              21.790259586926933,
+              3.125,
+              18.071562481445213
+            ],
+            "before": 45,
+            "after": 26,
+            "dead": false,
+            "during": {
+              "ball": 0,
+              "weapon": 1,
+              "anim": 15,
+              "frame": 2,
+              "life": "185",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 0,
+              "position": [
+                20.956318699304386,
+                4.192602463854302,
+                17.688649907348797
+              ]
+            }
+          },
+          {
+            "attempt": 1,
+            "origin": [
+              24.57843248760986,
+              3.125,
+              20.246733813127555
+            ],
+            "before": 26,
+            "after": 7,
+            "dead": false,
+            "during": {
+              "ball": 0,
+              "weapon": 1,
+              "anim": 15,
+              "frame": 2,
+              "life": "185",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 0,
+              "position": [
+                23.751872188388344,
+                4.126213215819342,
+                19.887474656417233
+              ]
+            }
+          },
+          {
+            "attempt": 2,
+            "origin": [
+              20.813317109057735,
+              1.875,
+              22.607750702807735
+            ],
+            "before": 7,
+            "after": 0,
+            "dead": true,
+            "during": {
+              "ball": 0,
+              "weapon": 1,
+              "anim": 15,
+              "frame": 2,
+              "life": "185",
+              "armour": 0,
+              "equipped": 1
+            },
+            "ball": {
+              "status": 0,
+              "position": [
+                20.0201603308282,
+                2.7947977454331365,
+                21.771697212303096
+              ]
+            }
+          }
+        ],
+        "keyExtra": {
+          "pos": [
+            19.166108321222147,
+            1.975,
+            19.072216796874997
+          ],
+          "sprite": 6
+        },
+        "collected": {
+          "version": 2,
+          "welcomed": false,
+          "fishermanMet": false,
+          "tralusDead": [
+            3,
+            6
+          ],
+          "chiefDeparted": false,
+          "bookRequested": false,
+          "bookCollected": true,
+          "chestOpened": true,
+          "antoineMet": false,
+          "collectedBonuses": [],
+          "resources": {
+            "life": 185,
+            "magic": 24,
+            "money": 0,
+            "keys": 1
+          },
+          "caveCleared": true,
+          "showersReached": false,
+          "uniformOwned": false,
+          "wearingUniform": false,
+          "caveGateOpen": false,
+          "caveKeyDropped": true,
+          "caveKeyCollected": true,
+          "caveKeyPosition": [
+            17.277783203124997,
+            1.875,
+            19.072216796874997
+          ],
+          "hasBook": true,
+          "hasKey": false,
+          "supFreed": false,
+          "radioDestroyed": false,
+          "completed": false,
+          "alert": false,
+          "fishingDone": false,
+          "visitedRooms": [
+            400,
+            401,
+            402,
+            404
+          ]
+        }
+      }
+    },
+    {
+      "name": "normal-key-opens-enclosure-and-ladder-needs-no-key",
+      "passed": true,
+      "result": {
+        "before": {
+          "scene": 402,
+          "loading": false,
+          "paused": false,
+          "quest": {
+            "version": 2,
+            "welcomed": false,
+            "fishermanMet": false,
+            "tralusDead": [
+              3,
+              6
+            ],
+            "chiefDeparted": false,
+            "bookRequested": false,
+            "bookCollected": true,
+            "chestOpened": true,
+            "antoineMet": false,
+            "collectedBonuses": [],
+            "resources": {
+              "life": 185,
+              "magic": 24,
+              "money": 0,
+              "keys": 1
+            },
+            "caveCleared": true,
+            "showersReached": false,
+            "uniformOwned": false,
+            "wearingUniform": false,
+            "caveGateOpen": false,
+            "caveKeyDropped": true,
+            "caveKeyCollected": true,
+            "caveKeyPosition": [
+              17.277783203124997,
+              1.875,
+              19.072216796874997
+            ],
+            "hasBook": true,
+            "hasKey": false,
+            "supFreed": false,
+            "radioDestroyed": false,
+            "completed": false,
+            "alert": false,
+            "fishingDone": false,
+            "visitedRooms": [
+              400,
+              401,
+              402,
+              404
+            ]
+          },
+          "life": 185,
+          "magic": 24,
+          "money": 0,
+          "keys": 1,
+          "angle": 4.71238898038469,
+          "heroState": {
+            "jumping": false,
+            "climbing": false,
+            "fighting": false,
+            "crouching": false,
+            "anim": 0,
+            "dir": 1
+          },
+          "ball": {
+            "status": 0,
+            "direction": [
+              0.20762469770750572,
+              0.02099454901851254,
+              0.21885377266875802
+            ]
+          },
+          "inventory": false,
+          "showMenu": false,
+          "ask": {
+            "choices": []
+          },
+          "choice": null,
+          "extras": [],
+          "hero": [
+            16.25,
+            4.375,
+            15
+          ],
+          "skin": "arthur",
+          "dialogue": "",
+          "actors": [
+            {
+              "i": 0,
+              "base": 0,
+              "bones": 19,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                16.25,
+                4.375,
+                15
+              ],
+              "anim": 0,
+              "frame": 1
+            },
+            {
+              "i": 1,
+              "base": 25,
+              "bones": 4,
+              "life": 255,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                40.625,
+                0,
+                0
+              ],
+              "anim": 0
+            },
+            {
+              "i": 2,
+              "base": 108,
+              "bones": 18,
+              "life": 2,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                6.6015625,
+                6.904296875,
+                35.6640625
+              ],
+              "anim": 0
+            },
+            {
+              "i": 3,
+              "base": 109,
+              "bones": 24,
+              "life": 45,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                31.25,
+                2.8125,
+                31.25
+              ],
+              "anim": 0
+            },
+            {
+              "i": 4,
+              "life": 255,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                12.8125,
+                4.0625,
+                35
+              ],
+              "anim": 0
+            },
+            {
+              "i": 5,
+              "life": 255,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                6.6015625,
+                4.0625,
+                35
+              ],
+              "anim": 0
+            },
+            {
+              "i": 6,
+              "base": 109,
+              "bones": 24,
+              "life": 45,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                11.7578125,
+                2.8125,
+                26.73828125
+              ],
+              "anim": 0
+            }
+          ],
+          "world": {
+            "caveGateOpen": false
+          }
+        },
+        "after": {
+          "scene": 402,
+          "loading": false,
+          "paused": false,
+          "quest": {
+            "version": 2,
+            "welcomed": false,
+            "fishermanMet": false,
+            "tralusDead": [
+              3,
+              6
+            ],
+            "chiefDeparted": false,
+            "bookRequested": false,
+            "bookCollected": true,
+            "chestOpened": true,
+            "antoineMet": false,
+            "collectedBonuses": [],
+            "resources": {
+              "life": 185,
+              "magic": 24,
+              "money": 0,
+              "keys": 0
+            },
+            "caveCleared": true,
+            "showersReached": false,
+            "uniformOwned": false,
+            "wearingUniform": false,
+            "caveGateOpen": true,
+            "caveKeyDropped": true,
+            "caveKeyCollected": true,
+            "caveKeyPosition": [
+              17.277783203124997,
+              1.875,
+              19.072216796874997
+            ],
+            "hasBook": true,
+            "hasKey": false,
+            "supFreed": false,
+            "radioDestroyed": false,
+            "completed": false,
+            "alert": false,
+            "fishingDone": false,
+            "visitedRooms": [
+              400,
+              401,
+              402,
+              404
+            ]
+          },
+          "life": 185,
+          "magic": 24,
+          "money": 0,
+          "keys": 0,
+          "angle": 4.71238898038469,
+          "heroState": {
+            "jumping": false,
+            "climbing": false,
+            "fighting": false,
+            "crouching": false,
+            "anim": 0,
+            "dir": 1
+          },
+          "ball": {
+            "status": 0,
+            "direction": [
+              0.20762469770750572,
+              0.02099454901851254,
+              0.21885377266875802
+            ]
+          },
+          "inventory": false,
+          "showMenu": false,
+          "ask": {
+            "choices": []
+          },
+          "choice": null,
+          "extras": [],
+          "hero": [
+            16.25,
+            4.375,
+            15
+          ],
+          "skin": "arthur",
+          "dialogue": "",
+          "actors": [
+            {
+              "i": 0,
+              "base": 0,
+              "bones": 19,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                16.25,
+                4.375,
+                15
+              ],
+              "anim": 0,
+              "frame": 2
+            },
+            {
+              "i": 1,
+              "base": 25,
+              "bones": 4,
+              "life": 255,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                40.625,
+                0,
+                0
+              ],
+              "anim": 0
+            },
+            {
+              "i": 2,
+              "base": 108,
+              "bones": 18,
+              "life": 2,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                6.6015625,
+                6.904296875,
+                35.6640625
+              ],
+              "anim": 0
+            },
+            {
+              "i": 3,
+              "base": 109,
+              "bones": 24,
+              "life": 45,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                31.25,
+                2.8125,
+                31.25
+              ],
+              "anim": 0
+            },
+            {
+              "i": 4,
+              "life": 255,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                12.8125,
+                4.0625,
+                35
+              ],
+              "anim": 0
+            },
+            {
+              "i": 5,
+              "life": 255,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                6.6015625,
+                4.0625,
+                35
+              ],
+              "anim": 0
+            },
+            {
+              "i": 6,
+              "base": 109,
+              "bones": 24,
+              "life": 45,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                11.7578125,
+                2.8125,
+                26.73828125
+              ],
+              "anim": 0
+            }
+          ],
+          "world": {
+            "caveGateOpen": true
+          }
+        },
+        "ascent": {
+          "start": [
+            17.33700866667703,
+            4.375,
+            11.725193193201287
+          ],
+          "samples": [
+            {
+              "scene": 402,
+              "hero": [
+                17.33700866667703,
+                4.375,
+                11.725193193201287
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": false,
+                "fighting": false,
+                "crouching": false,
+                "anim": 0,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.33700866667703,
+                4.375,
+                11.61325575622136
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": false,
+                "fighting": false,
+                "crouching": false,
+                "anim": 1,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.33700866667703,
+                4.375,
+                11.548135857523468
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": false,
+                "fighting": false,
+                "crouching": false,
+                "anim": 1,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.33700866667703,
+                4.375,
+                11.529231392386984
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": false,
+                "fighting": false,
+                "crouching": false,
+                "anim": 1,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.33700866667703,
+                4.375,
+                11.503549589001569
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": false,
+                "fighting": false,
+                "crouching": false,
+                "anim": 1,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.33700866667703,
+                4.375,
+                11.446005318167954
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": false,
+                "fighting": false,
+                "crouching": false,
+                "anim": 1,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.33700866667703,
+                4.375,
+                11.31737683509478
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": false,
+                "fighting": false,
+                "crouching": false,
+                "anim": 1,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.33700866667703,
+                4.375,
+                11.170453006968692
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": false,
+                "fighting": false,
+                "crouching": false,
+                "anim": 1,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.33700866667703,
+                4.375,
+                10.998919803844242
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": false,
+                "fighting": false,
+                "crouching": false,
+                "anim": 1,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.33700866667703,
+                4.375,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 12,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.33700866667703,
+                4.375,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 12,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.33700866667703,
+                4.375,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 12,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.33700866667703,
+                4.375,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 12,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.33700866667703,
+                4.375,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 12,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.33700866667703,
+                4.375,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 12,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.33700866667703,
+                4.43608358154317,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 12,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.33700866667703,
+                4.606708760355999,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 12,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.33700866667703,
+                4.70520462236334,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 12,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.33700866667703,
+                5.06046981248876,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 12,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.33700866667703,
+                5.110099502659126,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 12,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.33700866667703,
+                5.161348827934475,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 12,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.33700866667703,
+                5.318912271118746,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 12,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.33700866667703,
+                5.49250045882101,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 13,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.33700866667703,
+                5.9686692597618904,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 13,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.33700866667703,
+                5.990501078338365,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 13,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.33700866667703,
+                6.010559880421899,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 13,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.33700866667703,
+                6.048096735890748,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 13,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.33700866667703,
+                6.093514628143061,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 13,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.33700866667703,
+                6.16938422070021,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 13,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.33700866667703,
+                6.254578777042794,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 13,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.33700866667703,
+                6.385781869490197,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 13,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.33700866667703,
+                6.5399973984622095,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": false,
+                "fighting": false,
+                "crouching": false,
+                "anim": 13,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.33700866667703,
+                6.3542299744160164,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": false,
+                "fighting": false,
+                "crouching": false,
+                "anim": 13,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 414,
+              "hero": [
+                19.83700866667703,
+                1.875,
+                16.20517578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": false,
+                "fighting": false,
+                "crouching": false,
+                "anim": 7,
+                "dir": 1
+              }
+            }
+          ],
+          "arrival": [
+            19.83700866667703,
+            1.875,
+            16.20517578125
+          ]
+        },
+        "repeatedAscent": {
+          "start": [
+            17.5,
+            4.375,
+            11.6
+          ],
+          "samples": [
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                4.375,
+                11.6
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": false,
+                "fighting": false,
+                "crouching": false,
+                "anim": 0,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                4.375,
+                11.6
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": false,
+                "fighting": false,
+                "crouching": false,
+                "anim": 1,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                4.375,
+                11.6
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": false,
+                "fighting": false,
+                "crouching": false,
+                "anim": 1,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                4.375,
+                11.599092154947998
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": false,
+                "fighting": false,
+                "crouching": false,
+                "anim": 1,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                4.375,
+                11.567317447916853
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": false,
+                "fighting": false,
+                "crouching": false,
+                "anim": 1,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                4.375,
+                11.50467607421891
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": false,
+                "fighting": false,
+                "crouching": false,
+                "anim": 1,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                4.375,
+                11.387710807291406
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": false,
+                "fighting": false,
+                "crouching": false,
+                "anim": 1,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                4.375,
+                11.240640494792228
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": false,
+                "fighting": false,
+                "crouching": false,
+                "anim": 1,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                4.375,
+                11.069400260416685
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": false,
+                "fighting": false,
+                "crouching": false,
+                "anim": 1,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                4.375,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 12,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                4.375,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 12,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                4.375,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 12,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                4.375,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 12,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                4.375,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 12,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                4.375,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 12,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                4.396771029663333,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 12,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                4.5183999908458965,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 12,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                4.667343267727089,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 12,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                4.710866668033422,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 12,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                4.7211020234105945,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 12,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                4.752138041782007,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 12,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                4.917286750125246,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 12,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                5.049730292605203,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 12,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                5.102466573046824,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 12,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                5.150024732398286,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 12,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                5.259728297041454,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 12,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                5.437777514515092,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 13,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                5.619684929738616,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 13,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                5.752244574852599,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 13,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                5.877163561349911,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 13,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                5.955252636599009,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 13,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                5.985085508506631,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 13,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                6.003073959569967,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 13,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                6.030539064008095,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 13,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                6.069138075238456,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 13,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                6.123563281130506,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 13,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                6.224843613704005,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 13,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                6.323878900297887,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 13,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 402,
+              "hero": [
+                17.5,
+                6.484778434261306,
+                10.93017578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": true,
+                "fighting": false,
+                "crouching": false,
+                "anim": 13,
+                "dir": 1
+              }
+            },
+            {
+              "scene": 414,
+              "hero": [
+                20,
+                1.875,
+                16.20517578125
+              ],
+              "state": {
+                "jumping": false,
+                "climbing": false,
+                "fighting": false,
+                "crouching": false,
+                "anim": 7,
+                "dir": 1
+              }
+            }
+          ],
+          "arrival": [
+            20,
+            1.875,
+            16.20517578125
+          ]
+        },
+        "showers": {
+          "version": 2,
+          "welcomed": false,
+          "fishermanMet": false,
+          "tralusDead": [
+            3,
+            6
+          ],
+          "chiefDeparted": false,
+          "bookRequested": false,
+          "bookCollected": true,
+          "chestOpened": true,
+          "antoineMet": false,
+          "collectedBonuses": [],
+          "resources": {
+            "life": 185,
+            "magic": 24,
+            "money": 0,
+            "keys": 0
+          },
+          "caveCleared": true,
+          "showersReached": true,
+          "uniformOwned": false,
+          "wearingUniform": false,
+          "caveGateOpen": true,
+          "caveKeyDropped": true,
+          "caveKeyCollected": true,
+          "caveKeyPosition": [
+            17.277783203124997,
+            1.875,
+            19.072216796874997
+          ],
+          "hasBook": true,
+          "hasKey": false,
+          "supFreed": false,
+          "radioDestroyed": false,
+          "completed": false,
+          "alert": false,
+          "fishingDone": false,
+          "visitedRooms": [
+            400,
+            401,
+            402,
+            404,
+            414
+          ]
+        },
+        "returnPosition": [
+          17.5,
+          4.375,
+          11.6
+        ]
+      }
+    },
+    {
+      "name": "uniform-and-q-after-dialogue-inventory",
+      "passed": true,
+      "result": {
+        "label": "after locker dialogue and inventory",
+        "tapMilliseconds": 50,
+        "beforeMagic": 24,
+        "afterMagic": 23,
+        "beforeAngle": 3.141592653589793,
+        "launchAngle": 3.141592653589793,
+        "ball": {
+          "status": 2,
+          "direction": [
+            8.082668874372532e-16,
+            0.3604790419121605,
+            -6.6000000000000005
+          ]
+        },
+        "anim": 0
+      }
+    },
+    {
+      "name": "eusebe-key-opens-cell-on-first-z",
+      "passed": true,
+      "result": {
+        "keyed": {
+          "version": 2,
+          "welcomed": false,
+          "fishermanMet": false,
+          "tralusDead": [
+            3,
+            6
+          ],
+          "chiefDeparted": false,
+          "bookRequested": true,
+          "bookCollected": true,
+          "chestOpened": true,
+          "antoineMet": false,
+          "collectedBonuses": [],
+          "resources": {
+            "life": 185,
+            "magic": 23,
+            "money": 0,
+            "keys": 1
+          },
+          "caveCleared": true,
+          "showersReached": true,
+          "uniformOwned": true,
+          "wearingUniform": true,
+          "caveGateOpen": true,
+          "caveKeyDropped": true,
+          "caveKeyCollected": true,
+          "caveKeyPosition": [
+            17.277783203124997,
+            1.875,
+            19.072216796874997
+          ],
+          "hasBook": false,
+          "hasKey": true,
+          "supFreed": false,
+          "radioDestroyed": false,
+          "completed": false,
+          "alert": false,
+          "fishingDone": false,
+          "visitedRooms": [
+            400,
+            401,
+            402,
+            404,
+            414,
+            416
+          ]
+        },
+        "opened": {
+          "version": 2,
+          "welcomed": false,
+          "fishermanMet": false,
+          "tralusDead": [
+            3,
+            6
+          ],
+          "chiefDeparted": false,
+          "bookRequested": true,
+          "bookCollected": true,
+          "chestOpened": true,
+          "antoineMet": false,
+          "collectedBonuses": [],
+          "resources": {
+            "life": 185,
+            "magic": 23,
+            "money": 0,
+            "keys": 0
+          },
+          "caveCleared": true,
+          "showersReached": true,
+          "uniformOwned": true,
+          "wearingUniform": true,
+          "caveGateOpen": true,
+          "caveKeyDropped": true,
+          "caveKeyCollected": true,
+          "caveKeyPosition": [
+            17.277783203124997,
+            1.875,
+            19.072216796874997
+          ],
+          "hasBook": false,
+          "hasKey": false,
+          "supFreed": true,
+          "radioDestroyed": false,
+          "completed": false,
+          "alert": false,
+          "fishingDone": false,
+          "visitedRooms": [
+            400,
+            401,
+            402,
+            404,
+            414,
+            416
+          ]
+        },
+        "walk": [
+          16.25,
+          1.875,
+          16.448794238279902
+        ]
+      }
+    },
+    {
+      "name": "q-radio-after-all-gameplay-changes",
+      "passed": true,
+      "result": [
+        {
+          "attempt": 0,
+          "origin": [
+            20,
+            1.875,
+            21.1
+          ],
+          "before": 36,
+          "after": 16,
+          "dead": false,
+          "during": {
+            "ball": 0,
+            "weapon": 1,
+            "anim": 15,
+            "frame": 3,
+            "life": "185",
+            "armour": 0,
+            "equipped": 1
+          },
+          "ball": {
+            "status": 0,
+            "position": [
+              20.04125583556769,
+              3.0038924985294577,
+              20.223633639471007
+            ]
+          }
+        },
+        {
+          "attempt": 1,
+          "origin": [
+            20,
+            1.875,
+            21.1
+          ],
+          "before": 16,
+          "after": 0,
+          "dead": true,
+          "during": {
+            "ball": 0,
+            "weapon": 1,
+            "anim": 15,
+            "frame": 2,
+            "life": "185",
+            "armour": 0,
+            "equipped": 1
+          },
+          "ball": {
+            "status": 3,
+            "position": [
+              20.125,
+              3.2658474740263035,
+              18.444720000001233
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "persistent-normal-key-and-gates",
+      "passed": true,
+      "result": {
+        "before": {
+          "version": 2,
+          "welcomed": false,
+          "fishermanMet": false,
+          "tralusDead": [
+            3,
+            6
+          ],
+          "chiefDeparted": false,
+          "bookRequested": true,
+          "bookCollected": true,
+          "chestOpened": true,
+          "antoineMet": true,
+          "collectedBonuses": [],
+          "resources": {
+            "life": 185,
+            "magic": 21,
+            "money": 0,
+            "keys": 0
+          },
+          "caveCleared": true,
+          "showersReached": true,
+          "uniformOwned": true,
+          "wearingUniform": true,
+          "caveGateOpen": true,
+          "caveKeyDropped": true,
+          "caveKeyCollected": true,
+          "caveKeyPosition": [
+            17.277783203124997,
+            1.875,
+            19.072216796874997
+          ],
+          "hasBook": false,
+          "hasKey": false,
+          "supFreed": true,
+          "radioDestroyed": true,
+          "completed": true,
+          "alert": false,
+          "fishingDone": false,
+          "visitedRooms": [
+            400,
+            401,
+            402,
+            404,
+            414,
+            416,
+            424
+          ]
+        },
+        "after": {
+          "version": 2,
+          "welcomed": false,
+          "fishermanMet": false,
+          "tralusDead": [
+            3,
+            6
+          ],
+          "chiefDeparted": false,
+          "bookRequested": true,
+          "bookCollected": true,
+          "chestOpened": true,
+          "antoineMet": true,
+          "collectedBonuses": [],
+          "resources": {
+            "life": 185,
+            "magic": 21,
+            "money": 0,
+            "keys": 0
+          },
+          "caveCleared": true,
+          "showersReached": true,
+          "uniformOwned": true,
+          "wearingUniform": true,
+          "caveGateOpen": true,
+          "caveKeyDropped": true,
+          "caveKeyCollected": true,
+          "caveKeyPosition": [
+            17.277783203124997,
+            1.875,
+            19.072216796874997
+          ],
+          "hasBook": false,
+          "hasKey": false,
+          "supFreed": true,
+          "radioDestroyed": true,
+          "completed": true,
+          "alert": false,
+          "fishingDone": false,
+          "visitedRooms": [
+            400,
+            401,
+            402,
+            404,
+            414,
+            416,
+            424
+          ]
+        },
+        "openGateWalk": [
+          16.25,
+          4.375,
+          13.283805240885819
+        ]
+      }
+    }
+  ],
+  "population": [],
+  "build": {
+    "mode": "native-lba2-scenes",
+    "entry": "src/main.ts",
+    "scenes": [
+      400,
+      401,
+      402,
+      403,
+      404,
+      411,
+      412,
+      413,
+      414,
+      415,
+      416,
+      418,
+      419,
+      421,
+      422,
+      423,
+      424
+    ],
+    "camera": "src/cameras/iso.ts",
+    "physics": "IsoSceneryPhysics",
+    "controller": "Actor",
+    "scripts": "original scene 19 Tralus",
+    "builtAt": "2026-12-01T09:25:30.738Z"
+  },
+  "arrangement": "Hero teleports and initial facing only; all damage, keys, quest changes and interactions in fresh route use native input/gameplay. Legacy-save fixture is separate.",
+  "finished": "2026-12-01T09:28:30.163Z"
+}

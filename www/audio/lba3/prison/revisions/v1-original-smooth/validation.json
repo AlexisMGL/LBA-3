@@ -1,0 +1,799 @@
+{
+  "passed": true,
+  "engine": "OmniVoice local offline",
+  "recordings": 56,
+  "speakers": 23,
+  "textAndHashMatch": true,
+  "humanListeningReview": false,
+  "originalVoiceProfiles": {
+    "pompon": {
+      "name": "Pompon",
+      "instruct": "French. Adult male, broad warm nasal bass, unhurried round vowels, kindly bureaucrat who takes every rule literally. A distinct original comic voice, natural speech.",
+      "speed": 0.92
+    },
+    "basile": {
+      "name": "Basile l’Hameçon",
+      "instruct": "French. Elderly male fisherman, husky breathy low tenor, leisurely coastal lilt, amused pauses and a friendly crooked smile. Original voice, natural speech.",
+      "speed": 0.88
+    },
+    "eusebe": {
+      "name": "Eusèbe",
+      "instruct": "French. Adult male bookworm, light dry tenor, precise consonants, quick excited phrases followed by thoughtful pauses. Secretly delighted by adventure. Original voice.",
+      "speed": 1.06
+    },
+    "nacre": {
+      "name": "Nacre",
+      "instruct": "French. Adult male, very soft resonant baritone, controlled breath, meticulous measured diction, quiet courage beneath fatigue. Original humanoid Esmer prisoner voice.",
+      "speed": 0.9
+    },
+    "octave": {
+      "name": "Directeur Octave",
+      "instruct": "French. Older male, rich pompous bass, clipped syllables and theatrical indignation, every word sounds like a decree. Comic but intelligible original voice.",
+      "speed": 0.94
+    },
+    "gladys": {
+      "name": "Gladys",
+      "instruct": "French. Mature female contralto, brisk clear medical precision, dry wit, warm practical reassurance beneath a no-nonsense delivery. Original voice.",
+      "speed": 1.03
+    },
+    "mirette": {
+      "name": "Mirette",
+      "instruct": "French. Mature female cook, low slightly gravelly chest voice, hearty rolling rhythm, energetic good humour and warm laughter in the vowels. Original voice.",
+      "speed": 1.05
+    },
+    "suzette": {
+      "name": "Suzette",
+      "instruct": "French. Young adult female, bright forward soprano, fluttering quick consonants, playful singsong cadence, very crisp intelligibility. Original voice.",
+      "speed": 1.1
+    },
+    "boulon": {
+      "name": "Boulon",
+      "instruct": "French. Adult male mechanic, rough mid-low voice, thick rounded vowels, deliberate practical delivery, occasional amused gravel. Original voice.",
+      "speed": 0.96
+    },
+    "rivet": {
+      "name": "Rivet",
+      "instruct": "French. Adult female engineer, firm low alto, lightly rolled r sounds, steady confident rhythm and clipped technical emphasis. Original voice.",
+      "speed": 1
+    },
+    "tictac": {
+      "name": "Tictac",
+      "instruct": "French. Young adult male radio operator, thin high tenor, nervous fast starts and abrupt little hesitations, conspiratorial excitement. Original voice.",
+      "speed": 1.08
+    },
+    "calliope": {
+      "name": "Calliope",
+      "instruct": "French. Mature female archivist, velvety low mezzo, slow exact articulation, elegant descending phrases and understated sarcasm. Original voice.",
+      "speed": 0.88
+    },
+    "mandrin": {
+      "name": "Mandrin",
+      "instruct": "French. Adult male dockworker, very deep breathy booming voice, expansive vowels, slow jovial emphasis like calling over harbour noise. Original voice.",
+      "speed": 0.91
+    },
+    "brindille": {
+      "name": "Brindille",
+      "instruct": "French. Young female explorer, airy light voice, rapid alert diction, brave sentences that end in small worried upward inflections. Original voice.",
+      "speed": 1.08
+    },
+    "biscotte": {
+      "name": "Biscotte",
+      "instruct": "French. Adult male storekeeper, rounded cheerful tenor, bouncy rhythm and tiny creaky chuckle, reassuring with surprising emphatic whispers. Original voice.",
+      "speed": 1.02
+    },
+    "mica": {
+      "name": "Mica",
+      "instruct": "French. Adult female cave guide, low hoarse alto, sparse deliberate words, breathy reverberant quality, grounded and quietly fearless. Original voice.",
+      "speed": 0.91
+    },
+    "filoche": {
+      "name": "Filoche",
+      "instruct": "French. Adult male, reedy narrow tenor, wry intimate half-whisper, quick sly consonants, comic confidential storyteller. Original voice.",
+      "speed": 1.04
+    },
+    "aglae": {
+      "name": "Aglaé",
+      "instruct": "French. Older female visitor, plummy upper mezzo, ceremonious enunciation, dramatic offended pauses, haughty yet charming. Original voice.",
+      "speed": 0.94
+    },
+    "gaspard": {
+      "name": "Gaspard",
+      "instruct": "French. Adult male clerk, flat dry midrange, very precise fast administrative diction, little bursts of swallowed frustration. Original voice.",
+      "speed": 1.08
+    },
+    "meche": {
+      "name": "Mèche",
+      "instruct": "French. Adult female secretary, clear low alto with a lightly creaky edge, quick dry diction and amused melodic endings. Confident, warm and sardonic original voice.",
+      "speed": 1.04
+    },
+    "tison": {
+      "name": "Tison",
+      "instruct": "French. Adult male prisoner, soft gritty baritone, gently lilting nearly melodic phrasing, relaxed confidence and rueful humour. Original voice.",
+      "speed": 0.95
+    },
+    "loustic": {
+      "name": "Loustic",
+      "instruct": "French. Young adult male prisoner, elastic bright tenor, lively pitch jumps and exaggerated conspiratorial whisper, mischievous but friendly. Original voice.",
+      "speed": 1.1
+    },
+    "cadence": {
+      "name": "Brigadier Cadence",
+      "instruct": "French. Adult male guard, taut marching bass, sharp clipped commands, nasal metallic edge, military rhythm with comic overconfidence. Original voice.",
+      "speed": 1
+    }
+  },
+  "files": [
+    {
+      "id": "prison_pompon_welcome",
+      "speaker": "pompon",
+      "file": "prison_pompon_welcome-ae296c0f5d.wav",
+      "sha256": "ae296c0f5d6072989c72ca6b54a6941b9f02d5bd204f0560d5c3238bd5fcc094",
+      "seconds": 7.52,
+      "rms": 0.08312721443653431,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_pompon_fishing",
+      "speaker": "pompon",
+      "file": "prison_pompon_fishing-72e24df1b8.wav",
+      "sha256": "72e24df1b89dca7a9d1d277cd4f615ed06a0078278cb84187f1a02ebb0e11d77",
+      "seconds": 7.6,
+      "rms": 0.07873526051417595,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_pompon_uniform",
+      "speaker": "pompon",
+      "file": "prison_pompon_uniform-1146b76dca.wav",
+      "sha256": "1146b76dca97e0c343fb6cbef32b790fecfa3a7029037190b5258c6f3d894da8",
+      "seconds": 7.08,
+      "rms": 0.07192058693039441,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_pompon_alert",
+      "speaker": "pompon",
+      "file": "prison_pompon_alert-e898836bcd.wav",
+      "sha256": "e898836bcd1cd61ee9ca750e70b187f11a9f91f5e5e7cbac0181e7072910b9c7",
+      "seconds": 5.88,
+      "rms": 0.07482234060537628,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_basile_grotte",
+      "speaker": "basile",
+      "file": "prison_basile_grotte-7e73b1516a.wav",
+      "sha256": "7e73b1516a573a4f4feb10b8f78dbf9fcc93a88dfef38376f6900cb1bbe109d8",
+      "seconds": 7.28,
+      "rms": 0.06887544708779703,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_basile_echelle",
+      "speaker": "basile",
+      "file": "prison_basile_echelle-806a8ed3fb.wav",
+      "sha256": "806a8ed3fb90d775808b156278592179ab5eebe102c0df3979befa5d3028455f",
+      "seconds": 8.85,
+      "rms": 0.05126590001427204,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_basile_clear",
+      "speaker": "basile",
+      "file": "prison_basile_clear-c508e6c9fe.wav",
+      "sha256": "c508e6c9feeb1261333193e715b347adc33d3b461965ffd80af74ba8b2aee220",
+      "seconds": 8.73,
+      "rms": 0.08619051375616986,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_basile_fish",
+      "speaker": "basile",
+      "file": "prison_basile_fish-e7704ddbe7.wav",
+      "sha256": "e7704ddbe7f21433eb5f0f11a01764614f5365b6e5750ab5d9795925d9debfa5",
+      "seconds": 7.32,
+      "rms": 0.08289244207165057,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_eusebe_book",
+      "speaker": "eusebe",
+      "file": "prison_eusebe_book-5d6aa7d70d.wav",
+      "sha256": "5d6aa7d70d91f0f96bd64de1bbae1cee117e671750bff8be295e737c2693b9b2",
+      "seconds": 6.44,
+      "rms": 0.07054982867858395,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_eusebe_key",
+      "speaker": "eusebe",
+      "file": "prison_eusebe_key-49f6530686.wav",
+      "sha256": "49f6530686759078b79e218af1bca75e51a026988d4c6598f4a7d6f076a7e9a4",
+      "seconds": 5.96,
+      "rms": 0.059790199168482015,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_eusebe_after",
+      "speaker": "eusebe",
+      "file": "prison_eusebe_after-5023ca3293.wav",
+      "sha256": "5023ca32934e6b9eed91bacd7d6d8e97134c83f61d5e0f60ebc9ac5fc213087a",
+      "seconds": 5.99,
+      "rms": 0.062285999818632705,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_eusebe_free",
+      "speaker": "eusebe",
+      "file": "prison_eusebe_free-69be1934e7.wav",
+      "sha256": "69be1934e738e2509944db7225aa7fc749c65da5c2cd52f21d8b9b0387ab6230",
+      "seconds": 6.0,
+      "rms": 0.06576860002372066,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_nacre_locked",
+      "speaker": "nacre",
+      "file": "prison_nacre_locked-275aff04ad.wav",
+      "sha256": "275aff04add4c1e5b16ac517d68e64bc51a2848cd61c2b4e6dff88a8166c53af",
+      "seconds": 8.28,
+      "rms": 0.058733678584126224,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_nacre_eusebe",
+      "speaker": "nacre",
+      "file": "prison_nacre_eusebe-6352381b3d.wav",
+      "sha256": "6352381b3d70cf32d5171e50c11c4ebb8e694a3adfaba7f6170f49b63cfdd5a3",
+      "seconds": 8.57,
+      "rms": 0.062210143111108354,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_nacre_free",
+      "speaker": "nacre",
+      "file": "prison_nacre_free-391d94df89.wav",
+      "sha256": "391d94df89b6c5bf34dcb40fa380cd94c80aade22ec8b98be8bf48484aba2854",
+      "seconds": 8.32,
+      "rms": 0.05590250408569262,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_nacre_radio",
+      "speaker": "nacre",
+      "file": "prison_nacre_radio-c01f6ce9c7.wav",
+      "sha256": "c01f6ce9c7d240939bb26f60f1d930cc037cbde2bb755903d15ed79986f247e7",
+      "seconds": 10.58,
+      "rms": 0.061651004077347235,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_nacre_done",
+      "speaker": "nacre",
+      "file": "prison_nacre_done-99e4961dae.wav",
+      "sha256": "99e4961daed60510d6801d9a26625fd4f0de550fdb32ab27988a2b3725443167",
+      "seconds": 9.32,
+      "rms": 0.06452418254853871,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_octave_order",
+      "speaker": "octave",
+      "file": "prison_octave_order-5ed922093b.wav",
+      "sha256": "5ed922093b3c0ccb99ba975e33eba6b26abcf8844df3b50c915fffe8ddf26884",
+      "seconds": 9.24,
+      "rms": 0.09908133640597695,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_octave_radio",
+      "speaker": "octave",
+      "file": "prison_octave_radio-35e40de609.wav",
+      "sha256": "35e40de609e6390716a535897c28194428acf69d00e02d53c52f7ff5b3fd0e5d",
+      "seconds": 8.42,
+      "rms": 0.10038869453410808,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_gladys_soup",
+      "speaker": "gladys",
+      "file": "prison_gladys_soup-fad7a66583.wav",
+      "sha256": "fad7a66583a4f93aa84871b1415abb6c5ea365f24b72296a5fe517a1c66d6698",
+      "seconds": 7.2,
+      "rms": 0.11265555572962568,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_gladys_hint",
+      "speaker": "gladys",
+      "file": "prison_gladys_hint-da24adecb8.wav",
+      "sha256": "da24adecb8e820547c56d31cdfd5b2d77bdac46febb9e4e28f1b4f134405ac9f",
+      "seconds": 7.12,
+      "rms": 0.11127014467041685,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_mirette_menu",
+      "speaker": "mirette",
+      "file": "prison_mirette_menu-fd426d9b10.wav",
+      "sha256": "fd426d9b10729cae9dad5403ccb8f270902238b7c9d6b28c30aefbc653e1dfff",
+      "seconds": 5.64,
+      "rms": 0.09288043346475112,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_mirette_eusebe",
+      "speaker": "mirette",
+      "file": "prison_mirette_eusebe-a891a821c7.wav",
+      "sha256": "a891a821c7000dd8af87c566ce7018d5eb33439bac07bd5f44801cd4feada298",
+      "seconds": 6.84,
+      "rms": 0.11114604686303359,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_suzette_locker",
+      "speaker": "suzette",
+      "file": "prison_suzette_locker-567df8ea94.wav",
+      "sha256": "567df8ea94922ed8712120d12fed11cbe1c3cf498abe1232f0940f0a15999aac",
+      "seconds": 5.96,
+      "rms": 0.0749830387765333,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_suzette_uniform",
+      "speaker": "suzette",
+      "file": "prison_suzette_uniform-bf902b1961.wav",
+      "sha256": "bf902b19612b498186439b0a3d92ac72eb0bc71e8ac911b2b09c29ee63c0b925",
+      "seconds": 6.08,
+      "rms": 0.07708877669363609,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_boulon_cable",
+      "speaker": "boulon",
+      "file": "prison_boulon_cable-1caf079b47.wav",
+      "sha256": "1caf079b47baee4c9b3b1d1df82d2fe51cb0b953a2dbfff2eb1cb428c794ccdc",
+      "seconds": 7.82,
+      "rms": 0.07089507671398078,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_boulon_ball",
+      "speaker": "boulon",
+      "file": "prison_boulon_ball-4bf4d8a4aa.wav",
+      "sha256": "4bf4d8a4aae3e901f0902a8b356c9ac5325df7331d398487693bc8a4a11a163d",
+      "seconds": 7.21,
+      "rms": 0.07477748346750426,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_rivet_stairs",
+      "speaker": "rivet",
+      "file": "prison_rivet_stairs-50d5417da0.wav",
+      "sha256": "50d5417da03a2dce4f5e90317408342000c70b1b3c8622d417b6bc4b5f747e15",
+      "seconds": 8.04,
+      "rms": 0.11595019557701433,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_rivet_roof",
+      "speaker": "rivet",
+      "file": "prison_rivet_roof-344d5bcdb6.wav",
+      "sha256": "344d5bcdb667e73f43d07a0c0fb06061a00d023c1745047518dea31db734402b",
+      "seconds": 7.66,
+      "rms": 0.11221460530964869,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_tictac_calls",
+      "speaker": "tictac",
+      "file": "prison_tictac_calls-1fdd008977.wav",
+      "sha256": "1fdd0089777ddbfd624191d103dddfc2173452f1ac14db09486767c7ce18e250",
+      "seconds": 7.28,
+      "rms": 0.09086171209899566,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_tictac_coils",
+      "speaker": "tictac",
+      "file": "prison_tictac_coils-4e0f8c5945.wav",
+      "sha256": "4e0f8c59456590549812bce55c2d38cb50cd517406960fb9e4170e00e8e68452",
+      "seconds": 6.2,
+      "rms": 0.10621464369102442,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_calliope_archive",
+      "speaker": "calliope",
+      "file": "prison_calliope_archive-e0afe93bcb.wav",
+      "sha256": "e0afe93bcbfb57124d9903f044603d9e2105abf689d9c83ea88f4724d2fc0f7c",
+      "seconds": 8.68,
+      "rms": 0.08831650988975316,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_calliope_up",
+      "speaker": "calliope",
+      "file": "prison_calliope_up-bc2c04b316.wav",
+      "sha256": "bc2c04b3163a5572338327f1c17e74917bd15260907f690a7f0c462599b13660",
+      "seconds": 10.46,
+      "rms": 0.09182040716028353,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_mandrin_quay",
+      "speaker": "mandrin",
+      "file": "prison_mandrin_quay-d163bfdb7a.wav",
+      "sha256": "d163bfdb7aa5712eb1863e05c4705bcac74876b7a7598079068f7ac2415e3903",
+      "seconds": 6.98,
+      "rms": 0.0636417817715665,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_mandrin_port",
+      "speaker": "mandrin",
+      "file": "prison_mandrin_port-50cea4a4d1.wav",
+      "sha256": "50cea4a4d16e6d7a5e8f6aa5f30d5ea0331c751375f54ed547415160e59646fb",
+      "seconds": 5.74,
+      "rms": 0.0580666746285059,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_brindille_teeth",
+      "speaker": "brindille",
+      "file": "prison_brindille_teeth-16e90d90e9.wav",
+      "sha256": "16e90d90e992f5717e990ec2e899058702dec5c6476dffa58ce4bde8b80ed0b3",
+      "seconds": 6.8,
+      "rms": 0.08636876328703919,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_brindille_ball",
+      "speaker": "brindille",
+      "file": "prison_brindille_ball-f5828502b7.wav",
+      "sha256": "f5828502b74ba18a0891e70d18159bffe98513032f302a70f2badcbe3d146704",
+      "seconds": 6.46,
+      "rms": 0.07824246607878177,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_biscotte_stock",
+      "speaker": "biscotte",
+      "file": "prison_biscotte_stock-69c0f4e7df.wav",
+      "sha256": "69c0f4e7df6e1f4482291be4a79ddc1d18b6832d76955b2c573589344c95ee24",
+      "seconds": 7.56,
+      "rms": 0.0726397780839079,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_biscotte_ladder",
+      "speaker": "biscotte",
+      "file": "prison_biscotte_ladder-23d11c625a.wav",
+      "sha256": "23d11c625a2f323a405779def94a872cfa6bc667dd2e095fcc0694dd4316655c",
+      "seconds": 6.64,
+      "rms": 0.0664909945683197,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_mica_echo",
+      "speaker": "mica",
+      "file": "prison_mica_echo-69a1e22884.wav",
+      "sha256": "69a1e22884bc80686677af27c3e0cb886474af7edcefb76a98b0e0c6f553c0d4",
+      "seconds": 7.68,
+      "rms": 0.0701115329864407,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_mica_exit",
+      "speaker": "mica",
+      "file": "prison_mica_exit-1a296beb6a.wav",
+      "sha256": "1a296beb6a8626b475d15ff18c1d63dcaf62401e75b76219b35a67be68e16968",
+      "seconds": 9.04,
+      "rms": 0.06864467437396281,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_filoche_route",
+      "speaker": "filoche",
+      "file": "prison_filoche_route-9ad0011d17.wav",
+      "sha256": "9ad0011d1779f4d7e344a948855a0bcdaa2e0b4dbc3ebf39f6fe95b4460baa80",
+      "seconds": 6.64,
+      "rms": 0.051040716668664596,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_filoche_uniform",
+      "speaker": "filoche",
+      "file": "prison_filoche_uniform-5a60b7c733.wav",
+      "sha256": "5a60b7c7333a799a89154534e70716bec67f5189327ddfe8c5ef98a4fda99a14",
+      "seconds": 6.65,
+      "rms": 0.046594554332626756,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_aglae_visit",
+      "speaker": "aglae",
+      "file": "prison_aglae_visit-137146e017.wav",
+      "sha256": "137146e017bd785ba354031e539a6f13c5f1730b2cb53fdae9e1add47e6da366",
+      "seconds": 9.52,
+      "rms": 0.053611544785398015,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_aglae_guard",
+      "speaker": "aglae",
+      "file": "prison_aglae_guard-fbdf0f8e59.wav",
+      "sha256": "fbdf0f8e592235973be18eaa2b8241c2c0478060ace53814b6d60b4e3ec42019",
+      "seconds": 7.81,
+      "rms": 0.05862181537489431,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_gaspard_forms",
+      "speaker": "gaspard",
+      "file": "prison_gaspard_forms-b9a2b6508d.wav",
+      "sha256": "b9a2b6508d1ca00044e23b7b9cd1cdf931965b54494b2136c05401e21dd4759a",
+      "seconds": 8.24,
+      "rms": 0.09067526329679244,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_gaspard_cells",
+      "speaker": "gaspard",
+      "file": "prison_gaspard_cells-b4bad7b49e.wav",
+      "sha256": "b4bad7b49ed96f0279404f26763acd61adaf438c1039407c27ad5c9527c4a5f2",
+      "seconds": 7.34,
+      "rms": 0.09236488991733967,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_meche_decrees",
+      "speaker": "meche",
+      "file": "prison_meche_decrees-ee3a30ad94.wav",
+      "sha256": "ee3a30ad941965813bfeb4251a13106c4dbf548a76fcfadbd43462f4d8542160",
+      "seconds": 7.56,
+      "rms": 0.07086008636409902,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_meche_roof",
+      "speaker": "meche",
+      "file": "prison_meche_roof-51d6af46a0.wav",
+      "sha256": "51d6af46a09459de54b87649311348896159f99d229e73229a3100a97681bd80",
+      "seconds": 7.85,
+      "rms": 0.07466722773700629,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_tison_song",
+      "speaker": "tison",
+      "file": "prison_tison_song-50269536a6.wav",
+      "sha256": "50269536a6f8488aedd50507bdf9c9b4612d02cefa7ae09d58e89f607e558c88",
+      "seconds": 7.92,
+      "rms": 0.11224378893900043,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_tison_free",
+      "speaker": "tison",
+      "file": "prison_tison_free-7870bd629e.wav",
+      "sha256": "7870bd629eb1aafde1deb6d4fc291b3419f369dd1e2590eff9a1e45cebcf2b9a",
+      "seconds": 8.0,
+      "rms": 0.0616806935573297,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_loustic_walk",
+      "speaker": "loustic",
+      "file": "prison_loustic_walk-f1e803d0f9.wav",
+      "sha256": "f1e803d0f9309dfa3025da9ae1ae49eb5728d473922379ea55ed430a2858929f",
+      "seconds": 5.77,
+      "rms": 0.042891723036742706,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_loustic_key",
+      "speaker": "loustic",
+      "file": "prison_loustic_key-5a2b83297a.wav",
+      "sha256": "5a2b83297a4bd9807cf2d50f1e8d00f471531402f3e5c50981f886ab40ff5730",
+      "seconds": 6.09,
+      "rms": 0.03639636273816486,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_cadence_uniform",
+      "speaker": "cadence",
+      "file": "prison_cadence_uniform-17a48b304b.wav",
+      "sha256": "17a48b304bc322b80b9f235283a8bbd90228567f9293149a697ccea43c3252d8",
+      "seconds": 6.12,
+      "rms": 0.05571510632502933,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_cadence_intruder",
+      "speaker": "cadence",
+      "file": "prison_cadence_intruder-c80c64f061.wav",
+      "sha256": "c80c64f061ef8c567dc3b81e36cd1a4a094acbbdb628f32422d82aab7fa7fd32",
+      "seconds": 6.76,
+      "rms": 0.05599749913418746,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    },
+    {
+      "id": "prison_cadence_alert",
+      "speaker": "cadence",
+      "file": "prison_cadence_alert-499c00964a.wav",
+      "sha256": "499c00964a878d4d8b628827ea431b8d338b2a19b3354d802abf086a557f4d50",
+      "seconds": 6.11,
+      "rms": 0.05295445695578949,
+      "channels": 1,
+      "sampleRate": 24000,
+      "bits": 16,
+      "clippedFraction": 0.0
+    }
+  ]
+}

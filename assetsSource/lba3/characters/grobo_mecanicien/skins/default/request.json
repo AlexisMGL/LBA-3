@@ -1,0 +1,58 @@
+{
+  "recipe": {
+    "version": 1,
+    "id": "grobo_mecanicien",
+    "base": 54,
+    "skin": "default",
+    "skinName": "Apparence principale",
+    "height": 1.08,
+    "width": 1.03,
+    "depth": 1.03,
+    "headScale": 1,
+    "headBone": -1,
+    "palette": {},
+    "notes": "Correction : partir du vrai modèle Grobo adulte sans coiffe baggage_grobo #54 (entité 33), conserver toute sa géométrie, ses normales et ses 21 os. Silhouette trapue, tête large, grandes oreilles, trompe native et jambes courtes. Peau gris bleuté des Grobos, tempes et sourcils blancs pour son âge ; chemise bordeaux à poignets clairs, tablier de toile beige à bretelles croisées, poche cousue et outils discrets, pantalon vert sombre et bottines brunes. Aucun bonnet, aucune tête ni proportions Quetch. Attente et marche natives, promenade lente près de Chez Luc."
+  },
+  "name": "Grobo mécanicien",
+  "race": "grobo",
+  "reason": "Véritable modèle Grobo adulte sans coiffe baggage_grobo #54, géométrie et normales originales conservées ; aucun remplacement du visage par des primitives.",
+  "prompt": "Same task for this character\nUn grobos vieux qui ressemble a ca\nEt tu le mets dans la zone de depart",
+  "status": "generated",
+  "stage": "native-grobo-in-prologue",
+  "next": "Review utilisateur du vrai Grobo adulte #54 : silhouette originale, tenue de vieux mécanicien peinte, sans bonnet ; marche contrôlée dans le prologue.",
+  "createdAt": "2026-11-16T15:10:46.314Z",
+  "reference": {
+    "source": "Image utilisateur jointe dans la conversation du 16 novembre 2026",
+    "notes": "references/reference-20261116.md"
+  },
+  "animation": {
+    "format": "LBA2-native",
+    "entity": 33,
+    "body": 0,
+    "idle": 0,
+    "walk": 1,
+    "export": "character-animated.glb",
+    "clips": [
+      "idle",
+      "walk"
+    ],
+    "bones": 21
+  },
+  "workflow": "paint-existing-lba2-model",
+  "revision": "20261116T160217978Z_78d94275",
+  "revisionHistory": [
+    {
+      "date": "2026-11-16T15:45:54.447Z",
+      "rejectedRevision": "20261116T152006371Z_0389ca62",
+      "feedback": "nan lui est horrible par rapport aux autres sur le dessin il avait pas de bonnet et la qualite du design etait bien mieux sur tes modeles precedents",
+      "correction": "Aucun bonnet. Nouvelle géométrie modelée, cheveux et sourcils blancs, visage, tablier, poche, outils et bottines en volume."
+    },
+    {
+      "date": "2026-11-16T15:58:16.380Z",
+      "rejectedRevision": "20261116T154426571Z_5a75f2c3",
+      "feedback": "non tu en as fait un quetch base toi des modeles de grobos et fait un joli grobos design",
+      "correction": "Conserver directement la géométrie du vrai Grobo adulte #54 : tête large, énormes oreilles articulées, corps trapu et jambes courtes. Peinture de la tenue et du vieillissement sur cette base native sans bonnet."
+    }
+  ],
+  "negativePrompt": "Quetch ; tête humaine ovoïde ; petite carrure humaine ; petites oreilles ; assemblage de sphères et cylindres ; bonnet ; chapeau ; géométrie de visage remplacée."
+}

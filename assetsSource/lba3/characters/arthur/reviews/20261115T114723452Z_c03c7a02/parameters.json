@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "id": "arthur",
+  "base": 0,
+  "skin": "default",
+  "skinName": "Apparence principale",
+  "height": 0.94,
+  "width": 0.9,
+  "depth": 1,
+  "headScale": 1,
+  "headBone": 14,
+  "palette": {},
+  "notes": "Arthur, Un ado quetch de la taille de twinsen, qui ressemble a twinsen\nFait le en hoodie jaune et coupe courte"
+}

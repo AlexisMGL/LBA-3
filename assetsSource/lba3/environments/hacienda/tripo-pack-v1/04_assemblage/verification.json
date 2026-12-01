@@ -1,0 +1,18 @@
+{
+  "checkedAt": "2026-11-17T16:12:55.950Z",
+  "roomTypes": 14,
+  "roomInstances": 21,
+  "exteriorModules": 5,
+  "separateSpecialModules": 8,
+  "inputImages": 54,
+  "connections": 22,
+  "cycleRank": 7,
+  "allReferencedFilesExist": true,
+  "doorPairsVerified": true,
+  "keysReachable": [
+    "K1",
+    "K2",
+    "K3"
+  ],
+  "note": "Structural brief and input-image checks only. No Tripo generation or gameplay validation claimed."
+}

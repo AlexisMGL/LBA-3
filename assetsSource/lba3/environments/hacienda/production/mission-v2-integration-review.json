@@ -1,0 +1,49 @@
+{
+  "revision": "mission-v2-20261130",
+  "reviewedAt": "2026-11-30T14:57:18.752Z",
+  "reviewer": "primary coordinator",
+  "independent": false,
+  "decision": "accepted for playable review",
+  "scope": "Mission integration on existing Hacienda maps",
+  "blockingIssues": [],
+  "verified": {
+    "questScenario": true,
+    "nativeInputsAndCombat": true,
+    "nativeUiInventoryMenuAndSave": true,
+    "finalPropsAndAudio": true,
+    "voices": 68,
+    "speakers": 21,
+    "missing": 0,
+    "runtimeErrors": 0
+  },
+  "evidence": [
+    "doc/lba3/reviews/prison-mission-v2/gameplay/gameplay-report.json",
+    "doc/lba3/reviews/prison-mission-v2/gameplay/final-review-report.json",
+    "www/audio/lba3/prison/validation.json"
+  ],
+  "specialistReviews": [
+    "assetsSource/lba3/environments/hacienda/production/mission-v2-assets.json",
+    "assetsSource/lba3/environments/hacienda/production/mission-v2-placement.json",
+    "doc/lba3/reviews/prison-mission-v2/native-ui/native-ui-report.json"
+  ],
+  "finalVisualCorrections": [
+    "DI_050_chest replaces the open round CA186 asset so the reserve reads as a treasure chest",
+    "Antoine stands at [17,1.875,16.6] behind the real barrier and faces Arthur during dialogue",
+    "Chief and other speakers face the hero before the native dialogue pause"
+  ],
+  "visualInspection": [
+    "final-chief.png",
+    "final-reserve-chest.png",
+    "final-antoine-identity.png",
+    "final-antoine-geo.png",
+    "18-native-menu.png",
+    "10-native-inventory.png"
+  ],
+  "limits": [
+    "The independent final specialist did not return a final review; this receipt is the coordinator review, not an independent visa",
+    "Voice files, text association, decoding and representative playback are verified; no full human artistic listening review is claimed",
+    "The chest GLB is static; no lid animation is claimed",
+    "Felix161 is a verified native harbour costume; the catalogue does not explicitly name it a fisherman"
+  ],
+  "testMethod": "Only hero positions are arranged for some tests; quest flags and enemy damage are not injected. Six thresholds, the chest approach and the cell barrier use real native keyboard movement."
+}

@@ -121,7 +121,6 @@ app.get('/layout_models/:game', function(req, res) {
     });
 });
 
-app.use('/', express.static('./www'));
 app.use('/doc', express.static('./doc'));
 app.use('/webxr-assets', express.static('./node_modules/@webxr-input-profiles/assets/dist/profiles'));
 
@@ -138,5 +137,6 @@ app.get('/', (req, res) => {
 webpackConfig.devtool = process.env.SRCMAP === 'true' ? 'source-map' : undefined;
 const compiler = webpack(webpackConfig);
 app.use(middleware(compiler));
+app.use('/', express.static('./www', { index: false }));
 
 app.listen(app.get('port'), app.get('host'));

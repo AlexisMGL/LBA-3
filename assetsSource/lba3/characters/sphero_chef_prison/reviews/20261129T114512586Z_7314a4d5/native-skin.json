@@ -1,0 +1,24 @@
+{
+  "id": "sphero_chef_prison",
+  "character": "sphero_chef_prison",
+  "skin": "default",
+  "name": "Sphéro — chef de prison",
+  "race": "sphero",
+  "entity": 158,
+  "body": 0,
+  "base": 228,
+  "scale": [
+    1,
+    1,
+    1
+  ],
+  "idle": 0,
+  "walk": 1,
+  "speed": 0.48,
+  "exportClips": [
+    0,
+    1
+  ],
+  "preserveNativeGeometry": true,
+  "notes": "Chef de prison Sphéro d'après l'artwork 06, sur elderly_sphero BODY 228 avec casquette native, sphère tête-corps unique, bras fins, petites jambes et 16 os conservés. Costume marine sur le bas de la sphère, col écru natif, double rangée de boutons laiton peints, insignes et bande de casquette ocre, cheveux gris natifs repeints. Conserver visage, yeux et peau du modèle d'origine. Registre bordeaux et passe-partout éventuels en accessoires attachés séparément. Aucun torse humain ajouté sous la tête."
+}

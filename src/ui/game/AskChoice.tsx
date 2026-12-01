@@ -49,7 +49,7 @@ export default class AskChoice extends React.Component<ACProps, ACState> {
     }
 
     componentWillReceiveProps(newProps) {
-        if (newProps.ask)
+        if (newProps.ask !== this.props.ask)
             this.setState({ selectedIndex: 0 });
     }
 

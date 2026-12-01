@@ -1,0 +1,13 @@
+{
+  "bones": 19,
+  "actions": [
+    "idle",
+    "run",
+    "walk"
+  ],
+  "active": "walk",
+  "fps": 30,
+  "frame_end": 26,
+  "format": "Full native Quetch hierarchy; idle, walk, run; in-place clips",
+  "game": "Original native rig, shader and animation runtime"
+}

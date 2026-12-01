@@ -5,6 +5,13 @@ const mobileRE = /Mobile|webOS|iPhone|iPod|iOS|BlackBerry|IEMobile|Opera Mini/i;
 let params = null;
 
 const paramsDefinitions = {
+    nativeCave: { type: 'boolean', default: false },
+    prisonReview: { type: 'boolean', default: false },
+    prisonMission: { type: 'boolean', default: false },
+    story: {
+        type: 'boolean',
+        default: true
+    },
     mobile: {
         type: 'boolean',
         default: mobileRE.test(navigator.userAgent)
@@ -60,6 +67,10 @@ const paramsDefinitions = {
 };
 
 export interface Params {
+    nativeCave: boolean;
+    prisonReview: boolean;
+    prisonMission: boolean;
+    story: boolean;
     mobile: boolean;
     scene: number;
     editor: boolean;

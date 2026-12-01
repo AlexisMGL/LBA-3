@@ -16,6 +16,9 @@ import { loadGeometries } from './geometries';
 import { loadPickingPlanes } from './preview';
 import { getParams } from '../../../params';
 import { LBA2GameFlags } from '../../data/gameFlags';
+import environments from './data/environments';
+import { dressHaciendaExterior, HACIENDA_EXTERIOR_PROPS, HACIENDA_ISLAND, makeHaciendaILE } from '../../lba3/nativeCave/exterior';
+import { dressHaciendaRoom } from '../../lba3/nativeCave/decor';
 
 const textureLoader = new THREE.TextureLoader();
 
@@ -57,8 +60,15 @@ export default class Island {
     private components: IslandComponent[] = [];
 
     static async load(game: Game, sceneData: any): Promise<Island> {
+        if (sceneData.haciendaExterior) {
+            const base = await Island.loadData('CITABAU', sceneData.ambience);
+            const island = new Island({...base, name:HACIENDA_ISLAND, ile:makeHaciendaILE(base.ile, base.palette), obl:{length:0}},
+                {cache:'none', preview:false, editor:false});
+            await dressHaciendaRoom(island.threeObject, [...HACIENDA_EXTERIOR_PROPS], false);
+            return island;
+        }
         let name = islandSceneMapping[sceneData.index].island;
-        if (game.getState().flags.quest[LBA2GameFlags.CHAPTER] < 2 && name === 'CITABAU') {
+        if (!game.prologue.enabled && game.getState().flags.quest[LBA2GameFlags.CHAPTER] < 2 && name === 'CITABAU') {
             name = 'CITADEL';
         }
         return Island.loadWithCache(name, sceneData.ambience, {
@@ -124,13 +134,28 @@ export default class Island {
 
     private constructor(data: IslandData, options: IslandOptions) {
         this.name = data.name;
-        this.props = islandsInfo[data.name];
+        this.props = data.name === HACIENDA_ISLAND
+            ? {...islandsInfo.CITABAU, envInfo:environments.TWINSUN_SUNNY}
+            : islandsInfo[data.name];
         this.threeObject = new THREE.Object3D();
         this.threeObject.name = `island_${data.name}`;
         this.threeObject.matrixAutoUpdate = false;
         const layout = new IslandLayout(data.ile, options);
 
         const geomInfo = loadGeometries(this.threeObject, this.props, data, layout);
+        if (data.name === HACIENDA_ISLAND) {
+            const gate = dressHaciendaExterior(this.threeObject, layout.groundSections[0],
+                data.ile.getEntry(1), data.palette);
+            const camera = new THREE.Vector3();
+            this.components.push({
+                update: (_game, scene) => {
+                    const hero = scene.actors[0]?.physics.position;
+                    if (!hero) return;
+                    scene.camera.threeCamera.getWorldPosition(camera);
+                    gate.visible = hero.z < 22.5 || hero.z > 30.5 || camera.z > 23.12;
+                }
+            });
+        }
 
         this.addObjectBoundingBoxes(layout);
         if (options.preview) {

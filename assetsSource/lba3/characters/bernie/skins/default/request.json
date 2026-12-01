@@ -1,0 +1,36 @@
+{
+  "recipe": {
+    "version": 1,
+    "id": "bernie",
+    "base": 326,
+    "skin": "default",
+    "skinName": "Apparence principale",
+    "height": 1.1,
+    "width": 1,
+    "depth": 1,
+    "headScale": 1,
+    "headBone": -1,
+    "palette": {},
+    "notes": "Blafard adulte : blouse claire peinte sur la robe native, fourrure nue visible au centre du torse."
+  },
+  "name": "Bernie",
+  "race": "wannie",
+  "reason": "Modèle LBA2 natif #326, entité 223, body 121.",
+  "prompt": "Blafard grand, il est ingenieur (tenue de scientifique)",
+  "status": "generated",
+  "stage": "native-skin-in-prologue",
+  "next": "Review du skin peint dans le prologue. Conserver le modèle, les shaders, les normales, tous les os et les animations de race pour les prochaines variantes.",
+  "createdAt": "2026-11-15T12:36:36.159Z",
+  "revision": "20261115T162030343Z_28eaec7a",
+  "changes": [
+    "Torse nu sous la blouse, sans gilet ni chemise."
+  ],
+  "animation": {
+    "format": "LBA2-native",
+    "entity": 223,
+    "body": 121,
+    "idle": 0,
+    "walk": 1
+  },
+  "workflow": "paint-existing-lba2-model"
+}

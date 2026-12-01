@@ -45,7 +45,7 @@ export function initUIState(game: Game): UIState {
         menuTexts: null,
         showMenu: false,
         inGameMenu: false,
-        hasSaveGame: localStorage.getItem('game_state') !== null,
+        hasSaveGame: localStorage.getItem(game.getSaveKey()) !== null,
         teleportMenu: false,
         behaviourMenu: false,
         inventory: false,

@@ -1,0 +1,428 @@
+{
+  "passed": true,
+  "started": "2026-12-01T09:29:08.636Z",
+  "errors": [],
+  "missing": [],
+  "steps": [
+    {
+      "name": "legacy-v2-key-immediate-cell-opening",
+      "passed": true,
+      "result": {
+        "code": "KeyW",
+        "printedKey": "z",
+        "tapMilliseconds": 80,
+        "before": {
+          "scene": 416,
+          "loading": false,
+          "paused": false,
+          "quest": {
+            "version": 2,
+            "welcomed": true,
+            "fishermanMet": true,
+            "tralusDead": [
+              3,
+              6
+            ],
+            "chiefDeparted": true,
+            "bookRequested": true,
+            "bookCollected": true,
+            "chestOpened": true,
+            "antoineMet": false,
+            "collectedBonuses": [],
+            "resources": {
+              "life": 200,
+              "magic": 40,
+              "money": 10,
+              "keys": 1
+            },
+            "caveCleared": true,
+            "showersReached": true,
+            "uniformOwned": true,
+            "wearingUniform": true,
+            "caveGateOpen": true,
+            "caveKeyDropped": false,
+            "caveKeyCollected": false,
+            "caveKeyPosition": null,
+            "hasBook": false,
+            "hasKey": true,
+            "supFreed": false,
+            "radioDestroyed": false,
+            "completed": false,
+            "alert": false,
+            "fishingDone": false,
+            "visitedRooms": [
+              400,
+              401,
+              402,
+              403,
+              404,
+              411,
+              412,
+              414,
+              415,
+              416
+            ]
+          },
+          "life": 200,
+          "magic": 40,
+          "money": 10,
+          "keys": 1,
+          "angle": 4.71238898038469,
+          "heroState": {
+            "jumping": false,
+            "climbing": false,
+            "fighting": false,
+            "crouching": false,
+            "anim": 0,
+            "dir": 1
+          },
+          "ball": {
+            "status": 0
+          },
+          "inventory": false,
+          "showMenu": false,
+          "ask": {
+            "choices": []
+          },
+          "choice": null,
+          "extras": [],
+          "hero": [
+            20,
+            1.875,
+            19.38
+          ],
+          "skin": "arthur_prison_guard",
+          "dialogue": "",
+          "actors": [
+            {
+              "i": 0,
+              "base": 0,
+              "bones": 19,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                20,
+                1.875,
+                19.38
+              ],
+              "anim": 0,
+              "frame": 0
+            },
+            {
+              "i": 1,
+              "base": 25,
+              "bones": 4,
+              "life": 0,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                20,
+                1.875,
+                19.38
+              ],
+              "anim": 0
+            },
+            {
+              "i": 2,
+              "npc": "garde_cellules",
+              "kind": "guard",
+              "base": 244,
+              "bones": 21,
+              "life": 24,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                28.70000000000001,
+                1.875,
+                20.8
+              ],
+              "anim": 0,
+              "frame": 0
+            },
+            {
+              "i": 3,
+              "npc": "book_prisoner",
+              "kind": "prisoner",
+              "base": 323,
+              "bones": 25,
+              "life": 255,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                23.8,
+                1.875,
+                19.3
+              ],
+              "anim": 0,
+              "frame": 0
+            },
+            {
+              "i": 4,
+              "npc": "protected_sup",
+              "kind": "protected",
+              "base": 84,
+              "bones": 21,
+              "life": 255,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                17,
+                1.875,
+                16.6
+              ],
+              "anim": 0,
+              "frame": 0
+            },
+            {
+              "i": 5,
+              "npc": "prisoner_416",
+              "kind": "prisoner",
+              "base": 222,
+              "bones": 16,
+              "life": 255,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                11.6,
+                1.875,
+                20.3
+              ],
+              "anim": 0,
+              "frame": 0
+            }
+          ],
+          "world": {
+            "protectedCellLocked": true
+          }
+        },
+        "after": {
+          "scene": 416,
+          "loading": false,
+          "paused": true,
+          "quest": {
+            "version": 2,
+            "welcomed": true,
+            "fishermanMet": true,
+            "tralusDead": [
+              3,
+              6
+            ],
+            "chiefDeparted": true,
+            "bookRequested": true,
+            "bookCollected": true,
+            "chestOpened": true,
+            "antoineMet": false,
+            "collectedBonuses": [],
+            "resources": {
+              "life": 200,
+              "magic": 40,
+              "money": 10,
+              "keys": 0
+            },
+            "caveCleared": true,
+            "showersReached": true,
+            "uniformOwned": true,
+            "wearingUniform": true,
+            "caveGateOpen": true,
+            "caveKeyDropped": false,
+            "caveKeyCollected": false,
+            "caveKeyPosition": null,
+            "hasBook": false,
+            "hasKey": false,
+            "supFreed": true,
+            "radioDestroyed": false,
+            "completed": false,
+            "alert": false,
+            "fishingDone": false,
+            "visitedRooms": [
+              400,
+              401,
+              402,
+              403,
+              404,
+              411,
+              412,
+              414,
+              415,
+              416
+            ]
+          },
+          "life": 200,
+          "magic": 40,
+          "money": 10,
+          "keys": 0,
+          "angle": 2.7367008673047097,
+          "heroState": {
+            "jumping": false,
+            "climbing": false,
+            "fighting": false,
+            "crouching": false,
+            "anim": 0,
+            "dir": 0
+          },
+          "ball": {
+            "status": 0
+          },
+          "inventory": false,
+          "showMenu": false,
+          "ask": {
+            "choices": []
+          },
+          "choice": null,
+          "extras": [],
+          "hero": [
+            16.25,
+            1.875,
+            18.35
+          ],
+          "skin": "arthur_prison_guard",
+          "text": "Antoine : Ah ! De l’air sans barreaux ! Merci, Arthur. Dites à Éric que je n’ai pas oublié l’artefact. Dès que nous aurons quitté cette île, je pourrai enfin reprendre mes recherches.",
+          "dialogue": "protected_sup",
+          "actors": [
+            {
+              "i": 0,
+              "base": 0,
+              "bones": 19,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                16.25,
+                1.875,
+                18.35
+              ],
+              "anim": 0,
+              "frame": 0
+            },
+            {
+              "i": 1,
+              "base": 25,
+              "bones": 4,
+              "life": 0,
+              "dead": false,
+              "visible": false,
+              "pos": [
+                20,
+                1.875,
+                19.38
+              ],
+              "anim": 0
+            },
+            {
+              "i": 2,
+              "npc": "garde_cellules",
+              "kind": "guard",
+              "base": 244,
+              "bones": 21,
+              "life": 24,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                28.70000000000001,
+                1.875,
+                20.8
+              ],
+              "anim": 0,
+              "frame": 0
+            },
+            {
+              "i": 3,
+              "npc": "book_prisoner",
+              "kind": "prisoner",
+              "base": 323,
+              "bones": 25,
+              "life": 255,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                23.8,
+                1.875,
+                19.3
+              ],
+              "anim": 0,
+              "frame": 0
+            },
+            {
+              "i": 4,
+              "npc": "protected_sup",
+              "kind": "protected",
+              "base": 84,
+              "bones": 21,
+              "life": 255,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                17.4,
+                1.875,
+                19
+              ],
+              "anim": 0,
+              "frame": 0
+            },
+            {
+              "i": 5,
+              "npc": "prisoner_416",
+              "kind": "prisoner",
+              "base": 222,
+              "bones": 16,
+              "life": 255,
+              "dead": false,
+              "visible": true,
+              "pos": [
+                11.6,
+                1.875,
+                20.3
+              ],
+              "anim": 0,
+              "frame": 0
+            }
+          ],
+          "world": {
+            "protectedCellLocked": false
+          }
+        },
+        "walk": [
+          16.25,
+          1.875,
+          16.42467093099078
+        ]
+      }
+    }
+  ],
+  "population": [],
+  "build": {
+    "mode": "native-lba2-scenes",
+    "entry": "src/main.ts",
+    "scenes": [
+      400,
+      401,
+      402,
+      403,
+      404,
+      411,
+      412,
+      413,
+      414,
+      415,
+      416,
+      418,
+      419,
+      421,
+      422,
+      423,
+      424
+    ],
+    "camera": "src/cameras/iso.ts",
+    "physics": "IsoSceneryPhysics",
+    "controller": "Actor",
+    "scripts": "original scene 19 Tralus",
+    "builtAt": "2026-12-01T09:28:53.697Z"
+  },
+  "arrangement": "Hero teleports and initial facing only; all damage, keys, quest changes and interactions in fresh route use native input/gameplay. Legacy-save fixture is separate.",
+  "fixture": {
+    "kind": "legacy-v2-save",
+    "hasKey": true,
+    "resourcesKeysPresent": false,
+    "method": "Browser save fixture, not granted during the fresh gameplay path"
+  },
+  "finished": "2026-12-01T09:29:16.505Z"
+}

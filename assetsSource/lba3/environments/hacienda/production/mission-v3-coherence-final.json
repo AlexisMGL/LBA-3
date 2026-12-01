@@ -1,0 +1,118 @@
+{
+  "revision": "mission-v3-gate-clarity-world-v4-build-2026-12-01T09:28:53.697Z",
+  "reviewedAt": "2026-12-01T09:30:56Z",
+  "reviewer": "prison_gate_coherence_resume",
+  "role": "chef_coherence",
+  "independent": true,
+  "sourceEdits": false,
+  "decision": "visa-localise-avec-reserve-non-bloquante",
+  "scope": "Enclos de la scene402 : identifier une porte a cle, distinguer ferme/ouvert, franchir le seuil puis monter une echelle ordinaire vers414. Ce visa ne revalide pas toute l'Hacienda, les voix ou les personnages.",
+  "instructionsRead": [
+    "AGENTS.md",
+    "doc/lba3/equipe-cartes.md",
+    "assetsSource/lba3/environments/hacienda/production/mission-v3-enclosure.json",
+    "assetsSource/lba3/environments/hacienda/production/mission-v3-placement.json",
+    "assetsSource/lba3/environments/hacienda/production/mission-v3-coherence.json"
+  ],
+  "brief": "Confirmation utilisateur : porte a cle, puis echelle. La cle est une cle native du jeu ; l'echelle ne porte pas le verrou.",
+  "referencesInspected": [
+    {
+      "scene": 19,
+      "view": "doc/lba3/reviews/hacienda-art-v3/scene-19.png",
+      "comparison": "Porte native de prison : barreaux verticaux, deux traverses, montants massifs et cadenas jaune contrastant avec la ferronnerie sombre. Cette hierarchie donne la comparaison fonctionnelle et artistique directe."
+    },
+    {
+      "scene": 402,
+      "view": "doc/lba3/reviews/hacienda-art-v3/scene-402.png",
+      "comparison": "Sol rocheux, arche et accessoires historiques conserves. La nouvelle cloture reste un ajout local dans cette salle, avec la meme camera isometrique."
+    }
+  ],
+  "neutralBlockout": {
+    "decision": "visa-volumes-locaux",
+    "views": [
+      "doc/lba3/reviews/prison-mission-v3/native-ladder/02-closed-neutral.png",
+      "doc/lba3/reviews/prison-mission-v3/native-ladder/03-open-neutral.png"
+    ],
+    "observations": [
+      "Le cadre rectangulaire epais distingue le vantail des panneaux fixes, meme sans leurs couleurs.",
+      "La paire au meme angle montre un vantail ferme puis rabattu, et une baie libre entre les deux montants.",
+      "Le cadenas est une forme attachee au vantail, distincte des barreaux. Les bocaux sont places hors de la baie."
+    ],
+    "limit": "Ces vues utilisent temporairement MeshNormalMaterial : les volumes des props sont visibles, mais les murs, le sol et le personnage natifs ne sont pas correctement rendus par cet override. Le visa de maquette est donc limite a l'enclos ; ses rapports au decor sont juges dans les vues couleur, pas inventes depuis les zones noires. L'ancienne maquette sans cadre et sans serrure n'avait pas de visa."
+  },
+  "finalBuild": {
+    "decision": "visa-localise",
+    "build": "2026-12-01T09:28:53.697Z",
+    "views": [
+      {
+        "path": "doc/lba3/reviews/prison-mission-v3/native-ladder/01-closed-colour.png",
+        "sha256": "5B75F4B381CDA75C6B3DA4850EECB4856184278FEB8D84877BCCD0B0A9D6F10D",
+        "observation": "Porte cadree et cadenas dore clairement visibles a hauteur du personnage, sans boite de dialogue. Le verrou se lit sur la porte plutot que sur l'echelle."
+      },
+      {
+        "path": "doc/lba3/reviews/prison-mission-v3/native-ladder/04-open-colour.png",
+        "sha256": "171880503C2CD8B6E0B77DD776E0A40C8D10B546071120D896B332C6B7359433",
+        "observation": "La baie ouverte est distincte des panneaux fixes. Le cadre reste en place et le vantail rabattu laisse un passage identifiable. Le blanc pur de la revision intermediaire a disparu ; le fer sombre s'accorde a la reference native."
+      },
+      {
+        "path": "doc/lba3/reviews/prison-mission-v3/native-ladder/08b2-ladder-ascent-high.png",
+        "sha256": "35CC5FEE8B4EB9199E901D6E304B596D562F6D993EAE3349DDE2CAFDB9432657",
+        "observation": "Le corps grimpe visiblement sur une echelle de largeur humaine ; la camera accompagne la montee jusqu'au haut du mur. Il ne s'agit plus d'une simple transition de salle invisible."
+      }
+    ],
+    "findings": [],
+    "reason": "Les trois lectures demandees sont presentes a la camera du jeu : porte verrouillee par cadenas, seuil ouvert et echelle utilisee apres ce seuil. La ferronnerie sombre, les barreaux et le cadenas reprennent le vocabulaire observe dans la scene19."
+  },
+  "resolvedFindings": [
+    {
+      "view": "doc/lba3/reviews/prison-mission-v3/gate-review/01-closed.png (revision initiale)",
+      "gap": "Vantail confondu avec les clotures, absence de serrure distincte.",
+      "consequence": "L'enclos ressemble a un assemblage de barreaux ; le joueur ne sait pas ou employer sa cle.",
+      "expectedCorrection": "Seuil cadre et cadenas contrastant sur le vantail.",
+      "resolution": "Confirmee dans 01-closed-colour.png du build09:28:53."
+    },
+    {
+      "view": "gameplay/05-enclosure-locked.png et native-ladder/01-closed-colour.png du build09:25 (vues intermediaires ensuite remplacees)",
+      "gap": "Barreaux blanc pur, sans lecture de matiere.",
+      "consequence": "La cloture ecrase le decor et rompt avec le fer sombre de la reference LBA2.",
+      "expectedCorrection": "Retablir un materiau de fer natif puis produire de nouvelles captures couleur.",
+      "resolution": "Nouvelles vues du build09:28:53 inspectees : fer sombre et volume lisible."
+    },
+    {
+      "view": "doc/lba3/reviews/prison-mission-v3/gate-review/03-ladder.png (revision initiale)",
+      "gap": "Grimpeur et pied de l'echelle masques par l'arche et la lampe.",
+      "consequence": "La montee ne peut pas etre comprise depuis cette seule image.",
+      "expectedCorrection": "Rendre l'echelle de face et montrer la montee avec suivi de camera.",
+      "resolution": "Echelle reorientee ; torse et jambes visibles en montee haute dans la capture finale. Une reserve sur son pied subsiste ci-dessous."
+    }
+  ],
+  "nonBlockingReservations": [
+    {
+      "view": "doc/lba3/reviews/prison-mission-v3/native-ladder/04-open-colour.png",
+      "gap": "Le pied de l'echelle reste partiellement cache par l'arche et la lampe bleue historiques.",
+      "consequence": "Le premier pas vers l'echelle est moins evident que le seuil de la porte ; la camera de montee leve ensuite cette ambiguite.",
+      "expectedCorrection": "Lors d'une future passe de lisibilite, degager davantage la silhouette basse de l'echelle ou son approche en preservant l'arche. Ce point ne bloque pas cette revision localisee, dont la montee et le seuil sont maintenant visibles."
+    }
+  ],
+  "technicalEvidenceComplementOnly": [
+    {
+      "path": "doc/lba3/reviews/prison-mission-v3/native-ladder/review-report.json",
+      "result": "PASS sur le build09:28:53, aucune erreur et aucune ressource manquante. Les echantillons montrent les animations natives12 puis13, une hausse deY et l'arrivee414, puis le retour402.",
+      "limit": "Cette review isole l'echelle et arrange la position du heros ainsi que l'etat ouvert pour la comparaison ; elle ne recupere pas la cle par combat."
+    },
+    {
+      "path": "doc/lba3/reviews/prison-mission-v3/gameplay/gameplay-report.json",
+      "result": "QA de parcours complete PASS avant la seule correction finale de materiau ; validation fonctionnelle geree par le QA.",
+      "limit": "Le visa artistique est fonde sur les images inspectees ci-dessus, pas sur ce PASS technique."
+    }
+  ],
+  "reviewedSourceHashes": {
+    "src/game/lba3/nativeCave/prisonWorld.ts": "B93F1F466A37340634C92A595EAB4BF958ED84DE8EF14785FED11F4C0A1440F9",
+    "src/game/lba3/nativeCave/prison-world.json": "99D344BD18B5F4FF94E2F0B0F563CE39D26B960F2BD543909327CA523A84215A"
+  },
+  "limits": [
+    "Sources et captures inspectees en lecture seule ; seul ce rapport a ete ecrit.",
+    "Aucun visa utilisateur de direction artistique n'est presume.",
+    "Pas de revalidation artistique de la cellule d'Antoine ou du reste de l'ile dans ce perimetre."
+  ]
+}
